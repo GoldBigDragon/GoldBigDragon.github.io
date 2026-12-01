@@ -63,6 +63,8 @@
 		],
 		"created_by": "GoldBigDragon",
 		"created_at": 1738376040,
+		"updated_by": "GoldBigDragon",
+		"updated_at": 1738376040,
 		"icon": {
 			"category": "map",
 			"name": "city",
@@ -206,6 +208,8 @@
 		],
 		"created_by": "GoldBigDragon",
 		"created_at": 1770160039,
+		"updated_by": "GoldBigDragon",
+		"updated_at": 1770160039,
 		"icon": {
 			"category": "material",
 			"name": "rope",
@@ -237,6 +241,8 @@
 		],
 		"created_by": "GoldBigDragon",
 		"created_at": 1770201062,
+		"updated_by": "GoldBigDragon",
+		"updated_at": 1770201062,
 		"icon": {
 			"category": "material",
 			"name": "paper",
@@ -269,6 +275,8 @@
 		],
 		"created_by": "GoldBigDragon",
 		"created_at": 1770231204,
+		"updated_by": "GoldBigDragon",
+		"updated_at": 1770231204,
 		"icon": {
 			"category": "material",
 			"name": "soap",
@@ -301,6 +309,8 @@
 		],
 		"created_by": "GoldBigDragon",
 		"created_at": 1770247682,
+		"updated_by": "GoldBigDragon",
+		"updated_at": 1770247682,
 		"icon": {
 			"category": "drink",
 			"name": "medium_plastic_bottle",
@@ -332,6 +342,8 @@
 		],
 		"created_by": "GoldBigDragon",
 		"created_at": 1770270606,
+		"updated_by": "GoldBigDragon",
+		"updated_at": 1770270606,
 		"icon": {
 			"category": "tool",
 			"name": "candle",
@@ -366,6 +378,8 @@
 		],
 		"created_by": "GoldBigDragon",
 		"created_at": 1770286858,
+		"updated_by": "GoldBigDragon",
+		"updated_at": 1796024129,
 		"icon": {
 			"category": "drink",
 			"name": "large_plastic_bottle",
@@ -400,9 +414,77 @@
 		],
 		"created_by": "GoldBigDragon",
 		"created_at": 1770310575,
+		"updated_by": "GoldBigDragon",
+		"updated_at": 1796024129,
 		"icon": {
 			"category": "medical",
 			"name": "first_aid_manual",
+			"tint": "#FFFFFF",
+			"background": null
+		}
+	},
+	"Medical emergencies": {
+		"category": {
+			"en": "Survival Skills",
+			"ko": "생존 기술",
+			"ja": "サバイバル技術",
+			"zh": "生存技能",
+			"ba": "Навыки выживания"
+		},
+		"name": {
+			"en": "Medical emergencies",
+			"ko": "내과 응급 처치",
+			"ja": "内科系の救急処置",
+			"zh": "内科急症处理",
+			"ba": "Неотложная помощь при внезапных заболеваниях"
+		},
+		"files": [
+			"./Survival Skills/Medical emergencies/0001.en.md",
+			"./Survival Skills/Medical emergencies/0001.ko.md",
+			"./Survival Skills/Medical emergencies/0001.ja.md",
+			"./Survival Skills/Medical emergencies/0001.zh.md",
+			"./Survival Skills/Medical emergencies/0001.ba.md"
+		],
+		"created_by": "GoldBigDragon",
+		"created_at": 1796024129,
+		"updated_by": "GoldBigDragon",
+		"updated_at": 1796024129,
+		"icon": {
+			"category": "medical",
+			"name": "first_aid_kit_2",
+			"tint": "#FFFFFF",
+			"background": null
+		}
+	},
+	"Patient care": {
+		"category": {
+			"en": "Survival Skills",
+			"ko": "생존 기술",
+			"ja": "サバイバル技術",
+			"zh": "生存技能",
+			"ba": "Навыки выживания"
+		},
+		"name": {
+			"en": "Patient care",
+			"ko": "환자 돌보기",
+			"ja": "患者のケア",
+			"zh": "照护病人",
+			"ba": "Уход за больным"
+		},
+		"files": [
+			"./Survival Skills/Patient care/0001.en.md",
+			"./Survival Skills/Patient care/0001.ko.md",
+			"./Survival Skills/Patient care/0001.ja.md",
+			"./Survival Skills/Patient care/0001.zh.md",
+			"./Survival Skills/Patient care/0001.ba.md"
+		],
+		"created_by": "GoldBigDragon",
+		"created_at": 1796024129,
+		"updated_by": "GoldBigDragon",
+		"updated_at": 1796024129,
+		"icon": {
+			"category": "medical",
+			"name": "thermometer",
 			"tint": "#FFFFFF",
 			"background": null
 		}
@@ -468,6 +550,8 @@
 		],
 		"created_by": "GoldBigDragon",
 		"created_at": 1770397641,
+		"updated_by": "GoldBigDragon",
+		"updated_at": 1796024129,
 		"icon": {
 			"category": "food",
 			"name": "bottled_food",
@@ -503,6 +587,8 @@
 		],
 		"created_by": "GoldBigDragon",
 		"created_at": 1771299630,
+		"updated_by": "GoldBigDragon",
+		"updated_at": 1771299630,
 		"icon": {
 			"category": "tool",
 			"name": "lighter",
@@ -567,6 +653,8 @@
 		],
 		"created_by": "GoldBigDragon",
 		"created_at": 1771299630,
+		"updated_by": "GoldBigDragon",
+		"updated_at": 1771299630,
 		"icon": {
 			"category": "tool",
 			"name": "solar_panel",
@@ -623,6 +711,8 @@
 		],
 		"created_by": "GoldBigDragon",
 		"created_at": 1791770822,
+		"updated_by": "GoldBigDragon",
+		"updated_at": 1791770822,
 		"icon": {
 			"category": "material",
 			"name": "electric_wire",
@@ -679,6 +769,8 @@
 		],
 		"created_by": "GoldBigDragon",
 		"created_at": 1791770822,
+		"updated_by": "GoldBigDragon",
+		"updated_at": 1791770822,
 		"icon": {
 			"category": "tool",
 			"name": "hydroelectric_generator",
@@ -730,6 +822,8 @@
 		],
 		"created_by": "GoldBigDragon",
 		"created_at": 1791770822,
+		"updated_by": "GoldBigDragon",
+		"updated_at": 1791770822,
 		"icon": {
 			"category": "medical",
 			"name": "ointment_1",
@@ -761,6 +855,8 @@
 		],
 		"created_by": "GoldBigDragon",
 		"created_at": 1791770822,
+		"updated_by": "GoldBigDragon",
+		"updated_at": 1791770822,
 		"icon": {
 			"category": "medical",
 			"name": "gauze",
@@ -807,6 +903,8 @@
 		],
 		"created_by": "GoldBigDragon",
 		"created_at": 1791770822,
+		"updated_by": "GoldBigDragon",
+		"updated_at": 1791770822,
 		"icon": {
 			"category": "material",
 			"name": "tissue_1",
@@ -838,6 +936,8 @@
 		],
 		"created_by": "GoldBigDragon",
 		"created_at": 1791770822,
+		"updated_by": "GoldBigDragon",
+		"updated_at": 1791770822,
 		"icon": {
 			"category": "clothes",
 			"name": "mask",
@@ -889,6 +989,8 @@
 		],
 		"created_by": "GoldBigDragon",
 		"created_at": 1791770822,
+		"updated_by": "GoldBigDragon",
+		"updated_at": 1791770822,
 		"icon": {
 			"category": "food",
 			"name": "insect",
@@ -940,6 +1042,8 @@
 		],
 		"created_by": "GoldBigDragon",
 		"created_at": 1791770822,
+		"updated_by": "GoldBigDragon",
+		"updated_at": 1791770822,
 		"icon": {
 			"category": "environment",
 			"name": "humid",
@@ -996,6 +1100,8 @@
 		],
 		"created_by": "GoldBigDragon",
 		"created_at": 1791770822,
+		"updated_by": "GoldBigDragon",
+		"updated_at": 1791770822,
 		"icon": {
 			"category": "food",
 			"name": "nuts",
@@ -1027,6 +1133,8 @@
 		],
 		"created_by": "GoldBigDragon",
 		"created_at": 1791770822,
+		"updated_by": "GoldBigDragon",
+		"updated_at": 1791770822,
 		"icon": {
 			"category": "material",
 			"name": "glue",
@@ -1078,6 +1186,8 @@
 		],
 		"created_by": "GoldBigDragon",
 		"created_at": 1791770822,
+		"updated_by": "GoldBigDragon",
+		"updated_at": 1791770822,
 		"icon": {
 			"category": "material",
 			"name": "charcoal",
@@ -1129,6 +1239,8 @@
 		],
 		"created_by": "GoldBigDragon",
 		"created_at": 1791770822,
+		"updated_by": "GoldBigDragon",
+		"updated_at": 1791770822,
 		"icon": {
 			"category": "material",
 			"name": "leather",
@@ -1185,6 +1297,8 @@
 		],
 		"created_by": "GoldBigDragon",
 		"created_at": 1791770822,
+		"updated_by": "GoldBigDragon",
+		"updated_at": 1791770822,
 		"icon": {
 			"category": "tool",
 			"name": "blast_furnace",
@@ -1236,6 +1350,8 @@
 		],
 		"created_by": "GoldBigDragon",
 		"created_at": 1791770822,
+		"updated_by": "GoldBigDragon",
+		"updated_at": 1791770822,
 		"icon": {
 			"category": "tool",
 			"name": "cleaver",
@@ -1288,6 +1404,8 @@
 		],
 		"created_by": "GoldBigDragon",
 		"created_at": 1791770822,
+		"updated_by": "GoldBigDragon",
+		"updated_at": 1791770822,
 		"icon": {
 			"category": "tool",
 			"name": "fishing_rod",
@@ -1341,6 +1459,8 @@
 		],
 		"created_by": "GoldBigDragon",
 		"created_at": 1791770822,
+		"updated_by": "GoldBigDragon",
+		"updated_at": 1791770822,
 		"icon": {
 			"category": "job",
 			"name": "hunter",
@@ -1402,6 +1522,8 @@
 		],
 		"created_by": "GoldBigDragon",
 		"created_at": 1791770822,
+		"updated_by": "GoldBigDragon",
+		"updated_at": 1791770822,
 		"icon": {
 			"category": "material",
 			"name": "paper",
@@ -1463,6 +1585,8 @@
 		],
 		"created_by": "GoldBigDragon",
 		"created_at": 1791770822,
+		"updated_by": "GoldBigDragon",
+		"updated_at": 1791770822,
 		"icon": {
 			"category": "material",
 			"name": "paper",
@@ -1494,6 +1618,8 @@
 		],
 		"created_by": "GoldBigDragon",
 		"created_at": 1791770822,
+		"updated_by": "GoldBigDragon",
+		"updated_at": 1791770822,
 		"icon": {
 			"category": "food",
 			"name": "mushroom",
@@ -1525,6 +1651,8 @@
 		],
 		"created_by": "GoldBigDragon",
 		"created_at": 1791770822,
+		"updated_by": "GoldBigDragon",
+		"updated_at": 1791770822,
 		"icon": {
 			"category": "food",
 			"name": "mushroom",
@@ -1556,6 +1684,8 @@
 		],
 		"created_by": "GoldBigDragon",
 		"created_at": 1791770822,
+		"updated_by": "GoldBigDragon",
+		"updated_at": 1791770822,
 		"icon": {
 			"category": "food",
 			"name": "mushroom",
@@ -1587,6 +1717,8 @@
 		],
 		"created_by": "GoldBigDragon",
 		"created_at": 1791770822,
+		"updated_by": "GoldBigDragon",
+		"updated_at": 1791770822,
 		"icon": {
 			"category": "food",
 			"name": "mushroom",
@@ -1618,6 +1750,8 @@
 		],
 		"created_by": "GoldBigDragon",
 		"created_at": 1791770822,
+		"updated_by": "GoldBigDragon",
+		"updated_at": 1791770822,
 		"icon": {
 			"category": "food",
 			"name": "mushroom",
@@ -1649,6 +1783,8 @@
 		],
 		"created_by": "GoldBigDragon",
 		"created_at": 1791770822,
+		"updated_by": "GoldBigDragon",
+		"updated_at": 1791770822,
 		"icon": {
 			"category": "food",
 			"name": "mushroom",
@@ -1680,6 +1816,8 @@
 		],
 		"created_by": "GoldBigDragon",
 		"created_at": 1791770822,
+		"updated_by": "GoldBigDragon",
+		"updated_at": 1791770822,
 		"icon": {
 			"category": "food",
 			"name": "nuts",
@@ -1711,6 +1849,8 @@
 		],
 		"created_by": "GoldBigDragon",
 		"created_at": 1791770822,
+		"updated_by": "GoldBigDragon",
+		"updated_at": 1791770822,
 		"icon": {
 			"category": "food",
 			"name": "nuts",
@@ -1742,6 +1882,8 @@
 		],
 		"created_by": "GoldBigDragon",
 		"created_at": 1791770822,
+		"updated_by": "GoldBigDragon",
+		"updated_at": 1791770822,
 		"icon": {
 			"category": "food",
 			"name": "nuts",
@@ -1773,6 +1915,8 @@
 		],
 		"created_by": "GoldBigDragon",
 		"created_at": 1791770822,
+		"updated_by": "GoldBigDragon",
+		"updated_at": 1791770822,
 		"icon": {
 			"category": "food",
 			"name": "nuts",
@@ -1804,6 +1948,8 @@
 		],
 		"created_by": "GoldBigDragon",
 		"created_at": 1791770822,
+		"updated_by": "GoldBigDragon",
+		"updated_at": 1791770822,
 		"icon": {
 			"category": "food",
 			"name": "nuts",
@@ -1835,6 +1981,8 @@
 		],
 		"created_by": "GoldBigDragon",
 		"created_at": 1791770822,
+		"updated_by": "GoldBigDragon",
+		"updated_at": 1791770822,
 		"icon": {
 			"category": "food",
 			"name": "nuts",
@@ -1866,6 +2014,8 @@
 		],
 		"created_by": "GoldBigDragon",
 		"created_at": 1791770822,
+		"updated_by": "GoldBigDragon",
+		"updated_at": 1791770822,
 		"icon": {
 			"category": "food",
 			"name": "nuts",
@@ -1897,6 +2047,8 @@
 		],
 		"created_by": "GoldBigDragon",
 		"created_at": 1791770822,
+		"updated_by": "GoldBigDragon",
+		"updated_at": 1791770822,
 		"icon": {
 			"category": "food",
 			"name": "nuts",
@@ -1928,6 +2080,8 @@
 		],
 		"created_by": "GoldBigDragon",
 		"created_at": 1791770822,
+		"updated_by": "GoldBigDragon",
+		"updated_at": 1791770822,
 		"icon": {
 			"category": "food",
 			"name": "nuts",
@@ -1959,6 +2113,8 @@
 		],
 		"created_by": "GoldBigDragon",
 		"created_at": 1791770822,
+		"updated_by": "GoldBigDragon",
+		"updated_at": 1791770822,
 		"icon": {
 			"category": "food",
 			"name": "nuts",
@@ -1990,6 +2146,8 @@
 		],
 		"created_by": "GoldBigDragon",
 		"created_at": 1791770822,
+		"updated_by": "GoldBigDragon",
+		"updated_at": 1791770822,
 		"icon": {
 			"category": "food",
 			"name": "nuts",
@@ -2021,6 +2179,8 @@
 		],
 		"created_by": "GoldBigDragon",
 		"created_at": 1791770822,
+		"updated_by": "GoldBigDragon",
+		"updated_at": 1791770822,
 		"icon": {
 			"category": "food",
 			"name": "root_vegetable",
@@ -2052,6 +2212,8 @@
 		],
 		"created_by": "GoldBigDragon",
 		"created_at": 1791770822,
+		"updated_by": "GoldBigDragon",
+		"updated_at": 1791770822,
 		"icon": {
 			"category": "food",
 			"name": "root_vegetable",
@@ -2083,6 +2245,8 @@
 		],
 		"created_by": "GoldBigDragon",
 		"created_at": 1791770822,
+		"updated_by": "GoldBigDragon",
+		"updated_at": 1791770822,
 		"icon": {
 			"category": "food",
 			"name": "root_vegetable",
@@ -2114,6 +2278,8 @@
 		],
 		"created_by": "GoldBigDragon",
 		"created_at": 1791770822,
+		"updated_by": "GoldBigDragon",
+		"updated_at": 1791770822,
 		"icon": {
 			"category": "food",
 			"name": "root_vegetable",
@@ -2145,6 +2311,8 @@
 		],
 		"created_by": "GoldBigDragon",
 		"created_at": 1791770822,
+		"updated_by": "GoldBigDragon",
+		"updated_at": 1791770822,
 		"icon": {
 			"category": "food",
 			"name": "root_vegetable",
@@ -2176,6 +2344,8 @@
 		],
 		"created_by": "GoldBigDragon",
 		"created_at": 1791770822,
+		"updated_by": "GoldBigDragon",
+		"updated_at": 1791770822,
 		"icon": {
 			"category": "food",
 			"name": "root_vegetable",
@@ -2207,6 +2377,8 @@
 		],
 		"created_by": "GoldBigDragon",
 		"created_at": 1791770822,
+		"updated_by": "GoldBigDragon",
+		"updated_at": 1791770822,
 		"icon": {
 			"category": "food",
 			"name": "root_vegetable",
@@ -2238,6 +2410,8 @@
 		],
 		"created_by": "GoldBigDragon",
 		"created_at": 1791770822,
+		"updated_by": "GoldBigDragon",
+		"updated_at": 1791770822,
 		"icon": {
 			"category": "food",
 			"name": "grain",
@@ -2269,6 +2443,8 @@
 		],
 		"created_by": "GoldBigDragon",
 		"created_at": 1791770822,
+		"updated_by": "GoldBigDragon",
+		"updated_at": 1791770822,
 		"icon": {
 			"category": "food",
 			"name": "grain",
@@ -2300,6 +2476,8 @@
 		],
 		"created_by": "GoldBigDragon",
 		"created_at": 1791770822,
+		"updated_by": "GoldBigDragon",
+		"updated_at": 1791770822,
 		"icon": {
 			"category": "food",
 			"name": "grain",
@@ -2331,6 +2509,8 @@
 		],
 		"created_by": "GoldBigDragon",
 		"created_at": 1791770822,
+		"updated_by": "GoldBigDragon",
+		"updated_at": 1791770822,
 		"icon": {
 			"category": "food",
 			"name": "grain",
@@ -2362,6 +2542,8 @@
 		],
 		"created_by": "GoldBigDragon",
 		"created_at": 1791770822,
+		"updated_by": "GoldBigDragon",
+		"updated_at": 1791770822,
 		"icon": {
 			"category": "food",
 			"name": "grain",
@@ -2393,6 +2575,8 @@
 		],
 		"created_by": "GoldBigDragon",
 		"created_at": 1791770822,
+		"updated_by": "GoldBigDragon",
+		"updated_at": 1791770822,
 		"icon": {
 			"category": "food",
 			"name": "grain",
@@ -2424,6 +2608,8 @@
 		],
 		"created_by": "GoldBigDragon",
 		"created_at": 1791770822,
+		"updated_by": "GoldBigDragon",
+		"updated_at": 1791770822,
 		"icon": {
 			"category": "food",
 			"name": "grain",
@@ -2455,6 +2641,8 @@
 		],
 		"created_by": "GoldBigDragon",
 		"created_at": 1791770822,
+		"updated_by": "GoldBigDragon",
+		"updated_at": 1791770822,
 		"icon": {
 			"category": "food",
 			"name": "vegetable",
@@ -2486,6 +2674,8 @@
 		],
 		"created_by": "GoldBigDragon",
 		"created_at": 1791770822,
+		"updated_by": "GoldBigDragon",
+		"updated_at": 1791770822,
 		"icon": {
 			"category": "food",
 			"name": "vegetable",
@@ -2517,6 +2707,8 @@
 		],
 		"created_by": "GoldBigDragon",
 		"created_at": 1791770822,
+		"updated_by": "GoldBigDragon",
+		"updated_at": 1791770822,
 		"icon": {
 			"category": "food",
 			"name": "vegetable",
@@ -2548,6 +2740,8 @@
 		],
 		"created_by": "GoldBigDragon",
 		"created_at": 1791770822,
+		"updated_by": "GoldBigDragon",
+		"updated_at": 1791770822,
 		"icon": {
 			"category": "food",
 			"name": "vegetable",
@@ -2579,6 +2773,8 @@
 		],
 		"created_by": "GoldBigDragon",
 		"created_at": 1791770822,
+		"updated_by": "GoldBigDragon",
+		"updated_at": 1791770822,
 		"icon": {
 			"category": "food",
 			"name": "vegetable",
@@ -2610,6 +2806,8 @@
 		],
 		"created_by": "GoldBigDragon",
 		"created_at": 1791770822,
+		"updated_by": "GoldBigDragon",
+		"updated_at": 1791770822,
 		"icon": {
 			"category": "food",
 			"name": "vegetable",
@@ -2641,6 +2839,8 @@
 		],
 		"created_by": "GoldBigDragon",
 		"created_at": 1791770822,
+		"updated_by": "GoldBigDragon",
+		"updated_at": 1791770822,
 		"icon": {
 			"category": "food",
 			"name": "vegetable",
@@ -2672,6 +2872,8 @@
 		],
 		"created_by": "GoldBigDragon",
 		"created_at": 1791770822,
+		"updated_by": "GoldBigDragon",
+		"updated_at": 1791770822,
 		"icon": {
 			"category": "food",
 			"name": "vegetable",
@@ -2703,6 +2905,8 @@
 		],
 		"created_by": "GoldBigDragon",
 		"created_at": 1791770822,
+		"updated_by": "GoldBigDragon",
+		"updated_at": 1791770822,
 		"icon": {
 			"category": "food",
 			"name": "vegetable",
@@ -2734,6 +2938,8 @@
 		],
 		"created_by": "GoldBigDragon",
 		"created_at": 1791770822,
+		"updated_by": "GoldBigDragon",
+		"updated_at": 1791770822,
 		"icon": {
 			"category": "food",
 			"name": "vegetable",
@@ -2765,6 +2971,8 @@
 		],
 		"created_by": "GoldBigDragon",
 		"created_at": 1791770822,
+		"updated_by": "GoldBigDragon",
+		"updated_at": 1791770822,
 		"icon": {
 			"category": "food",
 			"name": "fruit",
@@ -2796,6 +3004,8 @@
 		],
 		"created_by": "GoldBigDragon",
 		"created_at": 1791770822,
+		"updated_by": "GoldBigDragon",
+		"updated_at": 1791770822,
 		"icon": {
 			"category": "food",
 			"name": "fruit",
@@ -2827,6 +3037,8 @@
 		],
 		"created_by": "GoldBigDragon",
 		"created_at": 1791770822,
+		"updated_by": "GoldBigDragon",
+		"updated_at": 1791770822,
 		"icon": {
 			"category": "food",
 			"name": "fruit",

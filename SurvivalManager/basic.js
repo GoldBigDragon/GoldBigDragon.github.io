@@ -1,4 +1,4 @@
-/** 공통 언어·테마 전환. 초기 언어는 ?lang= 또는 html[data-default-lang] */
+/** 공통 언어·테마 전환. 초기값은 ?lang=, ?theme= 또는 html[data-default-lang] */
 (() => {
 	/** select 값 → html lang 값 */
 	const LOCALES = { ko: 'ko', en: 'en', zh: 'zh-CN', ja: 'ja', ru: 'ru' };
@@ -46,28 +46,44 @@
 		renderNav();
 	}
 
-	/** 페이지 버튼 문구와 링크에 현재 언어(?lang=) 반영 */
+	/** 페이지 버튼 문구와 링크에 현재 언어(?lang=)와 테마(?theme=) 반영 */
 	function renderNav() {
 		const labels = NAV_LABELS[current];
+		const query = `?lang=${current}${isDark() ? '&theme=dark' : ''}`;
 		for (const a of navLinks) {
 			const name = a.dataset.page;
 			a.textContent = labels[name];
-			a.href = `/SurvivalManager/${name}.html?lang=${current}`;
+			a.href = `/SurvivalManager/${name}.html${query}`;
 			if (name === page) a.setAttribute('aria-current', 'page');
 		}
 	}
 
-	select.addEventListener('change', () => {
-		setLanguage(select.value);
+	/** 현재 언어와 테마를 주소에 반영해 새로고침·공유 시 유지 */
+	function syncUrl() {
 		const url = new URL(location.href);
 		url.searchParams.set('lang', current);
+		if (isDark()) url.searchParams.set('theme', 'dark');
+		else url.searchParams.delete('theme');
 		history.replaceState(null, '', url);
+	}
+
+	function setTheme(dark) {
+		if (dark) body.dataset.theme = 'dark';
+		else delete body.dataset.theme;
+		renderThemeLabel();
+		renderNav();
+	}
+
+	select.addEventListener('change', () => {
+		setLanguage(select.value);
+		syncUrl();
 	});
 	themeButton.addEventListener('click', () => {
-		if (isDark()) delete body.dataset.theme;
-		else body.dataset.theme = 'dark';
-		renderThemeLabel();
+		setTheme(!isDark());
+		syncUrl();
 	});
 
-	setLanguage(new URLSearchParams(location.search).get('lang'));
+	const params = new URLSearchParams(location.search);
+	if (params.get('theme') === 'dark') body.dataset.theme = 'dark';
+	setLanguage(params.get('lang'));
 })();

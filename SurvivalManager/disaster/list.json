@@ -20,6 +20,21 @@
 			"./Alert/0001.ja.md",
 			"./Alert/0001.zh.md",
 			"./Alert/0001.ba.md",
+			"./Alert/0002.en.md",
+			"./Alert/0002.ko.md",
+			"./Alert/0002.ja.md",
+			"./Alert/0002.zh.md",
+			"./Alert/0002.ba.md",
+			"./Alert/0003.en.md",
+			"./Alert/0003.ko.md",
+			"./Alert/0003.ja.md",
+			"./Alert/0003.zh.md",
+			"./Alert/0003.ba.md",
+			"./Alert/0004.en.md",
+			"./Alert/0004.ko.md",
+			"./Alert/0004.ja.md",
+			"./Alert/0004.zh.md",
+			"./Alert/0004.ba.md",
 			"./Alert/prepare_item_list.json",
 			"./Alert/media/1.png",
 			"./Alert/media/2.png",
@@ -27,6 +42,8 @@
 		],
 		"created_by": "GoldBigDragon",
 		"created_at": 1770160039,
+		"updated_by": "GoldBigDragon",
+		"updated_at": 1796024129,
 		"icon": {
 			"category": "disaster",
 			"name": "alert"
@@ -53,6 +70,16 @@
 			"./Shelling/0001.ja.md",
 			"./Shelling/0001.zh.md",
 			"./Shelling/0001.ba.md",
+			"./Shelling/0002.en.md",
+			"./Shelling/0002.ko.md",
+			"./Shelling/0002.ja.md",
+			"./Shelling/0002.zh.md",
+			"./Shelling/0002.ba.md",
+			"./Shelling/0003.en.md",
+			"./Shelling/0003.ko.md",
+			"./Shelling/0003.ja.md",
+			"./Shelling/0003.zh.md",
+			"./Shelling/0003.ba.md",
 			"./Shelling/prepare_item_list.json",
 			"./Shelling/media/1.png",
 			"./Shelling/media/2.png",
@@ -60,6 +87,8 @@
 		],
 		"created_by": "GoldBigDragon",
 		"created_at": 1770160039,
+		"updated_by": "GoldBigDragon",
+		"updated_at": 1796024129,
 		"icon": {
 			"category": "disaster",
 			"name": "shelling"
@@ -86,6 +115,21 @@
 			"./Nuclear weapon/0001.ja.md",
 			"./Nuclear weapon/0001.zh.md",
 			"./Nuclear weapon/0001.ba.md",
+			"./Nuclear weapon/0002.en.md",
+			"./Nuclear weapon/0002.ko.md",
+			"./Nuclear weapon/0002.ja.md",
+			"./Nuclear weapon/0002.zh.md",
+			"./Nuclear weapon/0002.ba.md",
+			"./Nuclear weapon/0003.en.md",
+			"./Nuclear weapon/0003.ko.md",
+			"./Nuclear weapon/0003.ja.md",
+			"./Nuclear weapon/0003.zh.md",
+			"./Nuclear weapon/0003.ba.md",
+			"./Nuclear weapon/0004.en.md",
+			"./Nuclear weapon/0004.ko.md",
+			"./Nuclear weapon/0004.ja.md",
+			"./Nuclear weapon/0004.zh.md",
+			"./Nuclear weapon/0004.ba.md",
 			"./Nuclear weapon/prepare_item_list.json",
 			"./Nuclear weapon/media/1.png",
 			"./Nuclear weapon/media/2.png",
@@ -93,6 +137,8 @@
 		],
 		"created_by": "GoldBigDragon",
 		"created_at": 1770160039,
+		"updated_by": "GoldBigDragon",
+		"updated_at": 1796024129,
 		"icon": {
 			"category": "disaster",
 			"name": "nuclear_weapon"
@@ -119,6 +165,16 @@
 			"./Chemical weapon/0001.ja.md",
 			"./Chemical weapon/0001.zh.md",
 			"./Chemical weapon/0001.ba.md",
+			"./Chemical weapon/0002.en.md",
+			"./Chemical weapon/0002.ko.md",
+			"./Chemical weapon/0002.ja.md",
+			"./Chemical weapon/0002.zh.md",
+			"./Chemical weapon/0002.ba.md",
+			"./Chemical weapon/0003.en.md",
+			"./Chemical weapon/0003.ko.md",
+			"./Chemical weapon/0003.ja.md",
+			"./Chemical weapon/0003.zh.md",
+			"./Chemical weapon/0003.ba.md",
 			"./Chemical weapon/prepare_item_list.json",
 			"./Chemical weapon/media/1.png",
 			"./Chemical weapon/media/2.png",
@@ -126,6 +182,8 @@
 		],
 		"created_by": "GoldBigDragon",
 		"created_at": 1770160039,
+		"updated_by": "GoldBigDragon",
+		"updated_at": 1796024129,
 		"icon": {
 			"category": "disaster",
 			"name": "chemical_weapon"
@@ -152,6 +210,16 @@
 			"./Biological weapon/0001.ja.md",
 			"./Biological weapon/0001.zh.md",
 			"./Biological weapon/0001.ba.md",
+			"./Biological weapon/0002.en.md",
+			"./Biological weapon/0002.ko.md",
+			"./Biological weapon/0002.ja.md",
+			"./Biological weapon/0002.zh.md",
+			"./Biological weapon/0002.ba.md",
+			"./Biological weapon/0003.en.md",
+			"./Biological weapon/0003.ko.md",
+			"./Biological weapon/0003.ja.md",
+			"./Biological weapon/0003.zh.md",
+			"./Biological weapon/0003.ba.md",
 			"./Biological weapon/prepare_item_list.json",
 			"./Biological weapon/media/1.png",
 			"./Biological weapon/media/2.png",
@@ -159,6 +227,8 @@
 		],
 		"created_by": "GoldBigDragon",
 		"created_at": 1770160039,
+		"updated_by": "GoldBigDragon",
+		"updated_at": 1796024129,
 		"icon": {
 			"category": "disaster",
 			"name": "biological_weapon"
@@ -185,6 +255,21 @@
 			"./Evacuation/0001.ja.md",
 			"./Evacuation/0001.zh.md",
 			"./Evacuation/0001.ba.md",
+			"./Evacuation/0002.en.md",
+			"./Evacuation/0002.ko.md",
+			"./Evacuation/0002.ja.md",
+			"./Evacuation/0002.zh.md",
+			"./Evacuation/0002.ba.md",
+			"./Evacuation/0003.en.md",
+			"./Evacuation/0003.ko.md",
+			"./Evacuation/0003.ja.md",
+			"./Evacuation/0003.zh.md",
+			"./Evacuation/0003.ba.md",
+			"./Evacuation/0004.en.md",
+			"./Evacuation/0004.ko.md",
+			"./Evacuation/0004.ja.md",
+			"./Evacuation/0004.zh.md",
+			"./Evacuation/0004.ba.md",
 			"./Evacuation/prepare_item_list.json",
 			"./Evacuation/media/1.png",
 			"./Evacuation/media/2.png",
@@ -192,6 +277,8 @@
 		],
 		"created_by": "GoldBigDragon",
 		"created_at": 1770160039,
+		"updated_by": "GoldBigDragon",
+		"updated_at": 1796024129,
 		"icon": {
 			"category": "disaster",
 			"name": "evacuation"
@@ -218,6 +305,16 @@
 			"./UAV strike/0001.ja.md",
 			"./UAV strike/0001.zh.md",
 			"./UAV strike/0001.ba.md",
+			"./UAV strike/0002.en.md",
+			"./UAV strike/0002.ko.md",
+			"./UAV strike/0002.ja.md",
+			"./UAV strike/0002.zh.md",
+			"./UAV strike/0002.ba.md",
+			"./UAV strike/0003.en.md",
+			"./UAV strike/0003.ko.md",
+			"./UAV strike/0003.ja.md",
+			"./UAV strike/0003.zh.md",
+			"./UAV strike/0003.ba.md",
 			"./UAV strike/prepare_item_list.json",
 			"./UAV strike/media/1.png",
 			"./UAV strike/media/2.png",
@@ -225,6 +322,8 @@
 		],
 		"created_by": "GoldBigDragon",
 		"created_at": 1770160039,
+		"updated_by": "GoldBigDragon",
+		"updated_at": 1796024129,
 		"icon": {
 			"category": "disaster",
 			"name": "uav_strike"
@@ -259,6 +358,8 @@
 		],
 		"created_by": "GoldBigDragon",
 		"created_at": 1770160039,
+		"updated_by": "GoldBigDragon",
+		"updated_at": 1796024129,
 		"icon": {
 			"category": "disaster",
 			"name": "volcanic_eruption"
@@ -289,6 +390,8 @@
 		],
 		"created_by": "GoldBigDragon",
 		"created_at": 1770160039,
+		"updated_by": "GoldBigDragon",
+		"updated_at": 1770160039,
 		"icon": {
 			"category": "disaster",
 			"name": "heat_wave"
@@ -322,6 +425,8 @@
 		],
 		"created_by": "GoldBigDragon",
 		"created_at": 1770160039,
+		"updated_by": "GoldBigDragon",
+		"updated_at": 1770160039,
 		"icon": {
 			"category": "disaster",
 			"name": "drought"
@@ -355,6 +460,8 @@
 		],
 		"created_by": "GoldBigDragon",
 		"created_at": 1770160039,
+		"updated_by": "GoldBigDragon",
+		"updated_at": 1770160039,
 		"icon": {
 			"category": "disaster",
 			"name": "tsunami"
@@ -388,6 +495,8 @@
 		],
 		"created_by": "GoldBigDragon",
 		"created_at": 1770160039,
+		"updated_by": "GoldBigDragon",
+		"updated_at": 1770160039,
 		"icon": {
 			"category": "disaster",
 			"name": "tide"
@@ -421,6 +530,8 @@
 		],
 		"created_by": "GoldBigDragon",
 		"created_at": 1770160039,
+		"updated_by": "GoldBigDragon",
+		"updated_at": 1770160039,
 		"icon": {
 			"category": "disaster",
 			"name": "downpour"
@@ -454,6 +565,8 @@
 		],
 		"created_by": "GoldBigDragon",
 		"created_at": 1770160039,
+		"updated_by": "GoldBigDragon",
+		"updated_at": 1770160039,
 		"icon": {
 			"category": "disaster",
 			"name": "lightning_strike"
@@ -487,6 +600,8 @@
 		],
 		"created_by": "GoldBigDragon",
 		"created_at": 1770160039,
+		"updated_by": "GoldBigDragon",
+		"updated_at": 1770160039,
 		"icon": {
 			"category": "disaster",
 			"name": "flood"
@@ -512,10 +627,13 @@
 			"./Red tide/0001.ko.md",
 			"./Red tide/0001.ja.md",
 			"./Red tide/0001.zh.md",
-			"./Red tide/0001.ba.md"
+			"./Red tide/0001.ba.md",
+			"./Red tide/prepare_item_list.json"
 		],
 		"created_by": "GoldBigDragon",
 		"created_at": 1770160039,
+		"updated_by": "GoldBigDragon",
+		"updated_at": 1796024129,
 		"icon": {
 			"category": "disaster",
 			"name": "red_tide"
@@ -541,10 +659,13 @@
 			"./Green tide/0001.ko.md",
 			"./Green tide/0001.ja.md",
 			"./Green tide/0001.zh.md",
-			"./Green tide/0001.ba.md"
+			"./Green tide/0001.ba.md",
+			"./Green tide/prepare_item_list.json"
 		],
 		"created_by": "GoldBigDragon",
 		"created_at": 1770160039,
+		"updated_by": "GoldBigDragon",
+		"updated_at": 1796024129,
 		"icon": {
 			"category": "disaster",
 			"name": "green_tide"
@@ -578,6 +699,8 @@
 		],
 		"created_by": "GoldBigDragon",
 		"created_at": 1770160039,
+		"updated_by": "GoldBigDragon",
+		"updated_at": 1770160039,
 		"icon": {
 			"category": "disaster",
 			"name": "heavy_snowfall"
@@ -608,6 +731,8 @@
 		],
 		"created_by": "GoldBigDragon",
 		"created_at": 1770160039,
+		"updated_by": "GoldBigDragon",
+		"updated_at": 1796024129,
 		"icon": {
 			"category": "disaster",
 			"name": "cold_wave"
@@ -641,6 +766,8 @@
 		],
 		"created_by": "GoldBigDragon",
 		"created_at": 1770160039,
+		"updated_by": "GoldBigDragon",
+		"updated_at": 1770160039,
 		"icon": {
 			"category": "disaster",
 			"name": "typhoon"
@@ -674,6 +801,8 @@
 		],
 		"created_by": "GoldBigDragon",
 		"created_at": 1770160039,
+		"updated_by": "GoldBigDragon",
+		"updated_at": 1770160039,
 		"icon": {
 			"category": "disaster",
 			"name": "strong_wind"
@@ -707,6 +836,8 @@
 		],
 		"created_by": "GoldBigDragon",
 		"created_at": 1770160039,
+		"updated_by": "GoldBigDragon",
+		"updated_at": 1770160039,
 		"icon": {
 			"category": "disaster",
 			"name": "yellow_dust"
@@ -740,6 +871,8 @@
 		],
 		"created_by": "GoldBigDragon",
 		"created_at": 1770160039,
+		"updated_by": "GoldBigDragon",
+		"updated_at": 1770160039,
 		"icon": {
 			"category": "disaster",
 			"name": "earthquake"
@@ -773,6 +906,8 @@
 		],
 		"created_by": "GoldBigDragon",
 		"created_at": 1770160039,
+		"updated_by": "GoldBigDragon",
+		"updated_at": 1770160039,
 		"icon": {
 			"category": "disaster",
 			"name": "landslide"
@@ -803,6 +938,8 @@
 		],
 		"created_by": "GoldBigDragon",
 		"created_at": 1770160039,
+		"updated_by": "GoldBigDragon",
+		"updated_at": 1770160039,
 		"icon": {
 			"category": "disaster",
 			"name": "space_weather_disaster"
@@ -833,6 +970,8 @@
 		],
 		"created_by": "GoldBigDragon",
 		"created_at": 1770160039,
+		"updated_by": "GoldBigDragon",
+		"updated_at": 1770160039,
 		"icon": {
 			"category": "disaster",
 			"name": "natural_space_object_impact"
@@ -860,6 +999,11 @@
 			"./Fire/0001.ja.md",
 			"./Fire/0001.zh.md",
 			"./Fire/0001.ba.md",
+			"./Fire/0002.en.md",
+			"./Fire/0002.ko.md",
+			"./Fire/0002.ja.md",
+			"./Fire/0002.zh.md",
+			"./Fire/0002.ba.md",
 			"./Fire/prepare_item_list.json",
 			"./Fire/media/1.png",
 			"./Fire/media/2.png",
@@ -867,6 +1011,8 @@
 		],
 		"created_by": "GoldBigDragon",
 		"created_at": 1770160039,
+		"updated_by": "GoldBigDragon",
+		"updated_at": 1796024129,
 		"icon": {
 			"category": "disaster",
 			"name": "fire"
@@ -900,6 +1046,8 @@
 		],
 		"created_by": "GoldBigDragon",
 		"created_at": 1770160039,
+		"updated_by": "GoldBigDragon",
+		"updated_at": 1770160039,
 		"icon": {
 			"category": "disaster",
 			"name": "electrical_accident"
@@ -933,6 +1081,8 @@
 		],
 		"created_by": "GoldBigDragon",
 		"created_at": 1770160039,
+		"updated_by": "GoldBigDragon",
+		"updated_at": 1770160039,
 		"icon": {
 			"category": "disaster",
 			"name": "gas_accident"
@@ -966,6 +1116,8 @@
 		],
 		"created_by": "GoldBigDragon",
 		"created_at": 1770160039,
+		"updated_by": "GoldBigDragon",
+		"updated_at": 1770160039,
 		"icon": {
 			"category": "disaster",
 			"name": "building_collapses"
@@ -992,12 +1144,15 @@
 			"./Crowd crush/0001.ja.md",
 			"./Crowd crush/0001.zh.md",
 			"./Crowd crush/0001.ba.md",
+			"./Crowd crush/prepare_item_list.json",
 			"./Crowd crush/media/1.png",
 			"./Crowd crush/media/2.png",
 			"./Crowd crush/media/3.png"
 		],
 		"created_by": "GoldBigDragon",
 		"created_at": 1770160039,
+		"updated_by": "GoldBigDragon",
+		"updated_at": 1796024129,
 		"icon": {
 			"category": "disaster",
 			"name": "crowd_crush"
@@ -1031,6 +1186,8 @@
 		],
 		"created_by": "GoldBigDragon",
 		"created_at": 1770160039,
+		"updated_by": "GoldBigDragon",
+		"updated_at": 1770160039,
 		"icon": {
 			"category": "disaster",
 			"name": "car_accident"
@@ -1057,12 +1214,15 @@
 			"./Train accident/0001.ja.md",
 			"./Train accident/0001.zh.md",
 			"./Train accident/0001.ba.md",
+			"./Train accident/prepare_item_list.json",
 			"./Train accident/media/1.png",
 			"./Train accident/media/2.png",
 			"./Train accident/media/3.png"
 		],
 		"created_by": "GoldBigDragon",
 		"created_at": 1770160039,
+		"updated_by": "GoldBigDragon",
+		"updated_at": 1796024129,
 		"icon": {
 			"category": "disaster",
 			"name": "railroad_or_subway_accident"
@@ -1089,12 +1249,15 @@
 			"./Marine accident/0001.ja.md",
 			"./Marine accident/0001.zh.md",
 			"./Marine accident/0001.ba.md",
+			"./Marine accident/prepare_item_list.json",
 			"./Marine accident/media/1.png",
 			"./Marine accident/media/2.png",
 			"./Marine accident/media/3.png"
 		],
 		"created_by": "GoldBigDragon",
 		"created_at": 1770160039,
+		"updated_by": "GoldBigDragon",
+		"updated_at": 1796024129,
 		"icon": {
 			"category": "disaster",
 			"name": "marine_accident"
@@ -1121,12 +1284,15 @@
 			"./Aviation accident/0001.ja.md",
 			"./Aviation accident/0001.zh.md",
 			"./Aviation accident/0001.ba.md",
+			"./Aviation accident/prepare_item_list.json",
 			"./Aviation accident/media/1.png",
 			"./Aviation accident/media/2.png",
 			"./Aviation accident/media/3.png"
 		],
 		"created_by": "GoldBigDragon",
 		"created_at": 1770160039,
+		"updated_by": "GoldBigDragon",
+		"updated_at": 1796024129,
 		"icon": {
 			"category": "disaster",
 			"name": "aviation_accident"
@@ -1153,15 +1319,55 @@
 			"./Terrorism/0001.ja.md",
 			"./Terrorism/0001.zh.md",
 			"./Terrorism/0001.ba.md",
+			"./Terrorism/0002.en.md",
+			"./Terrorism/0002.ko.md",
+			"./Terrorism/0002.ja.md",
+			"./Terrorism/0002.zh.md",
+			"./Terrorism/0002.ba.md",
+			"./Terrorism/prepare_item_list.json",
 			"./Terrorism/media/1.png",
 			"./Terrorism/media/2.png",
 			"./Terrorism/media/3.png"
 		],
 		"created_by": "GoldBigDragon",
 		"created_at": 1770160039,
+		"updated_by": "GoldBigDragon",
+		"updated_at": 1796024129,
 		"icon": {
 			"category": "disaster",
 			"name": "terrorism"
+		}
+	},
+	"Pandemic": {
+		"category": {
+			"en": "Social Disaster",
+			"ko": "사회 재난",
+			"ja": "社会災害",
+			"zh": "社会灾害",
+			"ba": "Социальное бедствие"
+		},
+		"name": {
+			"en": "Pandemic",
+			"ko": "감염병 대유행",
+			"ja": "感染症の大流行",
+			"zh": "传染病大流行",
+			"ba": "Пандемия"
+		},
+		"files": [
+			"./Pandemic/0001.en.md",
+			"./Pandemic/0001.ko.md",
+			"./Pandemic/0001.ja.md",
+			"./Pandemic/0001.zh.md",
+			"./Pandemic/0001.ba.md",
+			"./Pandemic/prepare_item_list.json"
+		],
+		"created_by": "GoldBigDragon",
+		"created_at": 1796024129,
+		"updated_by": "GoldBigDragon",
+		"updated_at": 1796024129,
+		"icon": {
+			"category": "disaster",
+			"name": "biological_weapon"
 		}
 	},
 
@@ -1186,12 +1392,25 @@
 			"./First Aid/0001.ja.md",
 			"./First Aid/0001.zh.md",
 			"./First Aid/0001.ba.md",
+			"./First Aid/0002.en.md",
+			"./First Aid/0002.ko.md",
+			"./First Aid/0002.ja.md",
+			"./First Aid/0002.zh.md",
+			"./First Aid/0002.ba.md",
+			"./First Aid/0003.en.md",
+			"./First Aid/0003.ko.md",
+			"./First Aid/0003.ja.md",
+			"./First Aid/0003.zh.md",
+			"./First Aid/0003.ba.md",
+			"./First Aid/prepare_item_list.json",
 			"./First Aid/media/1.png",
 			"./First Aid/media/2.png",
 			"./First Aid/media/3.png"
 		],
 		"created_by": "GoldBigDragon",
 		"created_at": 1770160039,
+		"updated_by": "GoldBigDragon",
+		"updated_at": 1796024129,
 		"icon": {
 			"category": "disaster",
 			"name": "first_aid"
@@ -1218,12 +1437,20 @@
 			"./Water Safety Rules/0001.ja.md",
 			"./Water Safety Rules/0001.zh.md",
 			"./Water Safety Rules/0001.ba.md",
+			"./Water Safety Rules/0002.en.md",
+			"./Water Safety Rules/0002.ko.md",
+			"./Water Safety Rules/0002.ja.md",
+			"./Water Safety Rules/0002.zh.md",
+			"./Water Safety Rules/0002.ba.md",
+			"./Water Safety Rules/prepare_item_list.json",
 			"./Water Safety Rules/media/1.png",
 			"./Water Safety Rules/media/2.png",
 			"./Water Safety Rules/media/3.png"
 		],
 		"created_by": "GoldBigDragon",
 		"created_at": 1770160039,
+		"updated_by": "GoldBigDragon",
+		"updated_at": 1796024129,
 		"icon": {
 			"category": "disaster",
 			"name": "water_accident"
@@ -1250,12 +1477,30 @@
 			"./Mountain Safety Rules/0001.ja.md",
 			"./Mountain Safety Rules/0001.zh.md",
 			"./Mountain Safety Rules/0001.ba.md",
+			"./Mountain Safety Rules/0002.en.md",
+			"./Mountain Safety Rules/0002.ko.md",
+			"./Mountain Safety Rules/0002.ja.md",
+			"./Mountain Safety Rules/0002.zh.md",
+			"./Mountain Safety Rules/0002.ba.md",
+			"./Mountain Safety Rules/0003.en.md",
+			"./Mountain Safety Rules/0003.ko.md",
+			"./Mountain Safety Rules/0003.ja.md",
+			"./Mountain Safety Rules/0003.zh.md",
+			"./Mountain Safety Rules/0003.ba.md",
+			"./Mountain Safety Rules/0004.en.md",
+			"./Mountain Safety Rules/0004.ko.md",
+			"./Mountain Safety Rules/0004.ja.md",
+			"./Mountain Safety Rules/0004.zh.md",
+			"./Mountain Safety Rules/0004.ba.md",
+			"./Mountain Safety Rules/prepare_item_list.json",
 			"./Mountain Safety Rules/media/1.png",
 			"./Mountain Safety Rules/media/2.png",
 			"./Mountain Safety Rules/media/3.png"
 		],
 		"created_by": "GoldBigDragon",
 		"created_at": 1770160039,
+		"updated_by": "GoldBigDragon",
+		"updated_at": 1796024129,
 		"icon": {
 			"category": "disaster",
 			"name": "climbing_accident"
@@ -1282,6 +1527,7 @@
 			"./Jellyfish Stings/0001.ja.md",
 			"./Jellyfish Stings/0001.zh.md",
 			"./Jellyfish Stings/0001.ba.md",
+			"./Jellyfish Stings/prepare_item_list.json",
 			"./Jellyfish Stings/media/1.png",
 			"./Jellyfish Stings/media/2.png",
 			"./Jellyfish Stings/media/3.png",
@@ -1293,6 +1539,8 @@
 		],
 		"created_by": "GoldBigDragon",
 		"created_at": 1770160039,
+		"updated_by": "GoldBigDragon",
+		"updated_at": 1796024129,
 		"icon": {
 			"category": "disaster",
 			"name": "mass_jellyfish_occurrence"
