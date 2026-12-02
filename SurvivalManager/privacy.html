@@ -41,11 +41,14 @@
 				<h2>2. 기기 접근 권한 및 로컬 데이터 처리</h2>
 				<p>서비스는 원활한 기능 제공을 위해 아래와 같은 기기 권한을 요청할 수 있으나, 모든 데이터는 기기 내부에만(Local) 저장 및 처리되며 외부 서버로 전송되지 않습니다.</p>
 				<ul>
-					<li>카메라: 배급표 QR 코드를 스캔할 때 사용합니다.</li>
-					<li>마이크: 모스 부호 소리를 인식하고 번역할 때 사용합니다.</li>
+					<li>카메라: 배급표 QR 코드를 스캔할 때와 데이터 동기화에서 다른 기기의 QR 코드를 읽을 때 사용합니다.</li>
+					<li>마이크: 모스 부호 소리를 인식하고 번역할 때와 소리 반복 재생기에서 소리를 녹음할 때 사용합니다. 녹음한 소리는 기기 안에만 저장됩니다.</li>
 					<li>저장소(사진/미디어/파일): 오프라인 지도 이미지를 불러오거나 데이터를 백업 및 복원할 때 사용합니다.</li>
-					<li>위치 정보: 천문 도구와 오프라인 지도에서 위치를 표시할 때 사용합니다. GPS 데이터는 기기 안에서만 계산되며 수집되지 않습니다.</li>
+					<li>위치 정보: 천문 도구와 오프라인 지도에서 위치를 표시할 때, 전력 관리에서 설치 위치를 채울 때 사용합니다. Android 11 이하의 블루투스 주변 기기 검색과 Android 12 이하의 Wi-Fi 직접 연결에도 이 권한이 필요합니다. GPS 데이터는 기기 안에서만 계산되며 수집되지 않습니다.</li>
 					<li>블루투스: 메시지 기능의 근거리 그룹 채팅에 사용합니다. 메시지 내용은 암호화되어 같은 채팅 그룹만 확인할 수 있습니다.</li>
+					<li>근처 Wi-Fi 기기: 메시지 기능의 Wi-Fi Direct 채팅과 데이터 동기화의 주변 기기 파일 공유에 사용합니다. 인터넷을 거치지 않고 가까운 기기끼리 직접 연결하는 데만 쓰입니다.</li>
+					<li>알림: 소비기한 임박, 복용, 식수 소독, 격리 종료, 근무 시간 등의 알람과 채팅 연결 상태, 파일 받기 진행 상황을 알릴 때 사용합니다.</li>
+					<li>알람 및 리마인더(정확한 알람): 등록한 알람을 정해진 시각에 울리기 위해 사용합니다. 허용하지 않아도 알람은 울리지만 정해진 시각보다 늦어질 수 있습니다.</li>
 				</ul>
 				<h2>3. 인터넷 접속 정보 등 자동 수집 장치의 설치·운영 및 거부에 관한 사항</h2>
 				<p>서비스는 이용자의 이용 정보를 저장하고 수시로 불러오는 ‘쿠키(cookie)’ 등을 사용하지 않으며, 맞춤형 광고 등을 위한 광고 식별자(ADID/IDFA)를 일절 수집하지 않습니다.</p>
@@ -70,11 +73,14 @@
 				<h2>2. Device Access Permissions and Local Data Processing</h2>
 				<p>The Service may request the following device permissions to provide seamless functionality, but all data is stored and processed locally on the device and is never transmitted to external servers.</p>
 				<ul>
-					<li>Camera: Used to scan the QR codes of ration tickets.</li>
-					<li>Microphone: Used to recognize and translate Morse code sounds.</li>
+					<li>Camera: Used to scan the QR codes of ration tickets and to read the QR code shown on another device in Data Sync.</li>
+					<li>Microphone: Used to recognize and translate Morse code sounds and to record sound in the Sound Repeater. Recordings are stored only on the device.</li>
 					<li>Storage (Photos/Media/Files): Used to load Offline Map images and to back up and restore data.</li>
-					<li>Location: Used to show your location in the Astronomy Tool and Offline Map. GPS data is processed only on the device and is not collected.</li>
+					<li>Location: Used to show your location in the Astronomy Tool and Offline Map, and to fill in the installation site in the Power Manager. On Android 11 and below, scanning for nearby Bluetooth devices also requires this permission, as do direct Wi-Fi connections on Android 12 and below. GPS data is processed only on the device and is not collected.</li>
 					<li>Bluetooth: Used for short-range group chat in Message. Messages are encrypted and can be read only within the same chat group.</li>
+					<li>Nearby Wi-Fi devices: Used for Wi-Fi Direct chat in Message and for sharing files with nearby devices in Data Sync. It is used only to connect nearby devices directly, without going through the internet.</li>
+					<li>Notifications: Used to notify you of alarms such as approaching expiration dates, medication, drinking water disinfection, the end of isolation, and duty shifts, as well as chat connection status and file download progress.</li>
+					<li>Alarms &amp; reminders (exact alarms): Used to ring the alarms you have registered at the set time. Alarms still ring without this permission, but they may be delayed.</li>
 				</ul>
 				<h2>3. Installation, Operation, and Refusal of Automatic Data Collection Devices</h2>
 				<p>The Service does not use 'cookies' that store and retrieve user usage information, nor does it collect any advertising identifiers (ADID/IDFA) for personalized advertising.</p>
@@ -99,11 +105,14 @@
 				<h2>2. 设备访问权限及本地数据处理</h2>
 				<p>为了提供流畅的功能，本服务可能会请求以下设备权限，但所有数据仅在设备本地存储和处理，绝不会传输至外部服务器。</p>
 				<ul>
-					<li>相机：用于扫描配给票二维码。</li>
-					<li>麦克风：用于识别和翻译摩斯密码声音。</li>
+					<li>相机：用于扫描配给票二维码，以及在数据同步中读取其他设备显示的二维码。</li>
+					<li>麦克风：用于识别和翻译摩斯密码声音，以及在声音重复播放器中录音。录音仅保存在设备内。</li>
 					<li>存储（照片/媒体/文件）：用于加载离线地图图片以及备份和恢复数据。</li>
-					<li>位置信息：用于在天文工具和离线地图中显示位置。GPS数据仅在设备内计算，不会被收集。</li>
+					<li>位置信息：用于在天文工具和离线地图中显示位置，以及在电力管理中填写安装位置。在 Android 11 及以下版本搜索附近的蓝牙设备、在 Android 12 及以下版本建立 Wi-Fi 直连时，也需要此权限。GPS数据仅在设备内计算，不会被收集。</li>
 					<li>蓝牙：用于消息功能的近距离群聊。消息内容经过加密，仅同一聊天群组可以查看。</li>
+					<li>附近的 Wi-Fi 设备：用于消息功能的 Wi-Fi 直连聊天，以及在数据同步中与附近设备共享文件。仅用于让附近的设备不经互联网直接相连。</li>
+					<li>通知：用于提醒保质期临近、服药、饮用水消毒、隔离结束、值班时间等闹钟，以及聊天连接状态和文件下载进度。</li>
+					<li>闹钟和提醒（精确闹钟）：用于让已登记的闹钟在设定的时间响起。即使不允许，闹钟仍会响起，但可能会延迟。</li>
 				</ul>
 				<h2>3. 自动收集装置的安装、运行及拒绝事项</h2>
 				<p>本服务不使用存储并随时调用用户使用信息的“Cookie”等技术，且绝不收集用于个性化广告的广告标识符（ADID/IDFA）。</p>
@@ -128,11 +137,14 @@
 				<h2>2. デバイスへのアクセス権限とローカルデータ処理</h2>
 				<p>サービスは円滑な機能提供のために以下のデバイス権限を要求する場合がありますが、すべてのデータはデバイス内部（ローカル）でのみ保存および処理され、外部サーバーには送信されません。</p>
 				<ul>
-					<li>カメラ：配給券のQRコードをスキャンする際に使用します。</li>
-					<li>マイク：モールス信号の音を認識・翻訳する際に使用します。</li>
+					<li>カメラ：配給券のQRコードをスキャンする際や、データ同期で他の端末のQRコードを読み取る際に使用します。</li>
+					<li>マイク：モールス信号の音を認識・翻訳する際や、音声リピーターで音を録音する際に使用します。録音した音は端末内にのみ保存されます。</li>
 					<li>ストレージ（写真/メディア/ファイル）：オフライン地図の画像の読み込みや、データのバックアップと復元に使用します。</li>
-					<li>位置情報：天文ツールとオフライン地図で位置を表示する際に使用します。GPSデータは端末内でのみ計算され、収集されません。</li>
+					<li>位置情報：天文ツールとオフライン地図で位置を表示する際や、電力管理で設置場所を入力する際に使用します。Android 11 以下でのBluetoothによる周辺機器の検索と、Android 12 以下でのWi-Fi直接接続にも、この権限が必要です。GPSデータは端末内でのみ計算され、収集されません。</li>
 					<li>Bluetooth：メッセージ機能の近距離グループチャットに使用します。メッセージは暗号化され、同じチャットグループ内でのみ確認できます。</li>
+					<li>付近のWi-Fiデバイス：メッセージ機能のWi-Fi Directチャットと、データ同期での周辺機器とのファイル共有に使用します。インターネットを経由せず、近くの端末同士を直接つなぐためにのみ使われます。</li>
+					<li>通知：消費期限の接近、服薬、飲料水の消毒、隔離の終了、勤務時間などのアラームや、チャットの接続状態、ファイルのダウンロードの進行状況をお知らせする際に使用します。</li>
+					<li>アラームとリマインダー（正確なアラーム）：登録したアラームを設定した時刻に鳴らすために使用します。許可しなくてもアラームは鳴りますが、遅れることがあります。</li>
 				</ul>
 				<h2>3. 自動収集装置の設置・運営および拒否に関する事項</h2>
 				<p>サービスは、ユーザーの利用情報を保存し随時呼び出す「クッキー（cookie）」などを使用せず、カスタマイズ広告などのための広告識別子（ADID/IDFA）を一切収集しません。</p>
@@ -157,11 +169,14 @@
 				<h2>2. Права доступа к устройству и обработка локальных данных</h2>
 				<p>Для обеспечения бесперебойной работы Сервис может запрашивать следующие разрешения устройства, однако все данные сохраняются и обрабатываются исключительно локально на устройстве и не передаются на внешние серверы.</p>
 				<ul>
-					<li>Камера: используется для сканирования QR-кодов талонов на паёк.</li>
-					<li>Микрофон: используется для распознавания и перевода сигналов азбуки Морзе.</li>
+					<li>Камера: используется для сканирования QR-кодов талонов на паёк, а также для считывания QR-кода с другого устройства в разделе «Синхронизация данных».</li>
+					<li>Микрофон: используется для распознавания и перевода сигналов азбуки Морзе, а также для записи звука в инструменте «Повтор звука». Записи хранятся только на устройстве.</li>
 					<li>Хранилище (фото/медиа/файлы): используется для загрузки изображений офлайн-карты, а также для резервного копирования и восстановления данных.</li>
-					<li>Местоположение: используется для отображения местоположения в астрономическом инструменте и на офлайн-карте. Данные GPS обрабатываются только на устройстве и не собираются.</li>
+					<li>Местоположение: используется для отображения местоположения в астрономическом инструменте и на офлайн-карте, а также для заполнения места установки в разделе «Управление электроэнергией». На Android 11 и ниже это разрешение также требуется для поиска устройств поблизости по Bluetooth, а на Android 12 и ниже — для прямых подключений по Wi-Fi. Данные GPS обрабатываются только на устройстве и не собираются.</li>
 					<li>Bluetooth: используется для группового чата на близком расстоянии в функции «Сообщение». Сообщения зашифрованы и доступны только участникам того же чата.</li>
+					<li>Устройства Wi-Fi поблизости: используется для чата по Wi-Fi Direct в функции «Сообщение» и для обмена файлами с устройствами поблизости в разделе «Синхронизация данных». Служит только для прямого соединения находящихся рядом устройств без использования интернета.</li>
+					<li>Уведомления: используются для оповещения о будильниках (приближение срока годности, приём лекарств, обеззараживание питьевой воды, окончание изоляции, время дежурства и т. п.), а также о состоянии подключения чата и ходе загрузки файлов.</li>
+					<li>Будильники и напоминания (точные будильники): используется, чтобы зарегистрированные будильники срабатывали в заданное время. Без этого разрешения будильники всё равно сработают, но могут запаздывать.</li>
 				</ul>
 				<h2>3. Установка, использование и отказ от средств автоматического сбора данных</h2>
 				<p>Сервис не использует файлы «cookie», которые сохраняют и считывают информацию об использовании, а также не собирает рекламные идентификаторы (ADID/IDFA) для персонализированной рекламы.</p>
