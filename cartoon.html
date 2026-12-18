@@ -8,7 +8,8 @@
   <meta name="theme-color" content="#101011">
   <title>GoldBigDragon — Cartoon</title>
   <link rel="icon" href="/resources/img/favicon.ico">
-  <link rel="stylesheet" href="/resources/css/theme.css?v=6">
+  <link rel="stylesheet" href="/resources/css/theme.css?v=7">
+  <link rel="stylesheet" href="/resources/css/pages/cartoon.css?v=1">
 </head>
 <body data-page="cartoon">
   <button type="button" class="corner tl" id="menuBtn" aria-expanded="false"></button>
@@ -16,46 +17,68 @@
     <img class="lang-flag" src="/resources/img/header/lang/kr.png" alt="" width="28" height="28">
   </button>
 
-  <main class="page">
-    <header class="page-head" id="pageHead">
-      <h1 id="pageTitle">
-        <span class="crumb" id="crumbRoot" data-i18n="cartoon">Cartoon</span><span class="crumb-sep" id="crumbSep" hidden> / </span><span class="crumb-leaf" id="crumbLeaf" hidden></span>
-      </h1>
-    </header>
+  <main class="page cx" id="cxApp">
+    <section class="cx-view" id="viewShelf" aria-labelledby="shelfTitle">
+      <header class="page-head">
+        <p class="eyebrow" data-i18n="cxEyebrow">Webtoon</p>
+        <h1 id="shelfTitle" data-i18n="cartoon">Cartoon</h1>
+      </header>
+      <div class="cx-shelf" id="shelf"></div>
+    </section>
 
-    <section class="cover-grid covers" id="coverArea"></section>
+    <section class="cx-view" id="viewSeries" aria-labelledby="seriesTitle" hidden>
+      <a class="cx-back" href="/cartoon.html" id="seriesBack"><span data-i18n="cartoon">Cartoon</span></a>
+      <div class="cx-hero">
+        <img class="cx-hero-cover" id="seriesCover" alt="" width="240" height="320">
+        <div class="cx-hero-body">
+          <p class="eyebrow" id="seriesStatus"></p>
+          <h1 id="seriesTitle"></h1>
+          <p class="cx-hero-meta" id="seriesMeta"></p>
+          <div class="cx-hero-actions" id="seriesActions"></div>
+        </div>
+      </div>
+      <div class="cx-toolbar">
+        <label class="search-field">
+          <span class="sr-only" data-i18n="search">Search</span>
+          <input id="episodeSearch" type="search" autocomplete="off">
+        </label>
+        <div class="cx-sort" role="group">
+          <button type="button" class="filter-chip" data-sort="desc" aria-pressed="true" data-i18n="cxNewest">Newest</button>
+          <button type="button" class="filter-chip" data-sort="asc" aria-pressed="false" data-i18n="cxOldest">Oldest</button>
+        </div>
+      </div>
+      <ol class="cx-episodes" id="episodeList"></ol>
+    </section>
 
-    <section class="reader" id="reader" hidden>
-      <div class="reader-title">
-        <h2 id="readerTitle"></h2>
+    <section class="cx-view cx-reader" id="viewReader" aria-labelledby="readerTitle" hidden>
+      <header class="cx-reader-bar">
+        <a class="icon-btn" href="/cartoon.html" id="readerBack"></a>
+        <div class="cx-reader-title">
+          <span class="cx-reader-series" id="readerSeries"></span>
+          <h1 id="readerTitle"></h1>
+        </div>
+        <span class="cx-reader-count" id="readerCount"></span>
+      </header>
+      <figure class="cx-stage" id="stage">
+        <img id="pageImage" alt="" decoding="async">
+        <button type="button" class="cx-zone prev" id="zonePrev" tabindex="-1"></button>
+        <button type="button" class="cx-zone next" id="zoneNext" tabindex="-1"></button>
+      </figure>
+      <p class="cx-desc" id="pageDesc" hidden></p>
+      <div class="cx-foot">
         <time id="readerDate"></time>
+        <a id="mdLink" type="text/markdown" data-i18n="cxText">Text version</a>
       </div>
-      <div class="page-frame" id="pageFrame">
-        <button type="button" class="page-mover landscape-only" id="prevPage" aria-label="Previous"></button>
-        <img id="pageImage" alt="">
-        <button type="button" class="page-mover landscape-only" id="nextPage" aria-label="Next"></button>
-      </div>
-      <div class="reader-nav" id="readerNav">
-        <button type="button" class="page-mover portrait-only" id="prevPageBar" aria-label="Previous"></button>
-        <select id="pageSelect" class="landscape-only" aria-label="Page"></select>
-        <input id="pageInput" type="number" min="1" value="1" aria-label="Page number">
-        <span class="page-slash">/</span>
-        <span id="maxPage">0</span>
-        <button type="button" class="icon-btn landscape-only" id="pageGo"></button>
-        <button type="button" class="page-mover portrait-only" id="nextPageBar" aria-label="Next"></button>
-      </div>
+      <nav class="cx-reader-nav" id="readerNav">
+        <a class="cx-step" id="prevEp" rel="prev"></a>
+        <input class="cx-range" id="epRange" type="range" min="1" value="1">
+        <a class="cx-step" id="nextEp" rel="next"></a>
+      </nav>
     </section>
   </main>
 
-  <script src="/resources/js/core.js?v=7"></script>
+  <script src="/resources/js/core.js?v=8"></script>
   <script src="/resources/data/cartoon/cartoon_list.js"></script>
-  <script src="/resources/js/cartoon.js?v=6"></script>
-  <script>
-    document.getElementById("pageGo").innerHTML = GBD.ICON.search;
-    document.getElementById("prevPage").innerHTML = GBD.ICON.back;
-    document.getElementById("nextPage").innerHTML = GBD.ICON.next;
-    document.getElementById("prevPageBar").innerHTML = GBD.ICON.back;
-    document.getElementById("nextPageBar").innerHTML = GBD.ICON.next;
-  </script>
+  <script src="/resources/js/cartoon.js?v=7"></script>
 </body>
 </html>

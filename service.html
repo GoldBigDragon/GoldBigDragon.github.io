@@ -8,7 +8,8 @@
   <meta name="theme-color" content="#101011">
   <title>GoldBigDragon — Service</title>
   <link rel="icon" href="/resources/img/favicon.ico">
-  <link rel="stylesheet" href="/resources/css/theme.css?v=6">
+  <link rel="stylesheet" href="/resources/css/theme.css?v=7">
+  <link rel="stylesheet" href="/resources/css/pages/service.css?v=1">
 </head>
 <body data-page="service">
   <button type="button" class="corner tl" id="menuBtn" aria-expanded="false"></button>
@@ -16,23 +17,28 @@
     <img class="lang-flag" src="/resources/img/header/lang/kr.png" alt="" width="28" height="28">
   </button>
 
-  <main class="page">
-    <header class="page-head">
+  <main class="page sx">
+    <header class="page-head sx-head">
+      <p class="eyebrow" data-i18n="sxEyebrow">Toolbox</p>
       <h1 data-i18n="service">Service</h1>
+      <p class="page-lead" data-i18n="sxLead"></p>
     </header>
-    <form class="search-bar" id="searchForm">
-      <select id="searchField">
-        <option value="name" data-i18n="nameField">Name</option>
-        <option value="tag" data-i18n="tag">Tag</option>
-      </select>
-      <input id="searchInput" type="search" placeholder="Search">
-      <button type="submit" data-i18n="search">Search</button>
-    </form>
-    <section class="card-grid" id="catalog"></section>
+
+    <div class="sx-controls">
+      <label class="search-field">
+        <span class="sr-only" data-i18n="search">Search</span>
+        <input id="searchInput" type="search" autocomplete="off">
+        <kbd class="sx-kbd" aria-hidden="true">/</kbd>
+      </label>
+      <div class="sx-tags" id="tagBar" role="group"></div>
+    </div>
+
+    <p class="sx-count" id="resultCount" aria-live="polite"></p>
+    <section class="sx-grid" id="grid"></section>
   </main>
 
-  <script src="/resources/js/core.js?v=7"></script>
+  <script src="/resources/js/core.js?v=8"></script>
   <script src="/resources/data/service/service_list.js?v=8"></script>
-  <script src="/resources/js/service.js?v=7"></script>
+  <script src="/resources/js/service.js?v=8"></script>
 </body>
 </html>

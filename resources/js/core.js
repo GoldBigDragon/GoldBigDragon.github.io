@@ -103,7 +103,12 @@
     next: svg('<path d="M6 5l9 7-9 7M18 5v14"/>'),
     info: svg('<circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 8h.01"/>'),
     download: svg('<path d="M12 3v12m0 0l-4-4m4 4l4-4M5 21h14"/>'),
-    trash: svg('<path d="M4 7h16M9 7V5h6v2M6 7l1 14h10l1-14"/>')
+    trash: svg('<path d="M4 7h16M9 7V5h6v2M6 7l1 14h10l1-14"/>'),
+    shuffle: svg('<path d="M16 4h4v4M4 20L20 4M20 16v4h-4M15 15l5 5M4 4l5 5"/>'),
+    volume: svg('<path d="M4 9v6h4l5 4V5L8 9H4z"/><path d="M16.5 8.5a5 5 0 0 1 0 7M19 6a8.5 8.5 0 0 1 0 12"/>'),
+    file: svg('<path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8l-5-5z"/><path d="M14 3v5h5M9 13h6M9 17h6"/>'),
+    film: svg('<rect x="3" y="5" width="18" height="14" rx="2"/><path d="M10 9.5v5l4.5-2.5-4.5-2.5z" fill="currentColor" stroke="none"/>'),
+    arrow: svg('<path d="M5 12h14M13 6l6 6-6 6"/>')
   };
 
   const LANGUAGE_OBJECT = global.LANGUAGE_OBJECT || {};

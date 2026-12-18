@@ -1,203 +1,203 @@
 const CARTOON_LIST = [
 	{
 		"title":{
-			"en":"Developer chat room",
+			"en":"Developer Chat Room",
 			"kr":"개발자 채팅방",
-			"jp":"開発者のチャットルーム",
+			"jp":"開発者チャットルーム",
 			"cn":"开发者聊天室",
-			"ru":"Чат- комната разработчиков"
+			"ru":"Чат разработчиков"
 		},
 		"translating":{
-			"en":"Translating (116/255)",
+			"en":"Translation in progress (116/255)",
 			"kr":"번역 완료",
 			"jp":"翻訳中 (116/255)",
-			"cn":"翻译 (116/255)",
-			"ru":"Перевод (116/255)"
+			"cn":"翻译中 (116/255)",
+			"ru":"Перевод: 116/255"
 		},
 		"uid":"developer",
 		"pages": [
 			{
 				"title": {
-					"en":"Dereliction of duty",
+					"en":"Dereliction of Duty",
 					"kr":"직무유기",
-					"jp":"職務有機",
-					"cn":"失职",
-					"ru":"Нарушение служебных обязанностей"
+					"jp":"職務怠慢",
+					"cn":"玩忽职守",
+					"ru":"Халатность"
 				},
 				"img": "0001.png",
 				"created-at": "2021-08-22"
 			},
 			{
 				"title": {
-					"en":"GC Inviolable Area",
+					"en":"The GC No-Go Zone",
 					"kr":"GC 불가침 영역",
 					"jp":"GC不可侵領域",
-					"cn":"GC不可侵犯区域",
-					"ru":"Неприкосновенная зона GC"
+					"cn":"GC不可侵犯区",
+					"ru":"Зона, неприкосновенная для GC"
 				},
 				"img": "0002.png",
 				"created-at": "2021-08-22"
 			},
 			{
 				"title": {
-					"en":"Teenagers who play games are filially.",
+					"en":"Gamer Teens Are Deeply Devoted to Their Parents",
 					"kr":"게임하는 청소년은 효심이 깊어",
-					"jp":"ゲームする青少年は孝子です。",
-					"cn":"玩游戏的青少年都是孝顺的。",
-					"ru":"Подростки, которые играют в игры, сыновние."
+					"jp":"ゲームする青少年は親孝行",
+					"cn":"打游戏的青少年孝心满满",
+					"ru":"Подростки-геймеры очень почитают родителей"
 				},
 				"img": "0003.png",
 				"created-at": "2021-08-22"
 			},
 			{
 				"title": {
-					"en":"Main quests pile up",
+					"en":"The Main Quests Keep Piling Up",
 					"kr":"쌓여가는 메인퀘스트",
-					"jp":"積もっていくメインクエスト",
-					"cn":"主线任务堆积如山",
-					"ru":"Основные квесты накапливаются"
+					"jp":"溜まっていくメインクエスト",
+					"cn":"越积越多的主线任务",
+					"ru":"Основные квесты всё копятся"
 				},
 				"img": "0004.png",
 				"created-at": "2021-09-12"
 			},
 			{
 				"title": {
-					"en":"Because that's adult",
+					"en":"Because That's What Adults Do",
 					"kr":"그것이 어른이니까",
-					"jp":"大人だからな",
-					"cn":"因为那是成年人",
-					"ru":"Потому что это взрослый"
+					"jp":"それが大人だから",
+					"cn":"因为这就是大人啊",
+					"ru":"Потому что так поступают взрослые"
 				},
 				"img": "0005.png",
 				"created-at": "2021-09-12"
 			},
 			{
 				"title": {
-					"en":"A feast of codes",
+					"en":"A Feast of Code",
 					"kr":"코드의 향연",
 					"jp":"コードの饗宴",
-					"cn":"一场代码盛宴",
-					"ru":"Пир кодов"
+					"cn":"代码的盛宴",
+					"ru":"Пиршество кода"
 				},
 				"img": "0006.png",
 				"created-at": "2021-09-12"
 			},
 			{
 				"title": {
-					"en":"Look at my ULTRA COMPUTER!",
+					"en":"Behold My Mighty Compooter",
 					"kr":"내 어마무시한 콤푸타를 봐",
-					"jp":"この素晴らしいコンピュータを見てください",
-					"cn":"看看这台很酷的电脑",
-					"ru":"Посмотрите на этот потрясающий компьютер!"
+					"jp":"俺のとんでもないコンピューターを見よ",
+					"cn":"快看我这台超猛的电脑",
+					"ru":"Узрите мой могучий кампутер"
 				},
 				"img": "0007.png",
 				"created-at": "2021-09-20"
 			},
 			{
 				"title": {
-					"en":"If I do this, you will come",
+					"en":"Still Won't Come Over to Our Side?",
 					"kr":"이래도 안넘어 오실건가요?",
-					"jp":"それでもやってきませんか？",
-					"cn":"如果我这样做，你就会来",
-					"ru":"Если я сделаю это, ты придешь"
+					"jp":"これでもまだこっちに来ませんか？",
+					"cn":"这样你还不过来吗？",
+					"ru":"И даже теперь не перейдёте на нашу сторону?"
 				},
 				"img": "0008.png",
 				"created-at": "2021-09-20"
 			},
 			{
 				"title": {
-					"en":"Bulk spaghetti source",
+					"en":"Family-Size Spaghetti Source",
 					"kr":"대용량 스파게티 소스",
 					"jp":"大容量スパゲッティソース",
-					"cn":"散装意粉酱",
-					"ru":"Bulk spaghetti source"
+					"cn":"家庭装意面酱（源码）",
+					"ru":"Спагетти-исходник в семейной упаковке"
 				},
 				"img": "0009.png",
 				"created-at": "2021-10-04"
 			},
 			{
 				"title": {
-					"en":"The effort is pitiful (Korean homophones)",
+					"en":"A Virtually Commendable Effort",
 					"kr":"노력이 가상하여",
-					"jp":"努力が哀切だ (韓国の同音異義語)",
-					"cn":"努力可嘉 (朝鲜语同音异音)",
-					"ru":"Усилия жалеют (Гомофоны Кореи)"
+					"jp":"その努力、まさに仮想（virtual）級",
+					"cn":"努力可嘉，故称“虚拟”",
+					"ru":"Похвально-виртуальные старания"
 				},
 				"img": "0010.png",
 				"created-at": "2021-10-24"
 			},
 			{
 				"title": {
-					"en":"The dead developer is silent",
+					"en":"Dead Developers Tell No Tales",
 					"kr":"죽은 개발자는 말이 없다",
-					"jp":"死んだ開発者は無口",
-					"cn":"死去的开发者不说话",
-					"ru":"Мёртвый разработчик молчал"
+					"jp":"死んだ開発者は語らない",
+					"cn":"死去的开发者不会说话",
+					"ru":"Мёртвые разработчики не болтают"
 				},
 				"img": "0011.png",
 				"created-at": "2021-10-24"
 			},
 			{
 				"title": {
-					"en":"A bad, closed personality",
+					"en":"A Nasty, Closed-Minded Personality",
 					"kr":"고약하고 폐쇄적인 성격",
-					"jp":"不届き、閉鎖的な性格",
-					"cn":"坏的和封闭的性格",
-					"ru":"Плохая, закрытая личность"
+					"jp":"意地悪で閉鎖的な性格",
+					"cn":"刻薄又封闭的性格",
+					"ru":"Скверный и замкнутый характер"
 				},
 				"img": "0012.png",
 				"created-at": "2021-10-24"
 			},
 			{
 				"title": {
-					"en":"Schrödinger's mosquitoes",
+					"en":"Schrödinger's Mosquito",
 					"kr":"슈뢰딩거의 모기",
 					"jp":"シュレーディンガーの蚊",
 					"cn":"薛定谔的蚊子",
-					"ru":"Комары Шрёдингера"
+					"ru":"Комар Шрёдингера"
 				},
 				"img": "0013.png",
 				"created-at": "2021-10-24"
 			},
 			{
 				"title": {
-					"en":"Best negotiations tool",
+					"en":"The Ultimate Negotiation Tool",
 					"kr":"최고의 협상 도구",
-					"jp":"最高の交渉の道具",
-					"cn":"最佳谈判工具",
-					"ru":"Лучший инструмент переговоров"
+					"jp":"最強の交渉ツール",
+					"cn":"最强谈判工具",
+					"ru":"Лучший инструмент для переговоров"
 				},
 				"img": "0014.png",
 				"created-at": "2021-10-24"
 			},
 			{
 				"title": {
-					"en":"Apple fanatics",
+					"en":"Apple Fanboy",
 					"kr":"앱등이",
-					"jp":"Apple狂信者です",
-					"cn":"Apple狂热分子",
-					"ru":"Фанатики Apple"
+					"jp":"アップル信者",
+					"cn":"果粉",
+					"ru":"Яблочный фанатик"
 				},
 				"img": "0015.png",
 				"created-at": "2021-10-24"
 			},
 			{
 				"title": {
-					"en":"Temptation of graduate school",
+					"en":"Kidnapped into Grad School",
 					"kr":"대학원 납치",
-					"jp":"大学院を拉致",
-					"cn":"研究生院绑架",
-					"ru":"Похищение аспирантуры"
+					"jp":"大学院拉致",
+					"cn":"被绑架去读研",
+					"ru":"Похищение в аспирантуру"
 				},
 				"img": "0016.png",
 				"created-at": "2021-10-31"
 			},
 			{
 				"title": {
-					"en":"Developer's roulette",
+					"en":"Developer Roulette",
 					"kr":"개발자 룰렛",
-					"jp":"開発者のルーレット",
-					"cn":"开发者轮盘赌",
+					"jp":"開発者ルーレット",
+					"cn":"开发者轮盘",
 					"ru":"Рулетка разработчика"
 				},
 				"img": "0017.png",
@@ -205,76 +205,76 @@ const CARTOON_LIST = [
 			},
 			{
 				"title": {
-					"en":"Awfulness itself",
+					"en":"Horror Incarnate",
 					"kr":"끔찍함 그 자체",
-					"jp":"恐ろしさそのもの",
-					"cn":"糟糕本身",
-					"ru":"Ужас как таковой"
+					"jp":"恐怖そのもの",
+					"cn":"恐怖的化身",
+					"ru":"Ужас во плоти"
 				},
 				"img": "0018.png",
 				"created-at": "2021-11-07"
 			},
 			{
 				"title": {
-					"en":"3 seconds considered",
+					"en":"Three Transfers, Three Seconds of Murderous Thought",
 					"kr":"삼초고려",
-					"jp":"3秒を考慮した",
-					"cn":"考虑 3 秒",
-					"ru":"Рассмотрено 3 секунды"
+					"jp":"三顧の礼ならぬ三秒の殺意",
+					"cn":"三转三秒起杀心",
+					"ru":"Три перевода звонка и три секунды до убийства"
 				},
 				"img": "0019.png",
 				"created-at": "2021-11-07"
 			},
 			{
 				"title": {
-					"en":"Secure coding",
+					"en":"Secure Coding",
 					"kr":"시큐어 코딩",
 					"jp":"セキュアコーディング",
 					"cn":"安全编码",
-					"ru":"Безопасное кодирование"
+					"ru":"Безопасное программирование"
 				},
 				"img": "0020.png",
 				"created-at": "2021-11-17"
 			},
 			{
 				"title": {
-					"en":"Blue archive",
+					"en":"Blue Repository",
 					"kr":"파란 저장소",
-					"jp":"青い倉庫",
-					"cn":"蓝色存储",
-					"ru":"Голубое хранилище"
+					"jp":"ブルーリポジトリ",
+					"cn":"蔚蓝仓库",
+					"ru":"Синий репозиторий"
 				},
 				"img": "0021.png",
 				"created-at": "2021-11-17"
 			},
 			{
 				"title": {
-					"en":"Transactions",
+					"en":"Transaction",
 					"kr":"트랜잭션",
 					"jp":"トランザクション",
-					"cn":"交易",
-					"ru":"Транзакции"
+					"cn":"事务",
+					"ru":"Транзакция"
 				},
 				"img": "0022.png",
 				"created-at": "2021-11-17"
 			},
 			{
 				"title": {
-					"en": "Prokaryotic Metabolism Skeleton",
+					"en": "Master Potato's Skull Water",
 					"kr": "감자대사 해골물",
-					"jp": "元曉大使の骸骨水",
-					"cn": "原核代谢骨架",
-					"ru": "Скелет метаболизма прокариот"
+					"jp": "ジャガイモ大師の髑髏水",
+					"cn": "土豆大师的骷髅水",
+					"ru": "Мастер Картофель и вода из черепа"
 				},
 				"img": "0023.png",
 				"created-at": "2021-11-22"
 			},
 			{
 				"title": {
-					"en": "Apple killed a man",
+					"en": "Apple Killed a Man",
 					"kr": "Apple이 사람을 죽였다",
 					"jp": "Appleが人を殺した",
-					"cn": "苹果公司杀了人",
+					"cn": "Apple杀人了",
 					"ru": "Apple убила человека"
 				},
 				"img": "0024.png",
@@ -282,33 +282,33 @@ const CARTOON_LIST = [
 			},
 			{
 				"title": {
-					"en": "Otaku is money",
+					"en": "Otaku Mean Money",
 					"kr": "오타쿠는 돈이 된다",
-					"jp": "オタクはお金になる",
-					"cn": "御宅族赚钱",
-					"ru": "Отаку зарабатывает деньги"
+					"jp": "オタクは金になる",
+					"cn": "御宅族能赚钱",
+					"ru": "Отаку — это деньги"
 				},
 				"img": "0025.png",
 				"created-at": "2021-11-22"
 			},
 			{
 				"title": {
-					"en": "Wait",
+					"en": "Waiting",
 					"kr": "기다림",
-					"jp": "待ち時間",
+					"jp": "待つこと",
 					"cn": "等待",
-					"ru": "Подождите"
+					"ru": "Ожидание"
 				},
 				"img": "0026.png",
 				"created-at": "2021-12-05"
 			},
 			{
 				"title": {
-					"en": "Health in two",
+					"en": "Splitting Your Health in Two",
 					"kr": "건강을 두쪽내는",
-					"jp": "健康を二刀流する",
-					"cn": "健康二合一",
-					"ru": "Здоровье за два"
+					"jp": "健康を真っ二つにする",
+					"cn": "把健康劈成两半",
+					"ru": "Раскалывающий здоровье пополам"
 				},
 				"img": "0027.png",
 				"created-at": "2021-12-05"
@@ -326,22 +326,22 @@ const CARTOON_LIST = [
 			},
 			{
 				"title": {
-					"en": "I will choose death",
+					"en": "I Choose Death",
 					"kr": "난 죽음을 택하겠다",
 					"jp": "私は死を選ぶ",
 					"cn": "我选择死亡",
-					"ru": "Я выберу смерть"
+					"ru": "Я выбираю смерть"
 				},
 				"img": "0029.png",
 				"created-at": "2021-12-05"
 			},
 			{
 				"title": {
-					"en": "Why there are fewer coding YouTubers",
+					"en": "Why There Are So Few Coding YouTubers",
 					"kr": "코딩 유튜버가 적은 이유",
-					"jp": "コーディングユーチューバーが少ない理由",
-					"cn": "为什么编码类 YouTuber 越来越少？",
-					"ru": "Почему на YouTubers стало меньше кодеров"
+					"jp": "コーディング系YouTuberが少ない理由",
+					"cn": "编程博主为什么这么少",
+					"ru": "Почему так мало ютуберов-программистов"
 				},
 				"img": "0030.png",
 				"created-at": "2021-12-05"
@@ -350,9 +350,9 @@ const CARTOON_LIST = [
 				"title": {
 					"en": "Blue Developer Archive",
 					"kr": "푸른 개발자 아카이브",
-					"jp": "ブルー・デベロッパー・アーカイブ",
-					"cn": "蓝色开发者档案",
-					"ru": "Архив разработчиков Blue"
+					"jp": "ブルー開発者アーカイブ",
+					"cn": "蔚蓝开发者档案",
+					"ru": "Синий архив разработчиков"
 				},
 				"img": "0031.png",
 				"created-at": "2021-12-05"
@@ -361,8 +361,8 @@ const CARTOON_LIST = [
 				"title": {
 					"en": "Forgetfulness",
 					"kr": "건망증",
-					"jp": "健忘症",
-					"cn": "健忘",
+					"jp": "物忘れ",
+					"cn": "健忘症",
 					"ru": "Забывчивость"
 				},
 				"img": "0032.png",
@@ -370,22 +370,22 @@ const CARTOON_LIST = [
 			},
 			{
 				"title": {
-					"en": "Breath of the Wild",
+					"en": "Breath of the Security Guard",
 					"kr": "경비아저씨의 숨결",
-					"jp": "警備員おじさんの息吹",
-					"cn": "荒野之息",
-					"ru": "Breath of the Wild"
+					"jp": "警備員さんの息吹",
+					"cn": "保安大叔之息",
+					"ru": "Дыхание охранника"
 				},
 				"img": "0033.png",
 				"created-at": "2021-12-12"
 			},
 			{
 				"title": {
-					"en": "Don't put me on an assignment...",
+					"en": "And Lead Me Not into Assignments...",
 					"kr": "저를 과제에 들게 하지 마시옵고...",
-					"jp": "私を課題に入れないでください...。",
-					"cn": "请不要把我的任务...",
-					"ru": "Пожалуйста, не поручайте мне задание..."
+					"jp": "我を課題に遭わせず…",
+					"cn": "不叫我遇见作业……",
+					"ru": "И не введи меня в задание..."
 				},
 				"img": "0034.png",
 				"created-at": "2021-12-12"
@@ -403,77 +403,77 @@ const CARTOON_LIST = [
 			},
 			{
 				"title": {
-					"en": "Will you have a girlfriend by then?",
+					"en": "Will I Have a Girlfriend by Then?",
 					"kr": "그 때 되면 여자친구 생김?",
-					"jp": "その頃には彼女できた？",
-					"cn": "到那时你会有女朋友吗？",
-					"ru": "Будет ли у тебя к тому времени девушка?"
+					"jp": "その頃には彼女できてる？",
+					"cn": "到那时候能有女朋友吗？",
+					"ru": "А к тому времени девушка появится?"
 				},
 				"img": "0036.png",
 				"created-at": "2021-12-26"
 			},
 			{
 				"title": {
-					"en": "Summon Professor",
+					"en": "The Art of Summoning a Professor",
 					"kr": "교수님 소환술",
 					"jp": "教授召喚術",
-					"cn": "召唤教授",
-					"ru": "Вызвать профессора"
+					"cn": "教授召唤术",
+					"ru": "Искусство призыва профессора"
 				},
 				"img": "0037.png",
 				"created-at": "2021-12-26"
 			},
 			{
 				"title": {
-					"en": "Shorting ideas",
+					"en": "Shorting an Idea",
 					"kr": "아이디어 공매도",
-					"jp": "アイデア空売り",
-					"cn": "做空思路",
-					"ru": "Идеи шортинга"
+					"jp": "アイデアの空売り",
+					"cn": "做空创意",
+					"ru": "Шорт идеи"
 				},
 				"img": "0038.png",
 				"created-at": "2021-12-26"
 			},
 			{
 				"title": {
-					"en": "Bald profile",
+					"en": "Bald Profile Picture",
 					"kr": "대머리 프로필",
-					"jp": "ハゲのプロフィール",
-					"cn": "秃头简介",
-					"ru": "Лысый профиль"
+					"jp": "ハゲのプロフィール画像",
+					"cn": "秃头头像",
+					"ru": "Лысая аватарка"
 				},
 				"img": "0039.png",
 				"created-at": "2021-12-26"
 			},
 			{
 				"title": {
-					"en": "Internet gender anonymity",
+					"en": "Gender Anonymity on the Internet",
 					"kr": "인터넷 성별 익명성",
-					"jp": "インターネットの性別の匿名性",
-					"cn": "互联网性别匿名",
-					"ru": "Гендерная анонимность в Интернете"
+					"jp": "ネットの性別匿名性",
+					"cn": "网络上的性别匿名",
+					"ru": "Гендерная анонимность в интернете"
 				},
 				"img": "0040.png",
 				"created-at": "2021-12-26"
 			},
 			{
 				"title": {
-					"en": "Free chicken",
+					"en": "Free Chicken",
 					"kr": "무료 닭고기",
-					"jp": "無料チキン",
+					"jp": "無料の鶏肉",
 					"cn": "免费鸡肉",
-					"ru": "Бесплатная курица"
+					"ru": "Бесплатная курятина"
 				},
 				"img": "0041.png",
 				"created-at": "2021-12-26"
 			},
 			{
 				"title":{
-					"en": "The long, hard road to employment",
+					"en": "The Long, Rough Road to a Job",
 					"kr": "멀고도 험한 취업길",
-					"jp": "遠くて険しい就職の道",
-					"cn": "漫长而艰难的就业之路",
-					"ru": "Долгий, трудный путь к трудоустройству"
+					"jp": "遠く険しい就職への道",
+					"cn": "漫长而艰难的求职路",
+					"ru": "Долгий и тернистый путь к работе"
 				},
 				"img": "0042.png",
 				"created-at": "2022-01-02"
@@ -491,20 +491,20 @@ const CARTOON_LIST = [
 			},
 			{
 				"title":{
-					"en": "Merchandise for developers",
+					"en": "Merch for Developers",
 					"kr": "개발자를 위한 굿즈",
 					"jp": "開発者向けグッズ",
-					"cn": "开发人员商品",
-					"ru": "Товары для разработчиков"
+					"cn": "开发者专属周边",
+					"ru": "Мерч для разработчиков"
 				},
 				"img": "0044.png",
 				"created-at": "2022-01-02"
 			},
 			{
 				"title":{
-					"en": "Responsibility without pleasure",
+					"en": "Responsibility Without the Pleasure",
 					"kr": "쾌락 없는 책임",
-					"jp": "快楽のない責任",
+					"jp": "快楽なき責任",
 					"cn": "没有快乐的责任",
 					"ru": "Ответственность без удовольствия"
 				},
@@ -513,65 +513,65 @@ const CARTOON_LIST = [
 			},
 			{
 				"title":{
-					"en": "Frontend barrenness",
+					"en": "The Frontend Wasteland",
 					"kr": "프론트엔드 불모지",
-					"jp": "フロントエンドの不毛地帯",
-					"cn": "前端荒芜",
-					"ru": "Бесплодность фронтэнда"
+					"jp": "フロントエンド不毛の地",
+					"cn": "前端荒漠",
+					"ru": "Фронтенд-пустыня"
 				},
 				"img": "0046.png",
 				"created-at": "2022-01-09"
 			},
 			{
 				"title":{
-					"en": "Do dead things count as creatures?",
+					"en": "Do Dead Things Still Count as Living Things?",
 					"kr": "죽은것도 생물로 쳐주나요?",
-					"jp": "死んだものも生き物として扱われますか？",
-					"cn": "死物算不算生物？",
-					"ru": "Считаются ли мертвые существа существами?"
+					"jp": "死んだものも生き物に数えますか？",
+					"cn": "死掉的也算生物吗？",
+					"ru": "Мёртвое тоже считается живым?"
 				},
 				"img": "0047.png",
 				"created-at": "2022-01-09"
 			},
 			{
 				"title":{
-					"en": "Developer eyes are dead eyes",
+					"en": "Developers Have Dead Eyes",
 					"kr": "개발자 눈은 죽은 눈",
 					"jp": "開発者の目は死んだ目",
-					"cn": "开发人员的眼睛是死的眼睛",
-					"ru": "Глаза разработчиков - это мертвые глаза"
+					"cn": "开发者的眼睛是死鱼眼",
+					"ru": "У разработчиков мёртвые глаза"
 				},
 				"img": "0048.png",
 				"created-at": "2022-01-09"
 			},
 			{
 				"title":{
-					"en": "Definition of malware",
+					"en": "The Definition of Malware",
 					"kr": "악성코드의 정의",
 					"jp": "マルウェアの定義",
-					"cn": "恶意软件的定义",
-					"ru": "Определение вредоносного ПО"
+					"cn": "恶意代码的定义",
+					"ru": "Определение вредоносного кода"
 				},
 				"img": "0049.png",
 				"created-at": "2022-01-09"
 			},
 			{
 				"title":{
-					"en": "May you leave the lab as soon as possible...",
+					"en": "May You Escape the Lab Soon...",
 					"kr": "하루빨리 연구실을 떠나시길...",
-					"jp": "一日も早く研究室を離れることができますように...",
-					"cn": "愿你尽快离开实验室......",
-					"ru": "Пусть вы покинете лабораторию как можно скорее..."
+					"jp": "一日も早く研究室を去れますように…",
+					"cn": "愿你早日离开实验室……",
+					"ru": "Скорее бы вам покинуть лабораторию..."
 				},
 				"img": "0050.png",
 				"created-at": "2022-01-23"
 			},
 			{
 				"title":{
-					"en": "Diabetes self-test",
+					"en": "Diabetes Self-Check",
 					"kr": "당뇨 자가진단",
-					"jp": "糖尿病自己診断",
-					"cn": "糖尿病自我测试",
+					"jp": "糖尿病セルフチェック",
+					"cn": "糖尿病自我诊断",
 					"ru": "Самодиагностика диабета"
 				},
 				"img": "0051.png",
@@ -579,33 +579,33 @@ const CARTOON_LIST = [
 			},
 			{
 				"title":{
-					"en": "If you double major, you get revenge",
+					"en": "Double Major, Double Revenge",
 					"kr": "복수전공하면 복수 당한다",
-					"jp": "複専攻すると復讐される",
-					"cn": "如果你主修双学位，你就能复仇",
-					"ru": "Если у вас двойная специализация, вы отомстите"
+					"jp": "複数専攻すると復讐される",
+					"cn": "修双学位，会被双倍报复",
+					"ru": "Двойная специальность — двойная месть"
 				},
 				"img": "0052.png",
 				"created-at": "2022-01-23"
 			},
 			{
 				"title":{
-					"en": "Morse code communication",
+					"en": "Morse Code Communication",
 					"kr": "모스 부호 통신",
 					"jp": "モールス信号通信",
-					"cn": "莫尔斯电码通信",
-					"ru": "Азбука Морзе"
+					"cn": "摩斯电码通信",
+					"ru": "Связь азбукой Морзе"
 				},
 				"img": "0053.png",
 				"created-at": "2022-01-23"
 			},
 			{
 				"title":{
-					"en": "What comes to mind when you think of Core",
+					"en": "What Comes to Mind When You Hear \"Core\"",
 					"kr": "Core 하면 떠오르는 것",
-					"jp": "Coreといえば思い浮かぶもの",
-					"cn": "说到核心",
-					"ru": "Что приходит вам на ум, когда вы думаете о Core"
+					"jp": "「Core」と聞いて思い浮かぶもの",
+					"cn": "提到Core会想到什么",
+					"ru": "Что приходит на ум при слове «Core»"
 				},
 				"img": "0054.png",
 				"created-at": "2022-01-23"
@@ -615,48 +615,48 @@ const CARTOON_LIST = [
 					"en": "QA Engineer",
 					"kr": "QA 엔지니어",
 					"jp": "QAエンジニア",
-					"cn": "质量保证工程师",
-					"ru": "Инженер по контролю качества"
+					"cn": "QA工程师",
+					"ru": "QA-инженер"
 				},
 				"img": "0055.png",
 				"created-at": "2022-01-23"
 			},
 			{
 				"title":{
-					"en": "Good old-fashioned hillbilly",
+					"en": "Generous Countryside Hospitality",
 					"kr": "후덕한 시골 인심",
-					"jp": "謙虚な田舎の人情",
-					"cn": "天性善良的乡下人",
-					"ru": "Добродушный деревенский увалень"
+					"jp": "田舎の温かい人情",
+					"cn": "乡下的淳朴人情",
+					"ru": "Щедрое деревенское гостеприимство"
 				},
 				"img": "0056.png",
 				"created-at": "2022-01-30"
 			},
 			{
 				"title":{
-					"en": "You'll never run out of storage",
+					"en": "There's Never Enough Storage",
 					"kr": "저장공간은 항상 부족하지",
-					"jp": "収納スペースは常に不足している",
-					"cn": "存储空间永不枯竭",
-					"ru": "У вас никогда не закончится запас"
+					"jp": "ストレージはいつも足りない",
+					"cn": "存储空间永远不够",
+					"ru": "Места на диске всегда не хватает"
 				},
 				"img": "0057.png",
 				"created-at": "2022-02-06"
 			},
 			{
 				"title":{
-					"en": "Consider the environment",
+					"en": "For the Sake of the Environment",
 					"kr": "환경을 생각해서",
-					"jp": "環境を考えて",
-					"cn": "为了环境",
-					"ru": "Для окружающей среды"
+					"jp": "環境に配慮して",
+					"cn": "为了环保",
+					"ru": "Ради заботы об экологии"
 				},
 				"img": "0058.png",
 				"created-at": "2022-02-06"
 			},
 			{
 				"title":{
-					"en": "Animal cruelty",
+					"en": "Animal Abuse",
 					"kr": "동물학대",
 					"jp": "動物虐待",
 					"cn": "虐待动物",
@@ -667,51 +667,51 @@ const CARTOON_LIST = [
 			},
 			{
 				"title":{
-					"en": "Hexadecimal",
+					"en": "Base 9",
 					"kr": "9진법",
 					"jp": "9進法",
-					"cn": "十六进制",
-					"ru": "Шестнадцатеричная система"
+					"cn": "九进制",
+					"ru": "Девятеричная система"
 				},
 				"img": "0060.png",
 				"created-at": "2022-02-06"
 			},
 			{
 				"title":{
-					"en": "It's not okay",
+					"en": "Not Fine at All",
 					"kr": "멀쩡하지 않아",
-					"jp": "大丈夫じゃなかった",
-					"cn": "没关系",
-					"ru": "Это не нормально"
+					"jp": "大丈夫じゃない",
+					"cn": "一点也不正常",
+					"ru": "Совсем не в порядке"
 				},
 				"img": "0061.png",
 				"created-at": "2022-02-13"
 			},
 			{
 				"title":{
-					"en": "The word 'girlfriend' is...",
+					"en": "The Word \"Girlfriend\"...",
 					"kr": "'여자친구' 단어는...",
-					"jp": "ガールフレンド」という言葉は...",
-					"cn": "女朋友 这个词...",
-					"ru": "Слово девушка - это..."
+					"jp": "「彼女」という単語は…",
+					"cn": "“女朋友”这个词……",
+					"ru": "Слово «девушка»..."
 				},
 				"img": "0062.png",
 				"created-at": "2022-02-13"
 			},
 			{
 				"title":{
-					"en": "Rotten",
+					"en": "It's Gone Bad",
 					"kr": "상했습니다",
-					"jp": "賞味期限切れになりました",
-					"cn": "溺爱",
-					"ru": "Испорченный"
+					"jp": "腐りました",
+					"cn": "变质了",
+					"ru": "Испортилось"
 				},
 				"img": "0063.png",
 				"created-at": "2022-02-13"
 			},
 			{
 				"title":{
-					"en": "Bipolar disorder",
+					"en": "Bipolar Disorder",
 					"kr": "조울증",
 					"jp": "躁うつ病",
 					"cn": "躁郁症",
@@ -722,32 +722,32 @@ const CARTOON_LIST = [
 			},
 			{
 				"title":{
-					"en": "Keep love away, development close",
+					"en": "Shun Romance, Embrace Development",
 					"kr": "연애를 멀리하고 개발을 가까이하세요",
-					"jp": "恋愛を遠ざけ、開発を近づけてください",
-					"cn": "让爱远离，让发展靠近",
-					"ru": "Держите любовь подальше, развитие поближе"
+					"jp": "恋愛を遠ざけ、開発に近づけ",
+					"cn": "远离恋爱，亲近开发",
+					"ru": "Подальше от романов, поближе к разработке"
 				},
 				"img": "0065.png",
 				"created-at": "2022-02-20"
 			},
 			{
 				"title":{
-					"en": "Behind you...!",
+					"en": "Behind You..!",
 					"kr": "당신 뒤에..!",
-					"jp": "あなたの後ろに..！",
-					"cn": "在你身后.....！",
-					"ru": "За тобой...!"
+					"jp": "後ろに…！",
+					"cn": "在你身后……！",
+					"ru": "Позади тебя..!"
 				},
 				"img": "0066.png",
 				"created-at": "2022-02-20"
 			},
 			{
 				"title":{
-					"en": "Physical overproduce",
+					"en": "Physical Overproduction",
 					"kr": "물리적 과생산",
-					"jp": "物理的な過剰生産",
-					"cn": "实体生产过剩",
+					"jp": "物理的過剰生産",
+					"cn": "物理性过度生产",
 					"ru": "Физическое перепроизводство"
 				},
 				"img": "0067.png",
@@ -755,43 +755,43 @@ const CARTOON_LIST = [
 			},
 			{
 				"title":{
-					"en": "What goes up comes down",
+					"en": "Blessing in Disguise",
 					"kr": "새옹지마",
-					"jp": "人間万事塞翁が馬",
-					"cn": "塞翁之馬",
-					"ru": "Счастье не бывает без горя, горе не бывает без счастья"
+					"jp": "塞翁が馬",
+					"cn": "塞翁失马",
+					"ru": "Не было бы счастья, да несчастье помогло"
 				},
 				"img": "0068.png",
 				"created-at": "2022-03-06"
 			},
 			{
 				"title":{
-					"en": "Hard to meet",
+					"en": "Hard to Meet",
 					"kr": "만나기는 힘듦",
 					"jp": "会うのは難しい",
-					"cn": "难以满足",
-					"ru": "Трудно соответствовать"
+					"cn": "见一面可真难",
+					"ru": "Встретиться непросто"
 				},
 				"img": "0069.png",
 				"created-at": "2022-03-06"
 			},
 			{
 				"title":{
-					"en": "You caught it right away, didn't you?",
+					"en": "Busted Right Away, Huh?",
 					"kr": "바로 들켰죠?",
-					"jp": "すぐにバレましたね。",
-					"cn": "你马上就发现了，是吗？",
-					"ru": "Вы сразу же это заметили, не так ли?"
+					"jp": "すぐバレたでしょ？",
+					"cn": "马上就露馅了吧？",
+					"ru": "Сразу спалился, да?"
 				},
 				"img": "0070.png",
 				"created-at": "2022-03-06"
 			},
 			{
 				"title":{
-					"en": "Tracking IQ",
+					"en": "IQ Tracking",
 					"kr": "IQ 추적",
 					"jp": "IQ追跡",
-					"cn": "跟踪 IQ",
+					"cn": "追踪IQ",
 					"ru": "Отслеживание IQ"
 				},
 				"img": "0071.png",
@@ -799,10 +799,10 @@ const CARTOON_LIST = [
 			},
 			{
 				"title":{
-					"en": "Give me a hug",
+					"en": "Hug Me",
 					"kr": "안아줘요",
-					"jp": "抱きしめて",
-					"cn": "给我一个拥抱",
+					"jp": "ハグして",
+					"cn": "抱抱我",
 					"ru": "Обними меня"
 				},
 				"img": "0072.png",
@@ -810,11 +810,11 @@ const CARTOON_LIST = [
 			},
 			{
 				"title":{
-					"en": "Everyone's coding.",
+					"en": "Everyone's Steeped in Code",
 					"kr": "다들 코딩에 찌들었어",
-					"jp": "みんなコーディングに夢中になっている",
-					"cn": "每个人都在编码",
-					"ru": "Все кодируют."
+					"jp": "みんなコードに毒されてる",
+					"cn": "大家都被代码腌入味了",
+					"ru": "Все насквозь пропитались кодом"
 				},
 				"img": "0073.png",
 				"created-at": "2022-03-27"
@@ -823,20 +823,20 @@ const CARTOON_LIST = [
 				"title":{
 					"en": "undo",
 					"kr": "undo",
-					"jp": "アンドゥ",
-					"cn": "撤消",
-					"ru": "отменить"
+					"jp": "undo",
+					"cn": "undo",
+					"ru": "undo"
 				},
 				"img": "0074.png",
 				"created-at": "2022-03-27"
 			},
 			{
 				"title":{
-					"en": "What I told myself",
+					"en": "I Was Talking to Myself",
 					"kr": "내 자신에게 한 말이다",
-					"jp": "自分自身に言った言葉",
-					"cn": "我对自己说",
-					"ru": "Что я сказала себе"
+					"jp": "自分に言い聞かせたんだ",
+					"cn": "这话是说给我自己听的",
+					"ru": "Это я себе сказал"
 				},
 				"img": "0075.png",
 				"created-at": "2022-04-03"
@@ -847,50 +847,50 @@ const CARTOON_LIST = [
 					"kr": "고무호스 암호분석",
 					"jp": "ゴムホース暗号解読",
 					"cn": "橡胶管密码分析",
-					"ru": "Криптоанализ резинового шланга"
+					"ru": "Криптоанализ резиновым шлангом"
 				},
 				"img": "0076.png",
 				"created-at": "2022-04-03"
 			},
 			{
 				"title":{
-					"en": "I didn't wake up",
+					"en": "I Did Not Wake Up",
 					"kr": "나는 기상하지 않았다",
-					"jp": "私は目を覚まさなかった",
-					"cn": "我没有醒来",
-					"ru": "Я не проснулся"
+					"jp": "私は起きなかった",
+					"cn": "我没有起床",
+					"ru": "Я не просыпался"
 				},
 				"img": "0077.png",
 				"created-at": "2022-04-03"
 			},
 			{
 				"title":{
-					"en": "Let's win with code!",
+					"en": "Let's Settle This with Code!",
 					"kr": "코드로 승부하자!",
-					"jp": "コードで勝負しよう！",
-					"cn": "代码赢大奖",
-					"ru": "Давайте выиграем с помощью кода!"
+					"jp": "コードで勝負だ！",
+					"cn": "用代码一决胜负！",
+					"ru": "Решим всё кодом!"
 				},
 				"img": "0078.png",
 				"created-at": "2022-04-03"
 			},
 			{
 				"title":{
-					"en": "Smart people are different",
+					"en": "Smart People Are Just Different",
 					"kr": "똑똑한 사람들은 뭔가 달라",
-					"jp": "賢い人は何かが違う",
-					"cn": "聪明人与众不同",
-					"ru": "Умные люди отличаются"
+					"jp": "頭のいい人は何かが違う",
+					"cn": "聪明人就是不一样",
+					"ru": "Умные люди всё-таки другие"
 				},
 				"img": "0079.png",
 				"created-at": "2022-04-10"
 			},
 			{
 				"title":{
-					"en": "Dolphins and whales",
+					"en": "Dolphins and Whales",
 					"kr": "돌고래와 고래",
 					"jp": "イルカとクジラ",
-					"cn": "海豚和鲸鱼",
+					"cn": "海豚与鲸鱼",
 					"ru": "Дельфины и киты"
 				},
 				"img": "0080.png",
@@ -898,88 +898,88 @@ const CARTOON_LIST = [
 			},
 			{
 				"title":{
-					"en": "Works anyway",
+					"en": "It Works, Somehow",
 					"kr": "어쨌든 동작함",
-					"jp": "とにかく動作する",
-					"cn": "无论如何都可以",
-					"ru": "Работает в любом случае"
+					"jp": "とにかく動く",
+					"cn": "反正能跑",
+					"ru": "Как-то работает же"
 				},
 				"img": "0081.png",
 				"created-at": "2022-04-10"
 			},
 			{
 				"title":{
-					"en": "Electronic girlfriends",
+					"en": "Digital Girlfriend",
 					"kr": "전자 여자친구",
-					"jp": "電子ガールフレンド",
+					"jp": "電子の彼女",
 					"cn": "电子女友",
-					"ru": "Электронная подружка"
+					"ru": "Электронная девушка"
 				},
 				"img": "0082.png",
 				"created-at": "2022-04-17"
 			},
 			{
 				"title":{
-					"en": "Apple fanaticism nurtured",
+					"en": "Raising Apple Zealots",
 					"kr": "Apple 광신도 양성",
-					"jp": "アップル狂信者養成",
-					"cn": "培养苹果狂热",
-					"ru": "Воспитание фанатизма Apple"
+					"jp": "Apple信者の育成",
+					"cn": "培养Apple狂信徒",
+					"ru": "Выращивание фанатиков Apple"
 				},
 				"img": "0083.png",
 				"created-at": "2022-04-17"
 			},
 			{
 				"title":{
-					"en": "Forced drop-off",
+					"en": "Kicked Off the Train",
 					"kr": "강제 하차",
-					"jp": "強制降車",
-					"cn": "强制下车",
-					"ru": "Принудительное высаживание"
+					"jp": "強制下車",
+					"cn": "被强制下车",
+					"ru": "Высадили силой"
 				},
 				"img": "0084.png",
 				"created-at": "2022-04-17"
 			},
 			{
 				"title":{
-					"en": "It says it all",
+					"en": "Acting It Out in Person",
 					"kr": "몸소 표현하네요",
-					"jp": "体で表現していますね",
-					"cn": "它说明了一切",
-					"ru": "Здесь все написано"
+					"jp": "身をもって表現してますね",
+					"cn": "亲身示范了呢",
+					"ru": "Наглядно, на собственном примере"
 				},
 				"img": "0085.png",
 				"created-at": "2022-04-24"
 			},
 			{
 				"title":{
-					"en": "Recursive functions",
+					"en": "Recursive Function",
 					"kr": "재귀함수",
 					"jp": "再帰関数",
 					"cn": "递归函数",
-					"ru": "Рекурсивные функции"
+					"ru": "Рекурсивная функция"
 				},
 				"img": "0086.png",
 				"created-at": "2022-04-24"
 			},
 			{
 				"title":{
-					"en": "Request a Dark Souls interview",
+					"en": "Requesting a Meeting, Dark Souls Style",
 					"kr": "다크소울식 면담 신청",
-					"jp": "ダークソウル式面談の申し込み",
-					"cn": "申请《黑暗之魂》采访",
-					"ru": "Запрос на интервью по Dark Souls"
+					"jp": "ダークソウル式面談申請",
+					"cn": "黑暗之魂式面谈申请",
+					"ru": "Запрос на встречу в стиле Dark Souls"
 				},
 				"img": "0087.png",
 				"created-at": "2022-04-24"
 			},
 			{
 				"title":{
-					"en": "Where are you going to take a break?",
+					"en": "Who Said You Could Rest?",
 					"kr": "어딜 쉬시려고",
-					"jp": "どこを休むか",
-					"cn": "你打算在哪里休息？",
-					"ru": "Где вы собираетесь отдыхать?"
+					"jp": "休めると思った？",
+					"cn": "想休息？门都没有",
+					"ru": "Отдыхать вздумал?"
 				},
 				"img": "0088.png",
 				"created-at": "2022-04-24"
@@ -997,9 +997,9 @@ const CARTOON_LIST = [
 			},
 			{
 				"title":{
-					"en": "Collective monologue",
+					"en": "Collective Monologue",
 					"kr": "집단적 독백",
-					"jp": "集団独白",
+					"jp": "集団的独語",
 					"cn": "集体独白",
 					"ru": "Коллективный монолог"
 				},
@@ -1008,55 +1008,55 @@ const CARTOON_LIST = [
 			},
 			{
 				"title":{
-					"en": "Colors of Communism",
+					"en": "The Color of Communism",
 					"kr": "공산주의의 색",
 					"jp": "共産主義の色",
-					"cn": "共产主义的色彩",
-					"ru": "Цвета коммунизма"
+					"cn": "共产主义的颜色",
+					"ru": "Цвет коммунизма"
 				},
 				"img": "0091.png",
 				"created-at": "2022-05-16"
 			},
 			{
 				"title":{
-					"en": "Limitless",
+					"en": "Bottomless",
 					"kr": "한도 끝도 없는",
-					"jp": "限界無限大",
-					"cn": "无限",
-					"ru": "Безграничный"
+					"jp": "底なし",
+					"cn": "毫无下限",
+					"ru": "Без дна"
 				},
 				"img": "0092.png",
 				"created-at": "2022-05-16"
 			},
 			{
 				"title":{
-					"en": "IT jobs don't sleep well",
+					"en": "No Sound Sleep in IT",
 					"kr": "IT 직종은 숙면할 수 없음",
 					"jp": "IT職は熟睡できない",
-					"cn": "IT 工作让你睡不好觉",
-					"ru": "Работа в сфере информационных технологий не дает спокойно спать"
+					"cn": "IT从业者睡不了好觉",
+					"ru": "В IT не выспишься"
 				},
 				"img": "0093.png",
 				"created-at": "2022-05-23"
 			},
 			{
 				"title":{
-					"en": "Bug split!",
+					"en": "The Bug Split in Two!",
 					"kr": "버그가 분열했다!",
 					"jp": "バグが分裂した！",
-					"cn": "错误分割！",
-					"ru": "Жук расщепляется!"
+					"cn": "Bug分裂了！",
+					"ru": "Баг разделился!"
 				},
 				"img": "0094.png",
 				"created-at": "2022-05-23"
 			},
 			{
 				"title":{
-					"en": "Recursive Functions2",
+					"en": "Recursive Function 2",
 					"kr": "재귀함수2",
 					"jp": "再帰関数2",
 					"cn": "递归函数2",
-					"ru": "Рекурсивные функции2"
+					"ru": "Рекурсивная функция 2"
 				},
 				"img": "0095.png",
 				"created-at": "2022-05-29"
@@ -1077,7 +1077,7 @@ const CARTOON_LIST = [
 					"en": "Legal Drugs",
 					"kr": "합법 마약",
 					"jp": "合法ドラッグ",
-					"cn": "合法药物",
+					"cn": "合法毒品",
 					"ru": "Легальные наркотики"
 				},
 				"img": "0097.png",
@@ -1085,11 +1085,11 @@ const CARTOON_LIST = [
 			},
 			{
 				"title":{
-					"en": "Ask and go double",
+					"en": "Let It Ride, Go Double",
 					"kr": "묻고 더블로 가",
-					"jp": "埋めてダブルで行く",
-					"cn": "询问并加倍",
-					"ru": "Попросите и удвойте"
+					"jp": "倍プッシュだ",
+					"cn": "梭哈翻倍",
+					"ru": "Удваиваю ставку"
 				},
 				"img": "0098.png",
 				"created-at": "2022-06-05"
@@ -1098,19 +1098,19 @@ const CARTOON_LIST = [
 				"title":{
 					"en": "Email Queue",
 					"kr": "Email Queue",
-					"jp": "メールテール",
-					"cn": "电子邮件尾部",
-					"ru": "Хвост по электронной почте"
+					"jp": "Email Queue",
+					"cn": "Email Queue",
+					"ru": "Email Queue"
 				},
 				"img": "0099.png",
 				"created-at": "2022-06-05"
 			},
 			{
 				"title":{
-					"en": "Peaks of Stupidity",
+					"en": "The Peak of Mount Stupid",
 					"kr": "우매함의 봉우리",
-					"jp": "愚鈍の頂点",
-					"cn": "愚蠢的顶峰",
+					"jp": "馬鹿の山の頂",
+					"cn": "愚昧之巅",
 					"ru": "Пик глупости"
 				},
 				"img": "0100.png",
@@ -1118,7 +1118,7 @@ const CARTOON_LIST = [
 			},
 			{
 				"title":{
-					"en": "Single-Core",
+					"en": "Single Core",
 					"kr": "싱글코어",
 					"jp": "シングルコア",
 					"cn": "单核",
@@ -1129,87 +1129,87 @@ const CARTOON_LIST = [
 			},
 			{
 				"title":{
-					"en": "This action is irreversible",
+					"en": "This Action Cannot Be Undone",
 					"kr": "이 작업은 되돌릴 수 없습니다",
 					"jp": "この操作は元に戻せません",
-					"cn": "这一行动不可逆转",
-					"ru": "Это действие необратимо"
+					"cn": "此操作无法撤销",
+					"ru": "Это действие нельзя отменить"
 				},
 				"img": "0102.png",
 				"created-at": "2022-06-22"
 			},
 			{
 				"title":{
-					"en": "Investing coins with taxes",
+					"en": "Investing Tax Money in Crypto",
 					"kr": "세금으로 코인 투자",
-					"jp": "税金でコイン投資",
-					"cn": "投资有税钱币",
-					"ru": "Инвестирование в монеты с учетом налогов"
+					"jp": "税金で仮想通貨投資",
+					"cn": "用税金炒币",
+					"ru": "Вложить налоги в крипту"
 				},
 				"img": "0103.png",
 				"created-at": "2022-06-22"
 			},
 			{
 				"title":{
-					"en": "Apple fanatics",
+					"en": "Apple Zealot",
 					"kr": "Apple 광신도",
-					"jp": "アップル狂信者",
-					"cn": "苹果狂热者",
-					"ru": "Фанатики Apple"
+					"jp": "Apple信者",
+					"cn": "Apple狂信徒",
+					"ru": "Фанатик Apple"
 				},
 				"img": "0104.png",
 				"created-at": "2022-06-22"
 			},
 			{
 				"title":{
-					"en": "Github profile",
+					"en": "GitHub Profile",
 					"kr": "Github 프로파일",
-					"jp": "Githubプロフィール",
-					"cn": "Github 简介",
-					"ru": "Профиль на Github"
+					"jp": "GitHubプロフィール",
+					"cn": "GitHub个人主页",
+					"ru": "Профиль GitHub"
 				},
 				"img": "0105.png",
 				"created-at": "2022-06-22"
 			},
 			{
 				"title":{
-					"en": "The fastest way to F",
+					"en": "The Fastest Route to an F",
 					"kr": "F로 가는 가장 빠른 길",
 					"jp": "Fへの最短ルート",
-					"cn": "实现 F",
-					"ru": "Самый быстрый путь к F"
+					"cn": "拿F的最快捷径",
+					"ru": "Кратчайший путь к F"
 				},
 				"img": "0106.png",
 				"created-at": "2022-06-26"
 			},
 			{
 				"title":{
-					"en": "Cooking cryptographically secure broth",
+					"en": "Cryptographically Secure Soup",
 					"kr": "암호학적으로 안전한 국물요리",
-					"jp": "暗号学的に安全なスープ料理",
-					"cn": "烹制加密安全肉汤",
-					"ru": "Приготовление криптографически безопасного бульона"
+					"jp": "暗号学的に安全な汁物",
+					"cn": "密码学安全的汤",
+					"ru": "Криптографически стойкий суп"
 				},
 				"img": "0107.png",
 				"created-at": "2022-06-26"
 			},
 			{
 				"title":{
-					"en": "Earth is buggy again today",
+					"en": "Earth Is Bugged Again Today",
 					"kr": "오늘도 지구는 버그났습니다",
-					"jp": "今日も地球はバグりました",
-					"cn": "地球今天又出故障了",
-					"ru": "Земля сегодня снова глючит"
+					"jp": "今日も地球はバグってます",
+					"cn": "今天地球也出bug了",
+					"ru": "Сегодня Земля опять глючит"
 				},
 				"img": "0108.png",
 				"created-at": "2022-06-26"
 			},
 			{
 				"title":{
-					"en": "A pupil without a teacher",
+					"en": "A Disciple Without a Master",
 					"kr": "스승 없는 제자",
-					"jp": "師なしの弟子",
-					"cn": "没有老师的学生",
+					"jp": "師なき弟子",
+					"cn": "没有师父的徒弟",
 					"ru": "Ученик без учителя"
 				},
 				"img": "0109.png",
@@ -1217,33 +1217,33 @@ const CARTOON_LIST = [
 			},
 			{
 				"title":{
-					"en": "Forging...",
+					"en": "Forging a Forgery...",
 					"kr": "위조를 위조하면...",
-					"jp": "偽造を偽造すると...",
-					"cn": "伪造是...",
-					"ru": "Подделка - это..."
+					"jp": "偽造を偽造すれば…",
+					"cn": "伪造的伪造……",
+					"ru": "Если подделать подделку..."
 				},
 				"img": "0110.png",
 				"created-at": "2022-07-03"
 			},
 			{
 				"title":{
-					"en": "I will kill developers and non-developers",
+					"en": "Death to Developers and Non-Developers Alike",
 					"kr": "개발자와 개발자가 아닌 자를 죽이겠다",
-					"jp": "開発者と開発者でない者を殺します。",
-					"cn": "我要杀死开发者和非开发者",
-					"ru": "Я буду убивать разработчиков и не-разработчиков"
+					"jp": "開発者も非開発者も殺す",
+					"cn": "开发者和非开发者通通杀掉",
+					"ru": "Убью и разработчиков, и не разработчиков"
 				},
 				"img": "0111.png",
 				"created-at": "2022-07-03"
 			},
 			{
 				"title":{
-					"en": "Dislike all",
+					"en": "I Don't Like Any of Them",
 					"kr": "모두 싫어요",
-					"jp": "みんな嫌いです",
-					"cn": "不喜欢全部",
-					"ru": "Не нравится все"
+					"jp": "全部いやです",
+					"cn": "全都不要",
+					"ru": "Мне всё не нравится"
 				},
 				"img": "0112.png",
 				"created-at": "2022-07-03"
@@ -1272,55 +1272,55 @@ const CARTOON_LIST = [
 			},
 			{
 				"title":{
-					"en": "How come only work was backed up?",
+					"en": "How Did Only the Workload Get Backed Up?",
 					"kr": "어떻게 일거리만 백업 된거죠?",
-					"jp": "どうして仕事だけバックアップされたんですか？",
-					"cn": "为什么只备份了工作？",
-					"ru": "Почему резервные копии сохраняются только для рабочих мест?"
+					"jp": "どうして仕事だけバックアップされたの？",
+					"cn": "为什么只有工作被备份了？",
+					"ru": "Как так вышло, что в бэкапе уцелела только работа?"
 				},
 				"img": "0115.png",
 				"created-at": "2022-07-10"
 			},
 			{
 				"title":{
-					"en": "I think I know why my nickname is Robot",
+					"en": "I Think I Know Why They Call Me \"Robot\"",
 					"kr": "내 별명이 왜 로봇인지 알 것 같아",
-					"jp": "なぜ私のあだ名がロボットなのかわかる気がする",
-					"cn": "我想我知道为什么我的昵称是机器人了",
-					"ru": "Кажется, я знаю, почему мое прозвище - Робот."
+					"jp": "自分のあだ名がロボットな理由が分かった気がする",
+					"cn": "我好像知道我为什么外号叫机器人了",
+					"ru": "Кажется, я понял, почему меня зовут Роботом"
 				},
 				"img": "0116.png",
 				"created-at": "2022-07-17"
 			},
 			{
 				"title":{
-					"en": "Metaverse commute",
+					"en": "Commuting to the Metaverse",
 					"kr": "메타버스 출근",
-					"jp": "メタバス通勤",
-					"cn": "开始 Metaverse 的工作",
-					"ru": "Приступаем к работе над Metaverse"
+					"jp": "メタバース出勤",
+					"cn": "去元宇宙上班",
+					"ru": "На работу в метавселенную"
 				},
 				"img": "0117.png",
 				"created-at": "2022-07-17"
 			},
 			{
 				"title":{
-					"en": "Deceased",
+					"en": "No-Lifer",
 					"kr": "폐인",
 					"jp": "廃人",
-					"cn": "关闭",
-					"ru": "Закрытый"
+					"cn": "废人",
+					"ru": "Задрот"
 				},
 				"img": "0118.png",
 				"created-at": "2022-07-17"
 			},
 			{
 				"title":{
-					"en": "Getting a job at a big company is difficult and...",
+					"en": "Landing a Big-Tech Job Is Hard...",
 					"kr": "대기업 취업은 어렵고...",
-					"jp": "大企業への就職は難しく...",
-					"cn": "在大型组织中找到一份工作是很困难的，而且......",
-					"ru": "Получить работу в крупной организации сложно и..."
+					"jp": "大企業への就職は難しく…",
+					"cn": "大厂难进……",
+					"ru": "В крупную компанию не устроиться..."
 				},
 				"img": "0119.png",
 				"created-at": "2022-07-17"
@@ -1329,49 +1329,49 @@ const CARTOON_LIST = [
 				"title":{
 					"en": "Apple Warrior",
 					"kr": "Apple 용사",
-					"jp": "アップル勇者",
-					"cn": "苹果勇士",
-					"ru": "Яблочные воины"
+					"jp": "Apple勇者",
+					"cn": "Apple勇者",
+					"ru": "Воин Apple"
 				},
 				"img": "0120.png",
 				"created-at": "2022-07-17"
 			},
 			{
 				"title":{
-					"en": "Enlightened Developer Chat",
+					"en": "The Enlightened Developer Chat",
 					"kr": "깨달음의 개발자 대화방",
 					"jp": "悟りの開発者チャットルーム",
-					"cn": "启迪开发者聊天室",
-					"ru": "Просветленный чат разработчиков"
+					"cn": "顿悟的开发者聊天室",
+					"ru": "Чат просветлённых разработчиков"
 				},
 				"img": "0121.png",
 				"created-at": "2022-08-01"
 			},
 			{
 				"title":{
-					"en": "Needle Assassin",
+					"en": "The Needle Assassin",
 					"kr": "바늘 암살자",
 					"jp": "針の暗殺者",
-					"cn": "针刺刺客",
-					"ru": "Игольчатый убийца"
+					"cn": "针之刺客",
+					"ru": "Убийца-иголка"
 				},
 				"img": "0122.png",
 				"created-at": "2022-08-01"
 			},
 			{
 				"title":{
-					"en": "Incorrect cooking method",
+					"en": "Cooking It All Wrong",
 					"kr": "잘못된 요리방식",
-					"jp": "間違った調理方法",
-					"cn": "烹饪方法不正确",
-					"ru": "Неправильный способ приготовления"
+					"jp": "間違った調理法",
+					"cn": "错误的烹饪方式",
+					"ru": "Неправильный способ готовки"
 				},
 				"img": "0123.png",
 				"created-at": "2022-08-01"
 			},
 			{
 				"title":{
-					"en": "Republic of Seoul",
+					"en": "The Republic of Seoul",
 					"kr": "서울 공화국",
 					"jp": "ソウル共和国",
 					"cn": "首尔共和国",
@@ -1382,109 +1382,109 @@ const CARTOON_LIST = [
 			},
 			{
 				"title":{
-					"en": "Avatar appears",
+					"en": "Enter the Avatar",
 					"kr": "Avatar 등장",
-					"jp": "アバター登場",
-					"cn": "头像出现",
-					"ru": "Аватар появляется"
+					"jp": "Avatar登場",
+					"cn": "Avatar登场",
+					"ru": "Появление Аватара"
 				},
 				"img": "0125.png",
 				"created-at": "2022-08-14"
 			},
 			{
 				"title":{
-					"en": "Heavy Rain",
+					"en": "Torrential Rain",
 					"kr": "폭우",
-					"jp": "大雨",
-					"cn": "大雨",
-					"ru": "Проливной дождь"
+					"jp": "豪雨",
+					"cn": "暴雨",
+					"ru": "Ливень"
 				},
 				"img": "0126.png",
 				"created-at": "2022-08-14"
 			},
 			{
 				"title":{
-					"en": "Nice graphics?",
+					"en": "Nice Graphics, Huh?",
 					"kr": "그래픽 좋은걸?",
-					"jp": "グラフィックが良いですね。",
-					"cn": "图形漂亮吗？",
-					"ru": "Хорошая графика?"
+					"jp": "グラフィックいいじゃん？",
+					"cn": "画质不错嘛？",
+					"ru": "Неплохая графика, а?"
 				},
 				"img": "0127.png",
 				"created-at": "2022-08-14"
 			},
 			{
 				"title":{
-					"en": "Refusal to serve in the military due to religious beliefs",
+					"en": "Conscientious Objection on Religious Grounds",
 					"kr": "종교적 신념에 의한 병역 거부",
 					"jp": "宗教的信念による兵役拒否",
-					"cn": "因宗教信仰而拒绝服兵役",
-					"ru": "Отказ от службы в армии по религиозным убеждениям"
+					"cn": "因宗教信仰拒服兵役",
+					"ru": "Отказ от военной службы по религиозным убеждениям"
 				},
 				"img": "0128.png",
 				"created-at": "2022-08-14"
 			},
 			{
 				"title":{
-					"en": "Electric Eating Hippo",
+					"en": "Power Hog",
 					"kr": "전기 먹는 하마",
-					"jp": "電気食べるカバ",
-					"cn": "食电河马",
-					"ru": "Электрический пожиратель бегемотов"
+					"jp": "電気食い虫",
+					"cn": "电老虎",
+					"ru": "Пожиратель электричества"
 				},
 				"img": "0129.png",
 				"created-at": "2022-08-21"
 			},
 			{
 				"title":{
-					"en": "I don't want to live as a soldier in Korea",
+					"en": "I Don't Want to Live as a Soldier in Korea",
 					"kr": "한국에서 군인으로 살고싶지 않아",
-					"jp": "韓国で軍人として暮らしたくない",
-					"cn": "我不想在朝鲜当兵",
-					"ru": "Я не хочу жить солдатом в Корее."
+					"jp": "韓国で軍人として生きたくない",
+					"cn": "我不想在韩国当兵",
+					"ru": "Не хочу жить солдатом в Корее"
 				},
 				"img": "0130.png",
 				"created-at": "2022-08-21"
 			},
 			{
 				"title":{
-					"en": "Erotic humans",
+					"en": "A Lewd Human",
 					"kr": "야한 인간",
-					"jp": "エロい人間",
-					"cn": "情色人类",
-					"ru": "Эротический человек"
+					"jp": "エッチな人間",
+					"cn": "色色的人类",
+					"ru": "Пошлый человек"
 				},
 				"img": "0131.png",
 				"created-at": "2022-08-21"
 			},
 			{
 				"title":{
-					"en": "1 Michelin star",
+					"en": "One Michelin Star",
 					"kr": "미슐랭 1스타",
-					"jp": "ミシュラン1つ星",
+					"jp": "ミシュラン一つ星",
 					"cn": "米其林一星",
-					"ru": "1 звезда Мишлен"
+					"ru": "Одна звезда Мишлен"
 				},
 				"img": "0132.png",
 				"created-at": "2022-08-28"
 			},
 			{
 				"title":{
-					"en": "Everything is fine on the surface",
+					"en": "Looks Fine on the Surface",
 					"kr": "겉보기에는 아무 이상 없음",
-					"jp": "外見上は異常なし",
+					"jp": "見た目には異常なし",
 					"cn": "表面上一切正常",
-					"ru": "На поверхности все хорошо"
+					"ru": "Внешне всё в порядке"
 				},
 				"img": "0133.png",
 				"created-at": "2022-08-28"
 			},
 			{
 				"title":{
-					"en": "Living corpse",
+					"en": "A Living Corpse",
 					"kr": "살아있는 시체",
-					"jp": "生きた体",
-					"cn": "活尸",
+					"jp": "生ける屍",
+					"cn": "行尸走肉",
 					"ru": "Живой труп"
 				},
 				"img": "0134.png",
@@ -1492,121 +1492,121 @@ const CARTOON_LIST = [
 			},
 			{
 				"title":{
-					"en": "Taste of Doom",
+					"en": "The Taste of Ruin",
 					"kr": "파멸의 맛",
 					"jp": "破滅の味",
-					"cn": "厄运的味道",
-					"ru": "Вкус судьбы"
+					"cn": "毁灭的味道",
+					"ru": "Вкус погибели"
 				},
 				"img": "0135.png",
 				"created-at": "2022-08-28"
 			},
 			{
 				"title":{
-					"en": "True",
+					"en": "Hard Truth",
 					"kr": "맞는 말",
-					"jp": "正しい言葉",
-					"cn": "正确",
-					"ru": "Правильно"
+					"jp": "正論",
+					"cn": "大实话",
+					"ru": "Горькая правда"
 				},
 				"img": "0136.png",
 				"created-at": "2022-08-28"
 			},
 			{
 				"title":{
-					"en": "Personal design is better than official design",
+					"en": "Fan Designs Beat the Official Ones",
 					"kr": "공식 디자인보다 좋은 개인 디자인",
-					"jp": "公式デザインより良いプライベートデザイン",
-					"cn": "个人设计优于官方设计",
-					"ru": "Персональный дизайн лучше, чем официальный"
+					"jp": "公式より良いファンデザイン",
+					"cn": "比官方还好的同人设计",
+					"ru": "Фанатский дизайн лучше официального"
 				},
 				"img": "0137.png",
 				"created-at": "2022-09-04"
 			},
 			{
 				"title":{
-					"en": "You jumped a step too far",
+					"en": "You Skipped a Few Steps There",
 					"kr": "단계를 너무 뛰어넘었네",
-					"jp": "ステップを踏み越えすぎたね",
-					"cn": "你太过分了",
-					"ru": "Вы зашли слишком далеко"
+					"jp": "段階を飛ばしすぎ",
+					"cn": "步子迈太大了",
+					"ru": "Слишком много шагов пропустил"
 				},
 				"img": "0138.png",
 				"created-at": "2022-09-04"
 			},
 			{
 				"title":{
-					"en": "Differences in workload",
+					"en": "The Workload Gap",
 					"kr": "학업량의 차이",
-					"jp": "学習量の違い",
-					"cn": "工作量的差异",
-					"ru": "Различия в объеме работы"
+					"jp": "学業量の差",
+					"cn": "学业量的差距",
+					"ru": "Разница в учебной нагрузке"
 				},
 				"img": "0139.png",
 				"created-at": "2022-09-04"
 			},
 			{
 				"title":{
-					"en": "Developers frog the word 'girlfriend'",
+					"en": "Developers Turn into Frogs at the Word \"Girlfriend\"",
 					"kr": "개발자는 '여자친구' 단어에 개구리가 된다",
-					"jp": "開発者は「ガールフレンド」という言葉にカエルになる。",
-					"cn": "开发人员在 '女朋友'一词上做文章",
-					"ru": "Разработчики лягушат слово девушка"
+					"jp": "開発者は「彼女」という単語でカエルになる",
+					"cn": "开发者一听到“女朋友”就变成青蛙",
+					"ru": "Разработчики превращаются в лягушек от слова «девушка»"
 				},
 				"img": "0140.png",
 				"created-at": "2022-09-04"
 			},
 			{
 				"title":{
-					"en": "Remote attacks",
+					"en": "Remote Attack",
 					"kr": "원격 공격",
 					"jp": "遠隔攻撃",
 					"cn": "远程攻击",
-					"ru": "Удаленные атаки"
+					"ru": "Удалённая атака"
 				},
 				"img": "0141.png",
 				"created-at": "2022-09-11"
 			},
 			{
 				"title":{
-					"en": "Timeline merge failed",
+					"en": "Timeline Merge Failed",
 					"kr": "시간선 merge 실패",
-					"jp": "時間線マージ失敗",
-					"cn": "时间轴合并失败",
-					"ru": "Слияние временных шкал не удалось"
+					"jp": "時間軸のmerge失敗",
+					"cn": "时间线merge失败",
+					"ru": "Не удалось сделать merge временных линий"
 				},
 				"img": "0142.png",
 				"created-at": "2022-09-18"
 			},
 			{
 				"title":{
-					"en": "Too late",
+					"en": "Already Too Late",
 					"kr": "이미 늦음",
-					"jp": "もう遅い",
-					"cn": "太迟了",
-					"ru": "Слишком поздно"
+					"jp": "もう手遅れ",
+					"cn": "已经晚了",
+					"ru": "Уже поздно"
 				},
 				"img": "0143.png",
 				"created-at": "2022-09-18"
 			},
 			{
 				"title":{
-					"en": "What are you?",
+					"en": "What Do You Even Do?",
 					"kr": "뭐하는 사람이야?",
-					"jp": "何してる人？",
-					"cn": "你是什么人？",
-					"ru": "Кто вы?"
+					"jp": "何者なの？",
+					"cn": "你到底是干什么的？",
+					"ru": "Чем ты вообще занимаешься?"
 				},
 				"img": "0144.png",
 				"created-at": "2022-09-18"
 			},
 			{
 				"title":{
-					"en": "Glass Wallet",
+					"en": "The Glass Wallet",
 					"kr": "유리지갑",
-					"jp": "ガラス財布",
-					"cn": "玻璃钱包",
-					"ru": "Стеклянные кошельки"
+					"jp": "ガラス張りの財布",
+					"cn": "透明钱包",
+					"ru": "Прозрачный кошелёк"
 				},
 				"img": "0145.png",
 				"created-at": "2022-09-26"
@@ -1615,7 +1615,7 @@ const CARTOON_LIST = [
 				"title":{
 					"en": "math.ceil",
 					"kr": "math.ceil",
-					"jp": "数学.ceil",
+					"jp": "math.ceil",
 					"cn": "math.ceil",
 					"ru": "math.ceil"
 				},
@@ -1624,22 +1624,22 @@ const CARTOON_LIST = [
 			},
 			{
 				"title":{
-					"en": "The trap of averages",
+					"en": "The Trap of Averages",
 					"kr": "평균의 함정",
 					"jp": "平均の罠",
-					"cn": "平均数的陷阱",
-					"ru": "Ловушка средних величин"
+					"cn": "平均数陷阱",
+					"ru": "Ловушка среднего"
 				},
 				"img": "0147.png",
 				"created-at": "2022-09-26"
 			},
 			{
 				"title":{
-					"en": "Earn the achievement anyway",
+					"en": "Achievement Unlocked, Anyway",
 					"kr": "아무튼 업적 달성",
-					"jp": "とにかく実績達成",
-					"cn": "无论如何都要获得成就",
-					"ru": "Получите достижение в любом случае"
+					"jp": "とにかく実績解除",
+					"cn": "总之成就达成",
+					"ru": "Как бы то ни было, достижение получено"
 				},
 				"img": "0148.png",
 				"created-at": "2022-10-03"
@@ -1648,18 +1648,18 @@ const CARTOON_LIST = [
 				"title":{
 					"en": "Ninja code",
 					"kr": "Ninja code",
-					"jp": "忍者コード",
-					"cn": "忍者代码",
-					"ru": "Код ниндзя"
+					"jp": "Ninja code",
+					"cn": "Ninja code",
+					"ru": "Ninja code"
 				},
 				"img": "0149.png",
 				"created-at": "2022-10-03"
 			},
 			{
 				"title":{
-					"en": "Leaking trade secrets",
+					"en": "Trade Secret Leak",
 					"kr": "영업 기밀 유출",
-					"jp": "営業秘密の漏洩",
+					"jp": "企業秘密の漏洩",
 					"cn": "泄露商业机密",
 					"ru": "Утечка коммерческой тайны"
 				},
@@ -1668,110 +1668,110 @@ const CARTOON_LIST = [
 			},
 			{
 				"title":{
-					"en": "A massage from your sister",
+					"en": "A Massage from Big Sis",
 					"kr": "누나가 해주는 마사지",
-					"jp": "お姉さんがやってくれるマッサージ",
-					"cn": "你姐姐的按摩",
-					"ru": "Массаж от вашей сестры"
+					"jp": "お姉さんのマッサージ",
+					"cn": "姐姐的按摩",
+					"ru": "Массаж от сестрёнки"
 				},
 				"img": "0151.png",
 				"created-at": "2022-10-09"
 			},
 			{
 				"title":{
-					"en": "Hook collector",
+					"en": "Question Mark Collector",
 					"kr": "갈고리 수집가",
-					"jp": "フックコレクター",
-					"cn": "钩子收集器",
-					"ru": "Крючок-коллектор"
+					"jp": "ハテナ収集家",
+					"cn": "问号收集者",
+					"ru": "Коллекционер вопросительных знаков"
 				},
 				"img": "0152.png",
 				"created-at": "2022-10-16"
 			},
 			{
 				"title":{
-					"en": "Letters are not rubbing",
+					"en": "Letters Aren't for Mixing Like Bibimbap",
 					"kr": "글자는 비비는게 아니예요",
-					"jp": "文字はこすらないでください",
-					"cn": "字母不摩擦",
-					"ru": "Письма не трутся"
+					"jp": "文字は混ぜるものじゃありません",
+					"cn": "文字可不是拌饭",
+					"ru": "Буквы — не пибимпап, их не перемешивают"
 				},
 				"img": "0153.png",
 				"created-at": "2022-10-16"
 			},
 			{
 				"title":{
-					"en": "Increased Bun Tang skill",
+					"en": "Trolling Skill Up",
 					"kr": "분탕 기술 증가",
-					"jp": "分湯技術の向上",
-					"cn": "增加气泡技术",
-					"ru": "Технология повышенного образования пузырьков"
+					"jp": "荒らしスキル上昇",
+					"cn": "捣乱技能提升",
+					"ru": "Навык троллинга повышен"
 				},
 				"img": "0154.png",
 				"created-at": "2022-10-22"
 			},
 			{
 				"title":{
-					"en": "Where it actually exists",
+					"en": "Such a Place Really Exists",
 					"kr": "실제로 존재하는 곳",
-					"jp": "実際に存在する場所",
-					"cn": "实际存在的地方",
-					"ru": "Где она существует на самом деле"
+					"jp": "実在する場所",
+					"cn": "真实存在的地方",
+					"ru": "Такое место действительно существует"
 				},
 				"img": "0155.png",
 				"created-at": "2022-10-22"
 			},
 			{
 				"title":{
-					"en": "This works",
+					"en": "Huh, That Actually Works",
 					"kr": "이게 되네",
-					"jp": "こうなりますね",
-					"cn": "这样做",
-					"ru": "Это работает"
+					"jp": "これ、いけるんだ",
+					"cn": "这也行",
+					"ru": "Надо же, работает"
 				},
 				"img": "0156.png",
 				"created-at": "2022-10-22"
 			},
 			{
 				"title":{
-					"en": "Catching Concept Worms",
+					"en": "Gimmick Poser Busted",
 					"kr": "컨셉충 검거",
-					"jp": "概念虫検挙",
-					"cn": "概念捕虫",
-					"ru": "Концептуальная ловля на червя"
+					"jp": "キャラ作り勢、確保",
+					"cn": "人设狂魔落网",
+					"ru": "Позёр пойман"
 				},
 				"img": "0157.png",
 				"created-at": "2022-10-30"
 			},
 			{
 				"title":{
-					"en": "Disaster alarms",
+					"en": "Disaster Alert",
 					"kr": "재난 알람",
-					"jp": "災害警報",
+					"jp": "災害アラート",
 					"cn": "灾难警报",
-					"ru": "Сигнализация бедствия"
+					"ru": "Экстренное оповещение"
 				},
 				"img": "0158.png",
 				"created-at": "2022-10-30"
 			},
 			{
 				"title":{
-					"en": "Avoid military service",
+					"en": "Dodging Draft Dodging",
 					"kr": "병역 기피를 기피함",
-					"jp": "兵役忌避の忌避",
-					"cn": "避免服兵役",
-					"ru": "Избегайте военной службы"
+					"jp": "兵役逃れから逃れる",
+					"cn": "逃避逃避兵役",
+					"ru": "Уклоняюсь от уклонения"
 				},
 				"img": "0159.png",
 				"created-at": "2022-11-06"
 			},
 			{
 				"title":{
-					"en": "Shadow boxing",
+					"en": "Shadow Boxing",
 					"kr": "쉐도우 복싱",
 					"jp": "シャドーボクシング",
 					"cn": "影子拳击",
-					"ru": "Бокс с тенью"
+					"ru": "Бой с тенью"
 				},
 				"img": "0160.png",
 				"created-at": "2022-11-06"
@@ -1780,9 +1780,9 @@ const CARTOON_LIST = [
 				"title":{
 					"en": "Log",
 					"kr": "Log",
-					"jp": "ログ",
-					"cn": "日志",
-					"ru": "Журнал"
+					"jp": "Log",
+					"cn": "Log",
+					"ru": "Log"
 				},
 				"img": "0161.png",
 				"created-at": "2022-11-20"
@@ -1791,9 +1791,9 @@ const CARTOON_LIST = [
 				"title":{
 					"en": "Index 1",
 					"kr": "Index 1",
-					"jp": "インデックス 1",
-					"cn": "索引 1",
-					"ru": "Индекс 1"
+					"jp": "Index 1",
+					"cn": "Index 1",
+					"ru": "Index 1"
 				},
 				"img": "0162.png",
 				"created-at": "2022-11-20"
@@ -1811,76 +1811,76 @@ const CARTOON_LIST = [
 			},
 			{
 				"title":{
-					"en": "Best quotes",
+					"en": "The Greatest Quote",
 					"kr": "최고의 명언",
 					"jp": "最高の名言",
-					"cn": "最佳语录",
-					"ru": "Лучшие цитаты"
+					"cn": "至理名言",
+					"ru": "Лучшая цитата"
 				},
 				"img": "0164.png",
 				"created-at": "2022-12-11"
 			},
 			{
 				"title":{
-					"en": "Native pronunciation",
+					"en": "Native Pronunciation",
 					"kr": "원어민 발음",
-					"jp": "ネイティブの発音",
-					"cn": "母语发音",
-					"ru": "Родное произношение"
+					"jp": "ネイティブ発音",
+					"cn": "母语者发音",
+					"ru": "Произношение носителя"
 				},
 				"img": "0165.png",
 				"created-at": "2022-12-31"
 			},
 			{
 				"title":{
-					"en": "Fine-tuning",
+					"en": "Fine-Tuning",
 					"kr": "파인튜닝",
 					"jp": "ファインチューニング",
 					"cn": "微调",
-					"ru": "Тонкая настройка"
+					"ru": "Файнтюнинг"
 				},
 				"img": "0166.png",
 				"created-at": "2022-12-31"
 			},
 			{
 				"title":{
-					"en": "One and the same two",
+					"en": "Two as One",
 					"kr": "하나같은 둘",
-					"jp": "ひとつと同じ二つ",
-					"cn": "相同的两个",
-					"ru": "Одна и та же двойка"
+					"jp": "一心同体の二人",
+					"cn": "合二为一",
+					"ru": "Двое как одно целое"
 				},
 				"img": "0167.png",
 				"created-at": "2023-01-08"
 			},
 			{
 				"title":{
-					"en": "Developers have to talk a lot at the end of the year",
+					"en": "Developers Need to Talk More at Year's End",
 					"kr": "개발자들은 연말이 되면 말을 많이해야 함",
-					"jp": "開発者たちは年末になると、たくさん話さなければならない",
-					"cn": "开发人员在年底必须多说话",
-					"ru": "В конце года разработчикам приходится много говорить."
+					"jp": "開発者は年末になったらたくさん喋らないといけない",
+					"cn": "开发者到了年底就得多说话",
+					"ru": "В конце года разработчикам надо побольше болтать"
 				},
 				"img": "0168.png",
 				"created-at": "2023-01-08"
 			},
 			{
 				"title":{
-					"en": "LAN Mitigation",
+					"en": "LAN Quarantine",
 					"kr": "LAN 방역",
 					"jp": "LAN防疫",
-					"cn": "局域网保护",
-					"ru": "Защита локальной сети"
+					"cn": "网线防疫",
+					"ru": "Карантин по LAN"
 				},
 				"img": "0169.png",
 				"created-at": "2023-01-22"
 			},
 			{
 				"title":{
-					"en": "Best white noise",
+					"en": "The Best White Noise",
 					"kr": "최고의 백색소음",
 					"jp": "最高のホワイトノイズ",
-					"cn": "最佳白噪音",
+					"cn": "最棒的白噪音",
 					"ru": "Лучший белый шум"
 				},
 				"img": "0170.png",
@@ -1888,22 +1888,22 @@ const CARTOON_LIST = [
 			},
 			{
 				"title":{
-					"en": "Eating things raw",
+					"en": "Eating Your Work Raw",
 					"kr": "일을 날로먹기",
-					"jp": "仕事を日替わりで食べる",
-					"cn": "生吃东西",
-					"ru": "Употребление в пищу сырых продуктов"
+					"jp": "仕事を生で食べる",
+					"cn": "生吃工作",
+					"ru": "Съесть работу сырой"
 				},
 				"img": "0171.png",
 				"created-at": "2023-01-22"
 			},
 			{
 				"title":{
-					"en": "Anyway, if it's pretty, it's pretty enough",
+					"en": "As Long as It's Pretty, That's All That Matters",
 					"kr": "아무튼 예쁘면 그만이야",
-					"jp": "とにかく可愛ければそれでいい",
-					"cn": "总之，只要漂亮就够了",
-					"ru": "В любом случае, если это красиво, то это достаточно красиво."
+					"jp": "可愛ければそれでいい",
+					"cn": "反正好看就够了",
+					"ru": "Главное — чтоб было красиво"
 				},
 				"img": "0172.png",
 				"created-at": "2023-02-12"
@@ -1912,8 +1912,8 @@ const CARTOON_LIST = [
 				"title":{
 					"en": "ChatNoNo",
 					"kr": "ChatNoNo",
-					"jp": "チャットNoNo",
-					"cn": "聊天否否",
+					"jp": "ChatNoNo",
+					"cn": "ChatNoNo",
 					"ru": "ChatNoNo"
 				},
 				"img": "0173.png",
@@ -1921,21 +1921,21 @@ const CARTOON_LIST = [
 			},
 			{
 				"title":{
-					"en": "Upperclassmen taking first-year classes",
+					"en": "The Senior in a Freshman Class",
 					"kr": "1학년 수업 듣는 고학번",
 					"jp": "1年生の授業を受ける高学年",
-					"cn": "高一年级",
-					"ru": "Выпускной год в классах первого года обучения"
+					"cn": "上大一课程的高年级学长",
+					"ru": "Старшекурсник на занятиях первокурсников"
 				},
 				"img": "0174.png",
 				"created-at": "2023-03-05"
 			},
 			{
 				"title":{
-					"en": "Dreams, hopes, and...",
+					"en": "Dreams, Hope, and...",
 					"kr": "꿈과 희망 그리고...",
-					"jp": "夢と希望、そして...",
-					"cn": "梦想、希望和...",
+					"jp": "夢と希望と…",
+					"cn": "梦想与希望，还有……",
 					"ru": "Мечты, надежды и..."
 				},
 				"img": "0175.png",
@@ -1943,77 +1943,77 @@ const CARTOON_LIST = [
 			},
 			{
 				"title":{
-					"en": "Black Enterprise",
+					"en": "Sweatshop Employer",
 					"kr": "블랙 기업",
 					"jp": "ブラック企業",
-					"cn": "黑人企业",
-					"ru": "Black Enterprise"
+					"cn": "黑心企业",
+					"ru": "Компания-потогонка"
 				},
 				"img": "0176.png",
 				"created-at": "2023-03-12"
 			},
 			{
 				"title":{
-					"en": "Turnover",
+					"en": "Changing Jobs",
 					"kr": "이직",
 					"jp": "転職",
-					"cn": "营业额",
-					"ru": "Оборот"
+					"cn": "跳槽",
+					"ru": "Смена работы"
 				},
 				"img": "0177.png",
 				"created-at": "2023-03-12"
 			},
 			{
 				"title":{
-					"en": "Bioterrorism in the subway",
+					"en": "Bioterrorism on the Subway",
 					"kr": "지하철내 생화학 테러",
-					"jp": "地下鉄内生化学テロ",
-					"cn": "地铁中的生物恐怖主义",
-					"ru": "Биотерроризм в метро"
+					"jp": "地下鉄内バイオテロ",
+					"cn": "地铁生化袭击",
+					"ru": "Биотеракт в метро"
 				},
 				"img": "0178.png",
 				"created-at": "2023-03-19"
 			},
 			{
 				"title":{
-					"en": "I didn't lie.",
+					"en": "I Didn't Lie, Though",
 					"kr": "거짓말 하지는 않았어요",
-					"jp": "嘘は言ってませんよ",
-					"cn": "我没有撒谎",
-					"ru": "Я не лгал."
+					"jp": "嘘はついてません",
+					"cn": "我可没撒谎",
+					"ru": "Я ведь не врал"
 				},
 				"img": "0179.png",
 				"created-at": "2023-04-09"
 			},
 			{
 				"title":{
-					"en": "Dragon Meat Flavor",
+					"en": "Tastes Like Dragon Meat",
 					"kr": "용고기 맛",
-					"jp": "龍の肉の味",
-					"cn": "龙肉风味",
-					"ru": "Аромат мяса дракона"
+					"jp": "ドラゴン肉の味",
+					"cn": "龙肉味",
+					"ru": "Вкус драконьего мяса"
 				},
 				"img": "0180.png",
 				"created-at": "2023-04-24"
 			},
 			{
 				"title":{
-					"en": "We are a vitrified waste",
+					"en": "We Are Vitrified Waste",
 					"kr": "우리는 유리화된 폐기물",
-					"jp": "私たちは、ガラス化された廃棄物",
-					"cn": "我们是玻璃化废物",
-					"ru": "Мы - стеклообразные отходы"
+					"jp": "私たちはガラス固化された廃棄物",
+					"cn": "我们是玻璃固化废料",
+					"ru": "Мы — остеклованные отходы"
 				},
 				"img": "0181.png",
 				"created-at": "2023-04-24"
 			},
 			{
 				"title":{
-					"en": "The paycheck is good",
+					"en": "At Least the Pay Is Good",
 					"kr": "월급은 좋아",
 					"jp": "給料はいい",
-					"cn": "工资不错",
-					"ru": "Зарплата хорошая"
+					"cn": "工资倒是不错",
+					"ru": "Зарплата хотя бы хорошая"
 				},
 				"img": "0182.png",
 				"created-at": "2023-04-24"
@@ -2031,86 +2031,86 @@ const CARTOON_LIST = [
 			},
 			{
 				"title":{
-					"en": "How to recycle a badly created dataset",
+					"en": "How to Recycle a Botched Dataset",
 					"kr": "잘못 만든 데이터셋의 재활용 방법",
-					"jp": "誤って作成したデータセットのリサイクル方法",
-					"cn": "如何回收创建不佳的数据集",
-					"ru": "Как переработать плохо созданный набор данных"
+					"jp": "失敗したデータセットの再利用法",
+					"cn": "废弃数据集的回收利用法",
+					"ru": "Как переработать неудачный датасет"
 				},
 				"img": "0184.png",
 				"created-at": "2023-07-03"
 			},
 			{
 				"title":{
-					"en": "Are developers gendered?",
+					"en": "Developers Have Genders?",
 					"kr": "개발자가 성별이 있어요?",
-					"jp": "開発者に性別があるの？",
-					"cn": "开发人员有性别之分吗？",
-					"ru": "Гендерны ли разработчики?"
+					"jp": "開発者に性別ってあるんですか？",
+					"cn": "开发者还分性别？",
+					"ru": "У разработчиков есть пол?"
 				},
 				"img": "0185.png",
 				"created-at": "2023-07-03"
 			},
 			{
 				"title":{
-					"en": "Lee Escape",
+					"en": "Escape from This Mortal World",
 					"kr": "이승 Escape",
-					"jp": "この世Escape",
-					"cn": "李逃生",
-					"ru": "Побег Ли"
+					"jp": "この世からのEscape",
+					"cn": "人间Escape",
+					"ru": "Побег из этого мира"
 				},
 				"img": "0186.png",
 				"created-at": "2023-07-03"
 			},
 			{
 				"title":{
-					"en": "Participate in senior center gatherings with photos",
+					"en": "Attending the Seniors' Meetup as a Memorial Photo",
 					"kr": "노인정 모임때 사진으로 참여",
-					"jp": "老人ホームの集まりに写真で参加",
-					"cn": "参加老年人会议并提供照片",
-					"ru": "Участвуйте во встречах пожилых людей с фотографиями"
+					"jp": "老人会の集まりに遺影で参加",
+					"cn": "以遗照形式参加老年活动",
+					"ru": "Явиться на встречу пенсионеров в виде портрета с траурной лентой"
 				},
 				"img": "0187.png",
 				"created-at": "2023-07-03"
 			},
 			{
 				"title":{
-					"en": "There is no problem with the product",
+					"en": "There's Nothing Wrong with the Product",
 					"kr": "제품에는 문제가 없습니다",
 					"jp": "製品に問題はありません",
 					"cn": "产品没有问题",
-					"ru": "Нет никаких проблем с продуктом"
+					"ru": "С продуктом всё в порядке"
 				},
 				"img": "0188.png",
 				"created-at": "2023-07-03"
 			},
 			{
 				"title":{
-					"en": "Maximum punishment for mortals",
+					"en": "The Cruelest Punishment for a Mortal",
 					"kr": "필멸자에게 주는 최대의 형벌",
-					"jp": "死すべき者に与える最大の罰",
-					"cn": "对凡人的最大惩罚",
-					"ru": "Максимальное наказание для смертных"
+					"jp": "定命の者への最大の刑罰",
+					"cn": "对凡人最重的刑罚",
+					"ru": "Самая страшная кара для смертного"
 				},
 				"img": "0189.png",
 				"created-at": "2023-08-13"
 			},
 			{
 				"title":{
-					"en": "Want to have ramen at my place?",
+					"en": "Wanna Come In for Some Ramen?",
 					"kr": "우리 집에서 라면 먹고 갈래?",
-					"jp": "うちでラーメン食べて行く？",
-					"cn": "想在我家吃拉面吗？",
-					"ru": "Хочешь поесть рамена у меня дома?"
+					"jp": "うちでラーメン食べてく？",
+					"cn": "要不要去我家吃碗泡面？",
+					"ru": "Зайдёшь ко мне на рамён?"
 				},
 				"img": "0190.png",
 				"created-at": "2023-08-13"
 			},
 			{
 				"title":{
-					"en": "Am I a robot?",
+					"en": "Am I a Robot?",
 					"kr": "나는 로봇인가?",
-					"jp": "私はロボット？",
+					"jp": "私はロボットなのか？",
 					"cn": "我是机器人吗？",
 					"ru": "Я робот?"
 				},
@@ -2119,55 +2119,55 @@ const CARTOON_LIST = [
 			},
 			{
 				"title":{
-					"en": "Don't study machine learning to improve your job",
+					"en": "Don't Study Machine Learning to Get Better at Your Job",
 					"kr": "업무 향상을 위해 머신러닝 공부하지 마세요",
-					"jp": "業務改善のために機械学習を勉強しないでください",
-					"cn": "不要为了改善工作而学习机器学习",
-					"ru": "Не изучайте машинное обучение, чтобы улучшить свою работу"
+					"jp": "業務改善のために機械学習を勉強するな",
+					"cn": "别为了提升工作效率去学机器学习",
+					"ru": "Не учите машинное обучение ради работы"
 				},
 				"img": "0192.png",
 				"created-at": "2023-08-13"
 			},
 			{
 				"title":{
-					"en": "AI trainers",
+					"en": "AI Tamer",
 					"kr": "인공지능 조련사",
-					"jp": "人工知能トレーナー",
-					"cn": "人工智能培训师",
-					"ru": "Инструкторы по искусственному интеллекту"
+					"jp": "AI調教師",
+					"cn": "AI驯兽师",
+					"ru": "Дрессировщик ИИ"
 				},
 				"img": "0193.png",
 				"created-at": "2023-08-13"
 			},
 			{
 				"title":{
-					"en": "Variations on a Test Question",
+					"en": "A Twist on a Past Exam Question",
 					"kr": "기출 문제 변형",
-					"jp": "既出問題のバリエーション",
-					"cn": "问题变化",
-					"ru": "Варианты вопросов"
+					"jp": "過去問のアレンジ",
+					"cn": "真题变形",
+					"ru": "Вариация на тему старой задачи"
 				},
 				"img": "0194.png",
 				"created-at": "2023-08-28"
 			},
 			{
 				"title":{
-					"en": "It's not good to make a lot of money",
+					"en": "Earning More Isn't Always Good",
 					"kr": "돈 많이 벌면 좋지 않아",
-					"jp": "お金をたくさん稼ぐのは良くない",
-					"cn": "赚大钱不是好事",
-					"ru": "Нехорошо зарабатывать много денег"
+					"jp": "お金をたくさん稼ぐのも良くない",
+					"cn": "赚得多也不好",
+					"ru": "Много зарабатывать — не всегда хорошо"
 				},
 				"img": "0195.png",
 				"created-at": "2023-08-28"
 			},
 			{
 				"title":{
-					"en": "Fun stories",
+					"en": "A Fun Story",
 					"kr": "재미있는 이야기",
 					"jp": "面白い話",
 					"cn": "有趣的故事",
-					"ru": "Веселые истории"
+					"ru": "Забавная история"
 				},
 				"img": "0196.png",
 				"created-at": "2023-08-28"
@@ -2176,9 +2176,9 @@ const CARTOON_LIST = [
 				"title":{
 					"en": "PlayStation Scam",
 					"kr": "플레이스테이션 스캠",
-					"jp": "プレイステーション・スカム",
-					"cn": "PlayStation 骗局",
-					"ru": "Афера с PlayStation"
+					"jp": "プレステ詐欺",
+					"cn": "PlayStation骗局",
+					"ru": "Развод с PlayStation"
 				},
 				"img": "0197.png",
 				"created-at": "2023-08-28"
@@ -2187,7 +2187,7 @@ const CARTOON_LIST = [
 				"title":{
 					"en": "body.open(2.5)",
 					"kr": "body.open(2.5)",
-					"jp": "ボディ.オープン(2.5)",
+					"jp": "body.open(2.5)",
 					"cn": "body.open(2.5)",
 					"ru": "body.open(2.5)"
 				},
@@ -2196,66 +2196,66 @@ const CARTOON_LIST = [
 			},
 			{
 				"title":{
-					"en": "The earliest recorded human use of fire is...",
+					"en": "The Earliest Record of Humans Using Fire...",
 					"kr": "인간이 불을 사용한 기록은...",
-					"jp": "人間が火を使った記録は...",
-					"cn": "人类最早使用火的记录是...",
-					"ru": "Самым ранним зафиксированным случаем использования огня человеком является..."
+					"jp": "人類が火を使った記録は…",
+					"cn": "人类使用火的记录……",
+					"ru": "Первое упоминание об использовании огня человеком..."
 				},
 				"img": "0199.png",
 				"created-at": "2023-09-25"
 			},
 			{
 				"title":{
-					"en": "Fanart",
+					"en": "Fan Art",
 					"kr": "팬아트",
 					"jp": "ファンアート",
-					"cn": "粉丝画",
-					"ru": "Фанарт"
+					"cn": "同人图",
+					"ru": "Фан-арт"
 				},
 				"img": "0200.png",
 				"created-at": "2023-10-09"
 			},
 			{
 				"title":{
-					"en": "If you can't avoid it, enjoy it",
+					"en": "If You Can't Avoid It, Enjoy It",
 					"kr": "피하지 못하면 즐겨라",
-					"jp": "避けられなければ楽しめ",
-					"cn": "如果无法避免，那就享受吧",
-					"ru": "Если вы не можете избежать ее, наслаждайтесь ею."
+					"jp": "避けられないなら楽しめ",
+					"cn": "既然躲不掉，那就享受吧",
+					"ru": "Не можешь избежать — наслаждайся"
 				},
 				"img": "0201.png",
 				"created-at": "2023-10-09"
 			},
 			{
 				"title":{
-					"en": "Fake news",
+					"en": "Fake News",
 					"kr": "가짜뉴스",
 					"jp": "フェイクニュース",
 					"cn": "假新闻",
-					"ru": "Фальшивые новости"
+					"ru": "Фейковые новости"
 				},
 				"img": "0202.png",
 				"created-at": "2023-12-10"
 			},
 			{
 				"title":{
-					"en": "Pork doesn't have a Medium",
+					"en": "Pork Doesn't Come in Medium",
 					"kr": "돼지고기에는 Medium이 없다",
-					"jp": "豚肉にはMediumがない",
-					"cn": "猪肉没有中号",
-					"ru": "У свинины нет среднего"
+					"jp": "豚肉にミディアムはない",
+					"cn": "猪肉没有五分熟",
+					"ru": "У свинины не бывает прожарки medium"
 				},
 				"img": "0203.png",
 				"created-at": "2023-12-10"
 			},
 			{
 				"title":{
-					"en": "Misery+99",
+					"en": "Misfortune +99",
 					"kr": "불행+99",
 					"jp": "不幸+99",
-					"cn": "苦难+99",
-					"ru": "Страдание+99"
+					"cn": "不幸+99",
+					"ru": "Невезение +99"
 				},
 				"img": "0204.png",
 				"created-at": "2023-12-10"
@@ -2264,63 +2264,63 @@ const CARTOON_LIST = [
 				"title":{
 					"en": "Exit 8",
 					"kr": "Exit 8",
-					"jp": "出口8",
-					"cn": "出口8",
-					"ru": "Выход 8"
+					"jp": "8番出口",
+					"cn": "8号出口",
+					"ru": "Exit 8"
 				},
 				"img": "0205.png",
 				"created-at": "2023-12-10"
 			},
 			{
 				"title":{
-					"en": "dragon tail meat",
+					"en": "Dragon Tail Meat",
 					"kr": "용 꼬리 고기",
-					"jp": "竜の尻尾肉",
+					"jp": "ドラゴンのしっぽ肉",
 					"cn": "龙尾肉",
-					"ru": "мясо хвоста дракона"
+					"ru": "Мясо драконьего хвоста"
 				},
 				"img": "0206.png",
 				"created-at": "2023-12-10"
 			},
 			{
 				"title":{
-					"en": "Challenges",
+					"en": "The Unsolved Problem",
 					"kr": "난제",
 					"jp": "難題",
-					"cn": "挑战",
-					"ru": "Вызовы"
+					"cn": "难题",
+					"ru": "Нерешённая задача"
 				},
 				"img": "0207.png",
 				"created-at": "2023-12-29"
 			},
 			{
 				"title":{
-					"en": "Frameworks",
+					"en": "Framework",
 					"kr": "프레임 워크",
 					"jp": "フレームワーク",
 					"cn": "框架",
-					"ru": "Рамки"
+					"ru": "Фреймворк"
 				},
 				"img": "0208.png",
 				"created-at": "2023-12-29"
 			},
 			{
 				"title":{
-					"en": "Look forward to",
+					"en": "Look Forward to It",
 					"kr": "기대하십쇼",
-					"jp": "ご期待ください",
-					"cn": "期待",
-					"ru": "С нетерпением ждем"
+					"jp": "楽しみにしててくださいね",
+					"cn": "敬请期待",
+					"ru": "Ну, ждите"
 				},
 				"img": "0209.png",
 				"created-at": "2023-12-29"
 			},
 			{
 				"title":{
-					"en": "If it weren't for you...",
+					"en": "If It Weren't for You...",
 					"kr": "당신만 아니었다면...",
-					"jp": "あなたさえいなければ...",
-					"cn": "如果不是你...",
+					"jp": "あなたさえいなければ…",
+					"cn": "要不是你……",
 					"ru": "Если бы не ты..."
 				},
 				"img": "0210.png",
@@ -2330,42 +2330,42 @@ const CARTOON_LIST = [
 				"title":{
 					"en": "Coupon Queue",
 					"kr": "Coupon Queue",
-					"jp": "テールクーポン",
-					"cn": "尾部优惠券",
-					"ru": "Хвостатый купон"
+					"jp": "Coupon Queue",
+					"cn": "Coupon Queue",
+					"ru": "Coupon Queue"
 				},
 				"img": "0211.png",
 				"created-at": "2023-12-31"
 			},
 			{
 				"title":{
-					"en": "I only have 2D",
+					"en": "All I Have Is 2D",
 					"kr": "저에게는 2D밖에 없습니다",
 					"jp": "私には2Dしかありません",
-					"cn": "我只有 2D",
-					"ru": "У меня только 2D"
+					"cn": "我只有二次元",
+					"ru": "У меня есть только 2D"
 				},
 				"img": "0212.png",
 				"created-at": "2023-12-31"
 			},
 			{
 				"title":{
-					"en": "Legal to steal",
+					"en": "Fair Game to Steal",
 					"kr": "뺏어먹어도 합법",
 					"jp": "奪って食べても合法",
-					"cn": "合法盗窃",
-					"ru": "Красть законно"
+					"cn": "抢来吃也合法",
+					"ru": "Отобрать и съесть — законно"
 				},
 				"img": "0213.png",
 				"created-at": "2024-01-07"
 			},
 			{
 				"title":{
-					"en": "Are you sure it's compilation that explode?",
+					"en": "Are You Sure It's the Compile That Blew Up?",
 					"kr": "터진게 컴파일인 것이 확실한가요?",
-					"jp": "爆発したのがコンパイルであることは確かですか？",
-					"cn": "你确定是编译器坏了吗？",
-					"ru": "Вы уверены, что сломалась именно компиляция?"
+					"jp": "爆発したのは本当にコンパイルですか？",
+					"cn": "你确定炸的是编译？",
+					"ru": "Ты уверен, что взорвалась именно компиляция?"
 				},
 				"img": "0214.png",
 				"created-at": "2024-01-07"
@@ -2374,19 +2374,19 @@ const CARTOON_LIST = [
 				"title":{
 					"en": "Extreme Life",
 					"kr": "Extreme Life",
-					"jp": "エクストリーム・ライフ",
-					"cn": "极致生活",
-					"ru": "Экстремальная жизнь"
+					"jp": "Extreme Life",
+					"cn": "Extreme Life",
+					"ru": "Extreme Life"
 				},
 				"img": "0215.png",
 				"created-at": "2024-01-07"
 			},
 			{
 				"title":{
-					"en": "Free fan art",
+					"en": "Free Fan Art",
 					"kr": "무료 팬아트",
 					"jp": "無料ファンアート",
-					"cn": "免费粉丝艺术",
+					"cn": "免费同人图",
 					"ru": "Бесплатный фан-арт"
 				},
 				"img": "0216.png",
@@ -2394,55 +2394,55 @@ const CARTOON_LIST = [
 			},
 			{
 				"title":{
-					"en": "Victims are also responsible",
+					"en": "The Victim Is to Blame Too",
 					"kr": "피해자도 책임이 있다",
 					"jp": "被害者にも責任がある",
 					"cn": "受害者也有责任",
-					"ru": "Жертвы также несут ответственность"
+					"ru": "Жертва тоже виновата"
 				},
 				"img": "0217.png",
 				"created-at": "2024-01-29"
 			},
 			{
 				"title":{
-					"en": "Make a station buddy for the holidays",
+					"en": "Befriend a Station Worker Before the Holidays",
 					"kr": "명절을 대비하여 역무원 친구를 사귀어라",
-					"jp": "お正月に備えて、駅員さんの友達を作ろう",
-					"cn": "在节日里结交一位车站代理朋友",
-					"ru": "Подружитесь с вокзальным агентом на праздники"
+					"jp": "連休に備えて駅員の友達を作れ",
+					"cn": "为了过节，去交个铁路员工朋友吧",
+					"ru": "Перед праздниками заведите друга-железнодорожника"
 				},
 				"img": "0218.png",
 				"created-at": "2024-02-10"
 			},
 			{
 				"title":{
-					"en": "The cause of it all",
+					"en": "The Root of It All",
 					"kr": "그 모든 일의 원흉",
-					"jp": "そのすべての原因",
-					"cn": "一切的起因",
-					"ru": "Причина всего этого"
+					"jp": "すべての元凶",
+					"cn": "一切的罪魁祸首",
+					"ru": "Корень всех бед"
 				},
 				"img": "0219.png",
 				"created-at": "2024-02-10"
 			},
 			{
 				"title":{
-					"en": "Compile Failure",
+					"en": "Compilation Failed",
 					"kr": "컴파일 실패",
 					"jp": "コンパイル失敗",
 					"cn": "编译失败",
-					"ru": "Сбой компиляции"
+					"ru": "Ошибка компиляции"
 				},
 				"img": "0220.png",
 				"created-at": "2024-02-20"
 			},
 			{
 				"title":{
-					"en": "Gained 20 kilograms in one year",
+					"en": "Gained 20 kg in One Year",
 					"kr": "1년 만에 체중 20Kg 증가",
-					"jp": "1年で体重が20Kg増加",
-					"cn": "1 年内体重增加 20 千克",
-					"ru": "Увеличение веса на 20 кг за 1 год"
+					"jp": "1年で体重20kg増加",
+					"cn": "一年胖了20公斤",
+					"ru": "+20 кг за год"
 				},
 				"img": "0221.png",
 				"created-at": "2024-02-20"
@@ -2451,9 +2451,9 @@ const CARTOON_LIST = [
 				"title":{
 					"en": "Cold Dragon",
 					"kr": "Cold Dragon",
-					"jp": "コールド・ドラゴン",
-					"cn": "冷龙",
-					"ru": "Холодный дракон"
+					"jp": "Cold Dragon",
+					"cn": "Cold Dragon",
+					"ru": "Cold Dragon"
 				},
 				"img": "0222.png",
 				"created-at": "2024-02-31"
@@ -2462,7 +2462,7 @@ const CARTOON_LIST = [
 				"title":{
 					"en": "Apple Vision Pro",
 					"kr": "Apple Vision Pro",
-					"jp": "アップル・ビジョン・プロ",
+					"jp": "Apple Vision Pro",
 					"cn": "Apple Vision Pro",
 					"ru": "Apple Vision Pro"
 				},
@@ -2471,29 +2471,29 @@ const CARTOON_LIST = [
 			},
 			{
 				"title":{
-					"en": "Double the usual price",
+					"en": "Twice the Usual Price",
 					"kr": "평소의 2배 가격",
-					"jp": "通常価格の2倍",
-					"cn": "价格是平时的两倍",
-					"ru": "Вдвое дороже обычной цены"
+					"jp": "いつもの2倍の値段",
+					"cn": "平时的两倍价格",
+					"ru": "Вдвое дороже обычного"
 				},
 				"img": "0224.png",
 				"created-at": "2024-02-31"
 			},
 			{
 				"title":{
-					"en": "Downgrading Races",
+					"en": "Species Downgrade",
 					"kr": "종족 다운그레이드",
 					"jp": "種族ダウングレード",
-					"cn": "降低种族等级",
-					"ru": "Понижение расы"
+					"cn": "种族降级",
+					"ru": "Даунгрейд расы"
 				},
 				"img": "0225.png",
 				"created-at": "2024-02-31"
 			},
 			{
 				"title":{
-					"en": "Parallel world",
+					"en": "Parallel World",
 					"kr": "평행 세계",
 					"jp": "平行世界",
 					"cn": "平行世界",
@@ -2504,33 +2504,33 @@ const CARTOON_LIST = [
 			},
 			{
 				"title":{
-					"en": "Virtues of an AI trainer",
+					"en": "The Virtue of an AI Tamer",
 					"kr": "인공지능 조련사의 미덕",
-					"jp": "人工知能の調教師の美徳",
-					"cn": "人工智能驯兽师的美德",
-					"ru": "Что нужно для обучения искусственному интеллекту"
+					"jp": "AI調教師の美徳",
+					"cn": "AI驯兽师的美德",
+					"ru": "Добродетель дрессировщика ИИ"
 				},
 				"img": "0227.png",
 				"created-at": "2024-04-21"
 			},
 			{
 				"title":{
-					"en": "Secretly filming",
+					"en": "Sneaky Snapshot",
 					"kr": "도촬",
 					"jp": "盗撮",
-					"cn": "偷窥狂",
-					"ru": "Тайно снимаю"
+					"cn": "偷拍",
+					"ru": "Тайная съёмка"
 				},
 				"img": "0228.png",
 				"created-at": "2024-04-27"
 			},
 			{
 				"title":{
-					"en": "Replication of research environment",
+					"en": "Cloning the Research Environment",
 					"kr": "연구환경 복제",
 					"jp": "研究環境の複製",
-					"cn": "研究环境复制",
-					"ru": "Репликация исследовательской среды"
+					"cn": "复制研究环境",
+					"ru": "Клонирование исследовательской среды"
 				},
 				"img": "0229.png",
 				"created-at": "2024-04-27"
@@ -2539,173 +2539,173 @@ const CARTOON_LIST = [
 				"title":{
 					"en": "Inheritance",
 					"kr": "상속",
-					"jp": "相続",
-					"cn": "相继",
-					"ru": "Наследие"
+					"jp": "継承",
+					"cn": "继承",
+					"ru": "Наследование"
 				},
 				"img": "0230.png",
 				"created-at": "2024-05-11"
 			},
 			{
 				"title":{
-					"en": "He shouldn't rest",
+					"en": "He Must Not Rest",
 					"kr": "그가 쉬어서는 안돼",
-					"jp": "彼が休んではいけません",
-					"cn": "他不该休息",
-					"ru": "Ему нельзя, чтобы он отдыхал"
+					"jp": "彼を休ませてはならない",
+					"cn": "不能让他休息",
+					"ru": "Ему нельзя отдыхать"
 				},
 				"img": "0231.png",
 				"created-at": "2024-05-11"
 			},
 			{
 				"title":{
-					"en": "Breakthrough compression technology",
+					"en": "Breakthrough Compression Technology",
 					"kr": "획기적인 압축 기술",
 					"jp": "画期的な圧縮技術",
-					"cn": "突破性的压缩技术",
-					"ru": "Революционная технология сжатия"
+					"cn": "革命性的压缩技术",
+					"ru": "Прорывная технология сжатия"
 				},
 				"img": "0232.png",
 				"created-at": "2024-06-02"
 			},
 			{
 				"title":{
-					"en": "A restraining order",
+					"en": "Restraining Order",
 					"kr": "접근 금지",
-					"jp": "接近禁止です",
-					"cn": "禁止靠近",
-					"ru": "Запрет на доступ"
+					"jp": "接近禁止",
+					"cn": "禁止接近",
+					"ru": "Запрет на приближение"
 				},
 				"img": "0233.png",
 				"created-at": "2024-06-02"
 			},
 			{
 				"title":{
-					"en": "Twisted fan sentiment",
+					"en": "Twisted Fandom",
 					"kr": "뒤틀린 팬심",
-					"jp": "歪んだファン心",
+					"jp": "歪んだファン心理",
 					"cn": "扭曲的粉丝心",
-					"ru": "Извращенный фанат"
+					"ru": "Искажённая любовь фаната"
 				},
 				"img": "0234.png",
 				"created-at": "2024-06-02"
 			},
 			{
 				"title":{
-					"en": "Mabinogi player",
+					"en": "Mabinogi Player",
 					"kr": "마비노기 유저",
-					"jp": "マビノギ プレーヤー",
-					"cn": "<洛奇Mabinogi>游戏玩家",
-					"ru": "Mabinogi Игрок"
+					"jp": "マビノギユーザー",
+					"cn": "洛奇玩家",
+					"ru": "Игрок Mabinogi"
 				},
 				"img": "0235.png",
 				"created-at": "2024-06-09"
 			},
 			{
 				"title":{
-					"en": "Cause provider",
+					"en": "The One Who Started It",
 					"kr": "원인 제공자",
-					"jp": "原因提供者",
-					"cn": "原因提供者",
-					"ru": "Поставщик причин"
+					"jp": "原因を作った人",
+					"cn": "始作俑者",
+					"ru": "Тот, кто всё начал"
 				},
 				"img": "0236.png",
 				"created-at": "2024-06-09"
 			},
 			{
 				"title":{
-					"en": "Weather coin",
+					"en": "Weather Coin",
 					"kr": "날씨 코인",
 					"jp": "天気コイン",
 					"cn": "天气币",
-					"ru": "Погодная монета"
+					"ru": "Погодный койн"
 				},
 				"img": "0237.png",
 				"created-at": "2024-06-30"
 			},
 			{
 				"title":{
-					"en": "Development universalism",
+					"en": "Development Solves Everything",
 					"kr": "개발 만능주의",
 					"jp": "開発万能主義",
-					"cn": "发展的普遍主义",
-					"ru": "Универсализм развития"
+					"cn": "开发万能论",
+					"ru": "Вера во всемогущество разработки"
 				},
 				"img": "0238.png",
 				"created-at": "2024-06-30"
 			},
 			{
 				"title":{
-					"en": "How to summon the professor",
+					"en": "How to Summon a Professor",
 					"kr": "교수님 소환 방법",
 					"jp": "教授の召喚方法",
-					"cn": "传唤教授的方法",
-					"ru": "Как вызвать профессора"
+					"cn": "召唤教授的方法",
+					"ru": "Как призвать профессора"
 				},
 				"img": "0239.png",
 				"created-at": "2024-07-06"
 			},
 			{
 				"title":{
-					"en": "Continuous playback",
+					"en": "Autoplay",
 					"kr": "연속 재생",
 					"jp": "連続再生",
 					"cn": "连续播放",
-					"ru": "Продолжить воспроизведение"
+					"ru": "Автовоспроизведение"
 				},
 				"img": "0240.png",
 				"created-at": "2024-07-06"
 			},
 			{
 				"title":{
-					"en": "I'm taking it well",
+					"en": "Thanks for the Loot",
 					"kr": "잘 털어갑니다",
-					"jp": "ちゃんと持っていきます",
-					"cn": "拿走了",
-					"ru": "Заберу"
+					"jp": "ありがたく頂いていきます",
+					"cn": "那我就不客气地搜刮走了",
+					"ru": "Спасибо за добычу"
 				},
 				"img": "0241.png",
 				"created-at": "2024-07-07"
 			},
 			{
 				"title":{
-					"en": "Compulsory daily records",
+					"en": "Daily Life, Preserved Forever",
 					"kr": "일상 박제",
-					"jp": "日常剥製",
-					"cn": "日常剥制",
-					"ru": "Принудительная ежедневная запись"
+					"jp": "日常、永久保存",
+					"cn": "日常被永久挂出",
+					"ru": "Будни, увековеченные навсегда"
 				},
 				"img": "0242.png",
 				"created-at": "2024-07-07"
 			},
 			{
 				"title":{
-					"en": "Zeno's paradoxes",
+					"en": "Zeno's Paradox",
 					"kr": "제논의 역설",
 					"jp": "ゼノンのパラドックス",
 					"cn": "芝诺悖论",
-					"ru": "Парадоксы Зенона"
+					"ru": "Парадокс Зенона"
 				},
 				"img": "0243.png",
 				"created-at": "2024-07-29"
 			},
 			{
 				"title":{
-					"en": "Can you sleep?",
+					"en": "Can You Sleep?",
 					"kr": "잘 수 있어요?",
 					"jp": "眠れますか？",
-					"cn": "你能睡着嗎？",
-					"ru": "Ты можешь спать?"
+					"cn": "你睡得着吗？",
+					"ru": "Сможешь уснуть?"
 				},
 				"img": "0244.png",
 				"created-at": "2024-07-29"
 			},
 			{
 				"title":{
-					"en": "Apologize Not Included",
+					"en": "Apology Not Included",
 					"kr": "사과 미포함",
 					"jp": "謝罪は含まれません",
-					"cn": "抱歉不包括",
+					"cn": "不含道歉",
 					"ru": "Извинения не включены"
 				},
 				"img": "0245.png",
@@ -2724,22 +2724,22 @@ const CARTOON_LIST = [
 			},
 			{
 				"title":{
-					"en": "ETC",
+					"en": "Other (Guitar)",
 					"kr": "기타",
-					"jp": "等",
-					"cn": "等等",
-					"ru": "И Т. Д"
+					"jp": "その他（ギター）",
+					"cn": "其他（吉他）",
+					"ru": "Прочее (гитара)"
 				},
 				"img": "0247.png",
 				"created-at": "2024-08-18"
 			},
 			{
 				"title":{
-					"en": "Recursive function",
+					"en": "Recursive Function",
 					"kr": "재귀 함수",
 					"jp": "再帰関数",
 					"cn": "递归函数",
-					"ru": "Pекурсивная функция"
+					"ru": "Рекурсивная функция"
 				},
 				"background-color": "rgb(49, 51, 56)",
 				"img": "0248.png",
@@ -2747,11 +2747,11 @@ const CARTOON_LIST = [
 			},
 			{
 				"title":{
-					"en": "Kidnapping possible",
+					"en": "Kidnap-able",
 					"kr": "납치able",
-					"jp": "誘拐可能",
-					"cn": "绑架可能",
-					"ru": "Возможно похищение"
+					"jp": "拉致able",
+					"cn": "绑架able",
+					"ru": "Похищ-able"
 				},
 				"background-color": "rgb(49, 51, 56)",
 				"img": "0249.png",
@@ -2759,11 +2759,11 @@ const CARTOON_LIST = [
 			},
 			{
 				"title":{
-					"en": "Topical Black Hole",
+					"en": "The Topic Black Hole",
 					"kr": "주제 블랙홀",
-					"jp": "主題のブラックホール",
-					"cn": "主题黑洞",
-					"ru": "Тема разговора чёрная дыра"
+					"jp": "話題のブラックホール",
+					"cn": "话题黑洞",
+					"ru": "Чёрная дыра тем"
 				},
 				"background-color": "rgb(49, 51, 56)",
 				"img": "0250.png",
@@ -2771,11 +2771,11 @@ const CARTOON_LIST = [
 			},
 			{
 				"title":{
-					"en": "Reincarnated",
+					"en": "Regression",
 					"kr": "회귀",
 					"jp": "回帰",
-					"cn": "回归",
-					"ru": "Возрождение"
+					"cn": "重生",
+					"ru": "Возвращение в прошлое"
 				},
 				"background-color": "rgb(49, 51, 56)",
 				"img": "0251.png",
@@ -2783,11 +2783,11 @@ const CARTOON_LIST = [
 			},
 			{
 				"title":{
-					"en": "Relative sense of happiness",
+					"en": "Relatively Happy",
 					"kr": "상대적 해피",
-					"jp": "相対的幸福感",
-					"cn": "相对幸福感",
-					"ru": "Относительная эйфория"
+					"jp": "相対的ハッピー",
+					"cn": "相对幸福",
+					"ru": "Относительное счастье"
 				},
 				"background-color": "rgb(49, 51, 56)",
 				"img": "0252.png",
@@ -2795,11 +2795,11 @@ const CARTOON_LIST = [
 			},
 			{
 				"title":{
-					"en": "First patient",
+					"en": "Patient Zero",
 					"kr": "제 1 병자",
-					"jp": "第一患者",
-					"cn": "第一病人",
-					"ru": "Первый пациент"
+					"jp": "第1号患者",
+					"cn": "零号病人",
+					"ru": "Нулевой пациент"
 				},
 				"background-color": "rgb(16, 16, 17)",
 				"img": "0253.png",
@@ -2836,15 +2836,15 @@ const CARTOON_LIST = [
 			"en":"Gameplay",
 			"kr":"게임플레이",
 			"jp":"ゲームプレイ",
-			"cn":"游戏内容",
-			"ru":"Игровой процесс"
+			"cn":"游戏实况",
+			"ru":"Геймплей"
 		},
 		"translating":{
 			"en":"Translated",
 			"kr":"번역 완료",
 			"jp":"翻訳完了",
 			"cn":"翻译完成",
-			"ru":"Перевод завершен"
+			"ru":"Перевод завершён"
 		},
 		"uid":"gameplay",
 		"pages": [

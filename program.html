@@ -8,7 +8,8 @@
   <meta name="theme-color" content="#101011">
   <title>GoldBigDragon — Program</title>
   <link rel="icon" href="/resources/img/favicon.ico">
-  <link rel="stylesheet" href="/resources/css/theme.css?v=6">
+  <link rel="stylesheet" href="/resources/css/theme.css?v=7">
+  <link rel="stylesheet" href="/resources/css/pages/program.css?v=1">
 </head>
 <body data-page="program">
   <button type="button" class="corner tl" id="menuBtn" aria-expanded="false"></button>
@@ -16,24 +17,26 @@
     <img class="lang-flag" src="/resources/img/header/lang/kr.png" alt="" width="28" height="28">
   </button>
 
-  <main class="page">
-    <header class="page-head">
+  <main class="page px">
+    <header class="page-head px-head">
+      <p class="eyebrow" data-i18n="pxEyebrow">Releases</p>
       <h1 data-i18n="program">Program</h1>
+      <p class="page-lead" id="pxLead"></p>
     </header>
-    <form class="search-bar" id="searchForm">
-      <select id="searchField">
-        <option value="name" data-i18n="nameField">Name</option>
-        <option value="tag" data-i18n="tag">Tag</option>
-        <option value="language" data-i18n="progLang">Language</option>
-      </select>
-      <input id="searchInput" type="search" placeholder="Search">
-      <button type="submit" data-i18n="search">Search</button>
-    </form>
-    <section class="card-grid" id="catalog"></section>
+
+    <div class="px-controls">
+      <label class="search-field">
+        <span class="sr-only" data-i18n="search">Search</span>
+        <input id="searchInput" type="search" autocomplete="off">
+      </label>
+      <div class="px-langs" id="langBar" role="group"></div>
+    </div>
+
+    <section class="px-timeline" id="timeline"></section>
   </main>
 
-  <script src="/resources/js/core.js?v=7"></script>
+  <script src="/resources/js/core.js?v=8"></script>
   <script src="/resources/data/program/program_list.js"></script>
-  <script src="/resources/js/program.js"></script>
+  <script src="/resources/js/program.js?v=2"></script>
 </body>
 </html>

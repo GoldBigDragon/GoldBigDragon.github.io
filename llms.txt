@@ -1,0 +1,63 @@
+# GoldBigDragon
+
+> Personal website of TaeRyong Kim (김태룡, "GoldBigDragon"), a South Korean developer working in digital forensics, cyber security and CTF problem design. The site hosts a portfolio, webtoon-style comics, AI-composed music, downloadable programs, browser-based utilities, and the "Survival Manager" disaster preparedness app.
+
+Notes for AI agents:
+
+- The site is static (GitHub Pages) and every page is rendered client-side by JavaScript. If you cannot run JavaScript, read the data files listed under "Raw data" below; they contain the full content of each page as JavaScript arrays.
+- Text is available in five languages. Data keys: `kr` Korean, `en` English, `jp` Japanese, `cn` Chinese, `ru` Russian (Survival Manager data uses `ko`, `en`, `ja`, `zh`, `ba`).
+- Contact: goldbigdragon@gmail.com. Crawling and reading by AI agents is permitted (see /robots.txt).
+
+## Pages
+
+- [Home / Portfolio](https://goldbigdragon.github.io/): Profile, career, education, certificates and awards.
+- [Cartoon](https://goldbigdragon.github.io/cartoon.html): Comic series "Developer Chat Room" (개발자 채팅방, 255 episodes, 2021-08-22 to 2025-04-27) and "Gameplay" (1 episode). Each episode is one image per language and has its own URL and Markdown mirror (see "Cartoon episodes").
+- [Music](https://goldbigdragon.github.io/music.html): 60 AI-composed tracks (Udio, Suno, AIVA) in five playlists: Noname, Survival Manager, RPG - Medieval Fantasy, Modern, RPG - Sci-Fi.
+- [Program](https://goldbigdragon.github.io/program.html): Programs developed by the author, with downloads, documents and demo videos.
+- [Service](https://goldbigdragon.github.io/service.html): Free in-browser tools.
+
+## Cartoon episodes
+
+Every episode has a web URL and a plain Markdown mirror that needs no JavaScript. The mirror lists the episode title in five languages, the publish date, the image URL for each language, and links to the previous and next episodes.
+
+- Web URL pattern: `https://goldbigdragon.github.io/cartoon.html?series={id}&ep={n}` (for example https://goldbigdragon.github.io/cartoon.html?series=developer&ep=12)
+- Markdown mirror pattern: `https://goldbigdragon.github.io/cartoon/{id}/{NNNN}.md` (for example https://goldbigdragon.github.io/cartoon/developer/0012.md)
+- [All series](https://goldbigdragon.github.io/cartoon/index.md)
+- [Developer Chat Room index](https://goldbigdragon.github.io/cartoon/developer/index.md): 255 episodes, id `developer`.
+- [Gameplay index](https://goldbigdragon.github.io/cartoon/gameplay/index.md): 1 episode, id `gameplay`.
+
+## Services
+
+- [Temporary Chat](https://goldbigdragon.github.io/service/temp-chat.html): Leave messages without signing in; messages are deleted after at most 3 days.
+- [Image Converter](https://goldbigdragon.github.io/service/image-converter.html): Convert images to JPEG, PNG, ICO and other formats, or reduce file size.
+- [PDF Editor](https://goldbigdragon.github.io/service/pdf-editor.html): Merge several PDF files into one, or convert PDF pages to images.
+- [Hash Check](https://goldbigdragon.github.io/service/hash-check.html): Compute MD5, SHA1 and SHA256 hashes of files.
+- [EXIF Viewer](https://goldbigdragon.github.io/service/exif-viewer.html): Show EXIF metadata embedded in image files.
+
+## Programs
+
+- [Survival Manager](https://goldbigdragon.github.io/SurvivalManager/introduction.html): Android disaster preparedness app (Java 17). [Google Play](https://play.google.com/store/apps/details?id=goldbigdragon.github.io.SurvivalManager), [Development log](https://goldbigdragon.github.io/SurvivalManager/devlog.html), [Privacy policy](https://goldbigdragon.github.io/SurvivalManager/privacy.html).
+- GoldBigDragon RPG: Minecraft RPG plugin. [Video](https://youtu.be/slzghzo4My4)
+- Minecraft Resourcepack Compactor: Reduces the size of image and .json files in Minecraft resource packs. [Video](https://youtu.be/62uqfHo_SQE)
+- Minecraft Resourcepack Sound Player: Plays .ogg files from a Minecraft resource pack to players.
+- NuriCHAIN: Web crawler built for reporting harmful websites. [Report](https://goldbigdragon.github.io/resources/files/program/NuriCHAIN/NuriCHAIN_Report.pdf), [Video](https://youtu.be/BkHq69RD9l4)
+- Science Convergence Police Training Program: Computes statistics from crime data and weights to identify areas of concern. [Video](https://youtu.be/4Dzo4vluiL4)
+- ARIA Algorithm Ransomware: Write-up of a 2020 Digital Forensics Challenge problem.
+- [dcinside crawler](https://github.com/GoldBigDragon/dcinside-crawler): Web crawler for the dcinside community, built at a police officer's request.
+
+## Raw data
+
+- [Portfolio: career](https://goldbigdragon.github.io/resources/data/index/career.js)
+- [Portfolio: education](https://goldbigdragon.github.io/resources/data/index/education.js)
+- [Portfolio: certificates](https://goldbigdragon.github.io/resources/data/index/certificate.js)
+- [Portfolio: awards and others](https://goldbigdragon.github.io/resources/data/index/etc.js)
+- [Cartoon list](https://goldbigdragon.github.io/resources/data/cartoon/cartoon_list.js): Series and episode titles, dates and image file names. Episode image URL: `/resources/img/cartoon/{uid}/{lang}/{img}` (for example https://goldbigdragon.github.io/resources/img/cartoon/developer/kr/0001.png).
+- [Music list](https://goldbigdragon.github.io/resources/data/music/music_list.js): Playlists, track titles, tags, durations and mp3/wav file paths.
+- [Program list](https://goldbigdragon.github.io/resources/data/program/program_list.js)
+- [Service list](https://goldbigdragon.github.io/resources/data/service/service_list.js)
+
+## Optional
+
+- [GitHub](https://github.com/GoldBigDragon)
+- [YouTube](https://www.youtube.com/@GoldBigDragon)
+- [Naver Cafe](https://cafe.naver.com/goldbigdragon)

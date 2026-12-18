@@ -1,82 +1,156 @@
 (function () {
   "use strict";
 
-  function matches(item, field, q) {
+  Object.assign(GBD.I18N, {
+    pxEyebrow: { en: "Releases", kr: "릴리스", jp: "リリース", cn: "发布", ru: "Релизы" },
+    pxLead: {
+      en: "{n} programs built from {a} to {b}, newest first.",
+      kr: "{a}년부터 {b}년까지 만든 프로그램 {n}개를 최근 업데이트 순으로 정리했습니다.",
+      jp: "{a}年から{b}年までに作ったプログラム{n}件を更新順に並べました。",
+      cn: "按更新时间排列 {a} 年至 {b} 年开发的 {n} 个程序。",
+      ru: "Программ: {n}, созданы в {a}–{b} гг., сначала новые."
+    },
+    pxAll: { en: "All", kr: "전체", jp: "すべて", cn: "全部", ru: "Все" },
+    pxSince: { en: "First release", kr: "최초 공개", jp: "初公開", cn: "首次发布", ru: "Первый выпуск" }
+  });
+
+  const $ = (id) => document.getElementById(id);
+  const state = { lang: "", query: "" };
+  const family = (s) => String(s || "").trim().split(/\s+/)[0].toLowerCase();
+  const LIST = PROGRAM_LIST.slice().sort((a, b) => String(b["updated-at"]).localeCompare(String(a["updated-at"])));
+  const FAMILIES = [...new Set(LIST.map((p) => family(p.language)).filter(Boolean))];
+
+  function langChip(label, value) {
+    const b = document.createElement("button");
+    b.type = "button";
+    b.className = "filter-chip";
+    b.dataset.lang = value;
+    b.textContent = label;
+    b.setAttribute("aria-pressed", String(state.lang === value));
+    return b;
+  }
+
+  function renderControls() {
+    const label = (f) => f.charAt(0).toUpperCase() + f.slice(1);
+    $("langBar").replaceChildren(langChip(GBD.t("pxAll"), ""), ...FAMILIES.map((f) => langChip(label(f), f)));
+    const years = LIST.map((p) => String(p["created-at"]).slice(0, 4)).sort();
+    $("pxLead").textContent = GBD.t("pxLead")
+      .replace("{n}", LIST.length)
+      .replace("{a}", years[0])
+      .replace("{b}", String(LIST[0]["updated-at"]).slice(0, 4));
+    $("searchInput").placeholder = GBD.t("search");
+  }
+
+  function matches(p) {
+    if (state.lang && family(p.language) !== state.lang) return false;
+    const q = state.query;
     if (!q) return true;
-    if (field === "name") return GBD.pick(item.name).toLowerCase().includes(q);
-    if (field === "tag") return (item.tag || []).some((t) => t.toLowerCase().includes(q));
-    const lang = String(item.language || "").toLowerCase();
-    return lang.includes(q);
+    return GBD.pick(p.name).toLowerCase().includes(q) ||
+      GBD.pick(p.description).toLowerCase().includes(q) ||
+      String(p.language || "").toLowerCase().includes(q) ||
+      (p.tag || []).some((t) => t.toLowerCase().includes(q));
   }
 
-  function render(list) {
-    const area = document.getElementById("catalog");
-    area.replaceChildren();
-    if (!list.length) {
-      area.innerHTML = `<p class="empty">${GBD.escapeHtml(GBD.t("empty"))}</p>`;
-      return;
+  function action(href, label, icon, primary) {
+    const a = document.createElement("a");
+    a.className = primary ? "btn primary" : "btn";
+    a.href = href;
+    if (/^https?:/.test(href)) {
+      a.target = "_blank";
+      a.rel = "noopener noreferrer";
     }
-    list.forEach((item) => {
-      const card = document.createElement("article");
-      card.className = "item-card";
-      const img = document.createElement("img");
-      img.src = item.icon;
-      img.alt = GBD.pick(item.name);
-      img.loading = "lazy";
-      const body = document.createElement("div");
-      const h = document.createElement("h3");
-      h.textContent = GBD.pick(item.name);
-      const p = document.createElement("p");
-      p.textContent = GBD.pick(item.description);
-      const actions = document.createElement("div");
-      actions.className = "actions";
-      const links = [
-        ["download", item.download, GBD.t("download")],
-        ["document", item.document, GBD.t("document")],
-        ["github", item.github, "GitHub"],
-        ["video", item.video, GBD.t("video")],
-        ["youtube", item.youtube, "YouTube"]
-      ];
-      links.forEach(([key, href, label]) => {
-        if (!href) return;
-        const a = document.createElement("a");
-        a.className = "chip" + (key === "download" ? " primary" : "");
-        a.href = href;
-        a.target = "_blank";
-        a.rel = "noopener noreferrer";
-        a.textContent = label;
-        actions.appendChild(a);
-      });
-      const tags = document.createElement("div");
-      tags.className = "tags";
-      (item.tag || []).forEach((tag) => {
-        const b = document.createElement("button");
-        b.type = "button";
-        b.className = "tag";
-        b.textContent = tag;
-        b.addEventListener("click", () => {
-          document.getElementById("searchField").value = "tag";
-          document.getElementById("searchInput").value = tag;
-          run();
-        });
-        tags.appendChild(b);
-      });
-      body.append(h, p, actions, tags);
-      card.append(img, body);
-      area.appendChild(card);
-    });
+    a.innerHTML = icon;
+    a.append(label);
+    return a;
   }
 
-  function run(e) {
-    if (e) e.preventDefault();
-    const field = document.getElementById("searchField").value;
-    const q = document.getElementById("searchInput").value.trim().toLowerCase();
-    render(PROGRAM_LIST.filter((item) => matches(item, field, q)));
+  function entry(p) {
+    const art = document.createElement("article");
+    art.className = "px-entry";
+    const icon = document.createElement("img");
+    icon.className = "px-icon";
+    icon.src = p.icon;
+    icon.alt = "";
+    icon.width = 64;
+    icon.height = 64;
+    icon.loading = "lazy";
+    const body = document.createElement("div");
+    body.className = "px-body";
+    const top = document.createElement("div");
+    top.className = "px-top";
+    const h = document.createElement("h3");
+    h.textContent = GBD.pick(p.name);
+    const lang = document.createElement("span");
+    lang.className = "px-lang";
+    lang.textContent = p.language || "";
+    top.append(h, lang);
+    const desc = document.createElement("p");
+    desc.className = "px-desc";
+    desc.textContent = GBD.pick(p.description);
+    const meta = document.createElement("p");
+    meta.className = "px-meta";
+    meta.textContent = `${GBD.t("pxSince")} ${p["created-at"] || "-"} · ${GBD.t("updated")} ${p["updated-at"] || "-"}`;
+    const tags = document.createElement("p");
+    tags.className = "px-tags";
+    tags.textContent = (p.tag || []).map((t) => "#" + t).join(" ");
+    const acts = document.createElement("div");
+    acts.className = "px-actions";
+    if (p.download) acts.appendChild(action(p.download, GBD.t("download"), GBD.ICON.download, true));
+    if (p.document) acts.appendChild(action(p.document, GBD.t("document"), GBD.ICON.file));
+    if (p.github) acts.appendChild(action(p.github, "GitHub", GBD.ICON.github));
+    if (p.youtube) acts.appendChild(action(p.youtube, "YouTube", GBD.ICON.youtube));
+    if (p.video) acts.appendChild(action(p.video, GBD.t("video"), GBD.ICON.film));
+    body.append(top, desc, meta, tags, acts);
+    art.append(icon, body);
+    return art;
+  }
+
+  function render() {
+    const frag = document.createDocumentFragment();
+    let year = "";
+    let group = null;
+    LIST.filter(matches).forEach((p) => {
+      const y = String(p["updated-at"] || "").slice(0, 4);
+      if (y !== year) {
+        year = y;
+        group = document.createElement("section");
+        group.className = "px-year";
+        const label = document.createElement("h2");
+        label.className = "px-year-label";
+        label.textContent = y;
+        group.appendChild(label);
+        frag.appendChild(group);
+      }
+      group.appendChild(entry(p));
+    });
+    if (!frag.childNodes.length) {
+      const e = document.createElement("p");
+      e.className = "empty";
+      e.textContent = GBD.t("empty");
+      frag.appendChild(e);
+    }
+    $("timeline").replaceChildren(frag);
   }
 
   document.addEventListener("DOMContentLoaded", () => {
-    document.getElementById("searchForm").addEventListener("submit", run);
-    render(PROGRAM_LIST);
-    document.addEventListener("gbd:lang", run);
+    const input = $("searchInput");
+    input.insertAdjacentHTML("beforebegin", GBD.ICON.search);
+    input.addEventListener("input", () => {
+      state.query = input.value.trim().toLowerCase();
+      render();
+    });
+    $("langBar").addEventListener("click", (e) => {
+      const b = e.target.closest("[data-lang]");
+      if (!b) return;
+      state.lang = b.dataset.lang;
+      $("langBar").querySelectorAll("[data-lang]").forEach((x) => x.setAttribute("aria-pressed", String(x.dataset.lang === state.lang)));
+      render();
+    });
+    document.addEventListener("gbd:lang", () => {
+      renderControls();
+      render();
+    });
+    renderControls();
+    render();
   });
 })();
