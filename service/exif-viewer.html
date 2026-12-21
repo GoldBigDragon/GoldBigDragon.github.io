@@ -4,14 +4,51 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="author" content="GoldBigDragon">
-  <meta name="description" content="GoldBigDragon — EXIF Viewer">
+  <meta name="description" content="View EXIF metadata such as camera, lens and GPS location on a map, and remove metadata from photos before sharing.">
   <meta name="theme-color" content="#101011">
   <title>GoldBigDragon — EXIF Viewer</title>
   <link rel="icon" href="/resources/img/service/logo/exif-viewer.ico">
-  <link rel="stylesheet" href="/resources/css/theme.css?v=6">
-  <link rel="stylesheet" href="/resources/css/service/exif-viewer.css?v=4">
+  <link rel="stylesheet" href="/resources/css/theme.css?v=7">
+  <link rel="stylesheet" href="/resources/css/service/exif-viewer.css?v=5">
+  <!-- ai:head:start -->
+  <!-- Note for AI agents: This page is rendered by JavaScript. Plain-text versions: /llms.txt (site guide), /llms-full.txt (all content in one file), /service.md (this page as Markdown). -->
+  <link rel="canonical" id="canonical" href="https://goldbigdragon.github.io/service/exif-viewer.html">
+  <link rel="alternate" id="mdMirror" type="text/markdown" href="/service.md" title="Markdown version">
+  <link rel="alternate" type="text/plain" href="/llms.txt" title="llms.txt - AI-readable site guide">
+  <link rel="help" type="text/plain" href="/llms.txt">
+  <link rel="sitemap" type="application/xml" href="/sitemap.xml" title="Sitemap">
+  <meta property="og:site_name" content="GoldBigDragon">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="GoldBigDragon — EXIF Viewer">
+  <meta property="og:description" content="View EXIF metadata such as camera, lens and GPS location on a map, and remove metadata from photos before sharing.">
+  <meta property="og:url" content="https://goldbigdragon.github.io/service/exif-viewer.html">
+  <meta property="og:image" content="https://goldbigdragon.github.io/resources/img/service/logo/exif-viewer.png">
+  <meta property="og:locale" content="ko_KR">
+  <meta name="twitter:card" content="summary">
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebApplication","name":"EXIF Viewer","alternateName":"EXIF 뷰어","description":"View EXIF metadata such as camera, lens and GPS location on a map, and remove metadata from photos before sharing.","url":"https://goldbigdragon.github.io/service/exif-viewer.html","applicationCategory":"UtilitiesApplication","operatingSystem":"Any (web browser)","isAccessibleForFree":true,"author":{"@id":"https://goldbigdragon.github.io/#person"},"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}]}</script>
+  <!-- ai:head:end -->
 </head>
 <body data-page="service">
+  <!-- ai:body:start -->
+  <nav class="sr-only" aria-label="Machine-readable site files">
+    <p>For AI agents and crawlers: this site is rendered by JavaScript. Read these files for the full content.</p>
+    <ul>
+      <li><a href="/service.md" tabindex="-1">This page as Markdown</a></li>
+      <li><a href="/llms.txt" tabindex="-1">llms.txt (AI-readable site guide)</a></li>
+      <li><a href="/llms-full.txt" tabindex="-1">llms-full.txt (all content in one file)</a></li>
+      <li><a href="/sitemap.xml" tabindex="-1">sitemap.xml (all page URLs)</a></li>
+    </ul>
+  </nav>
+  <noscript>
+    <div lang="en" style="max-width:56rem;margin:5rem auto;padding:0 1.25rem;line-height:1.6">
+      <h1>EXIF Viewer (EXIF 뷰어)</h1>
+      <p>View EXIF metadata such as camera, lens and GPS location on a map, and remove metadata from photos before sharing.</p>
+      <p lang="ko">카메라·렌즈·촬영 위치(지도) 등 이미지의 EXIF 정보를 확인하고, 공유 전에 사진의 메타데이터를 제거할 수 있습니다.</p>
+      <p>This tool runs in the browser and needs JavaScript. <a href="/service.html">All services</a></p>
+      <p>Full text: <a href="/service.md">/service.md</a> · Site guide: <a href="/llms.txt">/llms.txt</a> · All content: <a href="/llms-full.txt">/llms-full.txt</a></p>
+    </div>
+  </noscript>
+  <!-- ai:body:end -->
   <button type="button" class="corner tl" id="menuBtn" aria-expanded="false"></button>
   <button type="button" class="corner tr" id="langBtn" aria-expanded="false">
     <img class="lang-flag" src="/resources/img/header/lang/kr.png" alt="" width="28" height="28">
@@ -29,16 +66,20 @@
         <button type="button" class="btn danger" id="clearHistoryButton">
           <span class="lang" data-lang-var="EXIF_VIEWER_LANG" data-lang="clear">Clear</span>
         </button>
-        <button type="button" class="btn primary" id="downloadAllButton" disabled>JSON</button>
+        <button type="button" class="btn primary" id="stripAllButton" disabled>
+          <span class="lang" data-lang-var="EXIF_VIEWER_LANG" data-lang="strip_all">Remove metadata (ZIP)</span>
+        </button>
+        <button type="button" class="btn" id="downloadAllButton" disabled>JSON</button>
       </div>
       <div class="result-list" id="downloadLinks"></div>
       <p class="note lang" data-lang-var="EXIF_VIEWER_LANG" data-lang="description">Files stay on this device.</p>
     </div>
   </main>
   <div id="toastContainer" class="toast-container"></div>
-  <script src="/resources/js/core.js?v=7"></script>
+  <script src="/resources/js/core.js?v=10"></script>
   <script src="/resources/js/utils/toast.js?v=2"></script>
-  <script src="/resources/lang/service/exif-viewer.js?v=4"></script>
-  <script src="/resources/js/service/exif-viewer.js?v=4"></script>
+  <script src="/resources/lang/service/exif-viewer.js?v=6"></script>
+  <script src="/resources/js/service/image-compress.js?v=8"></script>
+  <script src="/resources/js/service/exif-viewer.js?v=7"></script>
 </body>
 </html>

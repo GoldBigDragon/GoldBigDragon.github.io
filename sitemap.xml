@@ -5,272 +5,591 @@
   <url><loc>https://goldbigdragon.github.io/music.html</loc><lastmod>2026-10-26</lastmod><priority>0.8</priority></url>
   <url><loc>https://goldbigdragon.github.io/program.html</loc><lastmod>2026-11-29</lastmod><priority>0.8</priority></url>
   <url><loc>https://goldbigdragon.github.io/service.html</loc><lastmod>2026-09-03</lastmod><priority>0.8</priority></url>
-  <url><loc>https://goldbigdragon.github.io/service/exif-viewer.html</loc><lastmod>2026-09-02</lastmod><priority>0.6</priority></url>
-  <url><loc>https://goldbigdragon.github.io/service/hash-check.html</loc><lastmod>2026-09-02</lastmod><priority>0.6</priority></url>
-  <url><loc>https://goldbigdragon.github.io/service/image-converter.html</loc><lastmod>2026-09-02</lastmod><priority>0.6</priority></url>
-  <url><loc>https://goldbigdragon.github.io/service/pdf-editor.html</loc><lastmod>2026-09-02</lastmod><priority>0.6</priority></url>
-  <url><loc>https://goldbigdragon.github.io/service/temp-chat.html</loc><lastmod>2026-09-02</lastmod><priority>0.6</priority></url>
+  <url><loc>https://goldbigdragon.github.io/service/exif-viewer.html</loc><lastmod>2026-12-21</lastmod><priority>0.6</priority></url>
+  <url><loc>https://goldbigdragon.github.io/service/hash-check.html</loc><lastmod>2026-12-21</lastmod><priority>0.6</priority></url>
+  <url><loc>https://goldbigdragon.github.io/service/image-converter.html</loc><lastmod>2026-12-21</lastmod><priority>0.6</priority></url>
+  <url><loc>https://goldbigdragon.github.io/service/pdf-editor.html</loc><lastmod>2026-12-21</lastmod><priority>0.6</priority></url>
+  <url><loc>https://goldbigdragon.github.io/service/temp-chat.html</loc><lastmod>2026-12-21</lastmod><priority>0.6</priority></url>
   <url><loc>https://goldbigdragon.github.io/SurvivalManager/introduction.html</loc><lastmod>2026-12-02</lastmod><priority>0.6</priority></url>
   <url><loc>https://goldbigdragon.github.io/SurvivalManager/devlog.html</loc><lastmod>2026-12-02</lastmod><priority>0.6</priority></url>
   <url><loc>https://goldbigdragon.github.io/SurvivalManager/privacy.html</loc><lastmod>2026-12-02</lastmod><priority>0.6</priority></url>
   <!-- cartoon:start -->
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer</loc><lastmod>2025-04-27</lastmod><priority>0.7</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/index.md</loc><lastmod>2025-04-27</lastmod><priority>0.6</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=1</loc><lastmod>2021-08-22</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0001.md</loc><lastmod>2021-08-22</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=2</loc><lastmod>2021-08-22</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0002.md</loc><lastmod>2021-08-22</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=3</loc><lastmod>2021-08-22</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0003.md</loc><lastmod>2021-08-22</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=4</loc><lastmod>2021-09-12</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0004.md</loc><lastmod>2021-09-12</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=5</loc><lastmod>2021-09-12</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0005.md</loc><lastmod>2021-09-12</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=6</loc><lastmod>2021-09-12</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0006.md</loc><lastmod>2021-09-12</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=7</loc><lastmod>2021-09-20</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0007.md</loc><lastmod>2021-09-20</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=8</loc><lastmod>2021-09-20</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0008.md</loc><lastmod>2021-09-20</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=9</loc><lastmod>2021-10-04</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0009.md</loc><lastmod>2021-10-04</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=10</loc><lastmod>2021-10-24</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0010.md</loc><lastmod>2021-10-24</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=11</loc><lastmod>2021-10-24</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0011.md</loc><lastmod>2021-10-24</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=12</loc><lastmod>2021-10-24</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0012.md</loc><lastmod>2021-10-24</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=13</loc><lastmod>2021-10-24</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0013.md</loc><lastmod>2021-10-24</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=14</loc><lastmod>2021-10-24</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0014.md</loc><lastmod>2021-10-24</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=15</loc><lastmod>2021-10-24</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0015.md</loc><lastmod>2021-10-24</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=16</loc><lastmod>2021-10-31</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0016.md</loc><lastmod>2021-10-31</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=17</loc><lastmod>2021-10-31</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0017.md</loc><lastmod>2021-10-31</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=18</loc><lastmod>2021-11-07</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0018.md</loc><lastmod>2021-11-07</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=19</loc><lastmod>2021-11-07</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0019.md</loc><lastmod>2021-11-07</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=20</loc><lastmod>2021-11-17</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0020.md</loc><lastmod>2021-11-17</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=21</loc><lastmod>2021-11-17</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0021.md</loc><lastmod>2021-11-17</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=22</loc><lastmod>2021-11-17</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0022.md</loc><lastmod>2021-11-17</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=23</loc><lastmod>2021-11-22</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0023.md</loc><lastmod>2021-11-22</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=24</loc><lastmod>2021-11-22</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0024.md</loc><lastmod>2021-11-22</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=25</loc><lastmod>2021-11-22</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0025.md</loc><lastmod>2021-11-22</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=26</loc><lastmod>2021-12-05</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0026.md</loc><lastmod>2021-12-05</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=27</loc><lastmod>2021-12-05</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0027.md</loc><lastmod>2021-12-05</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=28</loc><lastmod>2021-12-05</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0028.md</loc><lastmod>2021-12-05</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=29</loc><lastmod>2021-12-05</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0029.md</loc><lastmod>2021-12-05</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=30</loc><lastmod>2021-12-05</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0030.md</loc><lastmod>2021-12-05</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=31</loc><lastmod>2021-12-05</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0031.md</loc><lastmod>2021-12-05</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=32</loc><lastmod>2021-12-12</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0032.md</loc><lastmod>2021-12-12</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=33</loc><lastmod>2021-12-12</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0033.md</loc><lastmod>2021-12-12</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=34</loc><lastmod>2021-12-12</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0034.md</loc><lastmod>2021-12-12</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=35</loc><lastmod>2021-12-12</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0035.md</loc><lastmod>2021-12-12</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=36</loc><lastmod>2021-12-26</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0036.md</loc><lastmod>2021-12-26</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=37</loc><lastmod>2021-12-26</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0037.md</loc><lastmod>2021-12-26</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=38</loc><lastmod>2021-12-26</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0038.md</loc><lastmod>2021-12-26</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=39</loc><lastmod>2021-12-26</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0039.md</loc><lastmod>2021-12-26</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=40</loc><lastmod>2021-12-26</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0040.md</loc><lastmod>2021-12-26</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=41</loc><lastmod>2021-12-26</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0041.md</loc><lastmod>2021-12-26</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=42</loc><lastmod>2022-01-02</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0042.md</loc><lastmod>2022-01-02</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=43</loc><lastmod>2022-01-02</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0043.md</loc><lastmod>2022-01-02</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=44</loc><lastmod>2022-01-02</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0044.md</loc><lastmod>2022-01-02</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=45</loc><lastmod>2022-01-09</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0045.md</loc><lastmod>2022-01-09</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=46</loc><lastmod>2022-01-09</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0046.md</loc><lastmod>2022-01-09</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=47</loc><lastmod>2022-01-09</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0047.md</loc><lastmod>2022-01-09</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=48</loc><lastmod>2022-01-09</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0048.md</loc><lastmod>2022-01-09</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=49</loc><lastmod>2022-01-09</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0049.md</loc><lastmod>2022-01-09</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=50</loc><lastmod>2022-01-23</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0050.md</loc><lastmod>2022-01-23</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=51</loc><lastmod>2022-01-23</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0051.md</loc><lastmod>2022-01-23</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=52</loc><lastmod>2022-01-23</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0052.md</loc><lastmod>2022-01-23</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=53</loc><lastmod>2022-01-23</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0053.md</loc><lastmod>2022-01-23</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=54</loc><lastmod>2022-01-23</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0054.md</loc><lastmod>2022-01-23</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=55</loc><lastmod>2022-01-23</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0055.md</loc><lastmod>2022-01-23</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=56</loc><lastmod>2022-01-30</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0056.md</loc><lastmod>2022-01-30</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=57</loc><lastmod>2022-02-06</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0057.md</loc><lastmod>2022-02-06</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=58</loc><lastmod>2022-02-06</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0058.md</loc><lastmod>2022-02-06</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=59</loc><lastmod>2022-02-06</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0059.md</loc><lastmod>2022-02-06</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=60</loc><lastmod>2022-02-06</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0060.md</loc><lastmod>2022-02-06</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=61</loc><lastmod>2022-02-13</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0061.md</loc><lastmod>2022-02-13</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=62</loc><lastmod>2022-02-13</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0062.md</loc><lastmod>2022-02-13</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=63</loc><lastmod>2022-02-13</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0063.md</loc><lastmod>2022-02-13</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=64</loc><lastmod>2022-02-13</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0064.md</loc><lastmod>2022-02-13</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=65</loc><lastmod>2022-02-20</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0065.md</loc><lastmod>2022-02-20</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=66</loc><lastmod>2022-02-20</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0066.md</loc><lastmod>2022-02-20</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=67</loc><lastmod>2022-02-20</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0067.md</loc><lastmod>2022-02-20</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=68</loc><lastmod>2022-03-06</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0068.md</loc><lastmod>2022-03-06</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=69</loc><lastmod>2022-03-06</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0069.md</loc><lastmod>2022-03-06</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=70</loc><lastmod>2022-03-06</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0070.md</loc><lastmod>2022-03-06</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=71</loc><lastmod>2022-03-13</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0071.md</loc><lastmod>2022-03-13</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=72</loc><lastmod>2022-03-27</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0072.md</loc><lastmod>2022-03-27</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=73</loc><lastmod>2022-03-27</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0073.md</loc><lastmod>2022-03-27</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=74</loc><lastmod>2022-03-27</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0074.md</loc><lastmod>2022-03-27</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=75</loc><lastmod>2022-04-03</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0075.md</loc><lastmod>2022-04-03</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=76</loc><lastmod>2022-04-03</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0076.md</loc><lastmod>2022-04-03</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=77</loc><lastmod>2022-04-03</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0077.md</loc><lastmod>2022-04-03</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=78</loc><lastmod>2022-04-03</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0078.md</loc><lastmod>2022-04-03</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=79</loc><lastmod>2022-04-10</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0079.md</loc><lastmod>2022-04-10</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=80</loc><lastmod>2022-04-10</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0080.md</loc><lastmod>2022-04-10</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=81</loc><lastmod>2022-04-10</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0081.md</loc><lastmod>2022-04-10</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=82</loc><lastmod>2022-04-17</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0082.md</loc><lastmod>2022-04-17</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=83</loc><lastmod>2022-04-17</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0083.md</loc><lastmod>2022-04-17</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=84</loc><lastmod>2022-04-17</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0084.md</loc><lastmod>2022-04-17</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=85</loc><lastmod>2022-04-24</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0085.md</loc><lastmod>2022-04-24</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=86</loc><lastmod>2022-04-24</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0086.md</loc><lastmod>2022-04-24</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=87</loc><lastmod>2022-04-24</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0087.md</loc><lastmod>2022-04-24</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=88</loc><lastmod>2022-04-24</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0088.md</loc><lastmod>2022-04-24</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=89</loc><lastmod>2022-05-01</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0089.md</loc><lastmod>2022-05-01</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=90</loc><lastmod>2022-05-08</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0090.md</loc><lastmod>2022-05-08</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=91</loc><lastmod>2022-05-16</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0091.md</loc><lastmod>2022-05-16</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=92</loc><lastmod>2022-05-16</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0092.md</loc><lastmod>2022-05-16</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=93</loc><lastmod>2022-05-23</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0093.md</loc><lastmod>2022-05-23</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=94</loc><lastmod>2022-05-23</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0094.md</loc><lastmod>2022-05-23</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=95</loc><lastmod>2022-05-29</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0095.md</loc><lastmod>2022-05-29</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=96</loc><lastmod>2022-05-29</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0096.md</loc><lastmod>2022-05-29</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=97</loc><lastmod>2022-05-29</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0097.md</loc><lastmod>2022-05-29</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=98</loc><lastmod>2022-06-05</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0098.md</loc><lastmod>2022-06-05</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=99</loc><lastmod>2022-06-05</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0099.md</loc><lastmod>2022-06-05</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=100</loc><lastmod>2022-06-05</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0100.md</loc><lastmod>2022-06-05</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=101</loc><lastmod>2022-06-05</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0101.md</loc><lastmod>2022-06-05</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=102</loc><lastmod>2022-06-22</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0102.md</loc><lastmod>2022-06-22</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=103</loc><lastmod>2022-06-22</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0103.md</loc><lastmod>2022-06-22</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=104</loc><lastmod>2022-06-22</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0104.md</loc><lastmod>2022-06-22</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=105</loc><lastmod>2022-06-22</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0105.md</loc><lastmod>2022-06-22</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=106</loc><lastmod>2022-06-26</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0106.md</loc><lastmod>2022-06-26</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=107</loc><lastmod>2022-06-26</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0107.md</loc><lastmod>2022-06-26</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=108</loc><lastmod>2022-06-26</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0108.md</loc><lastmod>2022-06-26</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=109</loc><lastmod>2022-06-26</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0109.md</loc><lastmod>2022-06-26</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=110</loc><lastmod>2022-07-03</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0110.md</loc><lastmod>2022-07-03</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=111</loc><lastmod>2022-07-03</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0111.md</loc><lastmod>2022-07-03</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=112</loc><lastmod>2022-07-03</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0112.md</loc><lastmod>2022-07-03</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=113</loc><lastmod>2022-07-03</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0113.md</loc><lastmod>2022-07-03</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=114</loc><lastmod>2022-07-10</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0114.md</loc><lastmod>2022-07-10</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=115</loc><lastmod>2022-07-10</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0115.md</loc><lastmod>2022-07-10</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=116</loc><lastmod>2022-07-17</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0116.md</loc><lastmod>2022-07-17</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=117</loc><lastmod>2022-07-17</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0117.md</loc><lastmod>2022-07-17</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=118</loc><lastmod>2022-07-17</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0118.md</loc><lastmod>2022-07-17</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=119</loc><lastmod>2022-07-17</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0119.md</loc><lastmod>2022-07-17</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=120</loc><lastmod>2022-07-17</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0120.md</loc><lastmod>2022-07-17</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=121</loc><lastmod>2022-08-01</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0121.md</loc><lastmod>2022-08-01</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=122</loc><lastmod>2022-08-01</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0122.md</loc><lastmod>2022-08-01</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=123</loc><lastmod>2022-08-01</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0123.md</loc><lastmod>2022-08-01</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=124</loc><lastmod>2022-08-01</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0124.md</loc><lastmod>2022-08-01</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=125</loc><lastmod>2022-08-14</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0125.md</loc><lastmod>2022-08-14</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=126</loc><lastmod>2022-08-14</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0126.md</loc><lastmod>2022-08-14</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=127</loc><lastmod>2022-08-14</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0127.md</loc><lastmod>2022-08-14</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=128</loc><lastmod>2022-08-14</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0128.md</loc><lastmod>2022-08-14</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=129</loc><lastmod>2022-08-21</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0129.md</loc><lastmod>2022-08-21</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=130</loc><lastmod>2022-08-21</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0130.md</loc><lastmod>2022-08-21</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=131</loc><lastmod>2022-08-21</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0131.md</loc><lastmod>2022-08-21</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=132</loc><lastmod>2022-08-28</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0132.md</loc><lastmod>2022-08-28</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=133</loc><lastmod>2022-08-28</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0133.md</loc><lastmod>2022-08-28</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=134</loc><lastmod>2022-08-28</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0134.md</loc><lastmod>2022-08-28</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=135</loc><lastmod>2022-08-28</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0135.md</loc><lastmod>2022-08-28</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=136</loc><lastmod>2022-08-28</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0136.md</loc><lastmod>2022-08-28</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=137</loc><lastmod>2022-09-04</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0137.md</loc><lastmod>2022-09-04</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=138</loc><lastmod>2022-09-04</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0138.md</loc><lastmod>2022-09-04</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=139</loc><lastmod>2022-09-04</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0139.md</loc><lastmod>2022-09-04</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=140</loc><lastmod>2022-09-04</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0140.md</loc><lastmod>2022-09-04</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=141</loc><lastmod>2022-09-11</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0141.md</loc><lastmod>2022-09-11</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=142</loc><lastmod>2022-09-18</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0142.md</loc><lastmod>2022-09-18</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=143</loc><lastmod>2022-09-18</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0143.md</loc><lastmod>2022-09-18</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=144</loc><lastmod>2022-09-18</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0144.md</loc><lastmod>2022-09-18</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=145</loc><lastmod>2022-09-26</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0145.md</loc><lastmod>2022-09-26</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=146</loc><lastmod>2022-09-26</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0146.md</loc><lastmod>2022-09-26</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=147</loc><lastmod>2022-09-26</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0147.md</loc><lastmod>2022-09-26</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=148</loc><lastmod>2022-10-03</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0148.md</loc><lastmod>2022-10-03</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=149</loc><lastmod>2022-10-03</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0149.md</loc><lastmod>2022-10-03</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=150</loc><lastmod>2022-10-03</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0150.md</loc><lastmod>2022-10-03</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=151</loc><lastmod>2022-10-09</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0151.md</loc><lastmod>2022-10-09</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=152</loc><lastmod>2022-10-16</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0152.md</loc><lastmod>2022-10-16</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=153</loc><lastmod>2022-10-16</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0153.md</loc><lastmod>2022-10-16</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=154</loc><lastmod>2022-10-22</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0154.md</loc><lastmod>2022-10-22</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=155</loc><lastmod>2022-10-22</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0155.md</loc><lastmod>2022-10-22</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=156</loc><lastmod>2022-10-22</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0156.md</loc><lastmod>2022-10-22</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=157</loc><lastmod>2022-10-30</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0157.md</loc><lastmod>2022-10-30</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=158</loc><lastmod>2022-10-30</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0158.md</loc><lastmod>2022-10-30</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=159</loc><lastmod>2022-11-06</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0159.md</loc><lastmod>2022-11-06</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=160</loc><lastmod>2022-11-06</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0160.md</loc><lastmod>2022-11-06</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=161</loc><lastmod>2022-11-20</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0161.md</loc><lastmod>2022-11-20</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=162</loc><lastmod>2022-11-20</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0162.md</loc><lastmod>2022-11-20</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=163</loc><lastmod>2022-12-11</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0163.md</loc><lastmod>2022-12-11</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=164</loc><lastmod>2022-12-11</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0164.md</loc><lastmod>2022-12-11</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=165</loc><lastmod>2022-12-31</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0165.md</loc><lastmod>2022-12-31</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=166</loc><lastmod>2022-12-31</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0166.md</loc><lastmod>2022-12-31</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=167</loc><lastmod>2023-01-08</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0167.md</loc><lastmod>2023-01-08</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=168</loc><lastmod>2023-01-08</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0168.md</loc><lastmod>2023-01-08</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=169</loc><lastmod>2023-01-22</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0169.md</loc><lastmod>2023-01-22</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=170</loc><lastmod>2023-01-22</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0170.md</loc><lastmod>2023-01-22</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=171</loc><lastmod>2023-01-22</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0171.md</loc><lastmod>2023-01-22</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=172</loc><lastmod>2023-02-12</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0172.md</loc><lastmod>2023-02-12</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=173</loc><lastmod>2023-03-05</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0173.md</loc><lastmod>2023-03-05</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=174</loc><lastmod>2023-03-05</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0174.md</loc><lastmod>2023-03-05</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=175</loc><lastmod>2023-03-12</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0175.md</loc><lastmod>2023-03-12</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=176</loc><lastmod>2023-03-12</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0176.md</loc><lastmod>2023-03-12</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=177</loc><lastmod>2023-03-12</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0177.md</loc><lastmod>2023-03-12</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=178</loc><lastmod>2023-03-19</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0178.md</loc><lastmod>2023-03-19</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=179</loc><lastmod>2023-04-09</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0179.md</loc><lastmod>2023-04-09</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=180</loc><lastmod>2023-04-24</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0180.md</loc><lastmod>2023-04-24</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=181</loc><lastmod>2023-04-24</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0181.md</loc><lastmod>2023-04-24</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=182</loc><lastmod>2023-04-24</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0182.md</loc><lastmod>2023-04-24</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=183</loc><lastmod>2023-05-15</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0183.md</loc><lastmod>2023-05-15</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=184</loc><lastmod>2023-07-03</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0184.md</loc><lastmod>2023-07-03</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=185</loc><lastmod>2023-07-03</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0185.md</loc><lastmod>2023-07-03</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=186</loc><lastmod>2023-07-03</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0186.md</loc><lastmod>2023-07-03</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=187</loc><lastmod>2023-07-03</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0187.md</loc><lastmod>2023-07-03</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=188</loc><lastmod>2023-07-03</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0188.md</loc><lastmod>2023-07-03</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=189</loc><lastmod>2023-08-13</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0189.md</loc><lastmod>2023-08-13</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=190</loc><lastmod>2023-08-13</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0190.md</loc><lastmod>2023-08-13</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=191</loc><lastmod>2023-08-13</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0191.md</loc><lastmod>2023-08-13</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=192</loc><lastmod>2023-08-13</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0192.md</loc><lastmod>2023-08-13</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=193</loc><lastmod>2023-08-13</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0193.md</loc><lastmod>2023-08-13</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=194</loc><lastmod>2023-08-28</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0194.md</loc><lastmod>2023-08-28</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=195</loc><lastmod>2023-08-28</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0195.md</loc><lastmod>2023-08-28</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=196</loc><lastmod>2023-08-28</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0196.md</loc><lastmod>2023-08-28</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=197</loc><lastmod>2023-08-28</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0197.md</loc><lastmod>2023-08-28</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=198</loc><lastmod>2023-09-04</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0198.md</loc><lastmod>2023-09-04</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=199</loc><lastmod>2023-09-25</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0199.md</loc><lastmod>2023-09-25</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=200</loc><lastmod>2023-10-09</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0200.md</loc><lastmod>2023-10-09</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=201</loc><lastmod>2023-10-09</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0201.md</loc><lastmod>2023-10-09</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=202</loc><lastmod>2023-12-10</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0202.md</loc><lastmod>2023-12-10</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=203</loc><lastmod>2023-12-10</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0203.md</loc><lastmod>2023-12-10</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=204</loc><lastmod>2023-12-10</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0204.md</loc><lastmod>2023-12-10</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=205</loc><lastmod>2023-12-10</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0205.md</loc><lastmod>2023-12-10</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=206</loc><lastmod>2023-12-10</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0206.md</loc><lastmod>2023-12-10</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=207</loc><lastmod>2023-12-29</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0207.md</loc><lastmod>2023-12-29</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=208</loc><lastmod>2023-12-29</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0208.md</loc><lastmod>2023-12-29</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=209</loc><lastmod>2023-12-29</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0209.md</loc><lastmod>2023-12-29</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=210</loc><lastmod>2023-12-29</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0210.md</loc><lastmod>2023-12-29</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=211</loc><lastmod>2023-12-31</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0211.md</loc><lastmod>2023-12-31</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=212</loc><lastmod>2023-12-31</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0212.md</loc><lastmod>2023-12-31</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=213</loc><lastmod>2024-01-07</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0213.md</loc><lastmod>2024-01-07</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=214</loc><lastmod>2024-01-07</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0214.md</loc><lastmod>2024-01-07</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=215</loc><lastmod>2024-01-07</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0215.md</loc><lastmod>2024-01-07</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=216</loc><lastmod>2024-01-29</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0216.md</loc><lastmod>2024-01-29</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=217</loc><lastmod>2024-01-29</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0217.md</loc><lastmod>2024-01-29</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=218</loc><lastmod>2024-02-10</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0218.md</loc><lastmod>2024-02-10</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=219</loc><lastmod>2024-02-10</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0219.md</loc><lastmod>2024-02-10</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=220</loc><lastmod>2024-02-20</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0220.md</loc><lastmod>2024-02-20</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=221</loc><lastmod>2024-02-20</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0221.md</loc><lastmod>2024-02-20</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=222</loc><lastmod>2024-02-31</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0222.md</loc><lastmod>2024-02-31</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=223</loc><lastmod>2024-02-31</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0223.md</loc><lastmod>2024-02-31</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=224</loc><lastmod>2024-02-31</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0224.md</loc><lastmod>2024-02-31</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=225</loc><lastmod>2024-02-31</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0225.md</loc><lastmod>2024-02-31</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=226</loc><lastmod>2024-04-21</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0226.md</loc><lastmod>2024-04-21</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=227</loc><lastmod>2024-04-21</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0227.md</loc><lastmod>2024-04-21</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=228</loc><lastmod>2024-04-27</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0228.md</loc><lastmod>2024-04-27</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=229</loc><lastmod>2024-04-27</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0229.md</loc><lastmod>2024-04-27</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=230</loc><lastmod>2024-05-11</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0230.md</loc><lastmod>2024-05-11</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=231</loc><lastmod>2024-05-11</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0231.md</loc><lastmod>2024-05-11</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=232</loc><lastmod>2024-06-02</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0232.md</loc><lastmod>2024-06-02</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=233</loc><lastmod>2024-06-02</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0233.md</loc><lastmod>2024-06-02</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=234</loc><lastmod>2024-06-02</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0234.md</loc><lastmod>2024-06-02</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=235</loc><lastmod>2024-06-09</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0235.md</loc><lastmod>2024-06-09</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=236</loc><lastmod>2024-06-09</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0236.md</loc><lastmod>2024-06-09</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=237</loc><lastmod>2024-06-30</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0237.md</loc><lastmod>2024-06-30</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=238</loc><lastmod>2024-06-30</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0238.md</loc><lastmod>2024-06-30</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=239</loc><lastmod>2024-07-06</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0239.md</loc><lastmod>2024-07-06</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=240</loc><lastmod>2024-07-06</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0240.md</loc><lastmod>2024-07-06</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=241</loc><lastmod>2024-07-07</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0241.md</loc><lastmod>2024-07-07</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=242</loc><lastmod>2024-07-07</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0242.md</loc><lastmod>2024-07-07</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=243</loc><lastmod>2024-07-29</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0243.md</loc><lastmod>2024-07-29</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=244</loc><lastmod>2024-07-29</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0244.md</loc><lastmod>2024-07-29</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=245</loc><lastmod>2024-07-29</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0245.md</loc><lastmod>2024-07-29</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=246</loc><lastmod>2024-08-18</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0246.md</loc><lastmod>2024-08-18</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=247</loc><lastmod>2024-08-18</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0247.md</loc><lastmod>2024-08-18</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=248</loc><lastmod>2024-10-27</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0248.md</loc><lastmod>2024-10-27</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=249</loc><lastmod>2024-10-27</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0249.md</loc><lastmod>2024-10-27</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=250</loc><lastmod>2024-11-02</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0250.md</loc><lastmod>2024-11-02</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=251</loc><lastmod>2024-11-02</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0251.md</loc><lastmod>2024-11-02</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=252</loc><lastmod>2024-11-02</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0252.md</loc><lastmod>2024-11-02</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=253</loc><lastmod>2025-04-27</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0253.md</loc><lastmod>2025-04-27</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=254</loc><lastmod>2025-04-27</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0254.md</loc><lastmod>2025-04-27</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=developer&amp;ep=255</loc><lastmod>2025-04-27</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/developer/0255.md</loc><lastmod>2025-04-27</lastmod><priority>0.5</priority></url>
   <url><loc>https://goldbigdragon.github.io/cartoon.html?series=gameplay</loc><lastmod>2024-10-06</lastmod><priority>0.7</priority></url>
-  <url><loc>https://goldbigdragon.github.io/cartoon.html?series=gameplay&amp;ep=1</loc><lastmod>2024-10-06</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/gameplay/index.md</loc><lastmod>2024-10-06</lastmod><priority>0.6</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon.html?series=gameplay&amp;ep=1</loc><lastmod>2022-03-15</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/gameplay/0001.md</loc><lastmod>2022-03-15</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon.html?series=gameplay&amp;ep=2</loc><lastmod>2022-10-22</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/gameplay/0002.md</loc><lastmod>2022-10-22</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon.html?series=gameplay&amp;ep=3</loc><lastmod>2022-10-22</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/gameplay/0003.md</loc><lastmod>2022-10-22</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon.html?series=gameplay&amp;ep=4</loc><lastmod>2022-10-22</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/gameplay/0004.md</loc><lastmod>2022-10-22</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon.html?series=gameplay&amp;ep=5</loc><lastmod>2022-10-22</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/gameplay/0005.md</loc><lastmod>2022-10-22</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon.html?series=gameplay&amp;ep=6</loc><lastmod>2022-10-30</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/gameplay/0006.md</loc><lastmod>2022-10-30</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon.html?series=gameplay&amp;ep=7</loc><lastmod>2022-10-30</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/gameplay/0007.md</loc><lastmod>2022-10-30</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon.html?series=gameplay&amp;ep=8</loc><lastmod>2022-10-30</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/gameplay/0008.md</loc><lastmod>2022-10-30</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon.html?series=gameplay&amp;ep=9</loc><lastmod>2022-11-07</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/gameplay/0009.md</loc><lastmod>2022-11-07</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon.html?series=gameplay&amp;ep=10</loc><lastmod>2022-11-07</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/gameplay/0010.md</loc><lastmod>2022-11-07</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon.html?series=gameplay&amp;ep=11</loc><lastmod>2022-11-28</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/gameplay/0011.md</loc><lastmod>2022-11-28</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon.html?series=gameplay&amp;ep=12</loc><lastmod>2022-11-28</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/gameplay/0012.md</loc><lastmod>2022-11-28</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon.html?series=gameplay&amp;ep=13</loc><lastmod>2022-12-10</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/gameplay/0013.md</loc><lastmod>2022-12-10</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon.html?series=gameplay&amp;ep=14</loc><lastmod>2022-12-10</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/gameplay/0014.md</loc><lastmod>2022-12-10</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon.html?series=gameplay&amp;ep=15</loc><lastmod>2022-12-10</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/gameplay/0015.md</loc><lastmod>2022-12-10</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon.html?series=gameplay&amp;ep=16</loc><lastmod>2023-07-28</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/gameplay/0016.md</loc><lastmod>2023-07-28</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon.html?series=gameplay&amp;ep=17</loc><lastmod>2023-07-28</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/gameplay/0017.md</loc><lastmod>2023-07-28</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon.html?series=gameplay&amp;ep=18</loc><lastmod>2023-08-28</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/gameplay/0018.md</loc><lastmod>2023-08-28</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon.html?series=gameplay&amp;ep=19</loc><lastmod>2023-09-17</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/gameplay/0019.md</loc><lastmod>2023-09-17</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon.html?series=gameplay&amp;ep=20</loc><lastmod>2023-09-26</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/gameplay/0020.md</loc><lastmod>2023-09-26</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon.html?series=gameplay&amp;ep=21</loc><lastmod>2023-09-26</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/gameplay/0021.md</loc><lastmod>2023-09-26</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon.html?series=gameplay&amp;ep=22</loc><lastmod>2023-09-26</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/gameplay/0022.md</loc><lastmod>2023-09-26</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon.html?series=gameplay&amp;ep=23</loc><lastmod>2023-10-08</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/gameplay/0023.md</loc><lastmod>2023-10-08</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon.html?series=gameplay&amp;ep=24</loc><lastmod>2023-10-08</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/gameplay/0024.md</loc><lastmod>2023-10-08</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon.html?series=gameplay&amp;ep=25</loc><lastmod>2023-10-15</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/gameplay/0025.md</loc><lastmod>2023-10-15</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon.html?series=gameplay&amp;ep=26</loc><lastmod>2023-10-15</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/gameplay/0026.md</loc><lastmod>2023-10-15</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon.html?series=gameplay&amp;ep=27</loc><lastmod>2024-10-06</lastmod><priority>0.5</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/gameplay/0027.md</loc><lastmod>2024-10-06</lastmod><priority>0.5</priority></url>
   <!-- cartoon:end -->
+  <!-- ai:start -->
+  <url><loc>https://goldbigdragon.github.io/llms.txt</loc><lastmod>2026-12-21</lastmod><priority>0.6</priority></url>
+  <url><loc>https://goldbigdragon.github.io/llms-full.txt</loc><lastmod>2026-12-21</lastmod><priority>0.6</priority></url>
+  <url><loc>https://goldbigdragon.github.io/portfolio.md</loc><lastmod>2026-12-21</lastmod><priority>0.6</priority></url>
+  <url><loc>https://goldbigdragon.github.io/cartoon/index.md</loc><lastmod>2026-12-21</lastmod><priority>0.6</priority></url>
+  <url><loc>https://goldbigdragon.github.io/music.md</loc><lastmod>2026-12-21</lastmod><priority>0.6</priority></url>
+  <url><loc>https://goldbigdragon.github.io/program.md</loc><lastmod>2026-12-21</lastmod><priority>0.6</priority></url>
+  <url><loc>https://goldbigdragon.github.io/service.md</loc><lastmod>2026-12-21</lastmod><priority>0.6</priority></url>
+  <!-- ai:end -->
 </urlset>

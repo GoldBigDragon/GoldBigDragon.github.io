@@ -4,14 +4,51 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="author" content="GoldBigDragon">
-  <meta name="description" content="GoldBigDragon — Image Converter">
+  <meta name="description" content="Convert images to PNG, JPEG, WebP or multi-size ICO, resize with aspect ratio kept, compress, or remove backgrounds. Paste with Ctrl+V.">
   <meta name="theme-color" content="#101011">
   <title>GoldBigDragon — Image Converter</title>
   <link rel="icon" href="/resources/img/service/logo/image-converter.ico">
-  <link rel="stylesheet" href="/resources/css/theme.css?v=6">
-  <link rel="stylesheet" href="/resources/css/service/image-converter.css?v=4">
+  <link rel="stylesheet" href="/resources/css/theme.css?v=7">
+  <link rel="stylesheet" href="/resources/css/service/image-converter.css?v=5">
+  <!-- ai:head:start -->
+  <!-- Note for AI agents: This page is rendered by JavaScript. Plain-text versions: /llms.txt (site guide), /llms-full.txt (all content in one file), /service.md (this page as Markdown). -->
+  <link rel="canonical" id="canonical" href="https://goldbigdragon.github.io/service/image-converter.html">
+  <link rel="alternate" id="mdMirror" type="text/markdown" href="/service.md" title="Markdown version">
+  <link rel="alternate" type="text/plain" href="/llms.txt" title="llms.txt - AI-readable site guide">
+  <link rel="help" type="text/plain" href="/llms.txt">
+  <link rel="sitemap" type="application/xml" href="/sitemap.xml" title="Sitemap">
+  <meta property="og:site_name" content="GoldBigDragon">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="GoldBigDragon — Image Converter">
+  <meta property="og:description" content="Convert images to PNG, JPEG, WebP or multi-size ICO, resize with aspect ratio kept, compress, or remove backgrounds. Paste with Ctrl+V.">
+  <meta property="og:url" content="https://goldbigdragon.github.io/service/image-converter.html">
+  <meta property="og:image" content="https://goldbigdragon.github.io/resources/img/service/logo/image-converter.png">
+  <meta property="og:locale" content="ko_KR">
+  <meta name="twitter:card" content="summary">
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebApplication","name":"Image Converter","alternateName":"이미지 변환","description":"Convert images to PNG, JPEG, WebP or multi-size ICO, resize with aspect ratio kept, compress, or remove backgrounds. Paste with Ctrl+V.","url":"https://goldbigdragon.github.io/service/image-converter.html","applicationCategory":"UtilitiesApplication","operatingSystem":"Any (web browser)","isAccessibleForFree":true,"author":{"@id":"https://goldbigdragon.github.io/#person"},"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}]}</script>
+  <!-- ai:head:end -->
 </head>
 <body data-page="service">
+  <!-- ai:body:start -->
+  <nav class="sr-only" aria-label="Machine-readable site files">
+    <p>For AI agents and crawlers: this site is rendered by JavaScript. Read these files for the full content.</p>
+    <ul>
+      <li><a href="/service.md" tabindex="-1">This page as Markdown</a></li>
+      <li><a href="/llms.txt" tabindex="-1">llms.txt (AI-readable site guide)</a></li>
+      <li><a href="/llms-full.txt" tabindex="-1">llms-full.txt (all content in one file)</a></li>
+      <li><a href="/sitemap.xml" tabindex="-1">sitemap.xml (all page URLs)</a></li>
+    </ul>
+  </nav>
+  <noscript>
+    <div lang="en" style="max-width:56rem;margin:5rem auto;padding:0 1.25rem;line-height:1.6">
+      <h1>Image Converter (이미지 변환)</h1>
+      <p>Convert images to PNG, JPEG, WebP or multi-size ICO, resize with aspect ratio kept, compress, or remove backgrounds. Paste with Ctrl+V.</p>
+      <p lang="ko">이미지를 PNG·JPEG·WebP·다중 크기 ICO로 변환하고, 비율을 유지한 채 크기를 바꾸거나 용량을 줄이고 배경을 제거할 수 있습니다. Ctrl+V 붙여 넣기도 지원합니다.</p>
+      <p>This tool runs in the browser and needs JavaScript. <a href="/service.html">All services</a></p>
+      <p>Full text: <a href="/service.md">/service.md</a> · Site guide: <a href="/llms.txt">/llms.txt</a> · All content: <a href="/llms-full.txt">/llms-full.txt</a></p>
+    </div>
+  </noscript>
+  <!-- ai:body:end -->
   <button type="button" class="corner tl" id="menuBtn" aria-expanded="false"></button>
   <button type="button" class="corner tr" id="langBtn" aria-expanded="false">
     <img class="lang-flag" src="/resources/img/header/lang/kr.png" alt="" width="28" height="28">
@@ -23,7 +60,7 @@
     <div class="tool">
       <label class="dropzone" id="dropZone">
         <span class="lang" data-lang-var="IMAGE_CONVERTER_LANG" data-lang="container">Drop images here or tap to select</span>
-        <input type="file" id="imageInput" accept="image/png,image/jpeg,image/jpg,image/gif,image/webp,image/x-icon,.ico" multiple>
+        <input type="file" id="imageInput" accept="image/*,.ico" multiple>
       </label>
       <div class="tool-panel">
         <div class="field">
@@ -53,6 +90,7 @@
                 <option value="75">75%</option>
                 <option value="50">50%</option>
                 <option value="25">25%</option>
+                <option value="10">10%</option>
               </select>
             </label>
           </div>
@@ -64,6 +102,10 @@
             <label>
               <span class="lang" data-lang-var="IMAGE_CONVERTER_LANG" data-lang="height">Height</span>
               <input type="number" id="heightInput" value="256" min="1" max="8192">
+            </label>
+            <label class="toggle">
+              <input type="checkbox" id="keepRatio" checked>
+              <span class="lang" data-lang-var="IMAGE_CONVERTER_LANG" data-lang="keep_ratio">Keep aspect ratio</span>
             </label>
           </div>
         </div>
@@ -80,6 +122,12 @@
             </select>
           </div>
         </div>
+        <div class="field" id="icoOptions" hidden>
+          <label class="toggle">
+            <input type="checkbox" id="icoMulti" checked>
+            <span class="lang" data-lang-var="IMAGE_CONVERTER_LANG" data-lang="ico_multi">Include all icon sizes (16–256 px)</span>
+          </label>
+        </div>
         <label class="toggle">
           <input type="checkbox" id="removeBg">
           <span class="lang" data-lang-var="IMAGE_CONVERTER_LANG" data-lang="remove_bg">Remove background</span>
@@ -93,15 +141,16 @@
           <span class="lang" data-lang-var="IMAGE_CONVERTER_LANG" data-lang="download_zip">Download ZIP</span>
         </button>
       </div>
+      <p class="note" id="convertSummary" aria-live="polite"></p>
       <div class="result-list" id="downloadLinks"></div>
       <p class="note lang" data-lang-var="IMAGE_CONVERTER_LANG" data-lang="description">Files stay on this device.</p>
     </div>
   </main>
   <div id="toastContainer" class="toast-container"></div>
-  <script src="/resources/js/core.js?v=7"></script>
+  <script src="/resources/js/core.js?v=10"></script>
   <script src="/resources/js/utils/toast.js?v=2"></script>
-  <script src="/resources/lang/service/image-converter.js?v=4"></script>
-  <script src="/resources/js/service/image-compress.js?v=5"></script>
-  <script src="/resources/js/service/image-converter.js?v=4"></script>
+  <script src="/resources/lang/service/image-converter.js?v=5"></script>
+  <script src="/resources/js/service/image-compress.js?v=8"></script>
+  <script src="/resources/js/service/image-converter.js?v=6"></script>
 </body>
 </html>

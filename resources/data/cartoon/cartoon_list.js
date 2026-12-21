@@ -8,11 +8,11 @@ const CARTOON_LIST = [
 			"ru":"Чат разработчиков"
 		},
 		"translating":{
-			"en":"Translation in progress (116/255)",
+			"en":"Translated",
 			"kr":"번역 완료",
-			"jp":"翻訳中 (116/255)",
-			"cn":"翻译中 (116/255)",
-			"ru":"Перевод: 116/255"
+			"jp":"翻訳完了",
+			"cn":"翻译完成",
+			"ru":"Перевод завершён"
 		},
 		"uid":"developer",
 		"pages": [
@@ -2848,6 +2848,318 @@ const CARTOON_LIST = [
 		},
 		"uid":"gameplay",
 		"pages": [
+			{
+				"title":{
+					"en": "[EVE Online] Scam",
+					"kr": "[EVE Online] 스캠",
+					"jp": "[EVE Online] スキャム",
+					"cn": "[EVE Online] 诈骗",
+					"ru": "[EVE Online] скам"
+				},
+				"background-color": "rgb(255, 255, 255)",
+				"img": "EVE_Online_001.png",
+				"created-at": "2022-03-15"
+			},
+			{
+				"title":{
+					"en": "[Monster Hunter Rise] Bought With My Own Money",
+					"kr": "[몬스터 헌터 라이즈] 내돈내산",
+					"jp": "[モンスターハンターライズ] 自腹で購入",
+					"cn": "[怪物猎人：崛起] 自掏腰包",
+					"ru": "[Монстер Хантер Райз] Куплено на свои"
+				},
+				"background-color": "rgb(255, 255, 255)",
+				"img": "MONSTER_HUNTER_RISE_001.png",
+				"created-at": "2022-10-22"
+			},
+			{
+				"title":{
+					"en": "[Monster Hunter Rise] Gunlance",
+					"kr": "[몬스터 헌터 라이즈] 건 랜스",
+					"jp": "[モンスターハンターライズ] ガンランス",
+					"cn": "[怪物猎人：崛起] 铳枪",
+					"ru": "[Монстер Хантер Райз] Копьепушка"
+				},
+				"background-color": "rgb(255, 255, 255)",
+				"img": "MONSTER_HUNTER_RISE_002.png",
+				"created-at": "2022-10-22"
+			},
+			{
+				"title":{
+					"en": "[Monster Hunter Rise] Teabagging",
+					"kr": "[몬스터 헌터 라이즈] 티배깅",
+					"jp": "[モンスターハンターライズ] 屈伸煽り",
+					"cn": "[怪物猎人：崛起] 蹲起嘲讽",
+					"ru": "[Монстер Хантер Райз] Тибэггинг"
+				},
+				"background-color": "rgb(255, 255, 255)",
+				"img": "MONSTER_HUNTER_RISE_003.png",
+				"created-at": "2022-10-22"
+			},
+			{
+				"title":{
+					"en": "[Monster Hunter Rise] Hoonter",
+					"kr": "[몬스터 헌터 라이즈] 훈타",
+					"jp": "[モンスターハンターライズ] はんたー",
+					"cn": "[怪物猎人：崛起] 猛汉",
+					"ru": "[Монстер Хантер Райз] Охотнег"
+				},
+				"background-color": "rgb(255, 255, 255)",
+				"img": "MONSTER_HUNTER_RISE_004.png",
+				"created-at": "2022-10-22"
+			},
+			{
+				"title":{
+					"en": "[Monster Hunter Rise] Keep this on the down-low",
+					"kr": "[몬스터 헌터 라이즈] 쉬쉬 합시다",
+					"jp": "[モンスターハンターライズ] 内密にしましょう",
+					"cn": "[怪物猎人：崛起] 这事咱别声张",
+					"ru": "[Монстер Хантер Райз] Тсс, никому ни слова"
+				},
+				"background-color": "rgb(255, 255, 255)",
+				"img": "MONSTER_HUNTER_RISE_005.png",
+				"created-at": "2022-10-30"
+			},
+			{
+				"title":{
+					"en": "[Monster Hunter Rise] Can't pass up this opportunity",
+					"kr": "[몬스터 헌터 라이즈] 기회(은)는 놓칠 수 없음",
+					"jp": "[モンスターハンターライズ] チャンスは逃せない",
+					"cn": "[怪物猎人：崛起] 这波机会不能错过",
+					"ru": "[Монстер Хантер Райз] Такой шанс упускать нельзя"
+				},
+				"background-color": "rgb(255, 255, 255)",
+				"img": "MONSTER_HUNTER_RISE_006.png",
+				"created-at": "2022-10-30"
+			},
+			{
+				"title":{
+					"en": "[Monster Hunter Rise] Let's b1ow up together",
+					"kr": "[몬스터 헌터 라이즈] 함께 폭4하자",
+					"jp": "[モンスターハンターライズ] 一緒に爆散しよう",
+					"cn": "[怪物猎人：崛起] 一起原地爆炸吧",
+					"ru": "[Монстер Хантер Райз] Взорвёмся вместе"
+				},
+				"background-color": "rgb(255, 255, 255)",
+				"img": "MONSTER_HUNTER_RISE_007.png",
+				"created-at": "2022-10-30"
+			},
+			{
+				"title":{
+					"en": "[Monster Hunter Rise] Group chat created",
+					"kr": "[몬스터 헌터 라이즈] 단체 톡방 개설",
+					"jp": "[モンスターハンターライズ] グループチャット開設",
+					"cn": "[怪物猎人：崛起] 新建群聊",
+					"ru": "[Монстер Хантер Райз] Создан групповой чат"
+				},
+				"background-color": "rgb(255, 255, 255)",
+				"img": "MONSTER_HUNTER_RISE_008.png",
+				"created-at": "2022-11-07"
+			},
+			{
+				"title":{
+					"en": "[Monster Hunter Rise] Uncompromising on Ingredients",
+					"kr": "[몬스터 헌터 라이즈] 원재료 뚝심",
+					"jp": "[モンスターハンターライズ] 素材へのこだわり",
+					"cn": "[怪物猎人：崛起] 对原料的执着",
+					"ru": "[Монстер Хантер Райз] Никаких компромиссов с ингредиентами"
+				},
+				"background-color": "rgb(255, 255, 255)",
+				"img": "MONSTER_HUNTER_RISE_009.png",
+				"created-at": "2022-11-07"
+			},
+			{
+				"title":{
+					"en": "[Monster Hunter Rise] Precognition",
+					"kr": "[몬스터 헌터 라이즈] 예지",
+					"jp": "[モンスターハンターライズ] 予知",
+					"cn": "[怪物猎人：崛起] 预知",
+					"ru": "[Монстер Хантер Райз] Предвидение"
+				},
+				"background-color": "rgb(255, 255, 255)",
+				"img": "MONSTER_HUNTER_RISE_010.png",
+				"created-at": "2022-11-28"
+			},
+			{
+				"title":{
+					"en": "[Monster Hunter Rise] The Desire Sensor is real",
+					"kr": "[몬스터 헌터 라이즈] 몬헌이 몬헌함",
+					"jp": "[モンスターハンターライズ] 物欲センサーが働いてる",
+					"cn": "[怪物猎人：崛起] 被读心了",
+					"ru": "[Монстер Хантер Райз] Сенсор желаний"
+				},
+				"background-color": "rgb(255, 255, 255)",
+				"img": "MONSTER_HUNTER_RISE_011.png",
+				"created-at": "2022-11-28"
+			},
+			{
+				"title":{
+					"en": "[Monster Hunter Rise] Hey AI! What kind of weapon are the Dual Blades?",
+					"kr": "[몬스터 헌터 라이즈] 인공지능! 쌍검은 어떤 무기야?",
+					"jp": "[モンスターハンターライズ] AI！双剣ってどんな武器？",
+					"cn": "[怪物猎人：崛起] AI！双剑是什么武器？",
+					"ru": "[Монстер Хантер Райз] ИИ! Что за оружие парные клинки?"
+				},
+				"background-color": "rgb(255, 255, 255)",
+				"img": "MONSTER_HUNTER_RISE_012.png",
+				"created-at": "2022-12-10"
+			},
+			{
+				"title":{
+					"en": "[Monster Hunter Rise] Hey AI! Who is the Palico?",
+					"kr": "[몬스터 헌터 라이즈] 인공지능! 아이루는 누구야?",
+					"jp": "[モンスターハンターライズ] AI！アイルーって誰？",
+					"cn": "[怪物猎人：崛起] AI！艾露猫是谁？",
+					"ru": "[Монстер Хантер Райз] ИИ! Кто такой палико?"
+				},
+				"background-color": "rgb(255, 255, 255)",
+				"img": "MONSTER_HUNTER_RISE_013.png",
+				"created-at": "2022-12-10"
+			},
+			{
+				"title":{
+					"en": "[Monster Hunter Rise] Hey AI! Who is the Palamute?",
+					"kr": "[몬스터 헌터 라이즈] 인공지능! 가루크는 누구야?",
+					"jp": "[モンスターハンターライズ] AI！ガルクって誰？",
+					"cn": "[怪物猎人：崛起] AI！牙猎犬是谁？",
+					"ru": "[Монстер Хантер Райз] ИИ! Кто такой паламут?"
+				},
+				"background-color": "rgb(255, 255, 255)",
+				"img": "MONSTER_HUNTER_RISE_014.png",
+				"created-at": "2022-12-10"
+			},
+			{
+				"title":{
+					"en": "[Mabinogi] Do you know you died?",
+					"kr": "[마비노기] 두유노우 유다희",
+					"jp": "[マビノギ] YOU DIEDって知ってる？",
+					"cn": "[洛奇] 你知道YOU DIED吗？",
+					"ru": "[Мабиноги] А ты знаешь «Вы погибли»?"
+				},
+				"background-color": "rgb(255, 255, 255)",
+				"img": "MABINOGI_001.png",
+				"created-at": "2023-07-28"
+			},
+			{
+				"title":{
+					"en": "[Mabinogi] Madness",
+					"kr": "[마비노기] 광기",
+					"jp": "[マビノギ] 狂気",
+					"cn": "[洛奇] 疯狂",
+					"ru": "[Мабиноги] Безумие"
+				},
+				"background-color": "rgb(255, 255, 255)",
+				"img": "MABINOGI_002.png",
+				"created-at": "2023-07-28"
+			},
+			{
+				"title":{
+					"en": "[Mabinogi] Wanna see my cat?",
+					"kr": "[마비노기] 고양이 보러 갈래?",
+					"jp": "[マビノギ] 猫を見に行かない?",
+					"cn": "[洛奇] 要不要去看猫?",
+					"ru": "[Мабиноги] Пойдём посмотрим на котиков?"
+				},
+				"background-color": "rgb(255, 255, 255)",
+				"img": "MABINOGI_003.png",
+				"created-at": "2023-08-28"
+			},
+			{
+				"title":{
+					"en": "[Mabinogi] Robot",
+					"kr": "[마비노기] 로봇",
+					"jp": "[マビノギ] ロボット",
+					"cn": "[洛奇] 机器人",
+					"ru": "[Мабиноги] робот"
+				},
+				"background-color": "rgb(255, 255, 255)",
+				"img": "MABINOGI_004.png",
+				"created-at": "2023-09-17"
+			},
+			{
+				"title":{
+					"en": "[Mabinogi] It's not poisoned",
+					"kr": "[마비노기] 독이 들어있지 않습니다",
+					"jp": "[マビノギ] 毒は入っていません",
+					"cn": "[洛奇] 这里面没有毒",
+					"ru": "[Мабиноги] Здесь нет яда"
+				},
+				"background-color": "rgb(255, 255, 255)",
+				"img": "MABINOGI_005.png",
+				"created-at": "2023-09-26"
+			},
+			{
+				"title":{
+					"en": "[Mabinogi] Slam",
+					"kr": "[마비노기] 패대기",
+					"jp": "[マビノギ] 叩きつけ",
+					"cn": "[洛奇] 重摔",
+					"ru": "[Мабиноги] Бросок о землю"
+				},
+				"background-color": "rgb(255, 255, 255)",
+				"img": "MABINOGI_006.png",
+				"created-at": "2023-09-26"
+			},
+			{
+				"title":{
+					"en": "[Mabinogi] Charity",
+					"kr": "[마비노기] 자선사업",
+					"jp": "[マビノギ] 慈善事業",
+					"cn": "[洛奇] 慈善事业",
+					"ru": "[Мабиноги] Благотворительность"
+				},
+				"background-color": "rgb(255, 255, 255)",
+				"img": "MABINOGI_007.png",
+				"created-at": "2023-09-26"
+			},
+			{
+				"title":{
+					"en": "[Mabinogi] Death sentence",
+					"kr": "[마비노기] 사형선고",
+					"jp": "[マビノギ] 死刑宣告",
+					"cn": "[洛奇] 死刑宣判",
+					"ru": "[Мабиноги] Смертный приговор"
+				},
+				"background-color": "rgb(255, 255, 255)",
+				"img": "MABINOGI_008.png",
+				"created-at": "2023-10-08"
+			},
+			{
+				"title":{
+					"en": "[Mabinogi] Magic bean",
+					"kr": "[마비노기] 마법 콩",
+					"jp": "[マビノギ] 魔法の豆",
+					"cn": "[洛奇] 魔法豆",
+					"ru": "[Мабиноги] Волшебный боб"
+				},
+				"background-color": "rgb(255, 255, 255)",
+				"img": "MABINOGI_009.png",
+				"created-at": "2023-10-08"
+			},
+			{
+				"title":{
+					"en": "[Mabinogi] The mad chef",
+					"kr": "[마비노기] 광기의 주방장",
+					"jp": "[マビノギ] 狂気の料理長",
+					"cn": "[洛奇] 疯狂的主厨",
+					"ru": "[Мабиноги] Безумный шеф-повар"
+				},
+				"background-color": "rgb(255, 255, 255)",
+				"img": "MABINOGI_010.png",
+				"created-at": "2023-10-15"
+			},
+			{
+				"title":{
+					"en": "[Mabinogi] Rookie spirit",
+					"kr": "[마비노기] 초보자 근성",
+					"jp": "[マビノギ] 初心者の根性",
+					"cn": "[洛奇] 新手的拼劲",
+					"ru": "[Мабиноги] Упорство новичка"
+				},
+				"background-color": "rgb(255, 255, 255)",
+				"img": "MABINOGI_011.png",
+				"created-at": "2023-10-15"
+			},
 			{
 				"title":{
 					"en": "[HELLDIVERS 2] Which",

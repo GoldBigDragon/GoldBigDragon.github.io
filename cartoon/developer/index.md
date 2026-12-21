@@ -2,7 +2,8 @@
 
 - Series id: developer
 - Episodes: 255 (2021-08-22 to 2025-04-27)
-- Translation status: kr 번역 완료, en Translation in progress (116/255), jp 翻訳中 (116/255), cn 翻译中 (116/255), ru Перевод: 116/255
+- Translation status: kr 번역 완료, en Translated, jp 翻訳完了, cn 翻译完成, ru Перевод завершён
+- Translation note: The original is Korean (kr). The en, jp, cn and ru versions were translated with AI, so some meaning may not come across fully.
 - Web: https://goldbigdragon.github.io/cartoon.html?series=developer
 - Cover: https://goldbigdragon.github.io/resources/img/cartoon/developer/kr/cover.png
 

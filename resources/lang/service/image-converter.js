@@ -7,18 +7,18 @@ const IMAGE_CONVERTER_LANG = {
 		"ru": "Конвертер изображений"
 	},
 	"description": {
-		"en": "Uploaded images are not recorded on the site.",
-		"kr": "업로드 된 이미지는 사이트에 기록되지 않습니다.",
-		"jp": "アップロードされた画像はサイトに記録されません。",
-		"cn": "上传的图片不会写入站点。",
-		"ru": "Загруженные изображения не будут записаны на сайте."
+		"en": "Images are converted inside your browser and never uploaded.",
+		"kr": "이미지는 브라우저 안에서만 변환되며 서버로 전송되지 않습니다.",
+		"jp": "画像はブラウザ内だけで変換され、サーバーには送信されません。",
+		"cn": "图片仅在浏览器内转换，不会上传到服务器。",
+		"ru": "Изображения конвертируются только в браузере и никуда не загружаются."
 	},
 	"container": {
-		"en": "Drag & Drop your image files here or click to select files",
-		"kr": "변환할 파일을 드래그 드랍 하세요.",
-		"jp": "画像ファイルをここにドラッグ＆ドロップするか、<br>クリックしてファイルを選択してください",
-		"cn": "将图像文件拖放到此处或单击以选择文件",
-		"ru": "Перетащите сюда файлы изображений или нажмите, чтобы выбрать файлы"
+		"en": "Drop images here, tap to select, or paste with Ctrl+V",
+		"kr": "이미지를 끌어다 놓거나, 눌러서 선택하거나, Ctrl+V로 붙여 넣으세요",
+		"jp": "画像をドラッグ＆ドロップ、タップして選択、またはCtrl+Vで貼り付けてください",
+		"cn": "拖放图片、点击选择，或按 Ctrl+V 粘贴",
+		"ru": "Перетащите изображения, нажмите для выбора или вставьте через Ctrl+V"
 	},
 	"absolute_size": {
 		"en": "Absolute Size",
@@ -180,6 +180,41 @@ const IMAGE_CONVERTER_LANG = {
 		"jp": "未対応のファイル形式です。",
 		"cn": "不支持的文件类型。",
 		"ru": "Неподдерживаемый тип файла."
+	},
+	"keep_ratio": {
+		"en": "Keep aspect ratio (fit inside)",
+		"kr": "비율 유지 (영역 안에 맞춤)",
+		"jp": "縦横比を維持（枠内に収める）",
+		"cn": "保持宽高比（适应区域）",
+		"ru": "Сохранять пропорции (вписать)"
+	},
+	"ico_multi": {
+		"en": "Include all icon sizes (16–256 px)",
+		"kr": "모든 아이콘 크기 포함 (16–256px)",
+		"jp": "すべてのアイコンサイズを含める（16–256px）",
+		"cn": "包含所有图标尺寸（16–256px）",
+		"ru": "Включить все размеры значка (16–256 px)"
+	},
+	"remove": {
+		"en": "Remove",
+		"kr": "삭제",
+		"jp": "削除",
+		"cn": "删除",
+		"ru": "Удалить"
+	},
+	"total": {
+		"en": "{n} files",
+		"kr": "파일 {n}개",
+		"jp": "ファイル {n}件",
+		"cn": "{n} 个文件",
+		"ru": "Файлов: {n}"
+	},
+	"converting": {
+		"en": "Converting {n}/{total}…",
+		"kr": "변환 중 {n}/{total}…",
+		"jp": "変換中 {n}/{total}…",
+		"cn": "正在转换 {n}/{total}…",
+		"ru": "Конвертация {n}/{total}…"
 	}
 }
 LANGUAGE_OBJECT["IMAGE_CONVERTER_LANG"] = IMAGE_CONVERTER_LANG;

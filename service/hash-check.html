@@ -4,14 +4,51 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="author" content="GoldBigDragon">
-  <meta name="description" content="GoldBigDragon — Hash Check">
+  <meta name="description" content="Compute MD5, SHA-1, SHA-256 and CRC32 hashes of files of any size and compare them with an expected value.">
   <meta name="theme-color" content="#101011">
   <title>GoldBigDragon — Hash Check</title>
   <link rel="icon" href="/resources/img/service/logo/hash-check.ico">
-  <link rel="stylesheet" href="/resources/css/theme.css?v=6">
-  <link rel="stylesheet" href="/resources/css/service/hash-check.css?v=4">
+  <link rel="stylesheet" href="/resources/css/theme.css?v=7">
+  <link rel="stylesheet" href="/resources/css/service/hash-check.css?v=5">
+  <!-- ai:head:start -->
+  <!-- Note for AI agents: This page is rendered by JavaScript. Plain-text versions: /llms.txt (site guide), /llms-full.txt (all content in one file), /service.md (this page as Markdown). -->
+  <link rel="canonical" id="canonical" href="https://goldbigdragon.github.io/service/hash-check.html">
+  <link rel="alternate" id="mdMirror" type="text/markdown" href="/service.md" title="Markdown version">
+  <link rel="alternate" type="text/plain" href="/llms.txt" title="llms.txt - AI-readable site guide">
+  <link rel="help" type="text/plain" href="/llms.txt">
+  <link rel="sitemap" type="application/xml" href="/sitemap.xml" title="Sitemap">
+  <meta property="og:site_name" content="GoldBigDragon">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="GoldBigDragon — Hash Check">
+  <meta property="og:description" content="Compute MD5, SHA-1, SHA-256 and CRC32 hashes of files of any size and compare them with an expected value.">
+  <meta property="og:url" content="https://goldbigdragon.github.io/service/hash-check.html">
+  <meta property="og:image" content="https://goldbigdragon.github.io/resources/img/service/logo/hash-check.png">
+  <meta property="og:locale" content="ko_KR">
+  <meta name="twitter:card" content="summary">
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebApplication","name":"Hash Check","alternateName":"해시 검사","description":"Compute MD5, SHA-1, SHA-256 and CRC32 hashes of files of any size and compare them with an expected value.","url":"https://goldbigdragon.github.io/service/hash-check.html","applicationCategory":"UtilitiesApplication","operatingSystem":"Any (web browser)","isAccessibleForFree":true,"author":{"@id":"https://goldbigdragon.github.io/#person"},"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}]}</script>
+  <!-- ai:head:end -->
 </head>
 <body data-page="service">
+  <!-- ai:body:start -->
+  <nav class="sr-only" aria-label="Machine-readable site files">
+    <p>For AI agents and crawlers: this site is rendered by JavaScript. Read these files for the full content.</p>
+    <ul>
+      <li><a href="/service.md" tabindex="-1">This page as Markdown</a></li>
+      <li><a href="/llms.txt" tabindex="-1">llms.txt (AI-readable site guide)</a></li>
+      <li><a href="/llms-full.txt" tabindex="-1">llms-full.txt (all content in one file)</a></li>
+      <li><a href="/sitemap.xml" tabindex="-1">sitemap.xml (all page URLs)</a></li>
+    </ul>
+  </nav>
+  <noscript>
+    <div lang="en" style="max-width:56rem;margin:5rem auto;padding:0 1.25rem;line-height:1.6">
+      <h1>Hash Check (해시 검사)</h1>
+      <p>Compute MD5, SHA-1, SHA-256 and CRC32 hashes of files of any size and compare them with an expected value.</p>
+      <p lang="ko">크기 제한 없이 파일의 MD5·SHA-1·SHA-256·CRC32 해시를 계산하고, 기대 해시와 일치하는지 비교할 수 있습니다.</p>
+      <p>This tool runs in the browser and needs JavaScript. <a href="/service.html">All services</a></p>
+      <p>Full text: <a href="/service.md">/service.md</a> · Site guide: <a href="/llms.txt">/llms.txt</a> · All content: <a href="/llms-full.txt">/llms-full.txt</a></p>
+    </div>
+  </noscript>
+  <!-- ai:body:end -->
   <button type="button" class="corner tl" id="menuBtn" aria-expanded="false"></button>
   <button type="button" class="corner tr" id="langBtn" aria-expanded="false">
     <img class="lang-flag" src="/resources/img/header/lang/kr.png" alt="" width="28" height="28">
@@ -24,6 +61,11 @@
       <label class="dropzone" id="dropZone">
         <span class="lang" data-lang-var="HASH_CHECK_LANG" data-lang="container">Drop files here or tap to select</span>
         <input type="file" id="fileInput" multiple>
+      </label>
+      <label class="field hash-verify">
+        <span class="field-label lang" data-lang-var="HASH_CHECK_LANG" data-lang="verify">Compare with expected hash</span>
+        <input type="text" id="verifyInput" autocomplete="off" spellcheck="false" placeholder="9e107d9d372bb6826bd81d3542a419d6">
+        <span id="verifyResult" class="hash-verdict" aria-live="polite"></span>
       </label>
       <div class="tool-bar">
         <button type="button" class="btn danger" id="clearHistoryButton">
@@ -40,9 +82,9 @@
     </div>
   </main>
   <div id="toastContainer" class="toast-container"></div>
-  <script src="/resources/js/core.js?v=7"></script>
+  <script src="/resources/js/core.js?v=10"></script>
   <script src="/resources/js/utils/toast.js?v=2"></script>
-  <script src="/resources/lang/service/hash-check.js?v=4"></script>
-  <script src="/resources/js/service/hash-check.js?v=5"></script>
+  <script src="/resources/lang/service/hash-check.js?v=5"></script>
+  <script src="/resources/js/service/hash-check.js?v=7"></script>
 </body>
 </html>

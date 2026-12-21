@@ -7,18 +7,18 @@ const EXIF_VIEWER_LANG = {
 		"ru": "EXIF Просмотрщик"
 	},
 	"description": {
-		"en": "Uploaded images are not recorded on the site.",
-		"kr": "업로드 된 이미지는 사이트에 기록되지 않습니다.",
-		"jp": "アップロードされた画像はサイトに記録されません。",
-		"cn": "上传的图片不会写入站点。",
-		"ru": "Загруженные изображения не будут записаны на сайте."
+		"en": "Images are read inside your browser and never uploaded. Removing metadata keeps JPEG, PNG and WebP pixels untouched; rotated photos are re-saved with the rotation applied.",
+		"kr": "이미지는 브라우저 안에서만 읽으며 서버로 전송되지 않습니다. 메타데이터 제거 시 JPEG·PNG·WebP는 화질 손실 없이 정보만 지우며, 회전 정보가 있는 사진은 회전을 적용해 다시 저장합니다.",
+		"jp": "画像はブラウザ内だけで読み込まれ、サーバーには送信されません。メタデータ削除ではJPEG・PNG・WebPの画質はそのままで、回転情報のある写真は回転を適用して保存し直します。",
+		"cn": "图片仅在浏览器内读取，不会上传到服务器。删除元数据时 JPEG、PNG、WebP 画质不变；带旋转信息的照片会应用旋转后重新保存。",
+		"ru": "Изображения читаются только в браузере и никуда не загружаются. При удалении метаданных пиксели JPEG, PNG и WebP не меняются; повёрнутые фото пересохраняются с применённым поворотом."
 	},
 	"container": {
-		"en": "Drag & Drop your image files here or click to select files",
-		"kr": "이미지 파일을 드래그 드랍 하세요.",
-		"jp": "画像ファイルをここにドラッグ＆ドロップするか、クリックしてファイルを選択してください",
-		"cn": "将图片文件拖放到此处，或点击选择文件",
-		"ru": "Перетащите сюда файлы изображений или нажмите, чтобы выбрать файлы"
+		"en": "Drop images here or tap to select",
+		"kr": "이미지를 끌어다 놓거나 눌러서 선택하세요",
+		"jp": "画像をドラッグ＆ドロップするか、タップして選択してください",
+		"cn": "拖放图片或点击选择",
+		"ru": "Перетащите изображения сюда или нажмите для выбора"
 	},
 	"clear": {
 		"en": "Clear history",
@@ -461,7 +461,7 @@ const EXIF_VIEWER_LANG = {
 		"cn": "图像唯一 ID",
 		"ru": "Уникальный идентификатор изображения"
 	},
-		"exif-ImageWidth": {
+	"exif-ImageWidth": {
 		"en": "Image Width",
 		"kr": "이미지 너비",
 		"jp": "画像の幅",
@@ -488,13 +488,6 @@ const EXIF_VIEWER_LANG = {
 		"jp": "GPS情報IFDポインタ",
 		"cn": "GPS信息IFD指针",
 		"ru": "Указатель GPS Info IFD"
-	},
-	"exif-InteroperabilityIFDPointer": {
-		"en": "Interoperability IFD Pointer",
-		"kr": "상호 운용성 IFD 포인터",
-		"jp": "相互運用性IFDポインタ",
-		"cn": "互操作性IFD指针",
-		"ru": "Указатель IFD для совместимости"
 	},
 	"exif-BitsPerSample": {
 		"en": "Bits Per Sample",
@@ -909,104 +902,6 @@ const EXIF_VIEWER_LANG = {
 		"cn": "GPS差分",
 		"ru": "Дифференциал GPS"
 	},
-	"exif-ImageWidth": {
-		"en": "Image Width",
-		"kr": "이미지 너비",
-		"jp": "画像の幅",
-		"cn": "图像宽度",
-		"ru": "Ширина изображения"
-	},
-	"exif-ImageHeight": {
-		"en": "Image Height",
-		"kr": "이미지 높이",
-		"jp": "画像の高さ",
-		"cn": "图像高度",
-		"ru": "Высота изображения"
-	},
-	"exif-BitsPerSample": {
-		"en": "Bits Per Sample",
-		"kr": "샘플당 비트 수",
-		"jp": "サンプルあたりのビット数",
-		"cn": "每个样本的位数",
-		"ru": "Биты на выборку"
-	},
-	"exif-Compression": {
-		"en": "Compression",
-		"kr": "압축",
-		"jp": "圧縮",
-		"cn": "压缩",
-		"ru": "Сжатие"
-	},
-	"exif-PhotometricInterpretation": {
-		"en": "Photometric Interpretation",
-		"kr": "광학적 해석",
-		"jp": "光学的解釈",
-		"cn": "光度解释",
-		"ru": "Фотометрическая интерпретация"
-	},
-	"exif-StripOffsets": {
-		"en": "Strip Offsets",
-		"kr": "스트립 오프셋",
-		"jp": "ストリップオフセット",
-		"cn": "条带偏移",
-		"ru": "Смещение полос"
-	},
-	"exif-Orientation": {
-		"en": "Orientation",
-		"kr": "방향",
-		"jp": "向き",
-		"cn": "方向",
-		"ru": "Ориентация"
-	},
-	"exif-SamplesPerPixel": {
-		"en": "Samples Per Pixel",
-		"kr": "픽셀당 샘플 수",
-		"jp": "ピクセルあたりのサンプル数",
-		"cn": "每个像素的样本数",
-		"ru": "Выборки на пиксель"
-	},
-	"exif-RowsPerStrip": {
-		"en": "Rows Per Strip",
-		"kr": "스트립당 행 수",
-		"jp": "ストリップあたりの行数",
-		"cn": "每条带的行数",
-		"ru": "Строк на полосу"
-	},
-	"exif-StripByteCounts": {
-		"en": "Strip Byte Counts",
-		"kr": "스트립 바이트 수",
-		"jp": "ストリップバイト数",
-		"cn": "条带字节数",
-		"ru": "Количество байт полос"
-	},
-	"exif-XResolution": {
-		"en": "X Resolution",
-		"kr": "X 해상도",
-		"jp": "X解像度",
-		"cn": "X分辨率",
-		"ru": "Разрешение по оси X"
-	},
-	"exif-YResolution": {
-		"en": "Y Resolution",
-		"kr": "Y 해상도",
-		"jp": "Y解像度",
-		"cn": "Y分辨率",
-		"ru": "Разрешение по оси Y"
-	},
-	"exif-PlanarConfiguration": {
-		"en": "Planar Configuration",
-		"kr": "평면 구성",
-		"jp": "平面構成",
-		"cn": "平面配置",
-		"ru": "Планарная конфигурация"
-	},
-	"exif-ResolutionUnit": {
-		"en": "Resolution Unit",
-		"kr": "해상도 단위",
-		"jp": "解像度単位",
-		"cn": "分辨率单位",
-		"ru": "Единица разрешения"
-	},
 	"exif-JpegIFOffset": {
 		"en": "JPEG IF Offset",
 		"kr": "JPEG IF 오프셋",
@@ -1021,37 +916,117 @@ const EXIF_VIEWER_LANG = {
 		"cn": "JPEG IF字节数",
 		"ru": "Количество байт JPEG IF"
 	},
-	"exif-YCbCrCoefficients": {
-		"en": "YCbCr Coefficients",
-		"kr": "YCbCr 계수",
-		"jp": "YCbCr係数",
-		"cn": "YCbCr系数",
-		"ru": "Коэффициенты YCbCr"
+	"unsupported": {
+		"en": "Unsupported file type.",
+		"kr": "지원하지 않는 파일 형식입니다.",
+		"jp": "未対応のファイル形式です。",
+		"cn": "不支持的文件类型。",
+		"ru": "Неподдерживаемый тип файла."
 	},
-	"exif-YCbCrSubSampling": {
-		"en": "YCbCr Sub Sampling",
-		"kr": "YCbCr 서브 샘플링",
-		"jp": "YCbCrサブサンプリング",
-		"cn": "YCbCr子采样",
-		"ru": "Подвыборка YCbCr"
+	"location": {
+		"en": "Location (map)",
+		"kr": "촬영 위치 (지도)",
+		"jp": "撮影場所（地図）",
+		"cn": "拍摄位置（地图）",
+		"ru": "Место съёмки (карта)"
 	},
-	"exif-YCbCrPositioning": {
-		"en": "YCbCr Positioning",
-		"kr": "YCbCr 위치 지정",
-		"jp": "YCbCrポジショニング",
-		"cn": "YCbCr定位",
-		"ru": "Позиционирование YCbCr"
+	"has_gps": {
+		"en": "Contains location",
+		"kr": "위치 정보 포함",
+		"jp": "位置情報あり",
+		"cn": "包含位置信息",
+		"ru": "Есть геолокация"
 	},
-	"exif-ReferenceBlackWhite": {
-		"en": "Reference Black White",
-		"kr": "참조 흑백",
-		"jp": "参照ブラックホワイト",
-		"cn": "参考黑白",
-		"ru": "Ссылочные черные и белые"
+	"has_private": {
+		"en": "Contains device/owner info",
+		"kr": "기기·소유자 정보 포함",
+		"jp": "機器・所有者情報あり",
+		"cn": "包含设备/所有者信息",
+		"ru": "Есть данные устройства/владельца"
+	},
+	"no_meta": {
+		"en": "No metadata",
+		"kr": "메타데이터 없음",
+		"jp": "メタデータなし",
+		"cn": "无元数据",
+		"ru": "Метаданных нет"
+	},
+	"strip": {
+		"en": "Remove metadata",
+		"kr": "메타데이터 제거",
+		"jp": "メタデータを削除",
+		"cn": "删除元数据",
+		"ru": "Удалить метаданные"
+	},
+	"strip_all": {
+		"en": "Remove all metadata (ZIP)",
+		"kr": "전체 메타데이터 제거 (ZIP)",
+		"jp": "すべてのメタデータを削除（ZIP）",
+		"cn": "全部删除元数据（ZIP）",
+		"ru": "Удалить все метаданные (ZIP)"
+	},
+	"stripped": {
+		"en": "Saved a copy without metadata.",
+		"kr": "메타데이터를 제거한 사본을 저장했습니다.",
+		"jp": "メタデータを削除したコピーを保存しました。",
+		"cn": "已保存不含元数据的副本。",
+		"ru": "Сохранена копия без метаданных."
+	},
+	"flash_on": {
+		"en": "Fired",
+		"kr": "발광",
+		"jp": "発光",
+		"cn": "闪光",
+		"ru": "Сработала"
+	},
+	"flash_off": {
+		"en": "Not fired",
+		"kr": "발광 안 함",
+		"jp": "発光なし",
+		"cn": "未闪光",
+		"ru": "Не сработала"
+	},
+	"exif-LensMake": {
+		"en": "Lens Make",
+		"kr": "렌즈 제조사",
+		"jp": "レンズメーカー",
+		"cn": "镜头制造商",
+		"ru": "Производитель объектива"
+	},
+	"exif-LensModel": {
+		"en": "Lens Model",
+		"kr": "렌즈 모델",
+		"jp": "レンズモデル",
+		"cn": "镜头型号",
+		"ru": "Модель объектива"
+	},
+	"exif-BodySerialNumber": {
+		"en": "Body Serial Number",
+		"kr": "본체 일련번호",
+		"jp": "本体シリアル番号",
+		"cn": "机身序列号",
+		"ru": "Серийный номер корпуса"
+	},
+	"exif-CameraOwnerName": {
+		"en": "Camera Owner",
+		"kr": "카메라 소유자",
+		"jp": "カメラ所有者",
+		"cn": "相机所有者",
+		"ru": "Владелец камеры"
+	},
+	"exif-OffsetTime": {
+		"en": "Time Zone Offset",
+		"kr": "시간대 오프셋",
+		"jp": "タイムゾーンオフセット",
+		"cn": "时区偏移",
+		"ru": "Смещение часового пояса"
+	},
+	"exif-OffsetTimeOriginal": {
+		"en": "Time Zone Offset (Original)",
+		"kr": "촬영 시간대 오프셋",
+		"jp": "撮影時タイムゾーンオフセット",
+		"cn": "拍摄时区偏移",
+		"ru": "Смещение часового пояса (съёмка)"
 	}
 }
-
-
-
-
 LANGUAGE_OBJECT["EXIF_VIEWER_LANG"] = EXIF_VIEWER_LANG;

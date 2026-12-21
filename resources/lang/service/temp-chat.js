@@ -70,11 +70,11 @@ const TEMP_CHAT_LANG = {
 	sending: { en: "Sending…", kr: "전송 중", jp: "送信中", cn: "发送中", ru: "Отправка…" },
 	attach: { en: "Image", kr: "이미지", jp: "画像", cn: "图片", ru: "Фото" },
 	imgHint: {
-		en: "Compressed to 32×32 pixels before sending.",
-		kr: "32×32 Pixel로 압축되어 전송됩니다.",
-		jp: "送信時に 32×32 ピクセルへ圧縮されます。",
-		cn: "发送前会压缩为 32×32 Pixel。",
-		ru: "Перед отправкой сжимается до 32×32 пикселей."
+		en: "You can also paste an image (Ctrl+V). Compressed to 32×32 pixels before sending.",
+		kr: "이미지를 붙여 넣을 수도 있습니다(Ctrl+V). 32×32 픽셀로 압축되어 전송됩니다.",
+		jp: "画像の貼り付け（Ctrl+V）もできます。送信時に 32×32 ピクセルへ圧縮されます。",
+		cn: "也可以粘贴图片（Ctrl+V）。发送前会压缩为 32×32 像素。",
+		ru: "Можно также вставить изображение (Ctrl+V). Перед отправкой сжимается до 32×32 пикселей."
 	},
 	removeImage: { en: "Remove image", kr: "이미지 제거", jp: "画像を削除", cn: "移除图片", ru: "Убрать фото" },
 	needImage: {

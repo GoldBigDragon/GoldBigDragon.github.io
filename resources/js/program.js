@@ -41,14 +41,23 @@
     $("searchInput").placeholder = GBD.t("search");
   }
 
+  /** 언어별 검색 대상 문자열을 한 번만 만들어 둔다. */
+  const hayCache = new Map();
+  function hay(p) {
+    const lang = GBD.getLang();
+    let row = hayCache.get(p);
+    if (!row || row.lang !== lang) {
+      row = { lang, text: [GBD.pick(p.name), GBD.pick(p.description), p.language || ""].join("\n").toLowerCase() };
+      hayCache.set(p, row);
+    }
+    return row.text;
+  }
+
   function matches(p) {
     if (state.lang && family(p.language) !== state.lang) return false;
     const q = state.query;
     if (!q) return true;
-    return GBD.pick(p.name).toLowerCase().includes(q) ||
-      GBD.pick(p.description).toLowerCase().includes(q) ||
-      String(p.language || "").toLowerCase().includes(q) ||
-      (p.tag || []).some((t) => t.toLowerCase().includes(q));
+    return hay(p).includes(q) || (p.tag || []).some((t) => t.toLowerCase().includes(q));
   }
 
   function action(href, label, icon, primary) {
@@ -109,6 +118,7 @@
     const frag = document.createDocumentFragment();
     let year = "";
     let group = null;
+    let items = null;
     LIST.filter(matches).forEach((p) => {
       const y = String(p["updated-at"] || "").slice(0, 4);
       if (y !== year) {
@@ -118,10 +128,12 @@
         const label = document.createElement("h2");
         label.className = "px-year-label";
         label.textContent = y;
-        group.appendChild(label);
+        items = document.createElement("div");
+        items.className = "px-items";
+        group.append(label, items);
         frag.appendChild(group);
       }
-      group.appendChild(entry(p));
+      items.appendChild(entry(p));
     });
     if (!frag.childNodes.length) {
       const e = document.createElement("p");
@@ -135,9 +147,10 @@
   document.addEventListener("DOMContentLoaded", () => {
     const input = $("searchInput");
     input.insertAdjacentHTML("beforebegin", GBD.ICON.search);
+    const renderSoon = GBD.perFrame(render);
     input.addEventListener("input", () => {
       state.query = input.value.trim().toLowerCase();
-      render();
+      renderSoon();
     });
     $("langBar").addEventListener("click", (e) => {
       const b = e.target.closest("[data-lang]");

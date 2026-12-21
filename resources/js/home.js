@@ -107,8 +107,12 @@
       const cap = document.createElement("span");
       cap.innerHTML = GBD.safeHtml(GBD.pick(item["logo-title"]));
       btn.append(img, cap);
-      btn.addEventListener("click", () => showDetail(category, index));
+      btn.dataset.index = String(index);
       grid.appendChild(btn);
+    });
+    grid.addEventListener("click", (e) => {
+      const b = e.target.closest("[data-index]");
+      if (b) showDetail(category, +b.dataset.index);
     });
     body.replaceChildren(grid);
   }

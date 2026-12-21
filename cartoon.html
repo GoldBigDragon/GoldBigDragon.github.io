@@ -4,14 +4,51 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="author" content="GoldBigDragon">
-  <meta name="description" content="GoldBigDragon — Cartoon">
+  <meta name="description" content="Comic series by GoldBigDragon: Developer Chat Room (개발자 채팅방, 255 episodes), Gameplay (게임플레이, 27 episodes). Scene descriptions and dialogue in five languages.">
   <meta name="theme-color" content="#101011">
   <title>GoldBigDragon — Cartoon</title>
   <link rel="icon" href="/resources/img/favicon.ico">
   <link rel="stylesheet" href="/resources/css/theme.css?v=7">
-  <link rel="stylesheet" href="/resources/css/pages/cartoon.css?v=1">
+  <link rel="stylesheet" href="/resources/css/pages/cartoon.css?v=4">
+  <!-- ai:head:start -->
+  <!-- Note for AI agents: This page is rendered by JavaScript. Plain-text versions: /llms.txt (site guide), /llms-full.txt (all content in one file), /cartoon/index.md (this page as Markdown). -->
+  <link rel="canonical" id="canonical" href="https://goldbigdragon.github.io/cartoon.html">
+  <link rel="alternate" id="mdMirror" type="text/markdown" href="/cartoon/index.md" title="Markdown version">
+  <link rel="alternate" type="text/plain" href="/llms.txt" title="llms.txt - AI-readable site guide">
+  <link rel="help" type="text/plain" href="/llms.txt">
+  <link rel="sitemap" type="application/xml" href="/sitemap.xml" title="Sitemap">
+  <meta property="og:site_name" content="GoldBigDragon">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="GoldBigDragon — Cartoon">
+  <meta property="og:description" content="Comic series by GoldBigDragon: Developer Chat Room (개발자 채팅방, 255 episodes), Gameplay (게임플레이, 27 episodes). Scene descriptions and dialogue in five languages.">
+  <meta property="og:url" content="https://goldbigdragon.github.io/cartoon.html">
+  <meta property="og:image" content="https://goldbigdragon.github.io/resources/img/cartoon/developer/kr/cover.png">
+  <meta property="og:locale" content="ko_KR">
+  <meta name="twitter:card" content="summary">
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"CollectionPage","url":"https://goldbigdragon.github.io/cartoon.html","name":"GoldBigDragon Cartoon","author":{"@id":"https://goldbigdragon.github.io/#person"},"hasPart":[{"@type":"ComicSeries","name":"Developer Chat Room","alternateName":"개발자 채팅방","author":{"@id":"https://goldbigdragon.github.io/#person"},"url":"https://goldbigdragon.github.io/cartoon.html?series=developer","inLanguage":["ko","en","ja","zh","ru"],"startDate":"2021-08-22","endDate":"2025-04-27","image":"https://goldbigdragon.github.io/resources/img/cartoon/developer/kr/cover.png"},{"@type":"ComicSeries","name":"Gameplay","alternateName":"게임플레이","author":{"@id":"https://goldbigdragon.github.io/#person"},"url":"https://goldbigdragon.github.io/cartoon.html?series=gameplay","inLanguage":["ko","en","ja","zh","ru"],"startDate":"2022-03-15","endDate":"2024-10-06","image":"https://goldbigdragon.github.io/resources/img/cartoon/gameplay/kr/cover.png"}]}]}</script>
+  <!-- ai:head:end -->
 </head>
 <body data-page="cartoon">
+  <!-- ai:body:start -->
+  <nav class="sr-only" aria-label="Machine-readable site files">
+    <p>For AI agents and crawlers: this site is rendered by JavaScript. Read these files for the full content.</p>
+    <ul>
+      <li><a href="/cartoon/index.md" tabindex="-1">This page as Markdown</a></li>
+      <li><a href="/llms.txt" tabindex="-1">llms.txt (AI-readable site guide)</a></li>
+      <li><a href="/llms-full.txt" tabindex="-1">llms-full.txt (all content in one file)</a></li>
+      <li><a href="/sitemap.xml" tabindex="-1">sitemap.xml (all page URLs)</a></li>
+    </ul>
+  </nav>
+  <noscript>
+    <div lang="en" style="max-width:56rem;margin:5rem auto;padding:0 1.25rem;line-height:1.6">
+      <h1>Cartoon</h1>
+      <p>Webtoon-style comics. Every episode has a plain-text mirror with the scene description and the full dialogue in Korean, English, Japanese, Chinese and Russian.</p>
+      <ul><li><a href="/cartoon.html?series=developer">Developer Chat Room (개발자 채팅방)</a>: 255 episodes, 2021-08-22 to 2025-04-27 (<a href="/cartoon/developer/index.md">episode list with text</a>)</li><li><a href="/cartoon.html?series=gameplay">Gameplay (게임플레이)</a>: 27 episodes, 2022-03-15 to 2024-10-06 (<a href="/cartoon/gameplay/index.md">episode list with text</a>)</li></ul>
+      <p>Episode URL: /cartoon.html?series={id}&amp;ep={n}. Text mirror: /cartoon/{id}/{NNNN}.md</p>
+      <p>Full text: <a href="/cartoon/index.md">/cartoon/index.md</a> · Site guide: <a href="/llms.txt">/llms.txt</a> · All content: <a href="/llms-full.txt">/llms-full.txt</a></p>
+    </div>
+  </noscript>
+  <!-- ai:body:end -->
   <button type="button" class="corner tl" id="menuBtn" aria-expanded="false"></button>
   <button type="button" class="corner tr" id="langBtn" aria-expanded="false">
     <img class="lang-flag" src="/resources/img/header/lang/kr.png" alt="" width="28" height="28">
@@ -34,6 +71,7 @@
           <p class="eyebrow" id="seriesStatus"></p>
           <h1 id="seriesTitle"></h1>
           <p class="cx-hero-meta" id="seriesMeta"></p>
+          <p class="cx-ai-note" id="seriesAiNote" hidden></p>
           <div class="cx-hero-actions" id="seriesActions"></div>
         </div>
       </div>
@@ -64,9 +102,15 @@
         <button type="button" class="cx-zone prev" id="zonePrev" tabindex="-1"></button>
         <button type="button" class="cx-zone next" id="zoneNext" tabindex="-1"></button>
       </figure>
+      <p class="cx-ai-note" id="readerAiNote" hidden></p>
       <p class="cx-desc" id="pageDesc" hidden></p>
+      <details class="cx-script" id="pageScript" hidden>
+        <summary data-i18n="cxScript">Scene description &amp; dialogue</summary>
+        <div id="scriptBody"></div>
+      </details>
       <div class="cx-foot">
         <time id="readerDate"></time>
+        <button type="button" class="cx-tts" id="ttsBtn" aria-pressed="false" hidden></button>
         <a id="mdLink" type="text/markdown" data-i18n="cxText">Text version</a>
       </div>
       <nav class="cx-reader-nav" id="readerNav">
@@ -77,8 +121,9 @@
     </section>
   </main>
 
-  <script src="/resources/js/core.js?v=8"></script>
+  <script src="/resources/js/core.js?v=10"></script>
   <script src="/resources/data/cartoon/cartoon_list.js"></script>
-  <script src="/resources/js/cartoon.js?v=7"></script>
+  <script src="/resources/js/cartoon.js?v=10"></script>
+  <script src="/resources/js/cartoon-ai-note.js?v=1"></script>
 </body>
 </html>

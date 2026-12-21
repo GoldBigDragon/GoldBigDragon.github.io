@@ -197,25 +197,33 @@
     const nav = inspectNavigator();
     if (nav.strong) {
       guessedLang = nav.strong;
+      langCache = null;
       setCookie(COOKIE, nav.strong, 31);
       return;
     }
     guessedLang = nav.hasEn ? "en" : "kr";
+    langCache = null;
     detectFromIP().then(function (ipLang) {
       if (getCookie(COOKIE)) return;
       const lang = ipLang || guessedLang || "kr";
       guessedLang = lang;
+      langCache = null;
       setCookie(COOKIE, lang, 31);
       applyI18n();
       document.dispatchEvent(new CustomEvent("gbd:lang", { detail: lang }));
     });
   }
 
+  /** 쿠키 파싱 결과를 캐시해 t()·pick() 반복 호출 비용을 줄인다. */
+  let langCache = null;
+  let langCookie = null;
   function getLang() {
+    const raw = document.cookie;
+    if (langCache && raw === langCookie) return langCache;
     const v = getCookie(COOKIE);
-    if (LANGS.includes(v)) return v;
-    if (guessedLang && LANGS.includes(guessedLang)) return guessedLang;
-    return "kr";
+    langCookie = raw;
+    langCache = LANGS.includes(v) ? v : guessedLang && LANGS.includes(guessedLang) ? guessedLang : "kr";
+    return langCache;
   }
   function t(key) {
     const row = I18N[key];
@@ -228,25 +236,29 @@
     return obj[getLang()] || obj.en || "";
   }
 
+  /** 사이트 언어 코드를 BCP 47 태그로 바꾼다(html lang용). */
+  const HTML_LANG = { kr: "ko", jp: "ja", cn: "zh" };
+
+  /** data-i18n·.lang·.lang-src 요소를 한 번의 DOM 탐색으로 현재 언어로 갱신한다. */
   function applyI18n(root) {
     const lang = getLang();
     global.NOW_LANG = lang;
-    (root || document).querySelectorAll("[data-i18n]").forEach((el) => {
-      el.textContent = t(el.getAttribute("data-i18n"));
-    });
-    document.documentElement.lang = lang === "kr" ? "ko" : lang;
-    (root || document).querySelectorAll(".lang").forEach((el) => {
-      try {
-        const bag = LANGUAGE_OBJECT[el.dataset.langVar];
-        if (bag && bag[el.dataset.lang]) el.innerHTML = bag[el.dataset.lang][lang];
-      } catch (_) {}
-    });
-    (root || document).querySelectorAll(".lang-src").forEach((el) => {
-      try {
-        const bag = LANGUAGE_OBJECT[el.dataset.langVar];
-        if (bag && bag[el.dataset.lang]) el.src = bag[el.dataset.lang][lang];
-      } catch (_) {}
-    });
+    document.documentElement.lang = HTML_LANG[lang] || lang;
+    const nodes = (root || document).querySelectorAll("[data-i18n], .lang, .lang-src");
+    for (let i = 0; i < nodes.length; i++) {
+      const el = nodes[i];
+      const key = el.getAttribute("data-i18n");
+      if (key !== null) {
+        const text = t(key);
+        if (el.textContent !== text) el.textContent = text;
+        continue;
+      }
+      const bag = LANGUAGE_OBJECT[el.dataset.langVar];
+      const row = bag && bag[el.dataset.lang];
+      if (!row) continue;
+      if (el.classList.contains("lang")) el.innerHTML = row[lang];
+      else el.src = row[lang];
+    }
     paintLangBtn();
   }
 
@@ -290,6 +302,19 @@
       });
     });
     return t.innerHTML;
+  }
+
+  /** 같은 프레임 안의 반복 호출을 한 번으로 합친다(검색 입력 등). */
+  function perFrame(fn) {
+    let queued = false;
+    return function () {
+      if (queued) return;
+      queued = true;
+      requestAnimationFrame(() => {
+        queued = false;
+        fn();
+      });
+    };
   }
 
   const loadedScripts = new Map();
@@ -386,7 +411,7 @@
   }
 
   function closeOverlays() {
-    document.querySelectorAll(".overlay").forEach((el) => el.classList.remove("is-open"));
+    document.querySelectorAll(".overlay.is-open").forEach((el) => el.classList.remove("is-open"));
     document.getElementById("menuBtn")?.setAttribute("aria-expanded", "false");
     document.getElementById("langBtn")?.setAttribute("aria-expanded", "false");
   }
@@ -483,6 +508,7 @@
     escapeHtml,
     safeHtml,
     loadScript,
+    perFrame,
     mountChrome,
     closeOverlays,
     currentPage,

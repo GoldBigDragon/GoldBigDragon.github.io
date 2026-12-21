@@ -1,8 +1,19 @@
-/* EXIF viewer uses shared tool styles in theme.css */
 .exif-card h3 {
   font-family: var(--font-body);
   font-size: var(--text-base);
   letter-spacing: 0;
   word-break: break-all;
-  margin-bottom: var(--space-2);
+  margin-bottom: var(--space-1);
 }
+.exif-flags { display: flex; flex-wrap: wrap; gap: 6px; }
+.exif-flags:empty { display: none; }
+.exif-badge {
+  font-size: var(--text-xs);
+  padding: 3px 10px;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--border);
+}
+.exif-badge.is-warn { color: #f0b35a; border-color: color-mix(in oklab, #f0b35a 50%, transparent); }
+.exif-badge.is-ok { color: #6fbf73; border-color: color-mix(in oklab, #6fbf73 50%, transparent); }
+.exif-empty { padding: 10px 12px; }
+.exif-actions { display: flex; flex-wrap: wrap; gap: var(--space-2); }

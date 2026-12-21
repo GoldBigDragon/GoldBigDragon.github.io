@@ -6,4 +6,4 @@ Each episode has a web URL `cartoon.html?series={id}&ep={n}` and a Markdown mirr
 | Series | Id | Episodes | Index |
 | --- | --- | --- | --- |
 | 개발자 채팅방 / Developer Chat Room | developer | 255 | [index](./developer/index.md) |
-| 게임플레이 / Gameplay | gameplay | 1 | [index](./gameplay/index.md) |
+| 게임플레이 / Gameplay | gameplay | 27 | [index](./gameplay/index.md) |

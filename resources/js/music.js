@@ -112,14 +112,19 @@
     $("shuffleAll").title = GBD.t("mxShuffle");
   }
 
+  /** 언어별 검색 대상 문자열을 곡마다 한 번만 만들어 둔다. */
+  function hay(t) {
+    const lang = GBD.getLang();
+    if (t._hayLang !== lang) {
+      t._hayLang = lang;
+      t._hay = [GBD.pick(t.title), GBD.pick(t.playlistTitle), t["composed-with"] || ""].concat(t.tag || []).join("\n").toLowerCase();
+    }
+    return t._hay;
+  }
+
   function matches(t, q) {
     if (!q) return true;
-    return (
-      GBD.pick(t.title).toLowerCase().includes(q) ||
-      GBD.pick(t.playlistTitle).toLowerCase().includes(q) ||
-      String(t["composed-with"] || "").toLowerCase().includes(q) ||
-      (t.tag || []).some((x) => x.toLowerCase().includes(q))
-    );
+    return hay(t).includes(q);
   }
 
   function renderTracks() {
@@ -360,11 +365,17 @@
       $("seek").max = String(Math.floor(audio.duration) || 0);
       $("durTime").textContent = fmt(audio.duration);
     });
+    const seek = $("seek");
+    const curTime = $("curTime");
+    let shownSec = -1;
     audio.addEventListener("timeupdate", () => {
-      if (state.seeking) return;
-      $("seek").value = String(Math.floor(audio.currentTime));
-      $("curTime").textContent = fmt(audio.currentTime);
+      const sec = Math.floor(audio.currentTime);
+      if (state.seeking || sec === shownSec) return;
+      shownSec = sec;
+      seek.value = String(sec);
+      curTime.textContent = fmt(sec);
     });
+    audio.addEventListener("emptied", () => { shownSec = -1; });
 
     $("seek").addEventListener("input", (e) => {
       state.seeking = true;
@@ -373,9 +384,12 @@
     $("seek").addEventListener("change", (e) => {
       if (audio.src) audio.currentTime = +e.target.value;
       state.seeking = false;
+      shownSec = -1;
     });
     $("volume").addEventListener("input", (e) => {
       audio.volume = +e.target.value;
+    });
+    $("volume").addEventListener("change", (e) => {
       try { localStorage.setItem(VOL_KEY, e.target.value); } catch (_) {}
     });
 
@@ -395,9 +409,10 @@
       if (t === current()) toggle();
       else playList(state.visible, +row.dataset.index);
     });
+    const renderTracksSoon = GBD.perFrame(renderTracks);
     $("trackSearch").addEventListener("input", (e) => {
       state.query = e.target.value.trim();
-      renderTracks();
+      renderTracksSoon();
     });
     $("playAll").addEventListener("click", () => playList(state.visible, 0));
     $("shuffleAll").addEventListener("click", () => playList(state.visible, 0, true));

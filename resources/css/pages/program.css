@@ -16,8 +16,8 @@
   display: grid;
   grid-template-columns: 5rem minmax(0, 1fr);
   column-gap: var(--space-5);
-  row-gap: var(--space-4);
 }
+.px-items { display: grid; gap: var(--space-4); min-width: 0; }
 .px-year::before {
   content: "";
   position: absolute;
@@ -29,7 +29,6 @@
 }
 .px-year:last-child::before { bottom: 0; }
 .px-year-label {
-  grid-row: 1 / span 99;
   position: sticky;
   top: var(--space-4);
   align-self: start;
@@ -38,7 +37,6 @@
   color: var(--gold);
 }
 .px-entry {
-  grid-column: 2;
   position: relative;
   display: grid;
   grid-template-columns: 64px minmax(0, 1fr);
@@ -88,9 +86,9 @@
 .px-actions .btn svg { width: 16px; height: 16px; }
 
 @media (max-width: 640px) {
-  .px-year { grid-template-columns: 1fr; }
+  .px-year { grid-template-columns: 1fr; row-gap: var(--space-4); }
   .px-year::before, .px-entry::before { display: none; }
-  .px-year-label { grid-row: auto; position: static; font-size: var(--text-lg); border-bottom: 1px solid var(--border); padding-bottom: var(--space-2); }
-  .px-entry { grid-column: 1; grid-template-columns: 48px minmax(0, 1fr); padding: var(--space-4); }
+  .px-year-label { position: static; font-size: var(--text-lg); border-bottom: 1px solid var(--border); padding-bottom: var(--space-2); }
+  .px-entry { grid-template-columns: 48px minmax(0, 1fr); padding: var(--space-4); }
   .px-icon { width: 48px; height: 48px; }
 }

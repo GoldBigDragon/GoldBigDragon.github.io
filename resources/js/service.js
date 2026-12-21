@@ -37,13 +37,23 @@
     $("tagBar").replaceChildren(chip(GBD.t("sxAll"), ""), ...TAGS.map((t) => chip("#" + t, t)));
   }
 
+  /** 언어별 검색 대상 문자열을 한 번만 만들어 둔다. */
+  const hayCache = new Map();
+  function hay(s) {
+    const lang = GBD.getLang();
+    let row = hayCache.get(s);
+    if (!row || row.lang !== lang) {
+      row = { lang, text: `${GBD.pick(s.name)}\n${GBD.pick(s.description)}`.toLowerCase() };
+      hayCache.set(s, row);
+    }
+    return row.text;
+  }
+
   function matches(s) {
     if (state.tag && !(s.tag || []).includes(state.tag)) return false;
     const q = state.query;
     if (!q) return true;
-    return GBD.pick(s.name).toLowerCase().includes(q) ||
-      GBD.pick(s.description).toLowerCase().includes(q) ||
-      (s.tag || []).some((t) => t.includes(q));
+    return hay(s).includes(q) || (s.tag || []).some((t) => t.includes(q));
   }
 
   function render() {
@@ -92,9 +102,10 @@
     const input = $("searchInput");
     input.insertAdjacentHTML("beforebegin", GBD.ICON.search);
     input.placeholder = GBD.t("search");
+    const renderSoon = GBD.perFrame(render);
     input.addEventListener("input", () => {
       state.query = input.value.trim().toLowerCase();
-      render();
+      renderSoon();
     });
     $("tagBar").addEventListener("click", (e) => {
       const b = e.target.closest("[data-tag]");

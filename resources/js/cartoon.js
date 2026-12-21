@@ -14,14 +14,23 @@
     cxCount: { en: "{n} episodes", kr: "총 {n}화", jp: "全{n}話", cn: "共{n}话", ru: "Выпусков: {n}" },
     cxEp: { en: "Ep. {n}", kr: "{n}화", jp: "第{n}話", cn: "第{n}话", ru: "Вып. {n}" },
     cxText: { en: "Text version (.md)", kr: "텍스트 버전(.md)", jp: "テキスト版(.md)", cn: "文本版(.md)", ru: "Текстовая версия (.md)" },
-    cxLast: { en: "Last update {d}", kr: "최근 업데이트 {d}", jp: "最終更新 {d}", cn: "最近更新 {d}", ru: "Обновлено {d}" }
+    cxLast: { en: "Last update {d}", kr: "최근 업데이트 {d}", jp: "最終更新 {d}", cn: "最近更新 {d}", ru: "Обновлено {d}" },
+    cxListen: { en: "Listen", kr: "듣기", jp: "読み上げ", cn: "朗读", ru: "Слушать" },
+    cxStop: { en: "Stop", kr: "정지", jp: "停止", cn: "停止", ru: "Стоп" },
+    cxScript: { en: "Scene description & dialogue", kr: "장면 설명·대사", jp: "場面説明・セリフ", cn: "场景说明与台词", ru: "Описание и реплики" }
   });
 
   const $ = (id) => document.getElementById(id);
   const fmt = (key, map) => GBD.t(key).replace(/\{(\w)\}/g, (_, k) => map[k]);
   const STORE = "gbd:cx:";
-  const state = { series: -1, ep: -1, sort: "desc", query: "", listKey: "" };
+  const state = { series: -1, ep: -1, sort: "desc", query: "", listKey: "", token: 0 };
+  const VOICE = { kr: "ko-KR", en: "en-US", jp: "ja-JP", cn: "zh-CN", ru: "ru-RU" };
+  const TTS = "speechSynthesis" in window;
+  /** 화별 대본 요청 캐시(uid/파일 → Promise). */
+  const scripts = new Map();
+  const SCRIPT_CACHE = 16;
   let preload = null;
+  let speech = "";
 
   function img(uid, file) {
     return `/resources/img/cartoon/${uid}/${GBD.getLang()}/${file}`;
@@ -35,6 +44,80 @@
   function mirrorUrl(uid, n) {
     return `/cartoon/${encodeURIComponent(uid)}/${String(n + 1).padStart(4, "0")}.md`;
   }
+  /** 화별 대본(장면 설명·대사·주석)을 내려받는다. 최근 SCRIPT_CACHE화만 메모리에 둔다. */
+  function loadScript(uid, file) {
+    const key = `${uid}/${file.replace(/\.[^.]+$/, "")}`;
+    let p = scripts.get(key);
+    if (p) scripts.delete(key);
+    else {
+      p = fetch(`/resources/data/cartoon/script/${key}.json`)
+        .then((r) => (r.ok ? r.json() : null))
+        .catch(() => null);
+      if (scripts.size >= SCRIPT_CACHE) scripts.delete(scripts.keys().next().value);
+    }
+    scripts.set(key, p);
+    return p;
+  }
+
+  function stopSpeech() {
+    if (TTS && speech) speechSynthesis.cancel();
+    speech = "";
+    $("ttsBtn").textContent = GBD.t("cxListen");
+    $("ttsBtn").setAttribute("aria-pressed", "false");
+  }
+
+  /** 문장 단위로 나눠 읽는다(긴 발화가 중간에 끊기는 브라우저 대응). */
+  function speak(text, lang) {
+    stopSpeech();
+    const voices = speechSynthesis.getVoices();
+    const code = VOICE[lang] || "en-US";
+    const voice = voices.find((v) => v.lang === code) || voices.find((v) => v.lang.startsWith(code.slice(0, 2)));
+    const parts = text.match(/[^.!?。！？]+[.!?。！？]*["”」』»]?\s*/g) || [text];
+    speech = text;
+    parts.forEach((t, k) => {
+      const u = new SpeechSynthesisUtterance(t.trim());
+      u.lang = code;
+      if (voice) u.voice = voice;
+      if (k === parts.length - 1) u.onend = u.onerror = () => { if (speech === text) stopSpeech(); };
+      speechSynthesis.speak(u);
+    });
+    $("ttsBtn").textContent = GBD.t("cxStop");
+    $("ttsBtn").setAttribute("aria-pressed", "true");
+  }
+
+  /** 대본을 대체 텍스트·설명 패널·읽어 주기 버튼에 반영한다. */
+  function applyScript(sc, label) {
+    const lang = GBD.getLang();
+    const desc = sc && sc.desc ? sc.desc[lang] || sc.desc.en || "" : "";
+    $("pageImage").alt = desc ? `${label}. ${desc}` : label;
+    $("ttsBtn").hidden = !TTS || !desc;
+    $("ttsBtn").dataset.text = desc ? `${label}. ${desc}` : "";
+    const box = $("pageScript");
+    box.hidden = !desc;
+    if (!desc) return;
+    const body = document.createDocumentFragment();
+    const p = document.createElement("p");
+    p.textContent = desc;
+    body.appendChild(p);
+    const lines = (sc.lines || []).map((x) => x[lang]).filter(Boolean);
+    if (lines.length) {
+      const ol = document.createElement("ol");
+      lines.forEach((t) => {
+        const li = document.createElement("li");
+        li.textContent = t;
+        ol.appendChild(li);
+      });
+      body.appendChild(ol);
+    }
+    ((sc.notes && sc.notes[lang]) || []).forEach((t) => {
+      const n = document.createElement("p");
+      n.className = "cx-note";
+      n.textContent = `※ ${t}`;
+      body.appendChild(n);
+    });
+    $("scriptBody").replaceChildren(body);
+  }
+
   function lastRead(uid) {
     try {
       const v = parseInt(localStorage.getItem(STORE + uid), 10);
@@ -120,7 +203,17 @@
     renderEpisodes();
   }
 
+  /** 검색용 소문자 제목을 화·언어별로 한 번만 만든다. */
+  function lower(p, lang, title) {
+    if (p._lowLang !== lang) {
+      p._lowLang = lang;
+      p._low = title.toLowerCase();
+    }
+    return p._low;
+  }
+
   function renderEpisodes() {
+    if (state.series < 0) return;
     const s = CARTOON_LIST[state.series];
     const lang = GBD.getLang();
     const key = `${s.uid}|${lang}|${state.sort}|${state.query}`;
@@ -134,7 +227,7 @@
       const i = state.sort === "desc" ? n - 1 - k : k;
       const p = s.pages[i];
       const title = GBD.pick(p.title);
-      if (q && !title.toLowerCase().includes(q) && String(i + 1) !== q) continue;
+      if (q && !lower(p, lang, title).includes(q) && String(i + 1) !== q) continue;
       const li = document.createElement("li");
       const a = document.createElement("a");
       a.href = epUrl(s.uid, i);
@@ -185,8 +278,14 @@
     $("readerBack").href = seriesUrl(s.uid);
     $("readerBack").setAttribute("aria-label", GBD.t("cxList"));
     const image = $("pageImage");
+    const label = `${fmt("cxEp", { n: i + 1 })} ${title}`;
     image.src = img(s.uid, p.img);
-    image.alt = `${fmt("cxEp", { n: i + 1 })} ${title}`;
+    image.alt = label;
+    stopSpeech();
+    $("ttsBtn").hidden = true;
+    $("pageScript").hidden = true;
+    const token = ++state.token;
+    loadScript(s.uid, p.img).then((sc) => { if (token === state.token) applyScript(sc, label); });
     $("stage").style.background = p["background-color"] || "";
     const desc = p.description ? GBD.pick(p.description) : "";
     $("pageDesc").hidden = !desc;
@@ -209,6 +308,7 @@
 
   function route() {
     const r = parseRoute();
+    if (r.ep < 0) stopSpeech();
     const changedView = r.series !== state.series || (r.ep < 0) !== (state.ep < 0);
     state.series = r.series;
     state.ep = r.ep;
@@ -242,21 +342,26 @@
     route();
   }
 
+  /** 현재 시리즈·화에 맞춰 canonical 주소와 .md 미러 링크를 갱신한다. */
   function syncMirror() {
-    let el = document.getElementById("mdMirror");
-    if (state.ep < 0) {
-      if (el) el.remove();
-      return;
-    }
+    const uid = state.series >= 0 ? encodeURIComponent(CARTOON_LIST[state.series].uid) : "";
+    const md = state.ep >= 0 ? mirrorUrl(CARTOON_LIST[state.series].uid, state.ep) : uid ? `/cartoon/${uid}/index.md` : "/cartoon/index.md";
+    const query = state.ep >= 0 ? epUrl(CARTOON_LIST[state.series].uid, state.ep) : uid ? `?series=${uid}` : "";
+    headLink("mdMirror", "alternate", md).type = "text/markdown";
+    headLink("canonical", "canonical", `https://goldbigdragon.github.io/cartoon.html${query}`);
+    if (state.ep >= 0) $("mdLink").href = md;
+  }
+
+  function headLink(id, rel, href) {
+    let el = document.getElementById(id);
     if (!el) {
       el = document.createElement("link");
-      el.id = "mdMirror";
-      el.rel = "alternate";
-      el.type = "text/markdown";
+      el.id = id;
+      el.rel = rel;
       document.head.appendChild(el);
     }
-    el.href = mirrorUrl(CARTOON_LIST[state.series].uid, state.ep);
-    $("mdLink").href = el.href;
+    el.href = href;
+    return el;
   }
 
   function step(delta) {
@@ -281,9 +386,10 @@
       e.preventDefault();
       go(url.href, a.id === "prevEp" || a.id === "nextEp");
     });
+    const renderEpisodesSoon = GBD.perFrame(renderEpisodes);
     $("episodeSearch").addEventListener("input", (e) => {
       state.query = e.target.value.trim();
-      renderEpisodes();
+      renderEpisodesSoon();
     });
     document.querySelectorAll("[data-sort]").forEach((b) => {
       b.addEventListener("click", () => {
@@ -292,6 +398,11 @@
         renderEpisodes();
       });
     });
+    $("ttsBtn").addEventListener("click", (e) => {
+      if (speech) stopSpeech();
+      else speak(e.currentTarget.dataset.text, GBD.getLang());
+    });
+    window.addEventListener("pagehide", stopSpeech);
     $("zonePrev").addEventListener("click", () => step(-1));
     $("zoneNext").addEventListener("click", () => step(1));
     $("epRange").addEventListener("input", (e) => {
