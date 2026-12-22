@@ -105,6 +105,13 @@ const TEMP_CHAT_LANG = {
 		cn: "聊天室尚未创建，或因超过3天没有消息而关闭。",
 		ru: "Комната не создана или закрыта после 3 дней без сообщений."
 	},
+	relayDown: {
+		en: "Sending is temporarily unavailable. Please try again later.",
+		kr: "지금은 메시지를 보낼 수 없습니다. 잠시 후 다시 시도해 주세요.",
+		jp: "現在メッセージを送信できません。しばらくしてから再度お試しください。",
+		cn: "暂时无法发送消息，请稍后再试。",
+		ru: "Отправка временно недоступна. Попробуйте позже."
+	},
 	rateLimit: {
 		en: "Too many posts. Please wait a minute.",
 		kr: "요청이 너무 많습니다. 잠시 후 다시 시도해주세요.",
