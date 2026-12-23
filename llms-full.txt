@@ -2957,6 +2957,7 @@ Free browser-based tools. Web: https://goldbigdragon.github.io/service.html
 - URL: https://goldbigdragon.github.io/service/image-converter.html
 - Tags: image, convert, compress, editor, ico, favicon
 - Created: 2024-10-06, updated: 2026-12-21
+- AI use: goldbigdragon-tools plugin for Claude Code, command image (https://goldbigdragon.github.io/llms.txt)
 
 - 한국어: 이미지 변환 — 이미지를 PNG·JPEG·WebP·다중 크기 ICO로 변환하고, 비율을 유지한 채 크기를 바꾸거나 용량을 줄이고 배경을 제거할 수 있습니다. Ctrl+V 붙여 넣기도 지원합니다.
 - English: Image Converter — Convert images to PNG, JPEG, WebP or multi-size ICO, resize with aspect ratio kept, compress, or remove backgrounds. Paste with Ctrl+V.
@@ -2969,6 +2970,7 @@ Free browser-based tools. Web: https://goldbigdragon.github.io/service.html
 - URL: https://goldbigdragon.github.io/service/pdf-editor.html
 - Tags: pdf, convert, editor, merge, image
 - Created: 2024-10-09, updated: 2026-12-21
+- AI use: goldbigdragon-tools plugin for Claude Code, command pdf-merge, pdf-pages, pdf-png (https://goldbigdragon.github.io/llms.txt)
 
 - 한국어: PDF 편집 — 여러 PDF와 이미지를 하나의 PDF로 합치고, 페이지 순서 변경·회전·삭제를 하거나 페이지를 PNG 이미지로 내보낼 수 있습니다.
 - English: PDF Editor — Merge PDFs and images into one PDF, reorder, rotate or delete pages, or export pages as PNG images.
@@ -2981,6 +2983,7 @@ Free browser-based tools. Web: https://goldbigdragon.github.io/service.html
 - URL: https://goldbigdragon.github.io/service/hash-check.html
 - Tags: md5, sha1, sha256, crc32, forensic, hash
 - Created: 2024-10-15, updated: 2026-12-21
+- AI use: goldbigdragon-tools plugin for Claude Code, command hash (https://goldbigdragon.github.io/llms.txt)
 
 - 한국어: 해시 검사 — 크기 제한 없이 파일의 MD5·SHA-1·SHA-256·CRC32 해시를 계산하고, 기대 해시와 일치하는지 비교할 수 있습니다.
 - English: Hash Check — Compute MD5, SHA-1, SHA-256 and CRC32 hashes of files of any size and compare them with an expected value.
@@ -2993,6 +2996,7 @@ Free browser-based tools. Web: https://goldbigdragon.github.io/service.html
 - URL: https://goldbigdragon.github.io/service/exif-viewer.html
 - Tags: image, viewer, exif, gps, location, forensic, privacy
 - Created: 2024-11-01, updated: 2026-12-21
+- AI use: goldbigdragon-tools plugin for Claude Code, command exif, strip (https://goldbigdragon.github.io/llms.txt)
 
 - 한국어: EXIF 뷰어 — 카메라·렌즈·촬영 위치(지도) 등 이미지의 EXIF 정보를 확인하고, 공유 전에 사진의 메타데이터를 제거할 수 있습니다.
 - English: EXIF Viewer — View EXIF metadata such as camera, lens and GPS location on a map, and remove metadata from photos before sharing.

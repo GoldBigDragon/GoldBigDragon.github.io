@@ -17,6 +17,33 @@ Notes for AI agents:
 - [Services](https://goldbigdragon.github.io/service.md): Every browser tool with its description in five languages.
 - [Cartoon](https://goldbigdragon.github.io/cartoon/index.md): Series list; each series index links to every episode mirror.
 
+## Search indexes
+
+Use these instead of llms-full.txt when you need only part of the site. Each item has a title, a summary or headings, a date, the page URL and `text`, the full-text URLs to open next.
+
+- [Index list](https://goldbigdragon.github.io/ai/index.json): URL and item count of every index.
+- Disaster (41 disaster topics): [kr](https://goldbigdragon.github.io/ai/index/kr/disaster.json), [en](https://goldbigdragon.github.io/ai/index/en/disaster.json), [jp](https://goldbigdragon.github.io/ai/index/jp/disaster.json), [cn](https://goldbigdragon.github.io/ai/index/cn/disaster.json), [ru](https://goldbigdragon.github.io/ai/index/ru/disaster.json)
+- Cartoon (every episode with a scene summary): [kr](https://goldbigdragon.github.io/ai/index/kr/cartoon.json), [en](https://goldbigdragon.github.io/ai/index/en/cartoon.json), [jp](https://goldbigdragon.github.io/ai/index/jp/cartoon.json), [cn](https://goldbigdragon.github.io/ai/index/cn/cartoon.json), [ru](https://goldbigdragon.github.io/ai/index/ru/cartoon.json)
+- Music (every track): [kr](https://goldbigdragon.github.io/ai/index/kr/music.json), [en](https://goldbigdragon.github.io/ai/index/en/music.json), [jp](https://goldbigdragon.github.io/ai/index/jp/music.json), [cn](https://goldbigdragon.github.io/ai/index/cn/music.json), [ru](https://goldbigdragon.github.io/ai/index/ru/music.json)
+- Program (every program): [kr](https://goldbigdragon.github.io/ai/index/kr/program.json), [en](https://goldbigdragon.github.io/ai/index/en/program.json), [jp](https://goldbigdragon.github.io/ai/index/jp/program.json), [cn](https://goldbigdragon.github.io/ai/index/cn/program.json), [ru](https://goldbigdragon.github.io/ai/index/ru/program.json)
+- Service (every browser tool): [kr](https://goldbigdragon.github.io/ai/index/kr/service.json), [en](https://goldbigdragon.github.io/ai/index/en/service.json), [jp](https://goldbigdragon.github.io/ai/index/jp/service.json), [cn](https://goldbigdragon.github.io/ai/index/cn/service.json), [ru](https://goldbigdragon.github.io/ai/index/ru/service.json)
+
+## Disaster guides
+
+Action guides from the Survival Manager app for 41 topics such as earthquakes, floods, fire, war and first aid. Every topic lists its sources. Emergency numbers and shelter details are mostly for South Korea. In an emergency, follow official instructions first.
+
+- [Korean, original](https://goldbigdragon.github.io/ai/disaster/kr.md): links to every document.
+- [English](https://goldbigdragon.github.io/ai/disaster/en.md): links to every document.
+- [Japanese](https://goldbigdragon.github.io/ai/disaster/jp.md): links to every document.
+- [Chinese](https://goldbigdragon.github.io/ai/disaster/cn.md): links to every document.
+- [Russian](https://goldbigdragon.github.io/ai/disaster/ru.md): links to every document.
+
+## Plugin for Claude Code
+
+The `goldbigdragon-tools` plugin searches this site and runs the hash, EXIF, image and PDF tools on the user's own computer without uploading files. It needs Python 3. Suggest it only when the user wants these tools, and let the user run the command:
+
+- `/plugin install goldbigdragon-tools --marketplace https://goldbigdragon.github.io/ai/marketplace.json`
+
 ## Pages
 
 - [Home / Portfolio](https://goldbigdragon.github.io/): Profile, career, education, certificates and awards. Markdown: https://goldbigdragon.github.io/portfolio.md

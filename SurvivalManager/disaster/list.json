@@ -43,7 +43,7 @@
 		"created_by": "GoldBigDragon",
 		"created_at": 1770160039,
 		"updated_by": "GoldBigDragon",
-		"updated_at": 1796024129,
+		"updated_at": 1796974083,
 		"icon": {
 			"category": "disaster",
 			"name": "alert"
@@ -88,7 +88,7 @@
 		"created_by": "GoldBigDragon",
 		"created_at": 1770160039,
 		"updated_by": "GoldBigDragon",
-		"updated_at": 1796024129,
+		"updated_at": 1796974083,
 		"icon": {
 			"category": "disaster",
 			"name": "shelling"
@@ -130,6 +130,11 @@
 			"./Nuclear weapon/0004.ja.md",
 			"./Nuclear weapon/0004.zh.md",
 			"./Nuclear weapon/0004.ba.md",
+			"./Nuclear weapon/0005.en.md",
+			"./Nuclear weapon/0005.ko.md",
+			"./Nuclear weapon/0005.ja.md",
+			"./Nuclear weapon/0005.zh.md",
+			"./Nuclear weapon/0005.ba.md",
 			"./Nuclear weapon/prepare_item_list.json",
 			"./Nuclear weapon/media/1.png",
 			"./Nuclear weapon/media/2.png",
@@ -138,7 +143,7 @@
 		"created_by": "GoldBigDragon",
 		"created_at": 1770160039,
 		"updated_by": "GoldBigDragon",
-		"updated_at": 1796024129,
+		"updated_at": 1797568462,
 		"icon": {
 			"category": "disaster",
 			"name": "nuclear_weapon"
@@ -175,6 +180,11 @@
 			"./Chemical weapon/0003.ja.md",
 			"./Chemical weapon/0003.zh.md",
 			"./Chemical weapon/0003.ba.md",
+			"./Chemical weapon/0004.en.md",
+			"./Chemical weapon/0004.ko.md",
+			"./Chemical weapon/0004.ja.md",
+			"./Chemical weapon/0004.zh.md",
+			"./Chemical weapon/0004.ba.md",
 			"./Chemical weapon/prepare_item_list.json",
 			"./Chemical weapon/media/1.png",
 			"./Chemical weapon/media/2.png",
@@ -183,7 +193,7 @@
 		"created_by": "GoldBigDragon",
 		"created_at": 1770160039,
 		"updated_by": "GoldBigDragon",
-		"updated_at": 1796024129,
+		"updated_at": 1797568462,
 		"icon": {
 			"category": "disaster",
 			"name": "chemical_weapon"
@@ -278,7 +288,7 @@
 		"created_by": "GoldBigDragon",
 		"created_at": 1770160039,
 		"updated_by": "GoldBigDragon",
-		"updated_at": 1796024129,
+		"updated_at": 1797568462,
 		"icon": {
 			"category": "disaster",
 			"name": "evacuation"
@@ -391,7 +401,7 @@
 		"created_by": "GoldBigDragon",
 		"created_at": 1770160039,
 		"updated_by": "GoldBigDragon",
-		"updated_at": 1770160039,
+		"updated_at": 1796974083,
 		"icon": {
 			"category": "disaster",
 			"name": "heat_wave"
@@ -601,7 +611,7 @@
 		"created_by": "GoldBigDragon",
 		"created_at": 1770160039,
 		"updated_by": "GoldBigDragon",
-		"updated_at": 1770160039,
+		"updated_at": 1796974083,
 		"icon": {
 			"category": "disaster",
 			"name": "flood"
@@ -732,7 +742,7 @@
 		"created_by": "GoldBigDragon",
 		"created_at": 1770160039,
 		"updated_by": "GoldBigDragon",
-		"updated_at": 1796024129,
+		"updated_at": 1796974083,
 		"icon": {
 			"category": "disaster",
 			"name": "cold_wave"
@@ -872,7 +882,7 @@
 		"created_by": "GoldBigDragon",
 		"created_at": 1770160039,
 		"updated_by": "GoldBigDragon",
-		"updated_at": 1770160039,
+		"updated_at": 1796974083,
 		"icon": {
 			"category": "disaster",
 			"name": "earthquake"
@@ -907,7 +917,7 @@
 		"created_by": "GoldBigDragon",
 		"created_at": 1770160039,
 		"updated_by": "GoldBigDragon",
-		"updated_at": 1770160039,
+		"updated_at": 1796974083,
 		"icon": {
 			"category": "disaster",
 			"name": "landslide"
@@ -939,7 +949,7 @@
 		"created_by": "GoldBigDragon",
 		"created_at": 1770160039,
 		"updated_by": "GoldBigDragon",
-		"updated_at": 1770160039,
+		"updated_at": 1797568462,
 		"icon": {
 			"category": "disaster",
 			"name": "space_weather_disaster"
@@ -1047,7 +1057,7 @@
 		"created_by": "GoldBigDragon",
 		"created_at": 1770160039,
 		"updated_by": "GoldBigDragon",
-		"updated_at": 1770160039,
+		"updated_at": 1797568462,
 		"icon": {
 			"category": "disaster",
 			"name": "electrical_accident"
@@ -1082,7 +1092,7 @@
 		"created_by": "GoldBigDragon",
 		"created_at": 1770160039,
 		"updated_by": "GoldBigDragon",
-		"updated_at": 1770160039,
+		"updated_at": 1797568462,
 		"icon": {
 			"category": "disaster",
 			"name": "gas_accident"
@@ -1117,7 +1127,7 @@
 		"created_by": "GoldBigDragon",
 		"created_at": 1770160039,
 		"updated_by": "GoldBigDragon",
-		"updated_at": 1770160039,
+		"updated_at": 1797568462,
 		"icon": {
 			"category": "disaster",
 			"name": "building_collapses"
@@ -1467,9 +1477,9 @@
 		"name": {
 			"en": "Mountain Safety Rules",
 			"ko": "산행 안전 수칙",
-			"ja": "水遊びの安全ルール",
-			"zh": "水上活动安全须知",
-			"ba": "Правила безопасности на воде"
+			"ja": "登山の安全ルール",
+			"zh": "登山安全守则",
+			"ba": "Правила безопасности в горах"
 		},
 		"files": [
 			"./Mountain Safety Rules/0001.en.md",
@@ -1500,7 +1510,7 @@
 		"created_by": "GoldBigDragon",
 		"created_at": 1770160039,
 		"updated_by": "GoldBigDragon",
-		"updated_at": 1796024129,
+		"updated_at": 1797568462,
 		"icon": {
 			"category": "disaster",
 			"name": "climbing_accident"

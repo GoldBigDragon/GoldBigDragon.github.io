@@ -166,7 +166,9 @@ function serviceMd() {
   const o = ["# Services — GoldBigDragon", "", `Free browser-based tools. Web: ${SITE}/service.html`, ""];
   services.forEach((s) => {
     o.push(`## ${both(s.name)}`, "", `- URL: ${SITE}${svcPath(s)}`, `- Tags: ${(s.tag || []).join(", ")}`,
-      `- Created: ${s["created-at"]}, updated: ${s["updated-at"]}`, "");
+      `- Created: ${s["created-at"]}, updated: ${s["updated-at"]}`);
+    if (s["ai-command"]) o.push(`- AI use: goldbigdragon-tools plugin for Claude Code, command ${s["ai-command"]} (${SITE}/llms.txt)`);
+    o.push("");
     LANGS.forEach(([l, name]) => o.push(`- ${name}: ${pick(s.name, l)} — ${one(pick(s.description, l))}`));
     o.push("");
   });
@@ -360,6 +362,7 @@ function bodyBlock(p) {
     `    <ul>`,
     `      <li><a href="${p.md}" tabindex="-1">This page as Markdown</a></li>`,
     `      <li><a href="/llms.txt" tabindex="-1">llms.txt (AI-readable site guide)</a></li>`,
+    `      <li><a href="/ai/index.json" tabindex="-1">Search indexes (JSON, five languages)</a></li>`,
     `      <li><a href="/llms-full.txt" tabindex="-1">llms-full.txt (all content in one file)</a></li>`,
     `      <li><a href="/sitemap.xml" tabindex="-1">sitemap.xml (all page URLs)</a></li>`,
     `    </ul>`,
@@ -388,7 +391,7 @@ function updateSitemap(list) {
   const a = "<!-- ai:start -->";
   const b = "<!-- ai:end -->";
   const today = new Date().toISOString().slice(0, 10);
-  const rows = [a, ...["/llms.txt", "/llms-full.txt", ...new Set(list.map((p) => p.md))]
+  const rows = [a, ...["/llms.txt", "/llms-full.txt", "/ai/index.json", ...["kr", "en", "jp", "cn", "ru"].map((l) => `/ai/disaster/${l}.md`), ...new Set(list.map((p) => p.md))]
     .map((u) => `  <url><loc>${SITE}${u}</loc><lastmod>${today}</lastmod><priority>0.6</priority></url>`), `  ${b}`];
   const block = rows.join("\n");
   const i = xml.indexOf(a);

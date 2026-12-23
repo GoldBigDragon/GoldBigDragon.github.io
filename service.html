@@ -9,7 +9,7 @@
   <title>GoldBigDragon — Service</title>
   <link rel="icon" href="/resources/img/favicon.ico">
   <link rel="stylesheet" href="/resources/css/theme.css?v=8">
-  <link rel="stylesheet" href="/resources/css/pages/service.css?v=1">
+  <link rel="stylesheet" href="/resources/css/pages/service.css?v=2">
   <!-- ai:head:start -->
   <!-- Note for AI agents: This page is rendered by JavaScript. Plain-text versions: /llms.txt (site guide), /llms-full.txt (all content in one file), /service.md (this page as Markdown). -->
   <link rel="canonical" id="canonical" href="https://goldbigdragon.github.io/service.html">
@@ -35,6 +35,7 @@
     <ul>
       <li><a href="/service.md" tabindex="-1">This page as Markdown</a></li>
       <li><a href="/llms.txt" tabindex="-1">llms.txt (AI-readable site guide)</a></li>
+      <li><a href="/ai/index.json" tabindex="-1">Search indexes (JSON, five languages)</a></li>
       <li><a href="/llms-full.txt" tabindex="-1">llms-full.txt (all content in one file)</a></li>
       <li><a href="/sitemap.xml" tabindex="-1">sitemap.xml (all page URLs)</a></li>
     </ul>
@@ -70,10 +71,24 @@
 
     <p class="sx-count" id="resultCount" aria-live="polite"></p>
     <section class="sx-grid" id="grid"></section>
+
+    <section class="sx-ai" aria-labelledby="aiTitle">
+      <h2 id="aiTitle" data-i18n="sxAiTitle"></h2>
+      <p data-i18n="sxAiLead"></p>
+      <div class="sx-ai-code">
+        <pre tabindex="0"><code id="aiCommand">/plugin install goldbigdragon-tools --marketplace https://goldbigdragon.github.io/ai/marketplace.json</code></pre>
+        <button type="button" class="btn" id="aiCopy" data-i18n="sxAiCopy"></button>
+      </div>
+      <p class="sx-ai-note" data-i18n="sxAiNote"></p>
+      <p class="sx-ai-links">
+        <a id="aiZip" href="/ai/plugin/goldbigdragon-tools-1.0.0.zip" download data-i18n="sxAiZip"></a>
+        <a href="/ai/index.json" data-i18n="sxAiIndex"></a>
+      </p>
+    </section>
   </main>
 
   <script src="/resources/js/core.js?v=11"></script>
-  <script src="/resources/data/service/service_list.js?v=11"></script>
-  <script src="/resources/js/service.js?v=9"></script>
+  <script src="/resources/data/service/service_list.js?v=12"></script>
+  <script src="/resources/js/service.js?v=10"></script>
 </body>
 </html>

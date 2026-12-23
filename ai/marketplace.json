@@ -1,0 +1,21 @@
+{
+  "name": "goldbigdragon",
+  "owner": {
+    "name": "GoldBigDragon",
+    "url": "https://goldbigdragon.github.io"
+  },
+  "description": "Site search and local file tools from goldbigdragon.github.io",
+  "plugins": [
+    {
+      "name": "goldbigdragon-tools",
+      "displayName": "GoldBigDragon Tools",
+      "description": "Search goldbigdragon.github.io (comics, music, programs, disaster guides) and run its hash, EXIF, image and PDF tools locally.",
+      "homepage": "https://goldbigdragon.github.io/service.html",
+      "source": {
+        "source": "archive",
+        "url": "https://goldbigdragon.github.io/ai/plugin/goldbigdragon-tools-1.0.0.zip",
+        "sha256": "f8b28aad9f616089867ecf4076c3ba03ec3bfa221adeea7c12bdb7c7b54a4fc4"
+      }
+    }
+  ]
+}

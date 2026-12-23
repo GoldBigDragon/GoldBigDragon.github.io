@@ -12,7 +12,26 @@
     },
     sxAll: { en: "All", kr: "전체", jp: "すべて", cn: "全部", ru: "Все" },
     sxOpen: { en: "Open", kr: "열기", jp: "開く", cn: "打开", ru: "Открыть" },
-    sxCount: { en: "{n} tools", kr: "도구 {n}개", jp: "ツール {n}件", cn: "{n} 个工具", ru: "Инструментов: {n}" }
+    sxCount: { en: "{n} tools", kr: "도구 {n}개", jp: "ツール {n}件", cn: "{n} 个工具", ru: "Инструментов: {n}" },
+    sxAiTitle: { en: "Use with AI", kr: "AI에서 사용하기", jp: "AIで使う", cn: "在 AI 中使用", ru: "Использование с ИИ" },
+    sxAiLead: {
+      en: "Enter this line in Claude Code. Claude can then search this site and run the hash, EXIF, image and PDF tools.",
+      kr: "Claude Code에 아래 한 줄을 입력하면, Claude가 이 사이트를 검색하고 해시·EXIF·이미지·PDF 도구를 실행할 수 있습니다.",
+      jp: "Claude Codeに次の1行を入力すると、Claudeがこのサイトを検索し、ハッシュ・EXIF・画像・PDFのツールを実行できます。",
+      cn: "在 Claude Code 中输入以下命令后，Claude 就能搜索本站，并运行哈希、EXIF、图片和 PDF 工具。",
+      ru: "Введите эту строку в Claude Code. После этого Claude сможет искать по сайту и запускать инструменты для хэшей, EXIF, изображений и PDF."
+    },
+    sxAiNote: {
+      en: "Files are processed on your computer and are not uploaded to this site. Python 3 is required.",
+      kr: "파일은 내 컴퓨터에서 처리되며 이 사이트로 전송되지 않습니다. Python 3가 필요합니다.",
+      jp: "ファイルはお使いのパソコンで処理され、このサイトには送信されません。Python 3が必要です。",
+      cn: "文件在您的电脑上处理，不会上传到本站。需要 Python 3。",
+      ru: "Файлы обрабатываются на вашем компьютере и не отправляются на этот сайт. Требуется Python 3."
+    },
+    sxAiCopy: { en: "Copy", kr: "복사", jp: "コピー", cn: "复制", ru: "Копировать" },
+    sxAiCopied: { en: "Copied", kr: "복사됨", jp: "コピーしました", cn: "已复制", ru: "Скопировано" },
+    sxAiZip: { en: "Download plugin ZIP", kr: "플러그인 ZIP 받기", jp: "プラグインZIPをダウンロード", cn: "下载插件 ZIP", ru: "Скачать ZIP плагина" },
+    sxAiIndex: { en: "Search index for AI (JSON)", kr: "AI용 검색 색인(JSON)", jp: "AI用検索インデックス（JSON）", cn: "AI 搜索索引（JSON）", ru: "Поисковый индекс для ИИ (JSON)" }
   });
 
   const $ = (id) => document.getElementById(id);
@@ -118,6 +137,15 @@
       if (e.key === "/" && !e.target.closest("input, textarea, select")) {
         e.preventDefault();
         input.focus();
+      }
+    });
+    $("aiCopy").addEventListener("click", async () => {
+      try {
+        await navigator.clipboard.writeText($("aiCommand").textContent);
+        $("aiCopy").textContent = GBD.t("sxAiCopied");
+        setTimeout(() => { $("aiCopy").textContent = GBD.t("sxAiCopy"); }, 1600);
+      } catch (_) {
+        getSelection().selectAllChildren($("aiCommand"));
       }
     });
     document.addEventListener("gbd:lang", () => {

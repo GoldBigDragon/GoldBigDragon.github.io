@@ -1,4 +1,4 @@
-# 사이트 데이터가 바뀌면 만화·포트폴리오·음악·프로그램·서비스 .md 미러, llms-full.txt, 페이지 AI 블록, sitemap.xml을 다시 만들어 커밋한다.
+# 사이트 데이터가 바뀌면 만화·포트폴리오·음악·프로그램·서비스 .md 미러, llms-full.txt, AI 검색 색인과 플러그인 ZIP, 페이지 AI 블록, sitemap.xml을 다시 만들어 커밋한다.
 name: Cartoon mirror
 
 on:
@@ -8,6 +8,9 @@ on:
       - resources/data/**
       - tools/build-cartoon-md.js
       - tools/build-ai-mirror.js
+      - tools/build-ai-index.js
+      - tools/ai-plugin/**
+      - SurvivalManager/disaster/**
   workflow_dispatch:
 
 permissions:
@@ -25,10 +28,10 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 20
-      - run: node tools/build-cartoon-md.js && node tools/build-ai-mirror.js
+      - run: node tools/build-cartoon-md.js && node tools/build-ai-mirror.js && node tools/build-ai-index.js
       - name: Commit changes
         run: |
-          git add cartoon sitemap.xml llms.txt llms-full.txt portfolio.md music.md program.md service.md index.html cartoon.html music.html program.html service.html service/*.html
+          git add ai cartoon sitemap.xml llms.txt llms-full.txt portfolio.md music.md program.md service.md index.html cartoon.html music.html program.html service.html service/*.html
           if git diff --cached --quiet; then
             echo "No changes"
             exit 0

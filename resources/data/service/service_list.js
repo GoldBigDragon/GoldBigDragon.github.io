@@ -28,6 +28,7 @@ const SERVICE_LIST = [
 	},
 	{
 		"url": "/service/image-converter.html",
+		"ai-command": "image",
 		"name": {
 			"en": "Image Converter",
 			"kr": "이미지 변환",
@@ -56,6 +57,7 @@ const SERVICE_LIST = [
 	},
 	{
 		"url": "/service/pdf-editor.html",
+		"ai-command": "pdf-merge, pdf-pages, pdf-png",
 		"name": {
 			"en": "PDF Editor",
 			"kr": "PDF 편집",
@@ -83,6 +85,7 @@ const SERVICE_LIST = [
 	},
 	{
 		"url": "/service/hash-check.html",
+		"ai-command": "hash",
 		"name": {
 			"en": "Hash Check",
 			"kr": "해시 검사",
@@ -111,6 +114,7 @@ const SERVICE_LIST = [
 	},
 	{
 		"url": "/service/exif-viewer.html",
+		"ai-command": "exif, strip",
 		"name": {
 			"en": "EXIF Viewer",
 			"kr": "EXIF 뷰어",

@@ -1,0 +1,189 @@
+{
+ "site": "https://goldbigdragon.github.io",
+ "guide": "https://goldbigdragon.github.io/llms.txt",
+ "usage": "Pick an index by kind and lang, find an item by title, summary, headings or tags, then open its text URLs for the full content.",
+ "languages": {
+  "kr": "Korean (original)",
+  "en": "English",
+  "jp": "Japanese",
+  "cn": "Chinese",
+  "ru": "Russian"
+ },
+ "indexes": [
+  {
+   "kind": "cartoon",
+   "lang": "kr",
+   "count": 282,
+   "description": "Comic episodes with scene summaries",
+   "url": "https://goldbigdragon.github.io/ai/index/kr/cartoon.json"
+  },
+  {
+   "kind": "music",
+   "lang": "kr",
+   "count": 60,
+   "description": "Music tracks with tags",
+   "url": "https://goldbigdragon.github.io/ai/index/kr/music.json"
+  },
+  {
+   "kind": "program",
+   "lang": "kr",
+   "count": 8,
+   "description": "Programs by the author",
+   "url": "https://goldbigdragon.github.io/ai/index/kr/program.json"
+  },
+  {
+   "kind": "service",
+   "lang": "kr",
+   "count": 5,
+   "description": "Browser tools on this site",
+   "url": "https://goldbigdragon.github.io/ai/index/kr/service.json"
+  },
+  {
+   "kind": "disaster",
+   "lang": "kr",
+   "count": 41,
+   "description": "Disaster action guides with cited sources (Survival Manager)",
+   "url": "https://goldbigdragon.github.io/ai/index/kr/disaster.json"
+  },
+  {
+   "kind": "cartoon",
+   "lang": "en",
+   "count": 282,
+   "description": "Comic episodes with scene summaries",
+   "url": "https://goldbigdragon.github.io/ai/index/en/cartoon.json"
+  },
+  {
+   "kind": "music",
+   "lang": "en",
+   "count": 60,
+   "description": "Music tracks with tags",
+   "url": "https://goldbigdragon.github.io/ai/index/en/music.json"
+  },
+  {
+   "kind": "program",
+   "lang": "en",
+   "count": 8,
+   "description": "Programs by the author",
+   "url": "https://goldbigdragon.github.io/ai/index/en/program.json"
+  },
+  {
+   "kind": "service",
+   "lang": "en",
+   "count": 5,
+   "description": "Browser tools on this site",
+   "url": "https://goldbigdragon.github.io/ai/index/en/service.json"
+  },
+  {
+   "kind": "disaster",
+   "lang": "en",
+   "count": 41,
+   "description": "Disaster action guides with cited sources (Survival Manager)",
+   "url": "https://goldbigdragon.github.io/ai/index/en/disaster.json"
+  },
+  {
+   "kind": "cartoon",
+   "lang": "jp",
+   "count": 282,
+   "description": "Comic episodes with scene summaries",
+   "url": "https://goldbigdragon.github.io/ai/index/jp/cartoon.json"
+  },
+  {
+   "kind": "music",
+   "lang": "jp",
+   "count": 60,
+   "description": "Music tracks with tags",
+   "url": "https://goldbigdragon.github.io/ai/index/jp/music.json"
+  },
+  {
+   "kind": "program",
+   "lang": "jp",
+   "count": 8,
+   "description": "Programs by the author",
+   "url": "https://goldbigdragon.github.io/ai/index/jp/program.json"
+  },
+  {
+   "kind": "service",
+   "lang": "jp",
+   "count": 5,
+   "description": "Browser tools on this site",
+   "url": "https://goldbigdragon.github.io/ai/index/jp/service.json"
+  },
+  {
+   "kind": "disaster",
+   "lang": "jp",
+   "count": 41,
+   "description": "Disaster action guides with cited sources (Survival Manager)",
+   "url": "https://goldbigdragon.github.io/ai/index/jp/disaster.json"
+  },
+  {
+   "kind": "cartoon",
+   "lang": "cn",
+   "count": 282,
+   "description": "Comic episodes with scene summaries",
+   "url": "https://goldbigdragon.github.io/ai/index/cn/cartoon.json"
+  },
+  {
+   "kind": "music",
+   "lang": "cn",
+   "count": 60,
+   "description": "Music tracks with tags",
+   "url": "https://goldbigdragon.github.io/ai/index/cn/music.json"
+  },
+  {
+   "kind": "program",
+   "lang": "cn",
+   "count": 8,
+   "description": "Programs by the author",
+   "url": "https://goldbigdragon.github.io/ai/index/cn/program.json"
+  },
+  {
+   "kind": "service",
+   "lang": "cn",
+   "count": 5,
+   "description": "Browser tools on this site",
+   "url": "https://goldbigdragon.github.io/ai/index/cn/service.json"
+  },
+  {
+   "kind": "disaster",
+   "lang": "cn",
+   "count": 41,
+   "description": "Disaster action guides with cited sources (Survival Manager)",
+   "url": "https://goldbigdragon.github.io/ai/index/cn/disaster.json"
+  },
+  {
+   "kind": "cartoon",
+   "lang": "ru",
+   "count": 282,
+   "description": "Comic episodes with scene summaries",
+   "url": "https://goldbigdragon.github.io/ai/index/ru/cartoon.json"
+  },
+  {
+   "kind": "music",
+   "lang": "ru",
+   "count": 60,
+   "description": "Music tracks with tags",
+   "url": "https://goldbigdragon.github.io/ai/index/ru/music.json"
+  },
+  {
+   "kind": "program",
+   "lang": "ru",
+   "count": 8,
+   "description": "Programs by the author",
+   "url": "https://goldbigdragon.github.io/ai/index/ru/program.json"
+  },
+  {
+   "kind": "service",
+   "lang": "ru",
+   "count": 5,
+   "description": "Browser tools on this site",
+   "url": "https://goldbigdragon.github.io/ai/index/ru/service.json"
+  },
+  {
+   "kind": "disaster",
+   "lang": "ru",
+   "count": 41,
+   "description": "Disaster action guides with cited sources (Survival Manager)",
+   "url": "https://goldbigdragon.github.io/ai/index/ru/disaster.json"
+  }
+ ]
+}
