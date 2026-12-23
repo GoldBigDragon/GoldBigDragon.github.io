@@ -355,31 +355,47 @@
     return out;
   }
 
-  /** JPEG에서 EXIF·XMP·IPTC·주석 세그먼트를 재압축 없이 제거 */
+  /** 압축 데이터 구간의 끝(다음 표식 위치)을 찾는다 */
+  function scanEnd(u, p) {
+    while ((p = u.indexOf(0xff, p)) >= 0 && p + 1 < u.length) {
+      var m = u[p + 1];
+      if (m === 0 || (m >= 0xd0 && m <= 0xd7)) p += 2;
+      else if (m === 0xff) p += 1;
+      else return p;
+    }
+    return u.length;
+  }
+
+  /** JPEG에서 EXIF·XMP·IPTC·주석·MPF와 끝 표식 뒤의 데이터(보조 사진·영상)를 재압축 없이 제거 */
   function stripJpeg(u) {
     var view = new DataView(u.buffer, u.byteOffset, u.byteLength);
     var parts = [u.subarray(0, 2)];
     var total = 2;
     var p = 2;
-    while (p + 4 <= u.length && u[p] === 0xff) {
+    function keep(from, to) {
+      parts.push(u.subarray(from, to));
+      total += to - from;
+    }
+    while (p + 4 <= u.length) {
+      if (u[p] !== 0xff) throw new Error("Invalid JPEG");
       var m = u[p + 1];
-      if (m === 0xda) break;
-      if ((m >= 0xd0 && m <= 0xd7) || m === 0x01) {
-        parts.push(u.subarray(p, p + 2));
-        total += 2;
-        p += 2;
+      if (m === 0xff) {
+        p += 1;
         continue;
       }
-      var end = p + 2 + view.getUint16(p + 2);
-      if (m !== 0xe1 && m !== 0xed && m !== 0xfe) {
-        parts.push(u.subarray(p, end));
-        total += end - p;
-      }
+      if (m === 0xd9) break;
+      var end = Math.min(u.length, p + 2 + view.getUint16(p + 2));
+      var mpf = m === 0xe2 && view.getUint32(p + 4) === 0x4d504600;
+      if (m !== 0xe1 && m !== 0xed && m !== 0xfe && !mpf) keep(p, end);
       p = end;
+      if (m === 0xda) {
+        end = scanEnd(u, p);
+        keep(p, end);
+        p = end;
+      }
     }
-    parts.push(u.subarray(p));
-    total += u.length - p;
-    return concat(parts, total);
+    parts.push(new Uint8Array([0xff, 0xd9]));
+    return concat(parts, total + 2);
   }
 
   /** PNG에서 텍스트·EXIF·시간 청크 제거 */
