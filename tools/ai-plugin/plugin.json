@@ -1,0 +1,9 @@
+{
+  "name": "goldbigdragon-tools",
+  "displayName": "GoldBigDragon Tools",
+  "version": "1.0.0",
+  "description": "Search goldbigdragon.github.io (comics, music, programs, disaster guides) and run its hash, EXIF, image and PDF tools locally.",
+  "author": { "name": "GoldBigDragon", "url": "https://goldbigdragon.github.io" },
+  "homepage": "https://goldbigdragon.github.io/service.html",
+  "keywords": ["search", "disaster", "exif", "image", "pdf", "hash"]
+}

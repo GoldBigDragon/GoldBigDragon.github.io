@@ -191,12 +191,15 @@ function walk(dir, base = "") {
 }
 
 function buildPlugin() {
-  const meta = JSON.parse(fs.readFileSync(path.join(PLUGIN, ".claude-plugin/plugin.json"), "utf8"));
-  const data = zip(walk(PLUGIN));
+  const meta = JSON.parse(fs.readFileSync(path.join(PLUGIN, "plugin.json"), "utf8"));
+  // .gitignore의 *.claude* 규칙에 걸리지 않게 원본은 plugin.json으로 두고, ZIP에서만 규격 경로로 넣는다.
+  const files = walk(PLUGIN).filter((f) => !f.name.startsWith(".claude-plugin/"));
+  files.forEach((f) => { if (f.name === "plugin.json") f.name = ".claude-plugin/plugin.json"; });
+  const data = zip(files.sort((a, b) => (a.name < b.name ? -1 : 1)));
   const file = `ai/plugin/${meta.name}-${meta.version}.zip`;
   const old = path.join(ROOT, file);
   if (fs.existsSync(old) && !fs.readFileSync(old).equals(data)) {
-    throw new Error("플러그인 내용이 바뀌었습니다. tools/ai-plugin/.claude-plugin/plugin.json의 version을 올려 주세요.");
+    throw new Error("플러그인 내용이 바뀌었습니다. tools/ai-plugin/plugin.json의 version을 올려 주세요.");
   }
   write(file, data);
   write("ai/marketplace.json", JSON.stringify({
