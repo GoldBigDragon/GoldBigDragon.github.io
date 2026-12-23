@@ -20,6 +20,20 @@ const TEMP_CHAT_LANG = {
 		cn: "",
 		ru: ""
 	},
+	ipNote: {
+		en: "When you send a message, the first part of your IP address (e.g. 203.0.*.*) is shown to everyone in the room.",
+		kr: "메시지를 보내면 내 IP 주소의 앞부분(예: 203.0.*.*)이 같은 방의 모든 참여자에게 표시됩니다.",
+		jp: "メッセージを送信すると、あなたのIPアドレスの先頭部分（例：203.0.*.*）がルームの参加者全員に表示されます。",
+		cn: "发送消息后，您的 IP 地址前半部分（如 203.0.*.*）会显示给聊天室内的所有人。",
+		ru: "При отправке сообщения начало вашего IP-адреса (например, 203.0.*.*) видно всем участникам комнаты."
+	},
+	exists: {
+		en: "A room with this title and password already exists. Change them, or use Join group room.",
+		kr: "같은 제목과 비밀번호의 방이 이미 있습니다. 다른 값으로 바꾸거나 그룹 채팅방 참여를 이용하세요.",
+		jp: "同じルーム名とパスワードのルームが既にあります。変更するか、グループチャットに参加してください。",
+		cn: "已存在相同标题和密码的聊天室。请更换，或使用加入群聊。",
+		ru: "Комната с таким названием и паролем уже есть. Измените их или войдите в группу."
+	},
 	joinPublic: {
 		en: "Join public room",
 		kr: "공용 채팅방 참여",

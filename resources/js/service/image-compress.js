@@ -367,7 +367,7 @@
     var sameFamily = (file.type === "image/" + format) ||
       (format === "jpeg" && (file.type === "image/jpeg" || file.type === "image/jpg")) ||
       (format === "ico" && (file.type === "image/x-icon" || file.type === "image/vnd.microsoft.icon"));
-    if (opts.skipIfLarger !== false && sameFamily && blob && blob.size >= file.size) {
+    if (opts.skipIfLarger !== false && !opts.removeBg && w === srcW && h === srcH && sameFamily && blob && blob.size >= file.size) {
       blob = file;
       name = file.name;
       skipped = true;

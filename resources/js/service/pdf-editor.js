@@ -62,6 +62,8 @@
     };
     sources[src.id] = src;
     var doc = await getDoc(src);
+    src.restricted = Boolean(await doc.getPermissions());
+    if (src.restricted) toast(file.name + ": " + L("restricted"));
     for (var i = 1; i <= doc.numPages; i++) {
       var page = await doc.getPage(i);
       var vp = page.getViewport({ scale: 1 });
@@ -312,6 +314,11 @@
 
   async function exportPDF() {
     if (!pages.length || typeof PDFLib === "undefined") return;
+    var locked = pages.find(function (p) { return p.src.restricted; });
+    if (locked) {
+      toast(locked.src.name + ": " + L("restricted"));
+      return;
+    }
     setBusy(true);
     try {
       var out = await PDFLib.PDFDocument.create();
@@ -320,7 +327,7 @@
         var item = pages[i];
         var src = item.src;
         if (src.kind === "pdf") {
-          if (!loaded[src.id]) loaded[src.id] = await PDFLib.PDFDocument.load(src.bytes, { ignoreEncryption: true });
+          if (!loaded[src.id]) loaded[src.id] = await PDFLib.PDFDocument.load(src.bytes);
           var copied = (await out.copyPages(loaded[src.id], [item.num - 1]))[0];
           if (item.rot) copied.setRotation(PDFLib.degrees((copied.getRotation().angle + item.rot) % 360));
           out.addPage(copied);
@@ -338,7 +345,7 @@
       var bytes = await out.save();
       downloadBlob(new Blob([bytes], { type: "application/pdf" }), baseName() + ".pdf");
     } catch (err) {
-      toast(err.message || String(err));
+      toast(/encrypted/i.test(err && err.message) ? L("restricted") : err.message || String(err));
     }
     setBusy(false);
   }

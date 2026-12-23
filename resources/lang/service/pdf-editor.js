@@ -21,11 +21,11 @@ const PDF_EDITOR_LANG = {
 		"ru": "Перетащите PDF или изображения сюда либо нажмите для выбора"
 	},
 	"clear": {
-		"en": "Clear history",
-		"kr": "히스토리 제거",
-		"jp": "履歴をクリア",
-		"cn": "清除历史",
-		"ru": "Очистить историю"
+		"en": "Clear all",
+		"kr": "모두 지우기",
+		"jp": "すべて消去",
+		"cn": "全部清除",
+		"ru": "Очистить всё"
 	},
 	"export_pdf": {
 		"en": "Export PDF",
@@ -61,6 +61,13 @@ const PDF_EDITOR_LANG = {
 		"jp": "パスワードで保護されたPDFです。",
 		"cn": "此 PDF 受密码保护。",
 		"ru": "Этот PDF защищён паролем."
+	},
+	"restricted": {
+		"en": "Editing is restricted in this PDF, so it cannot be exported as PDF.",
+		"kr": "편집이 제한된 PDF라서 PDF로 추출할 수 없습니다.",
+		"jp": "編集が制限されたPDFのため、PDFとして書き出せません。",
+		"cn": "此 PDF 限制编辑，无法导出为 PDF。",
+		"ru": "Редактирование этого PDF ограничено, экспорт в PDF невозможен."
 	},
 	"pages": {
 		"en": "{n} pages",

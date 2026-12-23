@@ -22,14 +22,24 @@ function reply(status, data, origin) {
   });
 }
 
-/** 봉투(JSON)를 검사하고 서버 기준 시간·IP로 다시 작성 */
+/** 참여자에게 보낼 IP는 앞 두 자리만 남긴다(전체 IP는 도배 제한용 열에만 저장) */
+function maskIp(ip) {
+  const sep = ip.includes(":") ? ":" : ".";
+  return ip.split(sep).slice(0, 2).join(sep);
+}
+
+function maskBody(body) {
+  return body.replace(/"ip":"([^"]*)"/, (_, ip) => `"ip":"${maskIp(ip)}"`);
+}
+
+/** 봉투(JSON)를 검사하고 서버 기준 시간·가린 IP로 다시 작성 */
 function rebuild(text, ip, now) {
   let o;
   try { o = JSON.parse(text); } catch (_) { return null; }
   if (!o || typeof o.c !== "string" || o.c.length % 4 !== 0 || !/^[A-Za-z0-9+/]+=*$/.test(o.c)) return null;
   const want = Date.parse(o.expiresAt);
   const exp = Math.min(now + MAX_AGE, Math.max(now + 60000, want === want ? want : now + 86400000));
-  return { exp, body: JSON.stringify({ c: o.c, ip, createdAt: new Date(now).toISOString(), expiresAt: new Date(exp).toISOString() }) };
+  return { exp, body: JSON.stringify({ c: o.c, ip: maskIp(ip), createdAt: new Date(now).toISOString(), expiresAt: new Date(exp).toISOString() }) };
 }
 
 async function post(env, ctx, topic, req, origin) {
@@ -63,7 +73,7 @@ async function list(env, topic, url, origin) {
   }
   const rows = (await stmt.all()).results || [];
   if (!(after === after)) rows.reverse();
-  return reply(200, { messages: rows.map((r) => ({ id: r.id, time: Math.floor(r.t / 1000), event: "message", message: r.body })) }, origin);
+  return reply(200, { messages: rows.map((r) => ({ id: r.id, time: Math.floor(r.t / 1000), event: "message", message: maskBody(r.body) })) }, origin);
 }
 
 export default {

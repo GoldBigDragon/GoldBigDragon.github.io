@@ -13,7 +13,7 @@
     career: { en: "Career", kr: "경력", jp: "経歴", cn: "经历", ru: "Карьера" },
     education: { en: "Education", kr: "교육", jp: "教育", cn: "教育", ru: "Образование" },
     certificate: { en: "Certificate", kr: "자격증", jp: "資格", cn: "证书", ru: "Сертификаты" },
-    etc: { en: "Awards", kr: "기타", jp: "表彰", cn: "表彰", ru: "Награды" },
+    etc: { en: "Awards", kr: "수상", jp: "表彰", cn: "表彰", ru: "Награды" },
     name: { en: "Name", kr: "이름", jp: "名前", cn: "姓名", ru: "Имя" },
     nameValue: { en: "TaeRyong Kim", kr: "김태룡", jp: "金泰龍", cn: "金泰龍", ru: "TaeRyong Kim" },
     country: { en: "Country", kr: "국적", jp: "国籍", cn: "国籍", ru: "Страна" },
@@ -67,6 +67,7 @@
     translating: { en: "Translation", kr: "번역", jp: "翻訳", cn: "翻译", ru: "Перевод" },
     page: { en: "Page", kr: "페이지", jp: "ページ", cn: "页", ru: "Страница" },
     unfinished: { en: "This tool is not finished yet.", kr: "아직 완성되지 않은 도구입니다.", jp: "未完成のツールです。", cn: "该工具尚未完成。", ru: "Этот инструмент ещё не готов." },
+    toolList: { en: "All services", kr: "서비스 목록", jp: "サービス一覧", cn: "服务列表", ru: "Все сервисы" },
     logoDescription: {
       en: "East Asian dragon motif",
       kr: "동양 용 문양",
@@ -81,6 +82,7 @@
   }
 
   const ICON = {
+    home: svg('<path d="M4 11l8-7 8 7v8a1 1 0 0 1-1 1h-4v-6H9v6H5a1 1 0 0 1-1-1v-8z"/>'),
     menu: svg('<path d="M4 7h16M4 12h16M4 17h16"/>'),
     close: svg('<path d="M6 6l12 12M18 6L6 18"/>'),
     back: svg('<path d="M15 5l-7 7 7 7"/>'),
@@ -244,9 +246,11 @@
     const lang = getLang();
     global.NOW_LANG = lang;
     document.documentElement.lang = HTML_LANG[lang] || lang;
-    const nodes = (root || document).querySelectorAll("[data-i18n], .lang, .lang-src");
+    const nodes = (root || document).querySelectorAll("[data-i18n], [data-i18n-label], .lang, .lang-src");
     for (let i = 0; i < nodes.length; i++) {
       const el = nodes[i];
+      const label = el.getAttribute("data-i18n-label");
+      if (label !== null) el.setAttribute("aria-label", t(label));
       const key = el.getAttribute("data-i18n");
       if (key !== null) {
         const text = t(key);
@@ -260,6 +264,11 @@
       else el.src = row[lang];
     }
     paintLangBtn();
+    document.querySelectorAll(".lang-option").forEach((b) => {
+      const on = b.getAttribute("data-lang") === lang;
+      b.classList.toggle("is-active", on);
+      b.setAttribute("aria-pressed", String(on));
+    });
   }
 
   function setLang(next) {
@@ -340,9 +349,9 @@
     const overlay = document.createElement("div");
     overlay.className = "overlay";
     overlay.id = "menuOverlay";
-    overlay.innerHTML = `<div class="menu-panel" role="dialog" aria-label="${escapeHtml(t("menu"))}">
+    overlay.innerHTML = `<div class="menu-panel" role="dialog" data-i18n-label="menu">
       <ul class="menu-list">
-        <li><a data-nav="home" href="${href("index.html")}">${ICON.menu}<span data-i18n="home"></span></a></li>
+        <li><a data-nav="home" href="${href("index.html")}">${ICON.home}<span data-i18n="home"></span></a></li>
         <li><a data-nav="cartoon" href="${href("cartoon.html")}">${ICON.book}<span data-i18n="cartoon"></span></a></li>
         <li><a data-nav="music" href="${href("music.html")}">${ICON.music}<span data-i18n="music"></span></a></li>
         <li><a data-nav="service" href="${href("service.html")}">${ICON.wrench}<span data-i18n="service"></span></a></li>
@@ -355,7 +364,10 @@
     document.body.appendChild(overlay);
     const page = currentPage();
     overlay.querySelectorAll("[data-nav]").forEach((a) => {
-      if (a.getAttribute("data-nav") === page) a.classList.add("is-active");
+      if (a.getAttribute("data-nav") === page) {
+        a.classList.add("is-active");
+        a.setAttribute("aria-current", "page");
+      }
     });
   }
 
@@ -390,21 +402,19 @@
     overlay.id = "langOverlay";
     const names = { en: "English", kr: "한국어", jp: "日本語", cn: "中文", ru: "Русский" };
     const items = LANGS.map((code) => {
-      return `<button type="button" class="lang-option${code === getLang() ? " is-active" : ""}" data-lang="${code}">
+      return `<button type="button" class="lang-option" data-lang="${code}">
         <img class="lang-flag" src="${flagUrl(code)}" alt="" width="20" height="20">
         <span class="lang-code">${code.toUpperCase()}</span>
         <span class="lang-name">${names[code]}</span>
       </button>`;
     }).join("");
-    overlay.innerHTML = `<div class="lang-panel" role="listbox" aria-label="${escapeHtml(t("language"))}">${items}</div>`;
+    overlay.innerHTML = `<div class="lang-panel" role="group" data-i18n-label="language">${items}</div>`;
     overlay.addEventListener("click", (e) => {
       const btn = e.target.closest("[data-lang]");
       if (btn) {
         setLang(btn.getAttribute("data-lang"));
         closeOverlays();
-        overlay.querySelectorAll(".lang-option").forEach((b) => {
-          b.classList.toggle("is-active", b.getAttribute("data-lang") === getLang());
-        });
+        document.getElementById("langBtn")?.focus();
       } else if (e.target === overlay) closeOverlays();
     });
     document.body.appendChild(overlay);
@@ -423,7 +433,52 @@
     if (open) {
       el.classList.add("is-open");
       btn.setAttribute("aria-expanded", "true");
+      (el.querySelector(".is-active") || el.querySelector("a, button")).focus({ preventScroll: true });
     }
+  }
+
+  /** 개별 도구 페이지에 서비스 목록으로 돌아가는 링크를 붙인다. */
+  function mountToolBack() {
+    if (!/^\/service\/./.test(location.pathname)) return;
+    const a = document.createElement("a");
+    a.className = "tool-back";
+    a.href = "/service.html";
+    a.innerHTML = ICON.back + `<span data-i18n="toolList"></span>`;
+    const main = document.querySelector("main");
+    if (main) main.before(a);
+  }
+
+  /** Esc로 닫으면 연 버튼으로 포커스를 돌려주고, 포커스가 패널을 벗어나면 닫는다. */
+  function bindOverlayKeys() {
+    document.addEventListener("keydown", (e) => {
+      const open = e.key === "Escape" && document.querySelector(".overlay.is-open");
+      if (!open) return;
+      e.preventDefault();
+      closeOverlays();
+      document.getElementById(open.id === "langOverlay" ? "langBtn" : "menuBtn")?.focus();
+    });
+    document.addEventListener("focusout", (e) => {
+      const from = e.target.closest(".overlay.is-open");
+      if (from && e.relatedTarget && !from.contains(e.relatedTarget)) closeOverlays();
+    });
+  }
+
+  /** 열린 대화 상자 안에서 Tab 포커스가 순환하도록 한다. */
+  function bindFocusTrap() {
+    document.addEventListener("keydown", (e) => {
+      if (e.key !== "Tab") return;
+      const box = document.querySelector(".chat-modal-panel, .modal:not([hidden]) .modal-sheet");
+      if (!box) return;
+      const items = [...box.querySelectorAll("a[href], button:not(:disabled), input, select, textarea")].filter((el) => el.offsetParent);
+      if (!items.length) return;
+      const first = items[0];
+      const last = items[items.length - 1];
+      const now = document.activeElement;
+      if (!box.contains(now) || now === (e.shiftKey ? first : last)) {
+        e.preventDefault();
+        (e.shiftKey ? last : first).focus();
+      }
+    });
   }
 
   function mountChrome() {
@@ -442,10 +497,10 @@
     }
     buildMenu();
     buildLangMenu();
+    mountToolBack();
     applyI18n();
-    document.addEventListener("keydown", (e) => {
-      if (e.key === "Escape") closeOverlays();
-    });
+    bindOverlayKeys();
+    bindFocusTrap();
     installPreviewBridge();
   }
 

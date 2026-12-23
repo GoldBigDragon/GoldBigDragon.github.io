@@ -211,6 +211,15 @@
     document.getElementById("modalBack").focus();
   }
 
+  /** 상세에서 목록으로 돌아가며 보고 있던 항목에 포커스를 되돌린다. */
+  function backToBadges() {
+    const index = view.index;
+    view.index = null;
+    renderBadges(view.category, cache[view.category] || []);
+    const badge = document.querySelector(`#modalBody [data-index="${index}"]`);
+    if (badge) badge.focus();
+  }
+
   async function openCategory(category, trigger) {
     lastFocus = trigger || document.activeElement;
     document.querySelectorAll(".dock-btn").forEach((b) => {
@@ -235,16 +244,14 @@
     });
     document.getElementById("modalClose").addEventListener("click", closeModal);
     document.getElementById("modalBack").addEventListener("click", () => {
-      if (view.category) renderBadges(view.category, cache[view.category] || []);
-      view.index = null;
+      if (view.category) backToBadges();
     });
     document.getElementById("modalBackdrop").addEventListener("click", closeModal);
     document.addEventListener("keydown", (e) => {
-      if (e.key === "Escape" && !document.getElementById("modal").hidden) {
+      if (e.key === "Escape" && !e.defaultPrevented && !document.getElementById("modal").hidden) {
         e.preventDefault();
         if (view.index != null) {
-          renderBadges(view.category, cache[view.category] || []);
-          view.index = null;
+          backToBadges();
         } else closeModal();
       }
     });

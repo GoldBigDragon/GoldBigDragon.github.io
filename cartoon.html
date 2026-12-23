@@ -8,8 +8,8 @@
   <meta name="theme-color" content="#101011">
   <title>GoldBigDragon — Cartoon</title>
   <link rel="icon" href="/resources/img/favicon.ico">
-  <link rel="stylesheet" href="/resources/css/theme.css?v=7">
-  <link rel="stylesheet" href="/resources/css/pages/cartoon.css?v=4">
+  <link rel="stylesheet" href="/resources/css/theme.css?v=8">
+  <link rel="stylesheet" href="/resources/css/pages/cartoon.css?v=5">
   <!-- ai:head:start -->
   <!-- Note for AI agents: This page is rendered by JavaScript. Plain-text versions: /llms.txt (site guide), /llms-full.txt (all content in one file), /cartoon/index.md (this page as Markdown). -->
   <link rel="canonical" id="canonical" href="https://goldbigdragon.github.io/cartoon.html">
@@ -95,7 +95,10 @@
           <span class="cx-reader-series" id="readerSeries"></span>
           <h1 id="readerTitle"></h1>
         </div>
-        <span class="cx-reader-count" id="readerCount"></span>
+        <div class="cx-reader-side">
+          <span class="cx-reader-count" id="readerCount"></span>
+          <button type="button" class="cx-tts" id="ttsBtn" aria-pressed="false" hidden></button>
+        </div>
       </header>
       <figure class="cx-stage" id="stage">
         <img id="pageImage" alt="" decoding="async">
@@ -110,7 +113,6 @@
       </details>
       <div class="cx-foot">
         <time id="readerDate"></time>
-        <button type="button" class="cx-tts" id="ttsBtn" aria-pressed="false" hidden></button>
         <a id="mdLink" type="text/markdown" data-i18n="cxText">Text version</a>
       </div>
       <nav class="cx-reader-nav" id="readerNav">
@@ -121,9 +123,9 @@
     </section>
   </main>
 
-  <script src="/resources/js/core.js?v=10"></script>
+  <script src="/resources/js/core.js?v=11"></script>
   <script src="/resources/data/cartoon/cartoon_list.js"></script>
-  <script src="/resources/js/cartoon.js?v=10"></script>
+  <script src="/resources/js/cartoon.js?v=12"></script>
   <script src="/resources/js/cartoon-ai-note.js?v=1"></script>
 </body>
 </html>

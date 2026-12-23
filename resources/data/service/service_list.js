@@ -1,6 +1,6 @@
 const SERVICE_LIST = [
 	{
-		"url": "/service/temp-chat.html?r12",
+		"url": "/service/temp-chat.html?r13",
 		"name": {
 			"en": "Temporary Chat",
 			"kr": "임시 채팅방",

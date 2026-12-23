@@ -56,11 +56,11 @@ const IMAGE_CONVERTER_LANG = {
 		"ru": "Процент: "
 	},
 	"clear": {
-		"en": "Clear history",
-		"kr": "히스토리 제거",
-		"jp": "履歴をクリア",
-		"cn": "清除历史",
-		"ru": "Очистить историю"
+		"en": "Clear all",
+		"kr": "모두 지우기",
+		"jp": "すべて消去",
+		"cn": "全部清除",
+		"ru": "Очистить всё"
 	},
 	"download_zip": {
 		"en": "Download(.zip)",
@@ -180,6 +180,34 @@ const IMAGE_CONVERTER_LANG = {
 		"jp": "未対応のファイル形式です。",
 		"cn": "不支持的文件类型。",
 		"ru": "Неподдерживаемый тип файла."
+	},
+	"load_failed": {
+		"en": "This image could not be read. The file may be damaged.",
+		"kr": "이미지를 읽을 수 없습니다. 파일이 손상되었을 수 있습니다.",
+		"jp": "画像を読み込めません。ファイルが破損している可能性があります。",
+		"cn": "无法读取该图片，文件可能已损坏。",
+		"ru": "Не удалось прочитать изображение. Возможно, файл повреждён."
+	},
+	"ignored": {
+		"en": "{n} files were skipped because they are not images.",
+		"kr": "이미지가 아닌 파일 {n}개는 제외했습니다.",
+		"jp": "画像ではないファイル{n}件を除外しました。",
+		"cn": "已跳过 {n} 个非图片文件。",
+		"ru": "Пропущено файлов, не являющихся изображениями: {n}."
+	},
+	"changed": {
+		"en": "Settings changed. The results below use the previous settings.",
+		"kr": "설정이 바뀌었습니다. 아래 결과는 이전 설정으로 만든 것입니다.",
+		"jp": "設定が変更されました。以下の結果は以前の設定によるものです。",
+		"cn": "设置已更改，以下结果仍使用之前的设置。",
+		"ru": "Настройки изменены. Результаты ниже получены со старыми настройками."
+	},
+	"reconvert": {
+		"en": "Convert again",
+		"kr": "다시 변환",
+		"jp": "再変換",
+		"cn": "重新转换",
+		"ru": "Конвертировать заново"
 	},
 	"keep_ratio": {
 		"en": "Keep aspect ratio (fit inside)",

@@ -11,14 +11,17 @@
     mxVolume: { en: "Volume", kr: "음량", jp: "音量", cn: "音量", ru: "Громкость" },
     mxSeek: { en: "Seek", kr: "재생 위치", jp: "再生位置", cn: "播放进度", ru: "Позиция" },
     mxIdle: { en: "Pick a track", kr: "곡을 선택하세요", jp: "曲を選んでください", cn: "请选择歌曲", ru: "Выберите трек" },
+    mxError: { en: "This track could not be loaded.", kr: "곡을 불러오지 못했습니다.", jp: "曲を読み込めませんでした。", cn: "无法加载该歌曲。", ru: "Не удалось загрузить трек." },
     mxMeta: { en: "{n} tracks · {t}", kr: "{n}곡 · {t}", jp: "{n}曲 · {t}", cn: "{n}首 · {t}", ru: "Треков: {n} · {t}" }
   });
 
   const $ = (id) => document.getElementById(id);
   const TRACKS = [];
   const VOL_KEY = "gbd:mx:vol";
+  const NOW_KEY = "gbd:mx:now";
   const state = { view: -1, query: "", visible: [], queue: [], cursor: -1, seeking: false };
   let audio = null;
+  let lastFocus = null;
 
   function flatten() {
     PLAY_LIST.forEach((pl, pi) => {
@@ -194,7 +197,7 @@
     state.view = v;
     state.query = "";
     $("trackSearch").value = "";
-    if (push) history.replaceState(null, "", v < 0 ? "#all" : `#pl-${v}`);
+    if (push) history.pushState(null, "", v < 0 ? "#all" : `#pl-${v}`);
     document.querySelectorAll(".mx-lib-item").forEach((b) => b.setAttribute("aria-current", String(b.dataset.view === String(v))));
     renderHero();
     renderTracks();
@@ -237,6 +240,32 @@
     paintNow();
     paintPlaying();
     audio.play().catch(paintPlayBtn);
+  }
+
+  /** 새로고침에 대비해 재생 목록·곡·위치를 탭 단위로 저장한다. */
+  function saveSession() {
+    if (state.cursor < 0) return;
+    try {
+      sessionStorage.setItem(NOW_KEY, JSON.stringify({
+        queue: state.queue.map((t) => TRACKS.indexOf(t)), cursor: state.cursor, at: Math.floor(audio.currentTime)
+      }));
+    } catch (_) {}
+  }
+
+  /** 저장된 곡을 멈춘 상태로 되살린다. */
+  function restoreSession() {
+    let s = null;
+    try { s = JSON.parse(sessionStorage.getItem(NOW_KEY)); } catch (_) {}
+    if (!s || !Array.isArray(s.queue) || !s.queue.every((i) => TRACKS[i]) || !s.queue[s.cursor] && s.queue[s.cursor] !== 0) return;
+    state.queue = s.queue.map((i) => TRACKS[i]);
+    state.cursor = s.cursor;
+    const t = current();
+    audio.src = t.mp3;
+    audio.currentTime = s.at || 0;
+    $("seek").max = String(t.duration || 0);
+    $("seek").value = String(s.at || 0);
+    $("curTime").textContent = fmt(s.at || 0);
+    $("durTime").textContent = fmt(t.duration);
   }
 
   function playList(list, start, shuffle) {
@@ -316,12 +345,17 @@
     });
     box.appendChild(dl);
     $("modalBody").replaceChildren(box);
+    lastFocus = document.activeElement;
     $("modal").hidden = false;
+    document.body.style.overflow = "hidden";
     $("modalClose").focus();
   }
 
   function closeModal() {
+    if ($("modal").hidden) return;
     $("modal").hidden = true;
+    document.body.style.overflow = "";
+    if (lastFocus) lastFocus.focus();
   }
 
   function paintStatic() {
@@ -360,6 +394,10 @@
 
     audio.addEventListener("play", paintPlayBtn);
     audio.addEventListener("pause", paintPlayBtn);
+    audio.addEventListener("error", () => {
+      paintPlayBtn();
+      $("nowSub").textContent = GBD.t("mxError");
+    });
     audio.addEventListener("ended", () => playAt(state.cursor + 1));
     audio.addEventListener("loadedmetadata", () => {
       $("seek").max = String(Math.floor(audio.duration) || 0);
@@ -395,7 +433,8 @@
 
     $("library").addEventListener("click", (e) => {
       const b = e.target.closest("[data-view]");
-      if (b) setView(parseInt(b.dataset.view, 10), true);
+      const v = b ? parseInt(b.dataset.view, 10) : state.view;
+      if (v !== state.view) setView(v, true);
     });
     $("tracks").addEventListener("click", (e) => {
       const info = e.target.closest("[data-info]");
@@ -427,8 +466,8 @@
     $("modalBackdrop").addEventListener("click", closeModal);
 
     document.addEventListener("keydown", (e) => {
-      if (e.key === "Escape" && !$("modal").hidden) closeModal();
-      if (e.key !== " " || e.target.closest("input, textarea, select, button, a")) return;
+      if (e.key === "Escape" && !e.defaultPrevented) closeModal();
+      if (e.key !== " " || !$("modal").hidden || e.target.closest("input, textarea, select, button, a")) return;
       e.preventDefault();
       toggle();
     });
@@ -447,6 +486,8 @@
       paintStatic();
     });
 
+    window.addEventListener("pagehide", saveSession);
+    restoreSession();
     state.view = viewFromHash();
     renderLibrary();
     setView(state.view, false);

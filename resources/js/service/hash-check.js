@@ -28,9 +28,13 @@
     return n.toFixed(2) + " " + u[i];
   }
 
-  /** 기대 해시 입력값을 정규화(공백·접두어 제거, 소문자) */
+  /** 기대 해시 입력값을 정규화. "해시  파일명"과 "SHA256 (파일명) = 해시" 형식도 받는다. */
   function normalizeHash(v) {
-    return String(v || "").trim().toLowerCase().replace(/^(md5|sha-?1|sha-?256|crc-?32)\s*[:=]?\s*/, "").replace(/[\s:-]/g, "");
+    var s = String(v || "").trim().toLowerCase();
+    var plain = s.replace(/^(md5|sha-?1|sha-?256|crc-?32)\s*[:=]?\s*/, "").replace(/[\s:-]/g, "");
+    if (LEN_ALGO[plain.length] && /^[0-9a-f]+$/.test(plain)) return plain;
+    var line = /^\\?([0-9a-f]+)\s+\*?\S/.exec(s) || /\)\s*=\s*([0-9a-f]+)$/.exec(s);
+    return line && LEN_ALGO[line[1].length] ? line[1] : plain;
   }
 
   function getWorker() {

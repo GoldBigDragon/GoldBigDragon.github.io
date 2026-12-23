@@ -8,7 +8,7 @@
   <meta name="theme-color" content="#101011">
   <title>GoldBigDragon</title>
   <link rel="icon" href="/resources/img/favicon.ico">
-  <link rel="stylesheet" href="/resources/css/theme.css?v=6">
+  <link rel="stylesheet" href="/resources/css/theme.css?v=8">
   <!-- ai:head:start -->
   <!-- Note for AI agents: This page is rendered by JavaScript. Plain-text versions: /llms.txt (site guide), /llms-full.txt (all content in one file), /portfolio.md (this page as Markdown). -->
   <link rel="canonical" id="canonical" href="https://goldbigdragon.github.io/">
@@ -56,10 +56,10 @@
   </button>
 
   <nav class="dock" aria-label="Portfolio">
-    <button type="button" class="dock-btn" data-cat="career" aria-label="Career"></button>
-    <button type="button" class="dock-btn" data-cat="education" aria-label="Education"></button>
-    <button type="button" class="dock-btn" data-cat="certificate" aria-label="Certificate"></button>
-    <button type="button" class="dock-btn" data-cat="etc" aria-label="Awards"></button>
+    <button type="button" class="dock-btn" data-cat="career"><span class="dock-label" data-i18n="career"></span></button>
+    <button type="button" class="dock-btn" data-cat="education"><span class="dock-label" data-i18n="education"></span></button>
+    <button type="button" class="dock-btn" data-cat="certificate"><span class="dock-label" data-i18n="certificate"></span></button>
+    <button type="button" class="dock-btn" data-cat="etc"><span class="dock-label" data-i18n="etc"></span></button>
   </nav>
 
   <main class="stage">
@@ -88,9 +88,9 @@
     <div class="modal-backdrop" id="modalBackdrop"></div>
     <div class="modal-sheet" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
       <div class="modal-head">
-        <button type="button" class="icon-btn" id="modalBack" hidden></button>
+        <button type="button" class="icon-btn" id="modalBack" data-i18n-label="back" hidden></button>
         <h2 id="modalTitle"></h2>
-        <button type="button" class="icon-btn" id="modalClose"></button>
+        <button type="button" class="icon-btn" id="modalClose" data-i18n-label="close"></button>
       </div>
       <div class="modal-body" id="modalBody"></div>
     </div>
@@ -100,16 +100,16 @@
   <script src="/resources/data/index/education.js"></script>
   <script src="/resources/data/index/certificate.js"></script>
   <script src="/resources/data/index/etc.js"></script>
-  <script src="/resources/js/core.js?v=10"></script>
-  <script src="/resources/js/home.js?v=7"></script>
+  <script src="/resources/js/core.js?v=11"></script>
+  <script src="/resources/js/home.js?v=8"></script>
   <script>
     document.getElementById("linkCafe").innerHTML = GBD.ICON.cafe;
     document.getElementById("linkYt").innerHTML = GBD.ICON.youtube;
     document.getElementById("linkGh").innerHTML = GBD.ICON.github;
-    document.querySelector('[data-cat="career"]').innerHTML = GBD.ICON.briefcase;
-    document.querySelector('[data-cat="education"]').innerHTML = GBD.ICON.education;
-    document.querySelector('[data-cat="certificate"]').innerHTML = GBD.ICON.medal;
-    document.querySelector('[data-cat="etc"]').innerHTML = GBD.ICON.trophy;
+    document.querySelector('[data-cat="career"]').insertAdjacentHTML("afterbegin", GBD.ICON.briefcase);
+    document.querySelector('[data-cat="education"]').insertAdjacentHTML("afterbegin", GBD.ICON.education);
+    document.querySelector('[data-cat="certificate"]').insertAdjacentHTML("afterbegin", GBD.ICON.medal);
+    document.querySelector('[data-cat="etc"]').insertAdjacentHTML("afterbegin", GBD.ICON.trophy);
     document.getElementById("modalBack").innerHTML = GBD.ICON.back;
     document.getElementById("modalClose").innerHTML = GBD.ICON.close;
     document.querySelector(".mail-link").insertAdjacentHTML("afterbegin", GBD.ICON.mail);

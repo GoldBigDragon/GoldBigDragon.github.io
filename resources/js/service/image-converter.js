@@ -146,6 +146,7 @@
     } else {
       sum.textContent = "";
     }
+    paintStale();
   }
 
   /** 바뀐 자식만 옮기거나 지워 목록 전체 재배치를 피한다. */
@@ -175,15 +176,36 @@
     return /^image\//.test(f.type) || /\.(png|jpe?g|gif|webp|ico|bmp|avif)$/i.test(f.name);
   }
 
+  /** 결과를 만든 뒤 설정이 바뀌었으면 다시 변환하는 버튼을 보여 준다. */
+  function paintStale() {
+    var key = JSON.stringify(currentOpts());
+    $("staleBar").hidden = busy || !results.some(function (r) { return r.optsKey !== key; });
+  }
+
+  function reconvert() {
+    if (busy || !results.length) return;
+    var files = results.map(function (r) { return r.file; });
+    clearHistory();
+    handleFiles(files);
+  }
+
+  function onSettings() {
+    savePrefs();
+    paintStale();
+  }
+
   async function handleFiles(fileList) {
-    var files = Array.from(fileList || []).filter(isImage);
+    var given = Array.from(fileList || []);
+    var files = given.filter(isImage);
     if (!files.length) {
       toast(L("unsupported"));
       return;
     }
+    if (files.length < given.length) toast(L("ignored").replace("{n}", String(given.length - files.length)));
     var opts = currentOpts();
+    var optsKey = JSON.stringify(opts);
     savePrefs();
-    files.forEach(function (f) { queue.push({ file: f, opts: opts }); });
+    files.forEach(function (f) { queue.push({ file: f, opts: opts, optsKey: optsKey }); });
     batchTotal += files.length;
     if (busy) {
       render();
@@ -197,6 +219,8 @@
         var out = await GBDCompress.compressFile(job.file, job.opts);
         results.push({
           id: ++seq,
+          file: job.file,
+          optsKey: job.optsKey,
           name: out.name,
           url: URL.createObjectURL(out.blob),
           blob: out.blob,
@@ -207,7 +231,7 @@
           height: out.height
         });
       } catch (err) {
-        toast(job.file.name + ": " + (err.message || err));
+        toast(job.file.name + ": " + L("load_failed"));
       }
       batchDone++;
       busy = queue.length > 0;
@@ -296,11 +320,12 @@
       var btn = e.target.closest("[data-format]");
       if (!btn) return;
       setFormat(btn.getAttribute("data-format"));
-      savePrefs();
+      onSettings();
     });
-    $("relativeSizeButton").addEventListener("click", function () { setSizeMode("relative"); savePrefs(); });
-    $("absoluteSizeButton").addEventListener("click", function () { setSizeMode("absolute"); savePrefs(); });
-    document.querySelector(".tool-panel").addEventListener("change", savePrefs);
+    $("relativeSizeButton").addEventListener("click", function () { setSizeMode("relative"); onSettings(); });
+    $("absoluteSizeButton").addEventListener("click", function () { setSizeMode("absolute"); onSettings(); });
+    document.querySelector(".tool-panel").addEventListener("change", onSettings);
+    $("reconvertButton").addEventListener("click", reconvert);
     $("downloadLinks").addEventListener("click", function (e) {
       var btn = e.target.closest("[data-remove]");
       if (btn) removeById(parseInt(btn.dataset.remove, 10));

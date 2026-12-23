@@ -209,7 +209,7 @@
 
   function parseImage(buf) {
     var view = new DataView(buf);
-    return parseJpeg(view) || parsePng(view) || parseWebp(view) || {};
+    return parseJpeg(view) || parsePng(view) || parseWebp(view);
   }
 
   function gpsOf(tags) {
@@ -307,7 +307,8 @@
     var count = Object.keys(row.tags).length;
     if (gps) flags.appendChild(badge(L("has_gps"), "is-warn"));
     if (PRIVATE.some(function (k) { return row.tags[k]; })) flags.appendChild(badge(L("has_private"), "is-warn"));
-    if (!count) flags.appendChild(badge(L("no_meta"), "is-ok"));
+    if (row.unreadable) flags.appendChild(badge(L("unreadable"), "is-warn"));
+    else if (!count) flags.appendChild(badge(L("no_meta"), "is-ok"));
     var mapRow = null;
     if (gps) {
       var coord = gps.lat.toFixed(6) + ", " + gps.lon.toFixed(6);
@@ -320,6 +321,7 @@
     strip.className = "btn";
     strip.dataset.strip = String(row.id);
     strip.textContent = L("strip");
+    strip.disabled = row.broken;
     bar.appendChild(strip);
     body.append(
       h,
@@ -472,7 +474,7 @@
       downloadBlob(out.blob, out.name);
       toast(L("stripped"));
     } catch (err) {
-      toast(row.name + ": " + (err.message || err));
+      toast(row.name + ": " + L("strip_failed"));
     }
   }
 
@@ -482,15 +484,29 @@
     btn.disabled = true;
     var files = [];
     for (var i = 0; i < rows.length; i++) {
+      if (rows[i].broken) {
+        toast(rows[i].name + ": " + L("strip_failed"));
+        continue;
+      }
       try {
         var out = await stripFile(rows[i]);
         files.push({ name: out.name, data: new Uint8Array(await out.blob.arrayBuffer()) });
       } catch (err) {
-        toast(rows[i].name + ": " + (err.message || err));
+        toast(rows[i].name + ": " + L("strip_failed"));
       }
     }
     if (files.length) downloadBlob(GBDCompress.zipStore(files), "clean_images.zip");
     btn.disabled = !rows.length;
+  }
+
+  /** 브라우저가 이미지로 열 수 있는 파일인지 확인한다. */
+  function canLoad(url) {
+    return new Promise(function (resolve) {
+      var img = new Image();
+      img.onload = function () { resolve(true); };
+      img.onerror = function () { resolve(false); };
+      img.src = url;
+    });
   }
 
   async function handleFiles(fileList) {
@@ -506,13 +522,19 @@
         var f = files[i];
         var isJpeg = f.type === "image/jpeg" || /\.jpe?g$/i.test(f.name);
         var head = await (isJpeg ? f.slice(0, Math.min(f.size, 1024 * 1024)) : f).arrayBuffer();
-        var tags = parseImage(head);
+        var parsed = parseImage(head);
+        var tags = parsed || {};
+        var preview = URL.createObjectURL(f);
+        var broken = !Object.keys(tags).length && !(await canLoad(preview));
+        var unreadable = !parsed || broken;
         var orient = parseInt(tags.Orientation, 10) || 1;
         rows.push({
           id: ++seq,
           name: f.name,
           file: f,
-          preview: URL.createObjectURL(f),
+          preview: preview,
+          unreadable: unreadable,
+          broken: broken,
           tags: tags,
           orient: orient,
           size: f.size,

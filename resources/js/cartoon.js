@@ -220,6 +220,8 @@
     if (key === state.listKey) return;
     state.listKey = key;
     const q = state.query.toLowerCase();
+    const num = /^(?:ep\.?|вып\.?|第)?\s*0*(\d+)\s*[화話话]?$/.exec(q);
+    const wanted = num ? num[1] : "";
     const resume = lastRead(s.uid);
     const frag = document.createDocumentFragment();
     const n = s.pages.length;
@@ -227,7 +229,7 @@
       const i = state.sort === "desc" ? n - 1 - k : k;
       const p = s.pages[i];
       const title = GBD.pick(p.title);
-      if (q && !lower(p, lang, title).includes(q) && String(i + 1) !== q) continue;
+      if (q && !lower(p, lang, title).includes(q) && String(i + 1) !== wanted) continue;
       const li = document.createElement("li");
       const a = document.createElement("a");
       a.href = epUrl(s.uid, i);
@@ -412,11 +414,11 @@
       go(epUrl(CARTOON_LIST[state.series].uid, parseInt(e.target.value, 10) - 1), true);
     });
     document.addEventListener("keydown", (e) => {
-      if (state.ep < 0 || e.altKey || e.ctrlKey || e.metaKey) return;
+      if (state.ep < 0 || e.defaultPrevented || e.altKey || e.ctrlKey || e.metaKey) return;
       if (["INPUT", "SELECT", "TEXTAREA"].includes(document.activeElement.tagName)) return;
       if (e.key === "ArrowLeft") { e.preventDefault(); step(-1); }
       else if (e.key === "ArrowRight") { e.preventDefault(); step(1); }
-      else if (e.key === "Escape" && !document.querySelector(".overlay.is-open")) {
+      else if (e.key === "Escape") {
         go(seriesUrl(CARTOON_LIST[state.series].uid));
       }
     });

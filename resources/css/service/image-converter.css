@@ -7,3 +7,15 @@
   .result-card .dl .btn.primary { flex: 1; }
   .result-card .dl .btn:not(.primary) { width: 44px; }
 }
+.stale-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+  padding: var(--space-3) var(--space-4);
+  border: 1px solid var(--gold);
+  border-radius: var(--radius-md);
+  font-size: var(--text-sm);
+}
+.stale-bar[hidden] { display: none; }

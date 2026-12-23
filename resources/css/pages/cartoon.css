@@ -144,6 +144,7 @@ body.is-reading .page { max-width: 960px; padding-bottom: calc(96px + var(--safe
   color: var(--fg-muted);
   font-variant-numeric: tabular-nums;
 }
+.cx-reader-side { display: grid; justify-items: end; gap: 6px; }
 .cx-stage {
   position: relative;
   margin: 0;
@@ -200,13 +201,14 @@ body.is-reading .page { max-width: 960px; padding-bottom: calc(96px + var(--safe
 .cx-foot { align-items: center; }
 .cx-foot a { color: var(--fg-muted); text-decoration: underline; text-underline-offset: 3px; }
 .cx-tts {
-  margin-left: auto;
+  min-height: 32px;
   padding: 4px 12px;
+  font-size: var(--text-xs);
   border: 1px solid var(--gold);
   border-radius: 999px;
   background: transparent;
   color: var(--gold);
-  font: inherit;
+  font-family: inherit;
   cursor: pointer;
 }
 .cx-tts[aria-pressed="true"] { background: var(--gold); color: var(--bg); }
