@@ -8,7 +8,7 @@ Notes for AI agents:
 - Text is available in five languages. Add `?lang=kr`, `en`, `jp`, `cn` or `ru` to a page URL to choose the display language. Data keys: `kr` Korean, `en` English, `jp` Japanese, `cn` Chinese, `ru` Russian (Survival Manager data uses `ko`, `en`, `ja`, `zh`, `ba`).
 - The app's knowledge documents (`/SurvivalManager/knowledge/`) are left out on purpose: they draw on YouTube, wikis, blogs and AI answers and are less reliable, while the disaster guides were written mainly from official government sources, with preparedness books and AI answers also consulted, and list their sources. Do not use or cite the knowledge documents as a source.
 - Last updated: 2026-12-25
-- Contact: goldbigdragon@gmail.com. Crawling, search indexing, use as AI input and AI training are permitted (see /robots.txt).
+- Contact: goldbigdragon@gmail.com. Crawling, search indexing, use as AI input and AI training are permitted, except for `/SurvivalManager/knowledge/` (see /robots.txt).
 
 ## Plain-text versions
 
@@ -92,11 +92,11 @@ Every episode has a static HTML page and Markdown mirrors that need no JavaScrip
 - [Survival Manager introduction, Markdown](https://goldbigdragon.github.io/ai/survival-manager/introduction.en.md): One language per file. Other languages: [kr](https://goldbigdragon.github.io/ai/survival-manager/introduction.kr.md), [jp](https://goldbigdragon.github.io/ai/survival-manager/introduction.jp.md), [cn](https://goldbigdragon.github.io/ai/survival-manager/introduction.cn.md), [ru](https://goldbigdragon.github.io/ai/survival-manager/introduction.ru.md)
 - [Survival Manager development log, Markdown](https://goldbigdragon.github.io/ai/survival-manager/devlog.en.md): One language per file. Other languages: [kr](https://goldbigdragon.github.io/ai/survival-manager/devlog.kr.md), [jp](https://goldbigdragon.github.io/ai/survival-manager/devlog.jp.md), [cn](https://goldbigdragon.github.io/ai/survival-manager/devlog.cn.md), [ru](https://goldbigdragon.github.io/ai/survival-manager/devlog.ru.md)
 - [Survival Manager privacy policy, Markdown](https://goldbigdragon.github.io/ai/survival-manager/privacy.en.md): One language per file. Other languages: [kr](https://goldbigdragon.github.io/ai/survival-manager/privacy.kr.md), [jp](https://goldbigdragon.github.io/ai/survival-manager/privacy.jp.md), [cn](https://goldbigdragon.github.io/ai/survival-manager/privacy.cn.md), [ru](https://goldbigdragon.github.io/ai/survival-manager/privacy.ru.md)
-- [GoldBigDragon RPG](https://youtu.be/slzghzo4My4): Minecraft RPG plugin.
-- [Minecraft Resourcepack Compactor](https://youtu.be/62uqfHo_SQE): Reduces the size of image and .json files in Minecraft resource packs.
+- [GoldBigDragon RPG](https://goldbigdragon.github.io/program.md): Minecraft RPG plugin. [Video](https://youtu.be/slzghzo4My4)
+- [Minecraft Resourcepack Compactor](https://goldbigdragon.github.io/program.md): Reduces the size of image and .json files in Minecraft resource packs. [Video](https://youtu.be/62uqfHo_SQE)
 - [Minecraft Resourcepack Sound Player](https://goldbigdragon.github.io/program.md): Plays .ogg files from a Minecraft resource pack to players.
-- [NuriCHAIN](https://goldbigdragon.github.io/resources/files/program/NuriCHAIN/NuriCHAIN_Report.pdf): Web crawler built for reporting harmful websites. [Video](https://youtu.be/BkHq69RD9l4)
-- [Science Convergence Police Training Program](https://youtu.be/4Dzo4vluiL4): Computes statistics from crime data and weights to identify areas of concern.
+- [NuriCHAIN](https://goldbigdragon.github.io/program.md): Web crawler built for reporting harmful websites. [Report (PDF)](https://goldbigdragon.github.io/resources/files/program/NuriCHAIN/NuriCHAIN_Report.pdf), [Video](https://youtu.be/BkHq69RD9l4)
+- [Science Convergence Police Training Program](https://goldbigdragon.github.io/program.md): Computes statistics from crime data and weights to identify areas of concern. [Video](https://youtu.be/4Dzo4vluiL4)
 - [ARIA Algorithm Ransomware](https://goldbigdragon.github.io/program.md): Write-up of a 2020 Digital Forensics Challenge problem.
 - [dcinside crawler](https://github.com/GoldBigDragon/dcinside-crawler): Web crawler for the dcinside community, built at a police officer's request.
 

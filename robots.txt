@@ -2,9 +2,11 @@
 # Humans, search engines and AI agents are all welcome.
 # AI-readable site guide: https://goldbigdragon.github.io/llms.txt
 # Search indexing, use as AI input and AI training are all allowed (https://contentsignals.org/).
+# Exception: /SurvivalManager/knowledge/ draws on YouTube, wikis, blogs and AI answers and is less reliable, so crawling it is not allowed.
 
 User-agent: *
 Content-Signal: search=yes, ai-input=yes, ai-train=yes
+Disallow: /SurvivalManager/knowledge/
 Allow: /
 
 User-agent: GPTBot
@@ -26,6 +28,7 @@ User-agent: DuckAssistBot
 User-agent: cohere-ai
 User-agent: MistralAI-User
 Content-Signal: search=yes, ai-input=yes, ai-train=yes
+Disallow: /SurvivalManager/knowledge/
 Allow: /
 
 Sitemap: https://goldbigdragon.github.io/sitemap.xml

@@ -1,4 +1,4 @@
-{"kind":"cartoon","lang":"cn","description":"Comic episodes with scene summaries (large; start with cartoon-titles, or open one series and year from parts)","count":66,"items":[
+{"kind":"cartoon","lang":"cn","description":"Comic episodes with scene summaries: series daily, published in 2021","count":66,"items":[
 {"id":"cartoon/daily/0001","title":"既视感","group":"日常","summary":"在BoB时期和职场都被说“像机器人”、被问“不谈恋爱吗”，作者感到既视感，直冒冷汗。","date":"2021-07-04","url":"https://goldbigdragon.github.io/cartoon/daily/0001.html","text":["https://goldbigdragon.github.io/cartoon/daily/cn/0001.md"]},
 {"id":"cartoon/daily/0002","title":"公司生活（1）","group":"日常","summary":"经导师介绍面试入职的作者没做取证，而是被派去研究MITRE ATT&CK，改造旧Python程序后又被塞了Java开发。","date":"2021-07-17","url":"https://goldbigdragon.github.io/cartoon/daily/0002.html","text":["https://goldbigdragon.github.io/cartoon/daily/cn/0002.md"]},
 {"id":"cartoon/daily/0003","title":"公司生活（2）","group":"日常","summary":"作者整理讲义又剪辑视频，活儿越来越多，回顾入职三个月，觉得辛苦但能学到很多。","date":"2021-07-17","url":"https://goldbigdragon.github.io/cartoon/daily/0003.html","text":["https://goldbigdragon.github.io/cartoon/daily/cn/0003.md"]},

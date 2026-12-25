@@ -1,4 +1,4 @@
-{"kind":"cartoon","lang":"cn","description":"Comic episodes with scene summaries (large; start with cartoon-titles, or open one series and year from parts)","count":60,"items":[
+{"kind":"cartoon","lang":"cn","description":"Comic episodes with scene summaries: series daily, published in 2026","count":60,"items":[
 {"id":"cartoon/daily/0367","title":"超级地球 · 找房","group":"日常","summary":"看完新闻，作者想象照这样下去世界都能统一。找房四个月，看到的全是有问题的房源，于是考虑去釜山。","date":"2026-01-04","url":"https://goldbigdragon.github.io/cartoon/daily/0367.html","text":["https://goldbigdragon.github.io/cartoon/daily/cn/0367.md"]},
 {"id":"cartoon/daily/0368","title":"假算命先生 · 皮肤再生","group":"日常","summary":"前同事请作者算命，作者只是转述搜索结果，却被夸灵验。听说药膏对皮肤好，便涂满全脸等待效果。","date":"2026-01-04","url":"https://goldbigdragon.github.io/cartoon/daily/0368.html","text":["https://goldbigdragon.github.io/cartoon/daily/cn/0368.md"]},
 {"id":"cartoon/daily/0369","title":"欧克科技 · 高自由度","group":"日常","summary":"Claude写的代码自己看不懂却运行良好，作者担心学习的机会会越来越少。在AI故事游戏里输入透明肤色，AI竟从容接招。","date":"2026-01-12","url":"https://goldbigdragon.github.io/cartoon/daily/0369.html","text":["https://goldbigdragon.github.io/cartoon/daily/cn/0369.md"]},

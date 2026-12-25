@@ -134,14 +134,15 @@ function writeCartoonParts(lang, items) {
     groups.get(key).push(x);
   });
   return [...groups].map(([key, rows]) => {
-    writeIndex("cartoon", lang, rows, `cartoon/${key}`);
+    const [, series, year] = key.match(/^(.+)-(\d{4})$/);
+    writeIndex("cartoon", lang, rows, `cartoon/${key}`, `Comic episodes with scene summaries: series ${series}, published in ${year}`);
     return `${SITE}/ai/index/${lang}/cartoon/${key}.json`;
   });
 }
 
 /** 항목마다 한 줄로 적어 변경분 비교와 부분 읽기를 쉽게 한다. */
-function writeIndex(kind, lang, items, name = kind) {
-  const head = JSON.stringify({ kind, lang, description: KINDS[kind], ...(kind === "disaster" ? { note: KNOWLEDGE_NOTE[lang] } : {}), count: items.length }).slice(0, -1);
+function writeIndex(kind, lang, items, name = kind, description = KINDS[kind]) {
+  const head = JSON.stringify({ kind, lang, description, ...(kind === "disaster" ? { note: KNOWLEDGE_NOTE[lang] } : {}), count: items.length }).slice(0, -1);
   write(`ai/index/${lang}/${name}.json`, `${head},"items":[\n${items.map((x) => JSON.stringify(x)).join(",\n")}\n]}\n`);
 }
 

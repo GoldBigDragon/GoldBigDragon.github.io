@@ -11,6 +11,7 @@ on:
       - tools/build-ai-index.js
       - tools/ai-plugin/**
       - SurvivalManager/disaster/**
+      - SurvivalManager/*.html
   workflow_dispatch:
 
 permissions:
@@ -31,7 +32,7 @@ jobs:
       - run: node tools/build-cartoon-md.js && node tools/build-ai-mirror.js && node tools/build-ai-index.js
       - name: Commit changes
         run: |
-          git add ai cartoon sitemap.xml llms.txt llms-full.txt portfolio.md music.md program.md service.md index.html cartoon.html music.html program.html service.html service/*.html
+          git add ai cartoon sitemap.xml llms.txt llms-full.txt index.md portfolio.md music.md program.md service.md index.html cartoon.html music.html program.html service.html service/*.html
           if git diff --cached --quiet; then
             echo "No changes"
             exit 0

@@ -1,3 +1,3 @@
-{"kind":"cartoon","lang":"jp","description":"Comic episodes with scene summaries (large; start with cartoon-titles, or open one series and year from parts)","count":1,"items":[
+{"kind":"cartoon","lang":"jp","description":"Comic episodes with scene summaries: series gameplay, published in 2024","count":1,"items":[
 {"id":"cartoon/gameplay/0027","title":"[HELLDIVERS 2] Which","group":"ゲームプレイ","summary":"HELLDIVERS 2のパロディ漫画2本。左「Which」：ヘルダイバー（人物A）が「Which sentry can you place?（どのセントリーを設置できる？）」と聞くと、セントリーに囲まれたGoldBigDragon（角のあるヘルダイバー）が「Y.E.S」と答え、セントリーのアイコンを4つ出す。すると「You have been kicked from the game.（ゲームからキックされました）」と表示され、GoldBigDragonだけが残る。「どれ」と聞かれて「全部」と答え、追い出されるジョークだ。右「安全地帯なし」：虫が崖のほうの音に驚き、崖の上のGoldBigDragonが銃で虫を撃つ。キル数16が表示されて余裕を見せるが、最後のコマで背後に毒液を垂らす虫が現れ、「まもなく増援要請されます」（プレイヤーが倒れたという意味）と表示される。高い場所も安全ではないというジョークだ。","date":"2024-10-06","url":"https://goldbigdragon.github.io/cartoon/gameplay/0027.html","text":["https://goldbigdragon.github.io/cartoon/gameplay/jp/0027.md"]}
 ]}
