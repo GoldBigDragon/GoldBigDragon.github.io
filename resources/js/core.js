@@ -193,9 +193,18 @@
   }
 
   let guessedLang = null;
+  /** 주소의 ?lang= 값(kr·en·jp·cn·ru 또는 ko·ja·zh). 저장된 언어보다 먼저 쓴다. */
+  let urlLang = (() => {
+    const v = new URLSearchParams(location.search).get("lang");
+    return LANGS.includes(v) ? v : mapLocale(v);
+  })();
 
   function bootstrapLang() {
     if (getCookie(COOKIE)) return;
+    if (urlLang) {
+      setCookie(COOKIE, urlLang, 31);
+      return;
+    }
     const nav = inspectNavigator();
     if (nav.strong) {
       guessedLang = nav.strong;
@@ -220,6 +229,7 @@
   let langCache = null;
   let langCookie = null;
   function getLang() {
+    if (urlLang) return urlLang;
     const raw = document.cookie;
     if (langCache && raw === langCookie) return langCache;
     const v = getCookie(COOKIE);
@@ -273,6 +283,12 @@
 
   function setLang(next) {
     if (!LANGS.includes(next)) return;
+    if (urlLang) {
+      urlLang = null;
+      const url = new URL(location.href);
+      url.searchParams.delete("lang");
+      history.replaceState(history.state, "", url);
+    }
     setCookie(COOKIE, next, 31);
     applyI18n();
     document.dispatchEvent(new CustomEvent("gbd:lang", { detail: next }));
@@ -482,6 +498,7 @@
   }
 
   function mountChrome() {
+    document.documentElement.classList.add("has-js");
     bootstrapLang();
     global.NOW_LANG = getLang();
 

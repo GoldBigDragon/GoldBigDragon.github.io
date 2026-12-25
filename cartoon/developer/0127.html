@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="author" content="GoldBigDragon">
+  <meta name="description" content="노란 머리 캐릭터가 사진을 들고 &quot;보정을 했는데 제목을 정해야 하네. 제목 추천받습니다&quot;라고 한다. 누군가 &quot;Rendered on Blender with Cycle. 근데 좋은 그래픽 데모를 많이 보니까 진짜 그래픽 같음&quot;이라고 하자, &quot;비 오는 날 네온사인&quot; 글씨 옆에서 다른 사람이 &quot;이제 현실을 보고 그래픽 좋다라는 단계까지 갔나 보네요. 저도 비 오는 날 네온사인 반사되는 거 보면 RTX 뒤진다 생각하는데&quot;라고 한다. 또 누군가 &quot;ㄹㅇㅋㅋ 여친이랑 예쁜 데 가면 '여기 그래픽 좋은데?' 함&quot;이라고 하자, VR 고글을 쓴 늑대 캐릭터가 &quot;ㅋㅋㅋ 그래픽 ㅋㅋㅋ 야, 셰이더 개쩐다!&quot;라고 한다.">
+  <meta name="theme-color" content="#101011">
+  <title>개발자 채팅방 127화 — 그래픽 좋은걸? | GoldBigDragon</title>
+  <link rel="icon" href="/resources/img/favicon.ico">
+  <link rel="stylesheet" href="/resources/css/theme.css?v=8">
+  <link rel="stylesheet" href="/resources/css/pages/cartoon.css?v=6">
+  <link rel="stylesheet" href="/resources/css/pages/cartoon-episode.css?v=2">
+  <link rel="canonical" href="https://goldbigdragon.github.io/cartoon/developer/0127.html">
+  <link rel="alternate" type="text/markdown" href="/cartoon/developer/0127.md" title="Markdown version">
+  <link rel="help" type="text/plain" href="/llms.txt">
+  <link rel="prev" href="./0126.html">
+  <link rel="next" href="./0128.html">
+  <meta property="og:site_name" content="GoldBigDragon">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="개발자 채팅방 127화 — 그래픽 좋은걸?">
+  <meta property="og:description" content="노란 머리 캐릭터가 사진을 들고 &quot;보정을 했는데 제목을 정해야 하네. 제목 추천받습니다&quot;라고 한다. 누군가 &quot;Rendered on Blender with Cycle. 근데 좋은 그래픽 데모를 많이 보니까 진짜 그래픽 같음&quot;이라고 하자, &quot;비 오는 날 네온사인&quot; 글씨 옆에서 다른 사람이 &quot;이제 현실을 보고 그래픽 좋다라는 단계까지 갔나 보네요. 저도 비 오는 날 네온사인 반사되는 거 보면 RTX 뒤진다 생각하는데&quot;라고 한다. 또 누군가 &quot;ㄹㅇㅋㅋ 여친이랑 예쁜 데 가면 '여기 그래픽 좋은데?' 함&quot;이라고 하자, VR 고글을 쓴 늑대 캐릭터가 &quot;ㅋㅋㅋ 그래픽 ㅋㅋㅋ 야, 셰이더 개쩐다!&quot;라고 한다.">
+  <meta property="og:url" content="https://goldbigdragon.github.io/cartoon/developer/0127.html">
+  <meta property="og:image" content="https://goldbigdragon.github.io/resources/img/cartoon/developer/kr/0127.png">
+  <meta property="og:locale" content="ko_KR">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"ComicIssue","name":"그래픽 좋은걸?","alternateName":["Nice Graphics, Huh?","グラフィックいいじゃん？","画质不错嘛？","Неплохая графика, а?"],"issueNumber":127,"url":"https://goldbigdragon.github.io/cartoon/developer/0127.html","image":"https://goldbigdragon.github.io/resources/img/cartoon/developer/kr/0127.png","description":"노란 머리 캐릭터가 사진을 들고 \"보정을 했는데 제목을 정해야 하네. 제목 추천받습니다\"라고 한다. 누군가 \"Rendered on Blender with Cycle. 근데 좋은 그래픽 데모를 많이 보니까 진짜 그래픽 같음\"이라고 하자, \"비 오는 날 네온사인\" 글씨 옆에서 다른 사람이 \"이제 현실을 보고 그래픽 좋다라는 단계까지 갔나 보네요. 저도 비 오는 날 네온사인 반사되는 거 보면 RTX 뒤진다 생각하는데\"라고 한다. 또 누군가 \"ㄹㅇㅋㅋ 여친이랑 예쁜 데 가면 '여기 그래픽 좋은데?' 함\"이라고 하자, VR 고글을 쓴 늑대 캐릭터가 \"ㅋㅋㅋ 그래픽 ㅋㅋㅋ 야, 셰이더 개쩐다!\"라고 한다.","datePublished":"2022-08-14","inLanguage":["ko","en","ja","zh","ru"],"isPartOf":{"@type":"ComicSeries","name":"개발자 채팅방","alternateName":"Developer Chat Room","url":"https://goldbigdragon.github.io/cartoon.html?series=developer"},"author":{"@type":"Person","@id":"https://goldbigdragon.github.io/#person","name":"TaeRyong Kim","alternateName":["김태룡","GoldBigDragon"],"url":"https://goldbigdragon.github.io/"}}</script>
+</head>
+<body data-page="cartoon">
+  <button type="button" class="corner tl" id="menuBtn" aria-expanded="false"></button>
+  <button type="button" class="corner tr" id="langBtn" aria-expanded="false"></button>
+  <main class="page ce">
+    <article class="ce-lang" lang="ko">
+      <p class="eyebrow">개발자 채팅방 · 127화 · <time>2022-08-14</time></p>
+      <h1>그래픽 좋은걸?</h1>
+      <figure class="cx-stage"><img src="/resources/img/cartoon/developer/kr/0127.png" alt="그래픽 좋은걸?" width="1000" height="1600" loading="lazy" decoding="async"></figure>
+      <h2>장면 설명</h2>
+      <p>노란 머리 캐릭터가 사진을 들고 &quot;보정을 했는데 제목을 정해야 하네. 제목 추천받습니다&quot;라고 한다. 누군가 &quot;Rendered on Blender with Cycle. 근데 좋은 그래픽 데모를 많이 보니까 진짜 그래픽 같음&quot;이라고 하자, &quot;비 오는 날 네온사인&quot; 글씨 옆에서 다른 사람이 &quot;이제 현실을 보고 그래픽 좋다라는 단계까지 갔나 보네요. 저도 비 오는 날 네온사인 반사되는 거 보면 RTX 뒤진다 생각하는데&quot;라고 한다. 또 누군가 &quot;ㄹㅇㅋㅋ 여친이랑 예쁜 데 가면 '여기 그래픽 좋은데?' 함&quot;이라고 하자, VR 고글을 쓴 늑대 캐릭터가 &quot;ㅋㅋㅋ 그래픽 ㅋㅋㅋ 야, 셰이더 개쩐다!&quot;라고 한다.</p>
+      <h2>대사</h2>
+      <ul>
+        <li><b>개발자A:</b> 보정을 했는데</li>
+        <li><b>개발자A:</b> 제목을 정해야하네</li>
+        <li><b>개발자A:</b> 제목추천받습니다</li>
+        <li><b>개발자B:</b> 근데 좋은 그래픽 데모를 많이보니까</li>
+        <li><b>개발자B:</b> 진짜 그래픽같음</li>
+        <li><b>개발자C:</b> 이제 현실을 보고 그래픽 좋다라는 단계까지 갔나보네요</li>
+        <li><b>개발자C:</b> 저도 비오는 날 네온사인 반사되는거 보면</li>
+        <li><b>개발자C:</b> rtx 뒤진다 생각하는데</li>
+        <li><b>개발자B:</b> ㄹㅇㅋㅋ</li>
+        <li><b>개발자B:</b> 여친이랑 예쁜데 가면</li>
+        <li><b>개발자B:</b> 여기 그래픽 좋은데? 함</li>
+        <li><b>하늘늑대:</b> 그래픽ㅋㅋㅋㅋㅋㅋㅋㅋ</li>
+        <li><b>하늘늑대:</b> 야 쉐이더 개쩐다!</li>
+      </ul>
+      <nav class="ce-nav">
+        <a class="btn" href="./0126.html">이전화</a>
+        <a class="btn primary" href="/cartoon.html?series=developer&amp;ep=127">뷰어로 보기</a>
+        <a class="btn" href="/cartoon.html?series=developer">목록</a>
+        <a class="btn" href="./0128.html">다음화</a>
+      </nav>
+    </article>
+    <article class="ce-lang" lang="en">
+      <p class="eyebrow">Developer Chat Room · Ep. 127 · <time>2022-08-14</time></p>
+      <h1>Nice Graphics, Huh?</h1>
+      <figure class="cx-stage"><img src="/resources/img/cartoon/developer/en/0127.png" alt="Nice Graphics, Huh?" width="1000" height="1600" loading="lazy" decoding="async"></figure>
+      <p class="cx-ai-note">This comic was translated with AI, so some meaning may not come across fully.</p>
+      <h2>Scene description</h2>
+      <p>The blonde character holds up a photo: &quot;I color-corrected it, now I need a title. Taking title suggestions.&quot; Someone says &quot;Rendered on Blender with Cycle. After watching so many good graphics demos, it honestly looks like CG,&quot; and next to the words &quot;Rainy day neon signs,&quot; another says &quot;Looks like you've reached the stage of looking at reality and thinking 'nice graphics.' Me too, when I see neon signs reflecting on a rainy day, I think 'RTX is insane.'&quot; Someone adds &quot;Fr lol, when I go somewhere pretty with my girlfriend I say 'nice graphics here, huh?'&quot;, and the wolf character in VR goggles says &quot;Lmao graphics lmao. Dude, these shaders are sick!&quot;</p>
+      <h2>Dialogue</h2>
+      <ul>
+        <li><b>Developer A:</b> I color-corrected it,</li>
+        <li><b>Developer A:</b> now I need a title</li>
+        <li><b>Developer A:</b> Taking title suggestions</li>
+        <li><b>Developer B:</b> After seeing so many good graphics demos,</li>
+        <li><b>Developer B:</b> it honestly looks like CG</li>
+        <li><b>Developer C:</b> So you've reached the stage of seeing reality and thinking &quot;nice graphics&quot;</li>
+        <li><b>Developer C:</b> Me too, seeing neon reflect on a rainy day,</li>
+        <li><b>Developer C:</b> I think &quot;RTX is insane&quot;</li>
+        <li><b>Developer B:</b> Fr lol</li>
+        <li><b>Developer B:</b> On dates somewhere pretty,</li>
+        <li><b>Developer B:</b> I go &quot;nice graphics here, huh?&quot;</li>
+        <li><b>SkyWolf:</b> Graphics lmao</li>
+        <li><b>SkyWolf:</b> Dude, the shaders are sick!</li>
+      </ul>
+      <nav class="ce-nav">
+        <a class="btn" href="./0126.html">Previous</a>
+        <a class="btn primary" href="/cartoon.html?series=developer&amp;ep=127">Open in viewer</a>
+        <a class="btn" href="/cartoon.html?series=developer">Episode list</a>
+        <a class="btn" href="./0128.html">Next</a>
+      </nav>
+    </article>
+    <article class="ce-lang" lang="ja">
+      <p class="eyebrow">開発者チャットルーム · 第127話 · <time>2022-08-14</time></p>
+      <h1>グラフィックいいじゃん？</h1>
+      <figure class="cx-stage"><img src="/resources/img/cartoon/developer/jp/0127.png" alt="グラフィックいいじゃん？" width="1000" height="1600" loading="lazy" decoding="async"></figure>
+      <p class="cx-ai-note">AIで翻訳しているため、意味が正しく伝わらない場合があります。</p>
+      <h2>場面説明</h2>
+      <p>金髪のキャラが写真を掲げて「補正したんだけど、タイトルを決めなきゃ。タイトル募集中です」と言う。誰かが「Rendered on Blender with Cycle。てか、良いグラフィックのデモをたくさん見てると、本当にCGっぽい」と言うと、「雨の日のネオンサイン」の文字の横で別の人が「ついに現実を見て『グラフィックいいな』と思う段階まで来たみたいですね。私も雨の日にネオンサインが反射してるのを見ると、RTXやばいなって思います」と言う。また誰かが「それなｗｗ 彼女ときれいなところに行くと『ここグラフィックいいじゃん？』って言う」と言うと、VRゴーグルをつけたオオカミキャラが「ｗｗｗ グラフィックｗｗｗ おい、シェーダーやばすぎ！」と言う。</p>
+      <h2>セリフ</h2>
+      <ul>
+        <li><b>開発者A:</b> 補正したんだけど</li>
+        <li><b>開発者A:</b> タイトルを決めなきゃ</li>
+        <li><b>開発者A:</b> タイトル募集中です</li>
+        <li><b>開発者B:</b> 良いグラフィックのデモをたくさん見てると</li>
+        <li><b>開発者B:</b> 本当にCGっぽい</li>
+        <li><b>開発者C:</b> ついに現実を見て「グラフィックいいな」と思う段階まで来たみたいですね</li>
+        <li><b>開発者C:</b> 私も雨の日にネオンが反射してるのを見ると</li>
+        <li><b>開発者C:</b> RTXやばいなって思う</li>
+        <li><b>開発者B:</b> それなｗｗ</li>
+        <li><b>開発者B:</b> 彼女ときれいなところに行くと</li>
+        <li><b>開発者B:</b> 「グラいいな」って言う</li>
+        <li><b>SkyWolf:</b> グラフィックｗｗｗ</li>
+        <li><b>SkyWolf:</b> おい、シェーダーやばすぎ！</li>
+      </ul>
+      <nav class="ce-nav">
+        <a class="btn" href="./0126.html">前の話</a>
+        <a class="btn primary" href="/cartoon.html?series=developer&amp;ep=127">ビューアで見る</a>
+        <a class="btn" href="/cartoon.html?series=developer">一覧</a>
+        <a class="btn" href="./0128.html">次の話</a>
+      </nav>
+    </article>
+    <article class="ce-lang" lang="zh">
+      <p class="eyebrow">开发者聊天室 · 第127话 · <time>2022-08-14</time></p>
+      <h1>画质不错嘛？</h1>
+      <figure class="cx-stage"><img src="/resources/img/cartoon/developer/cn/0127.png" alt="画质不错嘛？" width="1000" height="1600" loading="lazy" decoding="async"></figure>
+      <p class="cx-ai-note">本漫画由AI翻译，可能无法完整传达原意。</p>
+      <h2>场景说明</h2>
+      <p>金发角色举着照片说“我调了色，得起个标题了。征集标题”。有人说“Rendered on Blender with Cycle。不过好的图形演示看多了，真的像CG”，在“雨天霓虹灯”的字旁，另一个人说“看来已经到了看着现实觉得‘画面真好’的阶段了。我也是，一看到雨天霓虹灯的反光，就觉得RTX太猛了”。又有人说“真的哈哈 和女朋友去漂亮的地方就会说‘这里画质不错嘛？’”，戴着VR眼镜的狼角色说“哈哈哈 画质哈哈哈 喂，着色器太牛了！”</p>
+      <h2>台词</h2>
+      <ul>
+        <li><b>开发者A:</b> 我调了色</li>
+        <li><b>开发者A:</b> 得起个标题了</li>
+        <li><b>开发者A:</b> 征集标题</li>
+        <li><b>开发者B:</b> 好的图形演示看多了</li>
+        <li><b>开发者B:</b> 真的像CG</li>
+        <li><b>开发者C:</b> 看来已经到了看着现实觉得“画面真好”的阶段了</li>
+        <li><b>开发者C:</b> 我也是，一看到雨天霓虹灯的反光</li>
+        <li><b>开发者C:</b> 就觉得RTX太猛了</li>
+        <li><b>开发者B:</b> 真的哈哈</li>
+        <li><b>开发者B:</b> 和女朋友去漂亮的地方</li>
+        <li><b>开发者B:</b> 就说“这里画质不错嘛？”</li>
+        <li><b>SkyWolf:</b> 画质哈哈哈</li>
+        <li><b>SkyWolf:</b> 喂，着色器太牛了！</li>
+      </ul>
+      <nav class="ce-nav">
+        <a class="btn" href="./0126.html">上一话</a>
+        <a class="btn primary" href="/cartoon.html?series=developer&amp;ep=127">在阅读器中查看</a>
+        <a class="btn" href="/cartoon.html?series=developer">目录</a>
+        <a class="btn" href="./0128.html">下一话</a>
+      </nav>
+    </article>
+    <article class="ce-lang" lang="ru">
+      <p class="eyebrow">Чат разработчиков · Вып. 127 · <time>2022-08-14</time></p>
+      <h1>Неплохая графика, а?</h1>
+      <figure class="cx-stage"><img src="/resources/img/cartoon/developer/ru/0127.png" alt="Неплохая графика, а?" width="1000" height="1600" loading="lazy" decoding="async"></figure>
+      <p class="cx-ai-note">Комикс переведён с помощью ИИ, поэтому смысл может передаваться не полностью.</p>
+      <h2>Описание сцены</h2>
+      <p>Светловолосая героиня держит фото: «Я сделала цветокоррекцию, теперь надо придумать название. Принимаю предложения». Кто-то пишет: «Rendered on Blender with Cycle. После стольких крутых графических демок реально выглядит как CG», а рядом с надписью «Дождливый день, неон» другой говорит: «Похоже, вы дошли до стадии, когда смотришь на реальность и думаешь „хорошая графика“. Я тоже, когда вижу отражения неона в дождь, думаю „RTX рвёт“». Ещё кто-то: «Реально, ахах, когда иду с девушкой в красивое место, говорю „а графон тут ничего, да?“», а волчица в VR-очках: «Ахах, графон, ахах. Слушай, шейдеры просто бомба!»</p>
+      <h2>Реплики</h2>
+      <ul>
+        <li><b>Разработчик A:</b> Сделала цветокоррекцию,</li>
+        <li><b>Разработчик A:</b> нужно название</li>
+        <li><b>Разработчик A:</b> Жду предложений</li>
+        <li><b>Разработчик B:</b> После стольких крутых демок</li>
+        <li><b>Разработчик B:</b> это прямо как CG</li>
+        <li><b>Разработчик C:</b> Вы дошли до стадии «у реальности хорошая графика»</li>
+        <li><b>Разработчик C:</b> Я тоже, видя отражения неона в дождь,</li>
+        <li><b>Разработчик C:</b> думаю: «RTX рвёт»</li>
+        <li><b>Разработчик B:</b> Реально, ахах</li>
+        <li><b>Разработчик B:</b> На свиданиях</li>
+        <li><b>Разработчик B:</b> говорю: «А графон тут ничего?»</li>
+        <li><b>SkyWolf:</b> Графон, ахах</li>
+        <li><b>SkyWolf:</b> Слушай, шейдеры — бомба!</li>
+      </ul>
+      <nav class="ce-nav">
+        <a class="btn" href="./0126.html">Предыдущий</a>
+        <a class="btn primary" href="/cartoon.html?series=developer&amp;ep=127">Открыть в просмотрщике</a>
+        <a class="btn" href="/cartoon.html?series=developer">Список</a>
+        <a class="btn" href="./0128.html">Следующий</a>
+      </nav>
+    </article>
+  </main>
+  <script src="/resources/js/core.js?v=12"></script>
+</body>
+</html>

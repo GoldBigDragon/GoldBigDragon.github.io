@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="author" content="GoldBigDragon">
+  <meta name="description" content="펭귄이 바늘을 든 그림과 함께 누군가 &quot;조졌다. 바늘 떨어트렸는데 못 찾았다&quot;라고 한다. GoldBigDragon(로봇)이 &quot;자석 ㄱㄱ&quot;라고 하자 &quot;자석일 만한 거 추천 좀&quot;이라는 답이 오고, 로봇은 머리에 자석을 대고 &quot;404 Not Found&quot;를 띄운다. 로봇은 &quot;일단 신발 벗고, 양말 벗고 걸어 다니시면 찾고 싶지 않아도 찾게 되지 않을까요&quot;라고 하고, 발로 바늘을 밟은 늑대 캐릭터가 &quot;자석에서 빨간색 물이 나오는데요&quot;라고 한다. 이어 &quot;침대 속. 아니, 침대 아래. 나이트메어가 된 듯&quot;이라는 말과 함께 침대 밑에서 눈이 빛나고, 다른 사람이 &quot;ㅋㅋㅋ 침대 속&quot;이라고 한다. 피범벅 침대 위 펭귄과 &quot;TARGET ELIMINATED +20&quot; 문구, 청부업자 그림 옆에서 &quot;침대 속이면, ㅅㅂㅋㅋ 암살 아니냐&quot;라고 한다.">
+  <meta name="theme-color" content="#101011">
+  <title>개발자 채팅방 122화 — 바늘 암살자 | GoldBigDragon</title>
+  <link rel="icon" href="/resources/img/favicon.ico">
+  <link rel="stylesheet" href="/resources/css/theme.css?v=8">
+  <link rel="stylesheet" href="/resources/css/pages/cartoon.css?v=6">
+  <link rel="stylesheet" href="/resources/css/pages/cartoon-episode.css?v=2">
+  <link rel="canonical" href="https://goldbigdragon.github.io/cartoon/developer/0122.html">
+  <link rel="alternate" type="text/markdown" href="/cartoon/developer/0122.md" title="Markdown version">
+  <link rel="help" type="text/plain" href="/llms.txt">
+  <link rel="prev" href="./0121.html">
+  <link rel="next" href="./0123.html">
+  <meta property="og:site_name" content="GoldBigDragon">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="개발자 채팅방 122화 — 바늘 암살자">
+  <meta property="og:description" content="펭귄이 바늘을 든 그림과 함께 누군가 &quot;조졌다. 바늘 떨어트렸는데 못 찾았다&quot;라고 한다. GoldBigDragon(로봇)이 &quot;자석 ㄱㄱ&quot;라고 하자 &quot;자석일 만한 거 추천 좀&quot;이라는 답이 오고, 로봇은 머리에 자석을 대고 &quot;404 Not Found&quot;를 띄운다. 로봇은 &quot;일단 신발 벗고, 양말 벗고 걸어 다니시면 찾고 싶지 않아도 찾게 되지 않을까요&quot;라고 하고, 발로 바늘을 밟은 늑대 캐릭터가 &quot;자석에서 빨간색 물이 나오는데요&quot;라고 한다. 이어 &quot;침대 속. 아니, 침대 아래. 나이트메어가 된 듯&quot;이라는 말과 함께 침대 밑에서 눈이 빛나고, 다른 사람이 &quot;ㅋㅋㅋ 침대 속&quot;이라고 한다. 피범벅 침대 위 펭귄과 &quot;TARGET ELIMINATED +20&quot; 문구, 청부업자 그림 옆에서 &quot;침대 속이면, ㅅㅂㅋㅋ 암살 아니냐&quot;라고 한다.">
+  <meta property="og:url" content="https://goldbigdragon.github.io/cartoon/developer/0122.html">
+  <meta property="og:image" content="https://goldbigdragon.github.io/resources/img/cartoon/developer/kr/0122.png">
+  <meta property="og:locale" content="ko_KR">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"ComicIssue","name":"바늘 암살자","alternateName":["The Needle Assassin","針の暗殺者","针之刺客","Убийца-иголка"],"issueNumber":122,"url":"https://goldbigdragon.github.io/cartoon/developer/0122.html","image":"https://goldbigdragon.github.io/resources/img/cartoon/developer/kr/0122.png","description":"펭귄이 바늘을 든 그림과 함께 누군가 \"조졌다. 바늘 떨어트렸는데 못 찾았다\"라고 한다. GoldBigDragon(로봇)이 \"자석 ㄱㄱ\"라고 하자 \"자석일 만한 거 추천 좀\"이라는 답이 오고, 로봇은 머리에 자석을 대고 \"404 Not Found\"를 띄운다. 로봇은 \"일단 신발 벗고, 양말 벗고 걸어 다니시면 찾고 싶지 않아도 찾게 되지 않을까요\"라고 하고, 발로 바늘을 밟은 늑대 캐릭터가 \"자석에서 빨간색 물이 나오는데요\"라고 한다. 이어 \"침대 속. 아니, 침대 아래. 나이트메어가 된 듯\"이라는 말과 함께 침대 밑에서 눈이 빛나고, 다른 사람이 \"ㅋㅋㅋ 침대 속\"이라고 한다. 피범벅 침대 위 펭귄과 \"TARGET ELIMINATED +20\" 문구, 청부업자 그림 옆에서 \"침대 속이면, ㅅㅂㅋㅋ 암살 아니냐\"라고 한다.","datePublished":"2022-08-01","inLanguage":["ko","en","ja","zh","ru"],"isPartOf":{"@type":"ComicSeries","name":"개발자 채팅방","alternateName":"Developer Chat Room","url":"https://goldbigdragon.github.io/cartoon.html?series=developer"},"author":{"@type":"Person","@id":"https://goldbigdragon.github.io/#person","name":"TaeRyong Kim","alternateName":["김태룡","GoldBigDragon"],"url":"https://goldbigdragon.github.io/"}}</script>
+</head>
+<body data-page="cartoon">
+  <button type="button" class="corner tl" id="menuBtn" aria-expanded="false"></button>
+  <button type="button" class="corner tr" id="langBtn" aria-expanded="false"></button>
+  <main class="page ce">
+    <article class="ce-lang" lang="ko">
+      <p class="eyebrow">개발자 채팅방 · 122화 · <time>2022-08-01</time></p>
+      <h1>바늘 암살자</h1>
+      <figure class="cx-stage"><img src="/resources/img/cartoon/developer/kr/0122.png" alt="바늘 암살자" width="1000" height="1600" loading="lazy" decoding="async"></figure>
+      <h2>장면 설명</h2>
+      <p>펭귄이 바늘을 든 그림과 함께 누군가 &quot;조졌다. 바늘 떨어트렸는데 못 찾았다&quot;라고 한다. GoldBigDragon(로봇)이 &quot;자석 ㄱㄱ&quot;라고 하자 &quot;자석일 만한 거 추천 좀&quot;이라는 답이 오고, 로봇은 머리에 자석을 대고 &quot;404 Not Found&quot;를 띄운다. 로봇은 &quot;일단 신발 벗고, 양말 벗고 걸어 다니시면 찾고 싶지 않아도 찾게 되지 않을까요&quot;라고 하고, 발로 바늘을 밟은 늑대 캐릭터가 &quot;자석에서 빨간색 물이 나오는데요&quot;라고 한다. 이어 &quot;침대 속. 아니, 침대 아래. 나이트메어가 된 듯&quot;이라는 말과 함께 침대 밑에서 눈이 빛나고, 다른 사람이 &quot;ㅋㅋㅋ 침대 속&quot;이라고 한다. 피범벅 침대 위 펭귄과 &quot;TARGET ELIMINATED +20&quot; 문구, 청부업자 그림 옆에서 &quot;침대 속이면, ㅅㅂㅋㅋ 암살 아니냐&quot;라고 한다.</p>
+      <h2>대사</h2>
+      <ul>
+        <li><b>개발자A:</b> 조졌다</li>
+        <li><b>개발자A:</b> 바늘 떨어트렸는데</li>
+        <li><b>개발자A:</b> 못찾았다</li>
+        <li><b>GoldBigDragon:</b> 자석 ㄱㄱ</li>
+        <li><b>개발자A:</b> 자석일만한거 추천좀</li>
+        <li><b>GoldBigDragon:</b> 일단 신발 벗고</li>
+        <li><b>GoldBigDragon:</b> 양말 벗고</li>
+        <li><b>GoldBigDragon:</b> 걸어다니시면</li>
+        <li><b>GoldBigDragon:</b> 찾고싶지 않아도 찾게 되지 않을까요</li>
+        <li><b>하늘늑대:</b> 자석에서 빨간색 물이 나오는데요</li>
+        <li><b>개발자A:</b> 침대속</li>
+        <li><b>개발자A:</b> 아니</li>
+        <li><b>개발자A:</b> 침대아래</li>
+        <li><b>개발자A:</b> 나이트메어가 된듯</li>
+        <li><b>개발자A:</b> 침대속이면</li>
+        <li><b>개발자A:</b> ㅅㅂㅋㅋ</li>
+        <li><b>개발자A:</b> 암살아니냐</li>
+      </ul>
+      <nav class="ce-nav">
+        <a class="btn" href="./0121.html">이전화</a>
+        <a class="btn primary" href="/cartoon.html?series=developer&amp;ep=122">뷰어로 보기</a>
+        <a class="btn" href="/cartoon.html?series=developer">목록</a>
+        <a class="btn" href="./0123.html">다음화</a>
+      </nav>
+    </article>
+    <article class="ce-lang" lang="en">
+      <p class="eyebrow">Developer Chat Room · Ep. 122 · <time>2022-08-01</time></p>
+      <h1>The Needle Assassin</h1>
+      <figure class="cx-stage"><img src="/resources/img/cartoon/developer/en/0122.png" alt="The Needle Assassin" width="1000" height="1600" loading="lazy" decoding="async"></figure>
+      <p class="cx-ai-note">This comic was translated with AI, so some meaning may not come across fully.</p>
+      <h2>Scene description</h2>
+      <p>Next to a drawing of a penguin with a needle, someone says &quot;I'm screwed. I dropped a needle and can't find it.&quot; GoldBigDragon (the robot) says &quot;Use a magnet, go go,&quot; gets the reply &quot;Recommend something that could work as a magnet,&quot; and holds a magnet to its head, displaying &quot;404 Not Found.&quot; The robot then says &quot;First take off your shoes, take off your socks and walk around. You'll find it even if you don't want to,&quot; and the wolf character, having stepped on the needle, says &quot;Red liquid is coming out of the magnet.&quot; Then: &quot;In the bed. No, under the bed. Looks like it became a nightmare,&quot; with eyes glowing under the bed, and someone says &quot;Lmao, in the bed.&quot; Next to a penguin on a blood-soaked bed, the words &quot;TARGET ELIMINATED +20&quot; and a hitman, someone says &quot;If it's in the bed... holy crap lol, isn't that an assassination?&quot;</p>
+      <h2>Dialogue</h2>
+      <ul>
+        <li><b>Developer A:</b> I'm screwed</li>
+        <li><b>Developer A:</b> Dropped a needle</li>
+        <li><b>Developer A:</b> and can't find it</li>
+        <li><b>GoldBigDragon:</b> Magnet, go go</li>
+        <li><b>Developer A:</b> Recommend a magnet-ish thing</li>
+        <li><b>GoldBigDragon:</b> First take off your shoes,</li>
+        <li><b>GoldBigDragon:</b> take off your socks,</li>
+        <li><b>GoldBigDragon:</b> and walk around.</li>
+        <li><b>GoldBigDragon:</b> You'll find it even if you don't want to</li>
+        <li><b>SkyWolf:</b> Red liquid is coming out of the magnet</li>
+        <li><b>Developer A:</b> In the bed</li>
+        <li><b>Developer A:</b> No,</li>
+        <li><b>Developer A:</b> under the bed</li>
+        <li><b>Developer A:</b> Looks like it became a nightmare</li>
+        <li><b>Developer A:</b> If it's in the bed,</li>
+        <li><b>Developer A:</b> holy crap lol</li>
+        <li><b>Developer A:</b> isn't that an assassination?</li>
+      </ul>
+      <nav class="ce-nav">
+        <a class="btn" href="./0121.html">Previous</a>
+        <a class="btn primary" href="/cartoon.html?series=developer&amp;ep=122">Open in viewer</a>
+        <a class="btn" href="/cartoon.html?series=developer">Episode list</a>
+        <a class="btn" href="./0123.html">Next</a>
+      </nav>
+    </article>
+    <article class="ce-lang" lang="ja">
+      <p class="eyebrow">開発者チャットルーム · 第122話 · <time>2022-08-01</time></p>
+      <h1>針の暗殺者</h1>
+      <figure class="cx-stage"><img src="/resources/img/cartoon/developer/jp/0122.png" alt="針の暗殺者" width="1000" height="1600" loading="lazy" decoding="async"></figure>
+      <p class="cx-ai-note">AIで翻訳しているため、意味が正しく伝わらない場合があります。</p>
+      <h2>場面説明</h2>
+      <p>針を持ったペンギンの絵と共に、誰かが「詰んだ。針を落としたけど見つからない」と言う。GoldBigDragon（ロボット）が「磁石でGO」と言うと「磁石になりそうなものおすすめして」と返ってきて、ロボットは頭に磁石を当てて「404 Not Found」を表示する。ロボットは「まず靴を脱いで、靴下も脱いで歩き回れば、見つけたくなくても見つかるんじゃないですかね」と言い、針を踏んだオオカミキャラが「磁石から赤い水が出てくるんですけど」と言う。続いて「ベッドの中。いや、ベッドの下。ナイトメアになったみたい」という言葉と共にベッドの下で目が光り、別の人が「ｗｗｗ ベッドの中」と言う。血まみれのベッドの上のペンギンと「TARGET ELIMINATED +20」の文字、殺し屋の絵の横で「ベッドの中なら、くそｗｗ 暗殺じゃん」と言う。</p>
+      <h2>セリフ</h2>
+      <ul>
+        <li><b>開発者A:</b> 詰んだ</li>
+        <li><b>開発者A:</b> 針を落としたけど</li>
+        <li><b>開発者A:</b> 見つからない</li>
+        <li><b>GoldBigDragon:</b> 磁石でGO</li>
+        <li><b>開発者A:</b> 磁石っぽいものおすすめして</li>
+        <li><b>GoldBigDragon:</b> まず靴を脱いで</li>
+        <li><b>GoldBigDragon:</b> 靴下も脱いで</li>
+        <li><b>GoldBigDragon:</b> 歩き回れば</li>
+        <li><b>GoldBigDragon:</b> 見つけたくなくても見つかるのでは</li>
+        <li><b>SkyWolf:</b> 磁石から赤い水が出てくるんですけど</li>
+        <li><b>開発者A:</b> ベッドの中</li>
+        <li><b>開発者A:</b> いや</li>
+        <li><b>開発者A:</b> ベッドの下</li>
+        <li><b>開発者A:</b> ナイトメアになったみたい</li>
+        <li><b>開発者A:</b> ベッドの中なら</li>
+        <li><b>開発者A:</b> くそｗｗ</li>
+        <li><b>開発者A:</b> 暗殺じゃん</li>
+      </ul>
+      <nav class="ce-nav">
+        <a class="btn" href="./0121.html">前の話</a>
+        <a class="btn primary" href="/cartoon.html?series=developer&amp;ep=122">ビューアで見る</a>
+        <a class="btn" href="/cartoon.html?series=developer">一覧</a>
+        <a class="btn" href="./0123.html">次の話</a>
+      </nav>
+    </article>
+    <article class="ce-lang" lang="zh">
+      <p class="eyebrow">开发者聊天室 · 第122话 · <time>2022-08-01</time></p>
+      <h1>针之刺客</h1>
+      <figure class="cx-stage"><img src="/resources/img/cartoon/developer/cn/0122.png" alt="针之刺客" width="1000" height="1600" loading="lazy" decoding="async"></figure>
+      <p class="cx-ai-note">本漫画由AI翻译，可能无法完整传达原意。</p>
+      <h2>场景说明</h2>
+      <p>配着企鹅拿着针的画，有人说“完蛋了。针掉了找不到”。GoldBigDragon（机器人）说“用磁铁，冲”，对方回“推荐个能当磁铁的东西呗”，机器人把磁铁贴在头上，显示“404 Not Found”。机器人接着说“先把鞋脱了，袜子也脱了到处走走，就算不想找也会找到的吧”，踩到针的狼角色说“磁铁里流出红色的水了”。接着有人说“在床里。不对，在床底下。好像变成梦魇了”，床底下有眼睛在发光，另一个人说“哈哈哈 床里”。在满是血的床上的企鹅、“TARGET ELIMINATED +20”字样和杀手的画旁，有人说“要是在床里的话，卧槽哈哈 这不是暗杀吗”。</p>
+      <h2>台词</h2>
+      <ul>
+        <li><b>开发者A:</b> 完蛋了</li>
+        <li><b>开发者A:</b> 针掉了</li>
+        <li><b>开发者A:</b> 找不到</li>
+        <li><b>GoldBigDragon:</b> 用磁铁，冲</li>
+        <li><b>开发者A:</b> 推荐个能当磁铁的东西</li>
+        <li><b>GoldBigDragon:</b> 先把鞋脱了</li>
+        <li><b>GoldBigDragon:</b> 袜子也脱了</li>
+        <li><b>GoldBigDragon:</b> 到处走走</li>
+        <li><b>GoldBigDragon:</b> 就算不想找也会找到的吧</li>
+        <li><b>SkyWolf:</b> 磁铁里流出红色的水了</li>
+        <li><b>开发者A:</b> 在床里</li>
+        <li><b>开发者A:</b> 不对</li>
+        <li><b>开发者A:</b> 在床底下</li>
+        <li><b>开发者A:</b> 好像变成梦魇了</li>
+        <li><b>开发者A:</b> 要是在床里的话</li>
+        <li><b>开发者A:</b> 卧槽哈哈</li>
+        <li><b>开发者A:</b> 这不是暗杀吗</li>
+      </ul>
+      <nav class="ce-nav">
+        <a class="btn" href="./0121.html">上一话</a>
+        <a class="btn primary" href="/cartoon.html?series=developer&amp;ep=122">在阅读器中查看</a>
+        <a class="btn" href="/cartoon.html?series=developer">目录</a>
+        <a class="btn" href="./0123.html">下一话</a>
+      </nav>
+    </article>
+    <article class="ce-lang" lang="ru">
+      <p class="eyebrow">Чат разработчиков · Вып. 122 · <time>2022-08-01</time></p>
+      <h1>Убийца-иголка</h1>
+      <figure class="cx-stage"><img src="/resources/img/cartoon/developer/ru/0122.png" alt="Убийца-иголка" width="1000" height="1600" loading="lazy" decoding="async"></figure>
+      <p class="cx-ai-note">Комикс переведён с помощью ИИ, поэтому смысл может передаваться не полностью.</p>
+      <h2>Описание сцены</h2>
+      <p>Рядом с рисунком пингвина с иголкой кто-то пишет: «Мне конец. Уронил иголку и не могу найти». GoldBigDragon (робот) отвечает: «Магнит, вперёд», получает «Посоветуйте, что может сойти за магнит» и прикладывает магнит к голове, на которой высвечивается «404 Not Found». Затем робот говорит: «Для начала снимите обувь и носки и походите — найдёте, даже если не захотите», а волчица, наступившая на иголку: «Из магнита течёт красная жидкость». Далее: «В кровати. Нет, под кроватью. Похоже, стала ночным кошмаром», и из-под кровати светятся глаза, а кто-то пишет: «Ахах, в кровати». Рядом с пингвином на окровавленной кровати, надписью «TARGET ELIMINATED +20» и наёмным убийцей кто-то говорит: «Если в кровати, то, блин, ахах, это же покушение».</p>
+      <h2>Реплики</h2>
+      <ul>
+        <li><b>Разработчик A:</b> Мне конец</li>
+        <li><b>Разработчик A:</b> Уронил иголку</li>
+        <li><b>Разработчик A:</b> и не могу найти</li>
+        <li><b>GoldBigDragon:</b> Магнит, вперёд</li>
+        <li><b>Разработчик A:</b> Посоветуйте что-то вроде магнита</li>
+        <li><b>GoldBigDragon:</b> Сначала снимите обувь,</li>
+        <li><b>GoldBigDragon:</b> снимите носки</li>
+        <li><b>GoldBigDragon:</b> и походите —</li>
+        <li><b>GoldBigDragon:</b> найдёте, даже если не захотите</li>
+        <li><b>SkyWolf:</b> Из магнита течёт красная жидкость</li>
+        <li><b>Разработчик A:</b> В кровати</li>
+        <li><b>Разработчик A:</b> Нет,</li>
+        <li><b>Разработчик A:</b> под кроватью</li>
+        <li><b>Разработчик A:</b> Похоже, стала кошмаром</li>
+        <li><b>Разработчик A:</b> Если в кровати,</li>
+        <li><b>Разработчик A:</b> блин, ахах</li>
+        <li><b>Разработчик A:</b> это же покушение</li>
+      </ul>
+      <nav class="ce-nav">
+        <a class="btn" href="./0121.html">Предыдущий</a>
+        <a class="btn primary" href="/cartoon.html?series=developer&amp;ep=122">Открыть в просмотрщике</a>
+        <a class="btn" href="/cartoon.html?series=developer">Список</a>
+        <a class="btn" href="./0123.html">Следующий</a>
+      </nav>
+    </article>
+  </main>
+  <script src="/resources/js/core.js?v=12"></script>
+</body>
+</html>

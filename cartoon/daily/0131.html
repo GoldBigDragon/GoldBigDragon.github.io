@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="author" content="GoldBigDragon">
+  <meta name="description" content="박이사가 온 뒤로 매일 코드 문제로 불려 간다. 구현은 빠르지만 효율과 가독성이 떨어진다는 평을 듣고, 학생 때부터 들었던 말임을 떠올린다.">
+  <meta name="theme-color" content="#101011">
+  <title>일상 131화 — 패시브 스킬 · 추가 요구사항 딱대 | GoldBigDragon</title>
+  <link rel="icon" href="/resources/img/favicon.ico">
+  <link rel="stylesheet" href="/resources/css/theme.css?v=8">
+  <link rel="stylesheet" href="/resources/css/pages/cartoon.css?v=6">
+  <link rel="stylesheet" href="/resources/css/pages/cartoon-episode.css?v=2">
+  <link rel="canonical" href="https://goldbigdragon.github.io/cartoon/daily/0131.html">
+  <link rel="alternate" type="text/markdown" href="/cartoon/daily/0131.md" title="Markdown version">
+  <link rel="help" type="text/plain" href="/llms.txt">
+  <link rel="prev" href="./0130.html">
+  <link rel="next" href="./0132.html">
+  <meta property="og:site_name" content="GoldBigDragon">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="일상 131화 — 패시브 스킬 · 추가 요구사항 딱대">
+  <meta property="og:description" content="박이사가 온 뒤로 매일 코드 문제로 불려 간다. 구현은 빠르지만 효율과 가독성이 떨어진다는 평을 듣고, 학생 때부터 들었던 말임을 떠올린다.">
+  <meta property="og:url" content="https://goldbigdragon.github.io/cartoon/daily/0131.html">
+  <meta property="og:image" content="https://goldbigdragon.github.io/resources/img/cartoon/daily/kr/%EC%9D%BC%EC%83%81%20057-02.png">
+  <meta property="og:locale" content="ko_KR">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"ComicIssue","name":"패시브 스킬 · 추가 요구사항 딱대","alternateName":["Passive Skill · Bring On the Extra Requests","パッシブスキル · 追加要求かかってこい","被动技能 · 追加需求放马过来","Пассивный навык · Доработки, подходи"],"issueNumber":131,"url":"https://goldbigdragon.github.io/cartoon/daily/0131.html","image":"https://goldbigdragon.github.io/resources/img/cartoon/daily/kr/%EC%9D%BC%EC%83%81%20057-02.png","description":"박이사가 온 뒤로 매일 코드 문제로 불려 간다. 구현은 빠르지만 효율과 가독성이 떨어진다는 평을 듣고, 학생 때부터 들었던 말임을 떠올린다.","datePublished":"2022-07-16","inLanguage":["ko","en","ja","zh","ru"],"isPartOf":{"@type":"ComicSeries","name":"일상","alternateName":"Daily Life","url":"https://goldbigdragon.github.io/cartoon.html?series=daily"},"author":{"@type":"Person","@id":"https://goldbigdragon.github.io/#person","name":"TaeRyong Kim","alternateName":["김태룡","GoldBigDragon"],"url":"https://goldbigdragon.github.io/"}}</script>
+</head>
+<body data-page="cartoon">
+  <button type="button" class="corner tl" id="menuBtn" aria-expanded="false"></button>
+  <button type="button" class="corner tr" id="langBtn" aria-expanded="false"></button>
+  <main class="page ce">
+    <article class="ce-lang" lang="ko">
+      <p class="eyebrow">일상 · 131화 · <time>2022-07-16</time></p>
+      <h1>패시브 스킬 · 추가 요구사항 딱대</h1>
+      <figure class="cx-stage"><img src="/resources/img/cartoon/daily/kr/%EC%9D%BC%EC%83%81%20057-02.png" alt="패시브 스킬 · 추가 요구사항 딱대" width="1600" height="2304" loading="lazy" decoding="async"></figure>
+      <h2>장면 설명</h2>
+      <p>박이사가 온 뒤로 매일 코드 문제로 불려 간다. 구현은 빠르지만 효율과 가독성이 떨어진다는 평을 듣고, 학생 때부터 들었던 말임을 떠올린다.</p>
+      <h2>대사</h2>
+      <ul>
+        <li><i>(해설)</i> 박이사님이 오신 이후로부터 매일 같이 코드 때문에 불려가고 있는데</li>
+        <li><b>인물A:</b> 태룡씨, 잠깐만 와 볼래?</li>
+        <li><b>인물A:</b> 태룡씨 있어요?</li>
+        <li><b>인물A:</b> 태룡씨~</li>
+        <li><b>인물A:</b> 이게 무슨 뜻이야?</li>
+        <li><b>인물A:</b> 태룡아, 여기좀 볼래?</li>
+        <li><b>인물A:</b> 여기좀 와 볼래요?</li>
+        <li><i>(해설)</i> 대부분 코드 효율성과 가독성 문제 때문이었다.</li>
+        <li><b>인물A:</b> 쿼리문을 쿼리문 끼리 한 데 모아둔건 좋은데, 페이지 별로 묶지 말고 기능 별로 묶는게 좋고 MySQL 프로시저로 선언 해 놓고 사용하는게 가독성이 좋아요. 물론 2주만에 프로그램을 빠르게 구현 하느라 신경 못 쓸 수도 있어요. 나같으면 배째라 했을 건데, 이정도면 잘 한거지만, 가독성이랑 효율이 너무 떨어져서 안되.</li>
+        <li><i>(화면 글자)</i> 박이사님</li>
+        <li><i>(해설)</i> 코드 효율성과 가독성은 떨어지는데 구현 능력이 좋다는 말은 대학생 때 부터 들었던 것 같은데...</li>
+        <li><i>(화면 글자)</i> 마인크래프트 같이하던 친구</li>
+        <li><b>인물B:</b> 야... 이걸 어떻게 만들었냐..? 근데, 디컴파일 해 보니 난독화 되어있던데 무슨 프로그램 쓰냐?</li>
+        <li><i>(해설)</i> 아무래도 패시브 스킬에 난독화가 있나보다.</li>
+        <li><i>(화면 글자)</i> [습득 완료] 습득일 : 1995.05.19</li>
+        <li><i>(화면 글자)</i> 유지보수하기 어렵게 코딩하는 방법</li>
+        <li><i>(화면 글자)</i> 평생 개발자로 먹고 살 수 있다</li>
+        <li><i>(화면 글자)</i> [스킬 레벨 : 20] 당신이 작성한 코드는 해석하기가 힘들고 효율적이지 못하여 매번 유지보수가 필요합니다.</li>
+        <li><b>GoldBigDragon:</b> 오늘 개발한 내용 까지가 2022년도에 추가 요청하신 모든 개발 내용입니다!</li>
+        <li><i>(화면 글자)</i> 협업체</li>
+        <li><i>(화면 글자)</i> 프로그램</li>
+        <li><b>인물C:</b> 개발자님...</li>
+        <li><b>인물C:</b> 한 번 써보고 월요일에 제가 연락드리도록하겠습니다</li>
+        <li><i>(해설)</i> 2022년 추가 요청 사항이 늘어날 예정</li>
+        <li><b>GoldBigDragon:</b> 이 사업 2021년 부터 시작된 것 같은데, 끝이 안나...</li>
+        <li><b>GoldBigDragon:</b> 아... 네....</li>
+      </ul>
+      <nav class="ce-nav">
+        <a class="btn" href="./0130.html">이전화</a>
+        <a class="btn primary" href="/cartoon.html?series=daily&amp;ep=131">뷰어로 보기</a>
+        <a class="btn" href="/cartoon.html?series=daily">목록</a>
+        <a class="btn" href="./0132.html">다음화</a>
+      </nav>
+    </article>
+    <article class="ce-lang" lang="en">
+      <p class="eyebrow">Daily Life · Ep. 131 · <time>2022-07-16</time></p>
+      <h1>Passive Skill · Bring On the Extra Requests</h1>
+      <figure class="cx-stage"><img src="/resources/img/cartoon/daily/en/%EC%9D%BC%EC%83%81%20057-02.png" alt="Passive Skill · Bring On the Extra Requests" width="1600" height="2304" loading="lazy" decoding="async"></figure>
+      <p class="cx-ai-note">This comic was translated with AI, so some meaning may not come across fully.</p>
+      <h2>Scene description</h2>
+      <p>Since Director Park arrived, the author is called over every day about code. The verdict, fast to build but inefficient and hard to read, is one heard since college.</p>
+      <h2>Dialogue</h2>
+      <ul>
+        <li><i>(Narration)</i> Since Director Park arrived, I've been called over daily about my code,</li>
+        <li><b>Person A:</b> GoldBigDragon, come here a sec?</li>
+        <li><b>Person A:</b> Is GoldBigDragon in?</li>
+        <li><b>Person A:</b> GoldBigDragon~</li>
+        <li><b>Person A:</b> What does this mean?</li>
+        <li><b>Person A:</b> GoldBigDragon, look here?</li>
+        <li><b>Person A:</b> Could you come here?</li>
+        <li><i>(Narration)</i> mostly over code efficiency and readability.</li>
+        <li><b>Person A:</b> Keeping the queries together is good, but group them by function, not by page, and declare them as MySQL procedures for readability. Sure, building it in 2 weeks, you may not have had time to care. I'd have refused, so this is well done, but readability and efficiency are just too low.</li>
+        <li><i>(On-screen text)</i> Dir. Park</li>
+        <li><i>(Narration)</i> I've heard &quot;poor efficiency and readability, good at implementing&quot; since college...</li>
+        <li><i>(On-screen text)</i> Minecraft buddy</li>
+        <li><b>Person B:</b> Whoa... how'd you make this..? I decompiled it and it's obfuscated. What tool do you use?</li>
+        <li><i>(Narration)</i> Obfuscation must be my passive skill.</li>
+        <li><i>(On-screen text)</i> [Learned] Date: 1995.05.19</li>
+        <li><i>(On-screen text)</i> How to Write Unmaintainable Code</li>
+        <li><i>(On-screen text)</i> Job security for life</li>
+        <li><i>(On-screen text)</i> [Skill level: 20] Your code is hard to read and inefficient, so it always needs maintenance.</li>
+        <li><b>GoldBigDragon:</b> With today's work, that's everything you additionally requested for 2022!</li>
+        <li><i>(On-screen text)</i> Partner</li>
+        <li><i>(On-screen text)</i> App</li>
+        <li><b>Person C:</b> Developer...</li>
+        <li><b>Person C:</b> I'll try it out and contact you on Monday</li>
+        <li><i>(Narration)</i> More 2022 requests are on the way</li>
+        <li><b>GoldBigDragon:</b> This project began in 2021 and never ends...</li>
+        <li><b>GoldBigDragon:</b> Ah... okay....</li>
+      </ul>
+      <nav class="ce-nav">
+        <a class="btn" href="./0130.html">Previous</a>
+        <a class="btn primary" href="/cartoon.html?series=daily&amp;ep=131">Open in viewer</a>
+        <a class="btn" href="/cartoon.html?series=daily">Episode list</a>
+        <a class="btn" href="./0132.html">Next</a>
+      </nav>
+    </article>
+    <article class="ce-lang" lang="ja">
+      <p class="eyebrow">日常 · 第131話 · <time>2022-07-16</time></p>
+      <h1>パッシブスキル · 追加要求かかってこい</h1>
+      <figure class="cx-stage"><img src="/resources/img/cartoon/daily/jp/%EC%9D%BC%EC%83%81%20057-02.png" alt="パッシブスキル · 追加要求かかってこい" width="1600" height="2304" loading="lazy" decoding="async"></figure>
+      <p class="cx-ai-note">AIで翻訳しているため、意味が正しく伝わらない場合があります。</p>
+      <h2>場面説明</h2>
+      <p>パク理事が来てから毎日コードのことで呼ばれる。実装は速いが効率と読みやすさが低いと言われ、大学時代から聞いてきた言葉だと思い出す。</p>
+      <h2>セリフ</h2>
+      <ul>
+        <li><i>(ナレーション)</i> パク理事が来てから、毎日のようにコードのことで呼ばれているが</li>
+        <li><b>人物A:</b> GoldBigDragonさん、ちょっと来て？</li>
+        <li><b>人物A:</b> GoldBigDragonさんいる？</li>
+        <li><b>人物A:</b> GoldBigDragonさん～</li>
+        <li><b>人物A:</b> これどういう意味？</li>
+        <li><b>人物A:</b> GoldBigDragon、ここ見て？</li>
+        <li><b>人物A:</b> ここ来てくれる？</li>
+        <li><i>(ナレーション)</i> ほとんどはコードの効率と可読性の問題だった。</li>
+        <li><b>人物A:</b> クエリをまとめたのは良いけど、ページ別ではなく機能別にまとめ、MySQLのプロシージャとして宣言して使う方が読みやすいよ。もちろん2週間で急いで作ったから気を配れなかったかもしれない。私なら開き直ってたし、これでも上出来だけど、可読性と効率が低すぎてダメだ。</li>
+        <li><i>(画面の文字)</i> パク理事</li>
+        <li><i>(ナレーション)</i> 「効率と可読性は低いが実装力は良い」とは大学生の頃から言われてきた気が…</li>
+        <li><i>(画面の文字)</i> マイクラ仲間</li>
+        <li><b>人物B:</b> おい…これどうやって作った..？逆コンパイルしたら難読化されてたけど、何のソフト使ってる？</li>
+        <li><i>(ナレーション)</i> どうやらパッシブスキルに難読化があるようだ。</li>
+        <li><i>(画面の文字)</i> [習得完了] 習得日：1995.05.19</li>
+        <li><i>(画面の文字)</i> 保守しにくいコードの書き方</li>
+        <li><i>(画面の文字)</i> 一生開発者で食べていける</li>
+        <li><i>(画面の文字)</i> [スキルレベル：20] あなたの書いたコードは解読が難しく非効率で、毎回保守が必要です。</li>
+        <li><b>GoldBigDragon:</b> 今日開発した分までが、2022年度に追加依頼された全ての内容です！</li>
+        <li><i>(画面の文字)</i> 協力会社</li>
+        <li><i>(画面の文字)</i> アプリ</li>
+        <li><b>人物C:</b> 開発者さん…</li>
+        <li><b>人物C:</b> 一度使ってみて、月曜日にご連絡します</li>
+        <li><i>(ナレーション)</i> 2022年の追加依頼が増える予定</li>
+        <li><b>GoldBigDragon:</b> この事業2021年に始まったのに終わらない…</li>
+        <li><b>GoldBigDragon:</b> あ…はい…</li>
+      </ul>
+      <nav class="ce-nav">
+        <a class="btn" href="./0130.html">前の話</a>
+        <a class="btn primary" href="/cartoon.html?series=daily&amp;ep=131">ビューアで見る</a>
+        <a class="btn" href="/cartoon.html?series=daily">一覧</a>
+        <a class="btn" href="./0132.html">次の話</a>
+      </nav>
+    </article>
+    <article class="ce-lang" lang="zh">
+      <p class="eyebrow">日常 · 第131话 · <time>2022-07-16</time></p>
+      <h1>被动技能 · 追加需求放马过来</h1>
+      <figure class="cx-stage"><img src="/resources/img/cartoon/daily/cn/%EC%9D%BC%EC%83%81%20057-02.png" alt="被动技能 · 追加需求放马过来" width="1600" height="2304" loading="lazy" decoding="async"></figure>
+      <p class="cx-ai-note">本漫画由AI翻译，可能无法完整传达原意。</p>
+      <h2>场景说明</h2>
+      <p>朴理事来了以后，作者天天因代码被叫去。实现很快，但效率和可读性差，这评价从大学时就听过。</p>
+      <h2>台词</h2>
+      <ul>
+        <li><i>(旁白)</i> 自从朴理事来了，我每天都因为代码被叫去，</li>
+        <li><b>人物A:</b> GoldBigDragon，过来一下？</li>
+        <li><b>人物A:</b> GoldBigDragon在吗？</li>
+        <li><b>人物A:</b> GoldBigDragon～</li>
+        <li><b>人物A:</b> 这是什么意思？</li>
+        <li><b>人物A:</b> GoldBigDragon，看看这里？</li>
+        <li><b>人物A:</b> 能过来一下吗？</li>
+        <li><i>(旁白)</i> 大多是代码效率和可读性的问题。</li>
+        <li><b>人物A:</b> 把查询语句集中在一起挺好，但别按页面分，要按功能分，并声明成MySQL存储过程来用，可读性更好。当然两周内赶出来可能顾不上。换我早就摆烂了，做到这样已经不错，但可读性和效率太低，不行。</li>
+        <li><i>(画面文字)</i> 朴理事</li>
+        <li><i>(旁白)</i> “效率和可读性差，但实现能力强”，这话好像大学起就听过……</li>
+        <li><i>(画面文字)</i> 一起玩MC的朋友</li>
+        <li><b>人物B:</b> 喂……这怎么做的..？ 我反编译发现混淆过，你用的什么软件？</li>
+        <li><i>(旁白)</i> 看来我的被动技能里有“混淆”。</li>
+        <li><i>(画面文字)</i> [已习得] 日期：1995.05.19</li>
+        <li><i>(画面文字)</i> 写出难以维护的代码的方法</li>
+        <li><i>(画面文字)</i> 一辈子靠开发吃饭</li>
+        <li><i>(画面文字)</i> [技能等级：20] 你写的代码难以解读且效率低下，每次都需要维护。</li>
+        <li><b>GoldBigDragon:</b> 到今天为止，2022年追加要求的内容全部开发完了！</li>
+        <li><i>(画面文字)</i> 合作方</li>
+        <li><i>(画面文字)</i> 程序</li>
+        <li><b>人物C:</b> 开发者……</li>
+        <li><b>人物C:</b> 我先用用看，周一联系您</li>
+        <li><i>(旁白)</i> 2022年追加需求还会增加</li>
+        <li><b>GoldBigDragon:</b> 这项目2021年就开始了，没完没了……</li>
+        <li><b>GoldBigDragon:</b> 啊……好……</li>
+      </ul>
+      <nav class="ce-nav">
+        <a class="btn" href="./0130.html">上一话</a>
+        <a class="btn primary" href="/cartoon.html?series=daily&amp;ep=131">在阅读器中查看</a>
+        <a class="btn" href="/cartoon.html?series=daily">目录</a>
+        <a class="btn" href="./0132.html">下一话</a>
+      </nav>
+    </article>
+    <article class="ce-lang" lang="ru">
+      <p class="eyebrow">Повседневность · Вып. 131 · <time>2022-07-16</time></p>
+      <h1>Пассивный навык · Доработки, подходи</h1>
+      <figure class="cx-stage"><img src="/resources/img/cartoon/daily/ru/%EC%9D%BC%EC%83%81%20057-02.png" alt="Пассивный навык · Доработки, подходи" width="1600" height="2304" loading="lazy" decoding="async"></figure>
+      <p class="cx-ai-note">Комикс переведён с помощью ИИ, поэтому смысл может передаваться не полностью.</p>
+      <h2>Описание сцены</h2>
+      <p>С приходом директора Пака автора каждый день зовут из-за кода. Вердикт «делает быстро, но неэффективно и нечитаемо» знаком ещё с университета.</p>
+      <h2>Реплики</h2>
+      <ul>
+        <li><i>(Рассказчик)</i> С приходом директора Пака меня каждый день вызывают из-за кода,</li>
+        <li><b>Персонаж A:</b> GoldBigDragon, подойди на минутку?</li>
+        <li><b>Персонаж A:</b> GoldBigDragon тут?</li>
+        <li><b>Персонаж A:</b> GoldBigDragon~</li>
+        <li><b>Персонаж A:</b> Что это значит?</li>
+        <li><b>Персонаж A:</b> GoldBigDragon, глянешь?</li>
+        <li><b>Персонаж A:</b> Подойдёте сюда?</li>
+        <li><i>(Рассказчик)</i> в основном из-за эффективности и читаемости.</li>
+        <li><b>Персонаж A:</b> Хорошо, что запросы собраны вместе, но группируй их не по страницам, а по функциям и объяви процедурами MySQL — так читаемее. Конечно, за 2 недели было не до того. Я бы вообще отказался, так что это неплохо, но читаемость и эффективность слишком низкие, так нельзя.</li>
+        <li><i>(Текст на экране)</i> Дир. Пак</li>
+        <li><i>(Рассказчик)</i> «Код неэффективный и нечитаемый, зато реализовать умеешь» — это я слышу ещё с университета...</li>
+        <li><i>(Текст на экране)</i> Друг по Minecraft</li>
+        <li><b>Персонаж B:</b> Слушай... как ты это сделал..? Я декомпилировал, а код обфусцирован. Чем пользуешься?</li>
+        <li><i>(Рассказчик)</i> Похоже, обфускация — мой пассивный навык.</li>
+        <li><i>(Текст на экране)</i> [Изучено] Дата: 1995.05.19</li>
+        <li><i>(Текст на экране)</i> Как писать неподдержи-ваемый код</li>
+        <li><i>(Текст на экране)</i> Работа на всю жизнь</li>
+        <li><i>(Текст на экране)</i> [Уровень: 20] Ваш код трудно понять, он неэффективен и всегда требует поддержки.</li>
+        <li><b>GoldBigDragon:</b> С сегодняшним готово всё, что вы дополнительно запросили на 2022 год!</li>
+        <li><i>(Текст на экране)</i> Партнёр</li>
+        <li><i>(Текст на экране)</i> Прога</li>
+        <li><b>Персонаж C:</b> Разработчик...</li>
+        <li><b>Персонаж C:</b> Я попробую и свяжусь с вами в понедельник</li>
+        <li><i>(Рассказчик)</i> Запросов на 2022 год станет больше</li>
+        <li><b>GoldBigDragon:</b> Проект идёт с 2021-го, а конца нет...</li>
+        <li><b>GoldBigDragon:</b> А... да....</li>
+      </ul>
+      <nav class="ce-nav">
+        <a class="btn" href="./0130.html">Предыдущий</a>
+        <a class="btn primary" href="/cartoon.html?series=daily&amp;ep=131">Открыть в просмотрщике</a>
+        <a class="btn" href="/cartoon.html?series=daily">Список</a>
+        <a class="btn" href="./0132.html">Следующий</a>
+      </nav>
+    </article>
+  </main>
+  <script src="/resources/js/core.js?v=12"></script>
+</body>
+</html>

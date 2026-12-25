@@ -1,0 +1,17 @@
+/* 화별 정적 페이지: JavaScript가 켜져 있으면 현재 언어만 보인다 */
+.ce { max-width: 860px; }
+.has-js .ce-lang { display: none; }
+.has-js:lang(ko) .ce-lang:lang(ko),
+.has-js:lang(en) .ce-lang:lang(en),
+.has-js:lang(ja) .ce-lang:lang(ja),
+.has-js:lang(zh) .ce-lang:lang(zh),
+.has-js:lang(ru) .ce-lang:lang(ru) { display: block; }
+.ce-lang + .ce-lang { margin-top: var(--space-8); }
+.ce-lang h1 { margin-bottom: var(--space-4); font-size: var(--text-xl); word-break: keep-all; }
+.ce-lang h2 { margin: var(--space-5) 0 var(--space-2); color: var(--gold); font-size: var(--text-base); }
+.ce-lang p, .ce-lang li { line-height: 1.7; }
+.ce-lang ul { margin: 0; padding-left: 1.2em; }
+.ce-lang li b { color: var(--fg); }
+.ce-lang li i { color: var(--fg-subtle); font-style: normal; }
+.ce-lang .ce-note { color: var(--fg-subtle); font-size: var(--text-sm); }
+.ce-nav { display: flex; flex-wrap: wrap; gap: var(--space-2); margin-top: var(--space-6); }

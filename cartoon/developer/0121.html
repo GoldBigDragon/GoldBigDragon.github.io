@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="author" content="GoldBigDragon">
+  <meta name="description" content="누군가 &quot;님들, master 브랜치에서 작업하다가 기존으로 돌리고 싶은데 지금까지 작업한 게 아까워서 브랜치로 남기고 싶음. master의 head에서 그냥 브랜치 하나 파고, master의 커밋을 undo한 채로 푸시하면 됨? 그럼 만든 브랜치의 커밋은 살아 있나? 이래서 브랜치 나눠서 작업해야 돼.. 오 되넹&quot;이라며 혼자 묻고 혼자 해결한다. 늑대 캐릭터가 &quot;깨달음의 개발자방: 물어보고 답변 없이 답을 찾음&quot;이라고 하고, 고양이가 &quot;이 방의 진가&quot;라고 한다.">
+  <meta name="theme-color" content="#101011">
+  <title>개발자 채팅방 121화 — 깨달음의 개발자 대화방 | GoldBigDragon</title>
+  <link rel="icon" href="/resources/img/favicon.ico">
+  <link rel="stylesheet" href="/resources/css/theme.css?v=8">
+  <link rel="stylesheet" href="/resources/css/pages/cartoon.css?v=6">
+  <link rel="stylesheet" href="/resources/css/pages/cartoon-episode.css?v=2">
+  <link rel="canonical" href="https://goldbigdragon.github.io/cartoon/developer/0121.html">
+  <link rel="alternate" type="text/markdown" href="/cartoon/developer/0121.md" title="Markdown version">
+  <link rel="help" type="text/plain" href="/llms.txt">
+  <link rel="prev" href="./0120.html">
+  <link rel="next" href="./0122.html">
+  <meta property="og:site_name" content="GoldBigDragon">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="개발자 채팅방 121화 — 깨달음의 개발자 대화방">
+  <meta property="og:description" content="누군가 &quot;님들, master 브랜치에서 작업하다가 기존으로 돌리고 싶은데 지금까지 작업한 게 아까워서 브랜치로 남기고 싶음. master의 head에서 그냥 브랜치 하나 파고, master의 커밋을 undo한 채로 푸시하면 됨? 그럼 만든 브랜치의 커밋은 살아 있나? 이래서 브랜치 나눠서 작업해야 돼.. 오 되넹&quot;이라며 혼자 묻고 혼자 해결한다. 늑대 캐릭터가 &quot;깨달음의 개발자방: 물어보고 답변 없이 답을 찾음&quot;이라고 하고, 고양이가 &quot;이 방의 진가&quot;라고 한다.">
+  <meta property="og:url" content="https://goldbigdragon.github.io/cartoon/developer/0121.html">
+  <meta property="og:image" content="https://goldbigdragon.github.io/resources/img/cartoon/developer/kr/0121.png">
+  <meta property="og:locale" content="ko_KR">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"ComicIssue","name":"깨달음의 개발자 대화방","alternateName":["The Enlightened Developer Chat","悟りの開発者チャットルーム","顿悟的开发者聊天室","Чат просветлённых разработчиков"],"issueNumber":121,"url":"https://goldbigdragon.github.io/cartoon/developer/0121.html","image":"https://goldbigdragon.github.io/resources/img/cartoon/developer/kr/0121.png","description":"누군가 \"님들, master 브랜치에서 작업하다가 기존으로 돌리고 싶은데 지금까지 작업한 게 아까워서 브랜치로 남기고 싶음. master의 head에서 그냥 브랜치 하나 파고, master의 커밋을 undo한 채로 푸시하면 됨? 그럼 만든 브랜치의 커밋은 살아 있나? 이래서 브랜치 나눠서 작업해야 돼.. 오 되넹\"이라며 혼자 묻고 혼자 해결한다. 늑대 캐릭터가 \"깨달음의 개발자방: 물어보고 답변 없이 답을 찾음\"이라고 하고, 고양이가 \"이 방의 진가\"라고 한다.","datePublished":"2022-08-01","inLanguage":["ko","en","ja","zh","ru"],"isPartOf":{"@type":"ComicSeries","name":"개발자 채팅방","alternateName":"Developer Chat Room","url":"https://goldbigdragon.github.io/cartoon.html?series=developer"},"author":{"@type":"Person","@id":"https://goldbigdragon.github.io/#person","name":"TaeRyong Kim","alternateName":["김태룡","GoldBigDragon"],"url":"https://goldbigdragon.github.io/"}}</script>
+</head>
+<body data-page="cartoon">
+  <button type="button" class="corner tl" id="menuBtn" aria-expanded="false"></button>
+  <button type="button" class="corner tr" id="langBtn" aria-expanded="false"></button>
+  <main class="page ce">
+    <article class="ce-lang" lang="ko">
+      <p class="eyebrow">개발자 채팅방 · 121화 · <time>2022-08-01</time></p>
+      <h1>깨달음의 개발자 대화방</h1>
+      <figure class="cx-stage"><img src="/resources/img/cartoon/developer/kr/0121.png" alt="깨달음의 개발자 대화방" width="1000" height="1452" loading="lazy" decoding="async"></figure>
+      <h2>장면 설명</h2>
+      <p>누군가 &quot;님들, master 브랜치에서 작업하다가 기존으로 돌리고 싶은데 지금까지 작업한 게 아까워서 브랜치로 남기고 싶음. master의 head에서 그냥 브랜치 하나 파고, master의 커밋을 undo한 채로 푸시하면 됨? 그럼 만든 브랜치의 커밋은 살아 있나? 이래서 브랜치 나눠서 작업해야 돼.. 오 되넹&quot;이라며 혼자 묻고 혼자 해결한다. 늑대 캐릭터가 &quot;깨달음의 개발자방: 물어보고 답변 없이 답을 찾음&quot;이라고 하고, 고양이가 &quot;이 방의 진가&quot;라고 한다.</p>
+      <h2>대사</h2>
+      <ul>
+        <li><b>개발자A:</b> 님들</li>
+        <li><b>개발자A:</b> master 브랜치에서 작업하다가</li>
+        <li><b>개발자A:</b> 기존으로 돌리고싶은데 지금까지 작업한게 아까워서 브랜치로 남기고싶음</li>
+        <li><b>개발자A:</b> master의 head에서 그냥 브랜치 하나 파고</li>
+        <li><b>개발자A:</b> master의 커밋을 undo한채로 푸쉬하면됨?</li>
+        <li><b>개발자A:</b> 그럼 만든 브랜치의 커밋은 살아있나?</li>
+        <li><b>개발자A:</b> 이래서 브랜치 나눠서 작업해야돼..</li>
+        <li><b>개발자A:</b> 오 되넹</li>
+        <li><b>하늘늑대:</b> 깨달음의 개발자방</li>
+        <li><b>하늘늑대:</b> 물어보고 답변 없이 답을 찾음</li>
+        <li><b>개발자B:</b> 이 방의 진가</li>
+      </ul>
+      <nav class="ce-nav">
+        <a class="btn" href="./0120.html">이전화</a>
+        <a class="btn primary" href="/cartoon.html?series=developer&amp;ep=121">뷰어로 보기</a>
+        <a class="btn" href="/cartoon.html?series=developer">목록</a>
+        <a class="btn" href="./0122.html">다음화</a>
+      </nav>
+    </article>
+    <article class="ce-lang" lang="en">
+      <p class="eyebrow">Developer Chat Room · Ep. 121 · <time>2022-08-01</time></p>
+      <h1>The Enlightened Developer Chat</h1>
+      <figure class="cx-stage"><img src="/resources/img/cartoon/developer/en/0121.png" alt="The Enlightened Developer Chat" width="1000" height="1452" loading="lazy" decoding="async"></figure>
+      <p class="cx-ai-note">This comic was translated with AI, so some meaning may not come across fully.</p>
+      <h2>Scene description</h2>
+      <p>Someone asks and solves it all alone: &quot;Guys, I was working on the master branch and want to roll back, but I'd hate to lose the work so far, so I want to keep it as a branch. Do I just make a branch off master's HEAD and push master with the commits undone? Then would the commits on the new branch survive? This is why you should work on separate branches.. Oh, it works.&quot; The wolf character says &quot;The Enlightened Developer Chat: ask, then find the answer with no reply,&quot; and the cat says &quot;The true value of this room.&quot;</p>
+      <h2>Dialogue</h2>
+      <ul>
+        <li><b>Developer A:</b> Guys</li>
+        <li><b>Developer A:</b> I was working on the master branch,</li>
+        <li><b>Developer A:</b> want to roll back, but I'd hate to lose my work, so I want to keep it as a branch</li>
+        <li><b>Developer A:</b> Just make a branch off master's HEAD,</li>
+        <li><b>Developer A:</b> then push master with the commits undone?</li>
+        <li><b>Developer A:</b> Would the new branch's commits survive?</li>
+        <li><b>Developer A:</b> This is why you use separate branches..</li>
+        <li><b>Developer A:</b> Oh, it works</li>
+        <li><b>SkyWolf:</b> The Enlightened Developer Chat:</li>
+        <li><b>SkyWolf:</b> ask, then find the answer with no reply</li>
+        <li><b>Developer B:</b> The true value of this room</li>
+      </ul>
+      <nav class="ce-nav">
+        <a class="btn" href="./0120.html">Previous</a>
+        <a class="btn primary" href="/cartoon.html?series=developer&amp;ep=121">Open in viewer</a>
+        <a class="btn" href="/cartoon.html?series=developer">Episode list</a>
+        <a class="btn" href="./0122.html">Next</a>
+      </nav>
+    </article>
+    <article class="ce-lang" lang="ja">
+      <p class="eyebrow">開発者チャットルーム · 第121話 · <time>2022-08-01</time></p>
+      <h1>悟りの開発者チャットルーム</h1>
+      <figure class="cx-stage"><img src="/resources/img/cartoon/developer/jp/0121.png" alt="悟りの開発者チャットルーム" width="1000" height="1452" loading="lazy" decoding="async"></figure>
+      <p class="cx-ai-note">AIで翻訳しているため、意味が正しく伝わらない場合があります。</p>
+      <h2>場面説明</h2>
+      <p>誰かが「皆さん、masterブランチで作業してたんだけど、元に戻したい。でも今までの作業がもったいないからブランチとして残したい。masterのHEADからブランチを一つ切って、masterのコミットをundoしたままプッシュすればいい？ そしたら作ったブランチのコミットは生きてる？ だからブランチ分けて作業しなきゃいけないんだよな.. お、できた」と一人で質問して一人で解決する。オオカミキャラが「悟りの開発者チャットルーム：質問して、返事なしで答えを見つける」と言い、猫が「この部屋の真価」と言う。</p>
+      <h2>セリフ</h2>
+      <ul>
+        <li><b>開発者A:</b> 皆さん</li>
+        <li><b>開発者A:</b> masterブランチで作業してたんだけど</li>
+        <li><b>開発者A:</b> 元に戻したいけど、今までの作業がもったいないからブランチで残したい</li>
+        <li><b>開発者A:</b> masterのHEADからブランチを一つ切って</li>
+        <li><b>開発者A:</b> masterのコミットをundoしたままプッシュすればいい？</li>
+        <li><b>開発者A:</b> そしたら作ったブランチのコミットは生きてる？</li>
+        <li><b>開発者A:</b> だからブランチ分けて作業しなきゃ..</li>
+        <li><b>開発者A:</b> お、できた</li>
+        <li><b>SkyWolf:</b> 悟りの開発者チャットルーム</li>
+        <li><b>SkyWolf:</b> 質問して、返事なしで答えを見つける</li>
+        <li><b>開発者B:</b> この部屋の真価</li>
+      </ul>
+      <nav class="ce-nav">
+        <a class="btn" href="./0120.html">前の話</a>
+        <a class="btn primary" href="/cartoon.html?series=developer&amp;ep=121">ビューアで見る</a>
+        <a class="btn" href="/cartoon.html?series=developer">一覧</a>
+        <a class="btn" href="./0122.html">次の話</a>
+      </nav>
+    </article>
+    <article class="ce-lang" lang="zh">
+      <p class="eyebrow">开发者聊天室 · 第121话 · <time>2022-08-01</time></p>
+      <h1>顿悟的开发者聊天室</h1>
+      <figure class="cx-stage"><img src="/resources/img/cartoon/developer/cn/0121.png" alt="顿悟的开发者聊天室" width="1000" height="1452" loading="lazy" decoding="async"></figure>
+      <p class="cx-ai-note">本漫画由AI翻译，可能无法完整传达原意。</p>
+      <h2>场景说明</h2>
+      <p>有人自问自答：“各位，我在master分支上干活，想回滚到原来的状态，但又舍不得到现在为止的成果，想留成一个分支。从master的HEAD直接开个分支，然后把master的提交undo掉再推送就行吗？那新建分支里的提交还在吗？所以才要分分支干活啊.. 哦，成了”。狼角色说“顿悟的开发者聊天室：提问之后，没人回答也能找到答案”，猫说“这才是这个房间的真正价值”。</p>
+      <h2>台词</h2>
+      <ul>
+        <li><b>开发者A:</b> 各位</li>
+        <li><b>开发者A:</b> 我在master分支上干活</li>
+        <li><b>开发者A:</b> 想回滚，但舍不得之前的成果，想留成一个分支</li>
+        <li><b>开发者A:</b> 从master的HEAD直接开个分支</li>
+        <li><b>开发者A:</b> 再把master的提交undo掉推送就行？</li>
+        <li><b>开发者A:</b> 那新分支的提交还在吗？</li>
+        <li><b>开发者A:</b> 所以才要分分支干活啊..</li>
+        <li><b>开发者A:</b> 哦，成了</li>
+        <li><b>SkyWolf:</b> 顿悟的开发者聊天室</li>
+        <li><b>SkyWolf:</b> 提问后没人回答也能找到答案</li>
+        <li><b>开发者B:</b> 这个房间的真正价值</li>
+      </ul>
+      <nav class="ce-nav">
+        <a class="btn" href="./0120.html">上一话</a>
+        <a class="btn primary" href="/cartoon.html?series=developer&amp;ep=121">在阅读器中查看</a>
+        <a class="btn" href="/cartoon.html?series=developer">目录</a>
+        <a class="btn" href="./0122.html">下一话</a>
+      </nav>
+    </article>
+    <article class="ce-lang" lang="ru">
+      <p class="eyebrow">Чат разработчиков · Вып. 121 · <time>2022-08-01</time></p>
+      <h1>Чат просветлённых разработчиков</h1>
+      <figure class="cx-stage"><img src="/resources/img/cartoon/developer/ru/0121.png" alt="Чат просветлённых разработчиков" width="1000" height="1452" loading="lazy" decoding="async"></figure>
+      <p class="cx-ai-note">Комикс переведён с помощью ИИ, поэтому смысл может передаваться не полностью.</p>
+      <h2>Описание сцены</h2>
+      <p>Кто-то сам спрашивает и сам же решает: «Народ, я работал в ветке master и хочу откатиться, но жалко сделанного, хочу сохранить это в ветке. Просто создать ветку от HEAD мастера и запушить master с отменёнными коммитами? А коммиты в новой ветке тогда выживут? Вот поэтому и надо работать в отдельных ветках.. О, получилось». Волчица говорит: «Чат просветлённых разработчиков: спросил — и нашёл ответ без единого ответа», а кот: «Вот в чём истинная ценность этой комнаты».</p>
+      <h2>Реплики</h2>
+      <ul>
+        <li><b>Разработчик A:</b> Народ</li>
+        <li><b>Разработчик A:</b> Я работал в ветке master</li>
+        <li><b>Разработчик A:</b> хочу откатиться, но жалко сделанного — хочу оставить это веткой</li>
+        <li><b>Разработчик A:</b> Создать ветку от HEAD мастера</li>
+        <li><b>Разработчик A:</b> и запушить master с отменёнными коммитами?</li>
+        <li><b>Разработчик A:</b> А коммиты новой ветки выживут?</li>
+        <li><b>Разработчик A:</b> Вот зачем нужны отдельные ветки..</li>
+        <li><b>Разработчик A:</b> О, работает</li>
+        <li><b>SkyWolf:</b> Чат просветлённых разработчиков:</li>
+        <li><b>SkyWolf:</b> спросил — и сам нашёл ответ</li>
+        <li><b>Разработчик B:</b> Истинная ценность чата</li>
+      </ul>
+      <nav class="ce-nav">
+        <a class="btn" href="./0120.html">Предыдущий</a>
+        <a class="btn primary" href="/cartoon.html?series=developer&amp;ep=121">Открыть в просмотрщике</a>
+        <a class="btn" href="/cartoon.html?series=developer">Список</a>
+        <a class="btn" href="./0122.html">Следующий</a>
+      </nav>
+    </article>
+  </main>
+  <script src="/resources/js/core.js?v=12"></script>
+</body>
+</html>

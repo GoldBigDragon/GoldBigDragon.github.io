@@ -28,6 +28,13 @@
       cn: "文件在您的电脑上处理，不会上传到本站。需要 Python 3。",
       ru: "Файлы обрабатываются на вашем компьютере и не отправляются на этот сайт. Требуется Python 3."
     },
+    sxAiOld: {
+      en: "Before Claude Code 2.1.275, enter these two lines in order:",
+      kr: "Claude Code 2.1.275 이전 버전에서는 다음 두 줄을 차례로 입력하세요.",
+      jp: "Claude Code 2.1.275より前のバージョンでは、次の2行を順に入力してください。",
+      cn: "Claude Code 2.1.275 之前的版本，请依次输入以下两行：",
+      ru: "В Claude Code до версии 2.1.275 введите по очереди две строки:"
+    },
     sxAiCopy: { en: "Copy", kr: "복사", jp: "コピー", cn: "复制", ru: "Копировать" },
     sxAiCopied: { en: "Copied", kr: "복사됨", jp: "コピーしました", cn: "已复制", ru: "Скопировано" },
     sxAiZip: { en: "Download plugin ZIP", kr: "플러그인 ZIP 받기", jp: "プラグインZIPをダウンロード", cn: "下载插件 ZIP", ru: "Скачать ZIP плагина" },

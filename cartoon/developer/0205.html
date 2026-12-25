@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="author" content="GoldBigDragon">
+  <meta name="description" content="늑대 귀 캐릭터가 &quot;태룡님 재밌는 겜 찾았는데 해 보실래요&quot;라며 &quot;8번 출구&quot; 게임을 권하자 GoldBigDragon이 &quot;오? 늑대님 추천이면 맛만 보려다가 그릇에 빠져 죽지 않을까 두렵기도 한데&quot;라고 한다. 늑대 귀 캐릭터가 &quot;8번 출구로 탈출을 시도하시면 됩네다&quot;라고 설명한다. 공포 게임을 못 하는 GoldBigDragon(용)이 &quot;으아악&quot; 비명을 지르며 도망치는 가운데, 늑대 귀 캐릭터가 &quot;오 첫트에 5? 어어 설마 첫트에 깨시나 뭐임? 아니 어 어?&quot;라며 당황한다. 그녀가 &quot;아니 이걸 10분 만에 깼다고요??? 저 이렇게 빨리 깨는 사람 처음 봤 한 3명 줘 봤는데 싹 다 고통받던데. 태룡님 관찰력이 좀 많이 좋으시네요&quot;라고 하자, 용은 &quot;귀신을 보지 않기 위해 필사적으로 관찰했다...&quot;라며 식은땀을 흘린다.">
+  <meta name="theme-color" content="#101011">
+  <title>개발자 채팅방 205화 — Exit 8 | GoldBigDragon</title>
+  <link rel="icon" href="/resources/img/favicon.ico">
+  <link rel="stylesheet" href="/resources/css/theme.css?v=8">
+  <link rel="stylesheet" href="/resources/css/pages/cartoon.css?v=6">
+  <link rel="stylesheet" href="/resources/css/pages/cartoon-episode.css?v=2">
+  <link rel="canonical" href="https://goldbigdragon.github.io/cartoon/developer/0205.html">
+  <link rel="alternate" type="text/markdown" href="/cartoon/developer/0205.md" title="Markdown version">
+  <link rel="help" type="text/plain" href="/llms.txt">
+  <link rel="prev" href="./0204.html">
+  <link rel="next" href="./0206.html">
+  <meta property="og:site_name" content="GoldBigDragon">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="개발자 채팅방 205화 — Exit 8">
+  <meta property="og:description" content="늑대 귀 캐릭터가 &quot;태룡님 재밌는 겜 찾았는데 해 보실래요&quot;라며 &quot;8번 출구&quot; 게임을 권하자 GoldBigDragon이 &quot;오? 늑대님 추천이면 맛만 보려다가 그릇에 빠져 죽지 않을까 두렵기도 한데&quot;라고 한다. 늑대 귀 캐릭터가 &quot;8번 출구로 탈출을 시도하시면 됩네다&quot;라고 설명한다. 공포 게임을 못 하는 GoldBigDragon(용)이 &quot;으아악&quot; 비명을 지르며 도망치는 가운데, 늑대 귀 캐릭터가 &quot;오 첫트에 5? 어어 설마 첫트에 깨시나 뭐임? 아니 어 어?&quot;라며 당황한다. 그녀가 &quot;아니 이걸 10분 만에 깼다고요??? 저 이렇게 빨리 깨는 사람 처음 봤 한 3명 줘 봤는데 싹 다 고통받던데. 태룡님 관찰력이 좀 많이 좋으시네요&quot;라고 하자, 용은 &quot;귀신을 보지 않기 위해 필사적으로 관찰했다...&quot;라며 식은땀을 흘린다.">
+  <meta property="og:url" content="https://goldbigdragon.github.io/cartoon/developer/0205.html">
+  <meta property="og:image" content="https://goldbigdragon.github.io/resources/img/cartoon/developer/kr/0205.png">
+  <meta property="og:locale" content="ko_KR">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"ComicIssue","name":"Exit 8","alternateName":["Exit 8","8番出口","8号出口"],"issueNumber":205,"url":"https://goldbigdragon.github.io/cartoon/developer/0205.html","image":"https://goldbigdragon.github.io/resources/img/cartoon/developer/kr/0205.png","description":"늑대 귀 캐릭터가 \"태룡님 재밌는 겜 찾았는데 해 보실래요\"라며 \"8번 출구\" 게임을 권하자 GoldBigDragon이 \"오? 늑대님 추천이면 맛만 보려다가 그릇에 빠져 죽지 않을까 두렵기도 한데\"라고 한다. 늑대 귀 캐릭터가 \"8번 출구로 탈출을 시도하시면 됩네다\"라고 설명한다. 공포 게임을 못 하는 GoldBigDragon(용)이 \"으아악\" 비명을 지르며 도망치는 가운데, 늑대 귀 캐릭터가 \"오 첫트에 5? 어어 설마 첫트에 깨시나 뭐임? 아니 어 어?\"라며 당황한다. 그녀가 \"아니 이걸 10분 만에 깼다고요??? 저 이렇게 빨리 깨는 사람 처음 봤 한 3명 줘 봤는데 싹 다 고통받던데. 태룡님 관찰력이 좀 많이 좋으시네요\"라고 하자, 용은 \"귀신을 보지 않기 위해 필사적으로 관찰했다...\"라며 식은땀을 흘린다.","datePublished":"2023-12-10","inLanguage":["ko","en","ja","zh","ru"],"isPartOf":{"@type":"ComicSeries","name":"개발자 채팅방","alternateName":"Developer Chat Room","url":"https://goldbigdragon.github.io/cartoon.html?series=developer"},"author":{"@type":"Person","@id":"https://goldbigdragon.github.io/#person","name":"TaeRyong Kim","alternateName":["김태룡","GoldBigDragon"],"url":"https://goldbigdragon.github.io/"}}</script>
+</head>
+<body data-page="cartoon">
+  <button type="button" class="corner tl" id="menuBtn" aria-expanded="false"></button>
+  <button type="button" class="corner tr" id="langBtn" aria-expanded="false"></button>
+  <main class="page ce">
+    <article class="ce-lang" lang="ko">
+      <p class="eyebrow">개발자 채팅방 · 205화 · <time>2023-12-10</time></p>
+      <h1>Exit 8</h1>
+      <figure class="cx-stage"><img src="/resources/img/cartoon/developer/kr/0205.png" alt="Exit 8" width="1050" height="1485" loading="lazy" decoding="async"></figure>
+      <h2>장면 설명</h2>
+      <p>늑대 귀 캐릭터가 &quot;태룡님 재밌는 겜 찾았는데 해 보실래요&quot;라며 &quot;8번 출구&quot; 게임을 권하자 GoldBigDragon이 &quot;오? 늑대님 추천이면 맛만 보려다가 그릇에 빠져 죽지 않을까 두렵기도 한데&quot;라고 한다. 늑대 귀 캐릭터가 &quot;8번 출구로 탈출을 시도하시면 됩네다&quot;라고 설명한다. 공포 게임을 못 하는 GoldBigDragon(용)이 &quot;으아악&quot; 비명을 지르며 도망치는 가운데, 늑대 귀 캐릭터가 &quot;오 첫트에 5? 어어 설마 첫트에 깨시나 뭐임? 아니 어 어?&quot;라며 당황한다. 그녀가 &quot;아니 이걸 10분 만에 깼다고요??? 저 이렇게 빨리 깨는 사람 처음 봤 한 3명 줘 봤는데 싹 다 고통받던데. 태룡님 관찰력이 좀 많이 좋으시네요&quot;라고 하자, 용은 &quot;귀신을 보지 않기 위해 필사적으로 관찰했다...&quot;라며 식은땀을 흘린다.</p>
+      <h2>대사</h2>
+      <ul>
+        <li><b>하늘늑대:</b> 태룡님</li>
+        <li><b>하늘늑대:</b> 재밌는 겜 찾았는데</li>
+        <li><b>하늘늑대:</b> 해보실래요</li>
+        <li><b>GoldBigDragon:</b> 오?</li>
+        <li><b>GoldBigDragon:</b> 늑대님 추천이면</li>
+        <li><b>GoldBigDragon:</b> 맛만 보려다가</li>
+        <li><b>GoldBigDragon:</b> 그릇에 빠져 죽지 않을까 두렵기도 한데</li>
+        <li><b>하늘늑대:</b> 8번 출구로</li>
+        <li><b>하늘늑대:</b> 탈출을 시도하시면</li>
+        <li><b>하늘늑대:</b> 됩네다</li>
+        <li><b>하늘늑대:</b> 오</li>
+        <li><b>하늘늑대:</b> 첫트에 5?</li>
+        <li><b>하늘늑대:</b> 어어</li>
+        <li><b>하늘늑대:</b> 설마 첫트에 깨시나</li>
+        <li><b>하늘늑대:</b> 뭐임?</li>
+        <li><b>하늘늑대:</b> 아니</li>
+        <li><b>하늘늑대:</b> 어</li>
+        <li><b>하늘늑대:</b> 어?</li>
+        <li><b>하늘늑대:</b> 아니 이걸</li>
+        <li><b>하늘늑대:</b> 10분만에</li>
+        <li><b>하늘늑대:</b> 깼다고요???</li>
+        <li><b>하늘늑대:</b> 저 이렇게 빨리 깨는사람</li>
+        <li><b>하늘늑대:</b> 처음봤</li>
+        <li><b>하늘늑대:</b> 한 3명 줘봤는데</li>
+        <li><b>하늘늑대:</b> 싹다 고통받던데</li>
+        <li><b>하늘늑대:</b> 관찰력이</li>
+        <li><b>하늘늑대:</b> 좀</li>
+        <li><b>하늘늑대:</b> 많이 좋으시네요</li>
+      </ul>
+      <nav class="ce-nav">
+        <a class="btn" href="./0204.html">이전화</a>
+        <a class="btn primary" href="/cartoon.html?series=developer&amp;ep=205">뷰어로 보기</a>
+        <a class="btn" href="/cartoon.html?series=developer">목록</a>
+        <a class="btn" href="./0206.html">다음화</a>
+      </nav>
+    </article>
+    <article class="ce-lang" lang="en">
+      <p class="eyebrow">Developer Chat Room · Ep. 205 · <time>2023-12-10</time></p>
+      <h1>Exit 8</h1>
+      <figure class="cx-stage"><img src="/resources/img/cartoon/developer/en/0205.png" alt="Exit 8" width="1050" height="1579" loading="lazy" decoding="async"></figure>
+      <p class="cx-ai-note">This comic was translated with AI, so some meaning may not come across fully.</p>
+      <h2>Scene description</h2>
+      <p>The wolf-eared character says &quot;GoldBigDragon, I found a fun game, wanna try?&quot; recommending &quot;The Exit 8,&quot; and GoldBigDragon replies &quot;Oh? If Wolf recommends it, I'm kinda scared I'll just take a taste and end up drowning in the bowl.&quot; The wolf-eared character explains &quot;You just try to escape through Exit 8.&quot; As GoldBigDragon (the dragon), who can't handle horror games, runs away screaming &quot;Aaagh,&quot; the wolf-eared character panics: &quot;Oh, 5 on the first try? Whoa, no way, clearing it on the first try? What? Wait, uh, uh?&quot; She says &quot;Wait, you cleared this in 10 minutes??? I've never seen anyone clear it this fast. I gave it to about 3 people and they all suffered. GoldBigDragon, your observation skills are really something,&quot; and the dragon, sweating, thinks &quot;I observed desperately so I wouldn't have to see any ghosts...&quot;</p>
+      <h2>Dialogue</h2>
+      <ul>
+        <li><b>SkyWolf:</b> GoldBigDragon,</li>
+        <li><b>SkyWolf:</b> I found a fun game,</li>
+        <li><b>SkyWolf:</b> wanna try?</li>
+        <li><b>GoldBigDragon:</b> Oh?</li>
+        <li><b>GoldBigDragon:</b> If Wolf recommends it,</li>
+        <li><b>GoldBigDragon:</b> I'm scared I'll take a taste</li>
+        <li><b>GoldBigDragon:</b> and end up drowning in the bowl</li>
+        <li><b>SkyWolf:</b> Just try to escape</li>
+        <li><b>SkyWolf:</b> through Exit 8,</li>
+        <li><b>SkyWolf:</b> that's all</li>
+        <li><b>SkyWolf:</b> Oh</li>
+        <li><b>SkyWolf:</b> 5 on try one?</li>
+        <li><b>SkyWolf:</b> Whoa</li>
+        <li><b>SkyWolf:</b> No way, first-try clear?</li>
+        <li><b>SkyWolf:</b> What?</li>
+        <li><b>SkyWolf:</b> Wait</li>
+        <li><b>SkyWolf:</b> Uh</li>
+        <li><b>SkyWolf:</b> Uh?</li>
+        <li><b>SkyWolf:</b> Wait, you cleared</li>
+        <li><b>SkyWolf:</b> this in 10 minutes</li>
+        <li><b>SkyWolf:</b> ???</li>
+        <li><b>SkyWolf:</b> I've never seen anyone</li>
+        <li><b>SkyWolf:</b> clear it this fast</li>
+        <li><b>SkyWolf:</b> I gave it to about 3 people</li>
+        <li><b>SkyWolf:</b> and they all suffered</li>
+        <li><b>SkyWolf:</b> your observation</li>
+        <li><b>SkyWolf:</b> skills are</li>
+        <li><b>SkyWolf:</b> really something</li>
+      </ul>
+      <p class="ce-note">※ The Exit 8: a Japanese indie horror game where you walk an underground passage, spotting anomalies to reach Exit 8.</p>
+      <nav class="ce-nav">
+        <a class="btn" href="./0204.html">Previous</a>
+        <a class="btn primary" href="/cartoon.html?series=developer&amp;ep=205">Open in viewer</a>
+        <a class="btn" href="/cartoon.html?series=developer">Episode list</a>
+        <a class="btn" href="./0206.html">Next</a>
+      </nav>
+    </article>
+    <article class="ce-lang" lang="ja">
+      <p class="eyebrow">開発者チャットルーム · 第205話 · <time>2023-12-10</time></p>
+      <h1>8番出口</h1>
+      <figure class="cx-stage"><img src="/resources/img/cartoon/developer/jp/0205.png" alt="8番出口" width="1050" height="1579" loading="lazy" decoding="async"></figure>
+      <p class="cx-ai-note">AIで翻訳しているため、意味が正しく伝わらない場合があります。</p>
+      <h2>場面説明</h2>
+      <p>オオカミ耳のキャラが「GoldBigDragonさん、面白いゲーム見つけたんですけど、やってみます？」と「8番出口」を勧めると、GoldBigDragonが「お？ オオカミさんのおすすめなら、味見だけのつもりが器に落ちて溺れ死なないか怖くもあるけど」と言う。オオカミ耳のキャラが「8番出口から脱出を試みればいいんでしゅ」と説明する。ホラーゲームが苦手なGoldBigDragon（ドラゴン）が「うわぁぁ」と悲鳴を上げて逃げ回る中、オオカミ耳のキャラが「お、一発目で5？ あれあれ、まさか一発でクリア？ なに？ いや、え、え？」と慌てる。彼女が「いや、これを10分でクリアしたんですか??? こんなに早くクリアする人初めて見た。3人くらいにやらせたけど全員苦しんでたのに。GoldBigDragonさん、観察力がかなりいいですね」と言うと、ドラゴンは「幽霊を見ないために必死に観察した…」と冷や汗をかく。</p>
+      <h2>セリフ</h2>
+      <ul>
+        <li><b>SkyWolf:</b> GoldBigDragonさん</li>
+        <li><b>SkyWolf:</b> 面白いゲーム見つけたけど</li>
+        <li><b>SkyWolf:</b> やってみます？</li>
+        <li><b>GoldBigDragon:</b> お？</li>
+        <li><b>GoldBigDragon:</b> オオカミさんのおすすめなら</li>
+        <li><b>GoldBigDragon:</b> 味見のつもりが</li>
+        <li><b>GoldBigDragon:</b> 器に落ちて溺れ死なないか怖いけど</li>
+        <li><b>SkyWolf:</b> 8番出口から</li>
+        <li><b>SkyWolf:</b> 脱出を試みれば</li>
+        <li><b>SkyWolf:</b> いいんでしゅ</li>
+        <li><b>SkyWolf:</b> お</li>
+        <li><b>SkyWolf:</b> 一発目で5？</li>
+        <li><b>SkyWolf:</b> あれあれ</li>
+        <li><b>SkyWolf:</b> まさか一発クリア？</li>
+        <li><b>SkyWolf:</b> なに？</li>
+        <li><b>SkyWolf:</b> いや</li>
+        <li><b>SkyWolf:</b> え</li>
+        <li><b>SkyWolf:</b> え？</li>
+        <li><b>SkyWolf:</b> いや、これを</li>
+        <li><b>SkyWolf:</b> 10分で</li>
+        <li><b>SkyWolf:</b> クリアしたんですか???</li>
+        <li><b>SkyWolf:</b> こんなに早くクリアする人</li>
+        <li><b>SkyWolf:</b> 初めて見た</li>
+        <li><b>SkyWolf:</b> 3人くらいにやらせたけど</li>
+        <li><b>SkyWolf:</b> 全員苦しんでたのに</li>
+        <li><b>SkyWolf:</b> 観察力が</li>
+        <li><b>SkyWolf:</b> ちょっと</li>
+        <li><b>SkyWolf:</b> かなりいいですね</li>
+      </ul>
+      <p class="ce-note">※ 8番出口：地下通路を歩きながら異変を見つけて8番出口を目指す、日本のインディーホラーゲーム。</p>
+      <nav class="ce-nav">
+        <a class="btn" href="./0204.html">前の話</a>
+        <a class="btn primary" href="/cartoon.html?series=developer&amp;ep=205">ビューアで見る</a>
+        <a class="btn" href="/cartoon.html?series=developer">一覧</a>
+        <a class="btn" href="./0206.html">次の話</a>
+      </nav>
+    </article>
+    <article class="ce-lang" lang="zh">
+      <p class="eyebrow">开发者聊天室 · 第205话 · <time>2023-12-10</time></p>
+      <h1>8号出口</h1>
+      <figure class="cx-stage"><img src="/resources/img/cartoon/developer/cn/0205.png" alt="8号出口" width="1050" height="1547" loading="lazy" decoding="async"></figure>
+      <p class="cx-ai-note">本漫画由AI翻译，可能无法完整传达原意。</p>
+      <h2>场景说明</h2>
+      <p>狼耳角色说“GoldBigDragon，我发现个好玩的游戏，要不要试试”，推荐了《8号出口》，GoldBigDragon说“哦？狼的推荐的话，我有点怕本来只想尝一口，结果掉进碗里淹死”。狼耳角色解释说“只要试着从8号出口逃出去就行了”。不敢玩恐怖游戏的GoldBigDragon（龙）一边“啊啊啊”地惨叫一边逃跑，狼耳角色慌了“哦，第一次就到5？哎哎，难道第一次就要通关？什么？不是，呃，呃？”。她说“不是，你10分钟就通关了？？？我第一次见通关这么快的人。我给大概3个人玩过，全都很痛苦。GoldBigDragon的观察力真是相当好啊”，龙冒着冷汗想“为了不看到鬼，我拼命观察了……”。</p>
+      <h2>台词</h2>
+      <ul>
+        <li><b>SkyWolf:</b> GoldBigDragon</li>
+        <li><b>SkyWolf:</b> 我发现个好玩的游戏</li>
+        <li><b>SkyWolf:</b> 要试试吗</li>
+        <li><b>GoldBigDragon:</b> 哦？</li>
+        <li><b>GoldBigDragon:</b> 狼推荐的话</li>
+        <li><b>GoldBigDragon:</b> 本来只想尝一口</li>
+        <li><b>GoldBigDragon:</b> 结果掉进碗里淹死</li>
+        <li><b>SkyWolf:</b> 从8号出口</li>
+        <li><b>SkyWolf:</b> 试着逃出去</li>
+        <li><b>SkyWolf:</b> 就行了</li>
+        <li><b>SkyWolf:</b> 哦</li>
+        <li><b>SkyWolf:</b> 第一次就5？</li>
+        <li><b>SkyWolf:</b> 哎哎</li>
+        <li><b>SkyWolf:</b> 难道一次通关</li>
+        <li><b>SkyWolf:</b> 什么？</li>
+        <li><b>SkyWolf:</b> 不是</li>
+        <li><b>SkyWolf:</b> 呃</li>
+        <li><b>SkyWolf:</b> 呃？</li>
+        <li><b>SkyWolf:</b> 不是，这个</li>
+        <li><b>SkyWolf:</b> 10分钟就</li>
+        <li><b>SkyWolf:</b> 通关了？？？</li>
+        <li><b>SkyWolf:</b> 我第一次见</li>
+        <li><b>SkyWolf:</b> 通关这么快的人</li>
+        <li><b>SkyWolf:</b> 我给大概3个人玩过</li>
+        <li><b>SkyWolf:</b> 全都很痛苦</li>
+        <li><b>SkyWolf:</b> 观察力</li>
+        <li><b>SkyWolf:</b> 真是</li>
+        <li><b>SkyWolf:</b> 相当好啊</li>
+      </ul>
+      <p class="ce-note">※ 《8号出口》：一款日本独立恐怖游戏，玩家在地下通道中寻找异常，目标是到达8号出口。</p>
+      <nav class="ce-nav">
+        <a class="btn" href="./0204.html">上一话</a>
+        <a class="btn primary" href="/cartoon.html?series=developer&amp;ep=205">在阅读器中查看</a>
+        <a class="btn" href="/cartoon.html?series=developer">目录</a>
+        <a class="btn" href="./0206.html">下一话</a>
+      </nav>
+    </article>
+    <article class="ce-lang" lang="ru">
+      <p class="eyebrow">Чат разработчиков · Вып. 205 · <time>2023-12-10</time></p>
+      <h1>Exit 8</h1>
+      <figure class="cx-stage"><img src="/resources/img/cartoon/developer/ru/0205.png" alt="Exit 8" width="1050" height="1579" loading="lazy" decoding="async"></figure>
+      <p class="cx-ai-note">Комикс переведён с помощью ИИ, поэтому смысл может передаваться не полностью.</p>
+      <h2>Описание сцены</h2>
+      <p>Волчеухая пишет: «GoldBigDragon, я нашла интересную игру, хотите попробовать?» — и советует «Выход 8», а GoldBigDragon отвечает: «О? Раз Волк советует, боюсь, что хотел только попробовать, а утону в тарелке». Волчеухая объясняет: «Нужно просто попытаться сбежать через выход 8». Пока GoldBigDragon (дракон), который не переносит хорроры, с воплем «А-а-а» убегает, волчеухая паникует: «О, 5 с первой попытки? Э-э, неужели пройдёте с первого раза? Что? Нет, э, э?» Она пишет: «Погодите, вы прошли это за 10 минут??? Впервые вижу, чтобы так быстро проходили. Давала где-то троим — все мучились. GoldBigDragon, у вас отличная наблюдательность», а дракон в холодном поту думает: «Я отчаянно наблюдал, чтобы только не увидеть призраков…»</p>
+      <h2>Реплики</h2>
+      <ul>
+        <li><b>SkyWolf:</b> GoldBigDragon,</li>
+        <li><b>SkyWolf:</b> нашла классную игру,</li>
+        <li><b>SkyWolf:</b> попробуете?</li>
+        <li><b>GoldBigDragon:</b> О?</li>
+        <li><b>GoldBigDragon:</b> Раз Волк советует,</li>
+        <li><b>GoldBigDragon:</b> боюсь, хотел попробовать,</li>
+        <li><b>GoldBigDragon:</b> а утону в тарелке</li>
+        <li><b>SkyWolf:</b> Попробуйте сбежать</li>
+        <li><b>SkyWolf:</b> через выход 8,</li>
+        <li><b>SkyWolf:</b> и всё</li>
+        <li><b>SkyWolf:</b> О</li>
+        <li><b>SkyWolf:</b> 5 с первой?</li>
+        <li><b>SkyWolf:</b> Э-э</li>
+        <li><b>SkyWolf:</b> Неужто с первого раза?</li>
+        <li><b>SkyWolf:</b> Что?</li>
+        <li><b>SkyWolf:</b> Нет</li>
+        <li><b>SkyWolf:</b> Э</li>
+        <li><b>SkyWolf:</b> Э?</li>
+        <li><b>SkyWolf:</b> Погодите,</li>
+        <li><b>SkyWolf:</b> за 10 минут</li>
+        <li><b>SkyWolf:</b> прошли???</li>
+        <li><b>SkyWolf:</b> Впервые вижу,</li>
+        <li><b>SkyWolf:</b> чтоб так быстро</li>
+        <li><b>SkyWolf:</b> Давала где-то троим —</li>
+        <li><b>SkyWolf:</b> все мучились</li>
+        <li><b>SkyWolf:</b> наблюдательность</li>
+        <li><b>SkyWolf:</b> у вас</li>
+        <li><b>SkyWolf:</b> просто отличная</li>
+      </ul>
+      <p class="ce-note">※ «Выход 8» (The Exit 8) — японская инди-хоррор-игра: идёшь по подземному переходу, замечаешь аномалии и ищешь выход 8.</p>
+      <nav class="ce-nav">
+        <a class="btn" href="./0204.html">Предыдущий</a>
+        <a class="btn primary" href="/cartoon.html?series=developer&amp;ep=205">Открыть в просмотрщике</a>
+        <a class="btn" href="/cartoon.html?series=developer">Список</a>
+        <a class="btn" href="./0206.html">Следующий</a>
+      </nav>
+    </article>
+  </main>
+  <script src="/resources/js/core.js?v=12"></script>
+</body>
+</html>

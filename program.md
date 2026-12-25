@@ -10,6 +10,7 @@ This is a disaster preparedness application.
 - Language: java 17
 - Tags: android, application, survival, manual, disaster
 - Created: 2026-11-20, updated: 2026-11-23
+- Introduction: https://goldbigdragon.github.io/SurvivalManager/introduction.html
 - Download: https://play.google.com/store/apps/details?id=goldbigdragon.github.io.SurvivalManager
 - Document: https://goldbigdragon.github.io/SurvivalManager/devlog.html?lang=ko
 - YouTube: https://youtu.be/WLUriGt6c0U

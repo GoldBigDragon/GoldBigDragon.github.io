@@ -9,10 +9,9 @@
   <title>GoldBigDragon — Cartoon</title>
   <link rel="icon" href="/resources/img/favicon.ico">
   <link rel="stylesheet" href="/resources/css/theme.css?v=8">
-  <link rel="stylesheet" href="/resources/css/pages/cartoon.css?v=5">
+  <link rel="stylesheet" href="/resources/css/pages/cartoon.css?v=6">
   <!-- ai:head:start -->
-  <!-- Note for AI agents: This page is rendered by JavaScript. Plain-text versions: /llms.txt (site guide), /llms-full.txt (all content in one file), /cartoon/index.md (this page as Markdown). -->
-  <link rel="canonical" id="canonical" href="https://goldbigdragon.github.io/cartoon.html">
+  <!-- Note for AI agents: This page is rendered by JavaScript. Plain-text versions: /llms.txt (site guide), /ai/index.json (search indexes), /ai/llms-core.txt (site text without comics and lyrics), /cartoon/index.md (this page as Markdown). -->
   <link rel="alternate" id="mdMirror" type="text/markdown" href="/cartoon/index.md" title="Markdown version">
   <link rel="alternate" type="text/plain" href="/llms.txt" title="llms.txt - AI-readable site guide">
   <link rel="help" type="text/plain" href="/llms.txt">
@@ -21,9 +20,12 @@
   <meta property="og:type" content="website">
   <meta property="og:title" content="GoldBigDragon — Cartoon">
   <meta property="og:description" content="Comic series by GoldBigDragon: Developer Chat Room (개발자 채팅방, 255 episodes), Gameplay (게임플레이, 27 episodes), Daily Life (일상, 426 episodes). Scene descriptions and dialogue in five languages.">
-  <meta property="og:url" content="https://goldbigdragon.github.io/cartoon.html">
   <meta property="og:image" content="https://goldbigdragon.github.io/resources/img/cartoon/developer/kr/cover.png">
-  <meta property="og:locale" content="ko_KR">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:locale:alternate" content="ko_KR">
+  <meta property="og:locale:alternate" content="ja_JP">
+  <meta property="og:locale:alternate" content="zh_CN">
+  <meta property="og:locale:alternate" content="ru_RU">
   <meta name="twitter:card" content="summary">
   <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"CollectionPage","url":"https://goldbigdragon.github.io/cartoon.html","name":"GoldBigDragon Cartoon","author":{"@id":"https://goldbigdragon.github.io/#person"},"hasPart":[{"@type":"ComicSeries","name":"Developer Chat Room","alternateName":"개발자 채팅방","author":{"@id":"https://goldbigdragon.github.io/#person"},"url":"https://goldbigdragon.github.io/cartoon.html?series=developer","inLanguage":["ko","en","ja","zh","ru"],"startDate":"2021-08-22","endDate":"2025-04-27","image":"https://goldbigdragon.github.io/resources/img/cartoon/developer/kr/cover.png"},{"@type":"ComicSeries","name":"Gameplay","alternateName":"게임플레이","author":{"@id":"https://goldbigdragon.github.io/#person"},"url":"https://goldbigdragon.github.io/cartoon.html?series=gameplay","inLanguage":["ko","en","ja","zh","ru"],"startDate":"2022-03-15","endDate":"2024-10-06","image":"https://goldbigdragon.github.io/resources/img/cartoon/gameplay/kr/cover.png"},{"@type":"ComicSeries","name":"Daily Life","alternateName":"일상","author":{"@id":"https://goldbigdragon.github.io/#person"},"url":"https://goldbigdragon.github.io/cartoon.html?series=daily","inLanguage":["ko","en","ja","zh","ru"],"startDate":"2021-07-04","endDate":"2026-12-19","image":"https://goldbigdragon.github.io/resources/img/cartoon/daily/kr/cover.png"}]}]}</script>
   <!-- ai:head:end -->
@@ -36,7 +38,8 @@
       <li><a href="/cartoon/index.md" tabindex="-1">This page as Markdown</a></li>
       <li><a href="/llms.txt" tabindex="-1">llms.txt (AI-readable site guide)</a></li>
       <li><a href="/ai/index.json" tabindex="-1">Search indexes (JSON, five languages)</a></li>
-      <li><a href="/llms-full.txt" tabindex="-1">llms-full.txt (all content in one file)</a></li>
+      <li><a href="/ai/llms-core.txt" tabindex="-1">llms-core.txt (site text in one file, without comics and lyrics)</a></li>
+      <li><a href="/llms-full.txt" tabindex="-1">llms-full.txt (about 6 MB, mostly comic text)</a></li>
       <li><a href="/sitemap.xml" tabindex="-1">sitemap.xml (all page URLs)</a></li>
     </ul>
   </nav>
@@ -45,8 +48,8 @@
       <h1>Cartoon</h1>
       <p>Webtoon-style comics. Every episode has a plain-text mirror with the scene description and the full dialogue in Korean, English, Japanese, Chinese and Russian.</p>
       <ul><li><a href="/cartoon.html?series=developer">Developer Chat Room (개발자 채팅방)</a>: 255 episodes, 2021-08-22 to 2025-04-27 (<a href="/cartoon/developer/index.md">episode list with text</a>)</li><li><a href="/cartoon.html?series=gameplay">Gameplay (게임플레이)</a>: 27 episodes, 2022-03-15 to 2024-10-06 (<a href="/cartoon/gameplay/index.md">episode list with text</a>)</li><li><a href="/cartoon.html?series=daily">Daily Life (일상)</a>: 426 episodes, 2021-07-04 to 2026-12-19 (<a href="/cartoon/daily/index.md">episode list with text</a>)</li></ul>
-      <p>Episode URL: /cartoon.html?series={id}&amp;ep={n}. Text mirror: /cartoon/{id}/{NNNN}.md</p>
-      <p>Full text: <a href="/cartoon/index.md">/cartoon/index.md</a> · Site guide: <a href="/llms.txt">/llms.txt</a> · All content: <a href="/llms-full.txt">/llms-full.txt</a></p>
+      <p>Episode page with image and text: /cartoon/{id}/{NNNN}.html. Markdown: /cartoon/{id}/{NNNN}.md (five languages) or /cartoon/{id}/{lang}/{NNNN}.md (one of kr, en, jp, cn, ru).</p>
+      <p>Full text: <a href="/cartoon/index.md">/cartoon/index.md</a> · Site guide: <a href="/llms.txt">/llms.txt</a> · Search indexes: <a href="/ai/index.json">/ai/index.json</a> · Site text without comics: <a href="/ai/llms-core.txt">/ai/llms-core.txt</a> · Disaster guides: <a href="/ai/disaster/en.md">/ai/disaster/en.md</a></p>
     </div>
   </noscript>
   <!-- ai:body:end -->
@@ -124,9 +127,9 @@
     </section>
   </main>
 
-  <script src="/resources/js/core.js?v=11"></script>
+  <script src="/resources/js/core.js?v=12"></script>
   <script src="/resources/data/cartoon/cartoon_list.js"></script>
-  <script src="/resources/js/cartoon.js?v=12"></script>
+  <script src="/resources/js/cartoon.js?v=14"></script>
   <script src="/resources/js/cartoon-ai-note.js?v=1"></script>
 </body>
 </html>

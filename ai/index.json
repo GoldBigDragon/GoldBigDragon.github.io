@@ -11,10 +11,17 @@
  },
  "indexes": [
   {
+   "kind": "cartoon-titles",
+   "lang": "kr",
+   "count": 708,
+   "description": "Comic episode numbers, dates and titles only (small)",
+   "url": "https://goldbigdragon.github.io/ai/index/kr/cartoon-titles.json"
+  },
+  {
    "kind": "cartoon",
    "lang": "kr",
    "count": 708,
-   "description": "Comic episodes with scene summaries",
+   "description": "Comic episodes with scene summaries (large; start with cartoon-titles)",
    "url": "https://goldbigdragon.github.io/ai/index/kr/cartoon.json"
   },
   {
@@ -46,10 +53,17 @@
    "url": "https://goldbigdragon.github.io/ai/index/kr/disaster.json"
   },
   {
+   "kind": "cartoon-titles",
+   "lang": "en",
+   "count": 708,
+   "description": "Comic episode numbers, dates and titles only (small)",
+   "url": "https://goldbigdragon.github.io/ai/index/en/cartoon-titles.json"
+  },
+  {
    "kind": "cartoon",
    "lang": "en",
    "count": 708,
-   "description": "Comic episodes with scene summaries",
+   "description": "Comic episodes with scene summaries (large; start with cartoon-titles)",
    "url": "https://goldbigdragon.github.io/ai/index/en/cartoon.json"
   },
   {
@@ -81,10 +95,17 @@
    "url": "https://goldbigdragon.github.io/ai/index/en/disaster.json"
   },
   {
+   "kind": "cartoon-titles",
+   "lang": "jp",
+   "count": 708,
+   "description": "Comic episode numbers, dates and titles only (small)",
+   "url": "https://goldbigdragon.github.io/ai/index/jp/cartoon-titles.json"
+  },
+  {
    "kind": "cartoon",
    "lang": "jp",
    "count": 708,
-   "description": "Comic episodes with scene summaries",
+   "description": "Comic episodes with scene summaries (large; start with cartoon-titles)",
    "url": "https://goldbigdragon.github.io/ai/index/jp/cartoon.json"
   },
   {
@@ -116,10 +137,17 @@
    "url": "https://goldbigdragon.github.io/ai/index/jp/disaster.json"
   },
   {
+   "kind": "cartoon-titles",
+   "lang": "cn",
+   "count": 708,
+   "description": "Comic episode numbers, dates and titles only (small)",
+   "url": "https://goldbigdragon.github.io/ai/index/cn/cartoon-titles.json"
+  },
+  {
    "kind": "cartoon",
    "lang": "cn",
    "count": 708,
-   "description": "Comic episodes with scene summaries",
+   "description": "Comic episodes with scene summaries (large; start with cartoon-titles)",
    "url": "https://goldbigdragon.github.io/ai/index/cn/cartoon.json"
   },
   {
@@ -151,10 +179,17 @@
    "url": "https://goldbigdragon.github.io/ai/index/cn/disaster.json"
   },
   {
+   "kind": "cartoon-titles",
+   "lang": "ru",
+   "count": 708,
+   "description": "Comic episode numbers, dates and titles only (small)",
+   "url": "https://goldbigdragon.github.io/ai/index/ru/cartoon-titles.json"
+  },
+  {
    "kind": "cartoon",
    "lang": "ru",
    "count": 708,
-   "description": "Comic episodes with scene summaries",
+   "description": "Comic episodes with scene summaries (large; start with cartoon-titles)",
    "url": "https://goldbigdragon.github.io/ai/index/ru/cartoon.json"
   },
   {

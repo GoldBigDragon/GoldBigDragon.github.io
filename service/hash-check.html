@@ -11,7 +11,7 @@
   <link rel="stylesheet" href="/resources/css/theme.css?v=8">
   <link rel="stylesheet" href="/resources/css/service/hash-check.css?v=5">
   <!-- ai:head:start -->
-  <!-- Note for AI agents: This page is rendered by JavaScript. Plain-text versions: /llms.txt (site guide), /llms-full.txt (all content in one file), /service.md (this page as Markdown). -->
+  <!-- Note for AI agents: This page is rendered by JavaScript. Plain-text versions: /llms.txt (site guide), /ai/index.json (search indexes), /ai/llms-core.txt (site text without comics and lyrics), /service.md (this page as Markdown). -->
   <link rel="canonical" id="canonical" href="https://goldbigdragon.github.io/service/hash-check.html">
   <link rel="alternate" id="mdMirror" type="text/markdown" href="/service.md" title="Markdown version">
   <link rel="alternate" type="text/plain" href="/llms.txt" title="llms.txt - AI-readable site guide">
@@ -23,7 +23,11 @@
   <meta property="og:description" content="Compute MD5, SHA-1, SHA-256 and CRC32 hashes of files of any size and compare them with an expected value.">
   <meta property="og:url" content="https://goldbigdragon.github.io/service/hash-check.html">
   <meta property="og:image" content="https://goldbigdragon.github.io/resources/img/service/logo/hash-check.png">
-  <meta property="og:locale" content="ko_KR">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:locale:alternate" content="ko_KR">
+  <meta property="og:locale:alternate" content="ja_JP">
+  <meta property="og:locale:alternate" content="zh_CN">
+  <meta property="og:locale:alternate" content="ru_RU">
   <meta name="twitter:card" content="summary">
   <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebApplication","name":"Hash Check","alternateName":"해시 검사","description":"Compute MD5, SHA-1, SHA-256 and CRC32 hashes of files of any size and compare them with an expected value.","url":"https://goldbigdragon.github.io/service/hash-check.html","applicationCategory":"UtilitiesApplication","operatingSystem":"Any (web browser)","isAccessibleForFree":true,"author":{"@id":"https://goldbigdragon.github.io/#person"},"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}]}</script>
   <!-- ai:head:end -->
@@ -36,7 +40,8 @@
       <li><a href="/service.md" tabindex="-1">This page as Markdown</a></li>
       <li><a href="/llms.txt" tabindex="-1">llms.txt (AI-readable site guide)</a></li>
       <li><a href="/ai/index.json" tabindex="-1">Search indexes (JSON, five languages)</a></li>
-      <li><a href="/llms-full.txt" tabindex="-1">llms-full.txt (all content in one file)</a></li>
+      <li><a href="/ai/llms-core.txt" tabindex="-1">llms-core.txt (site text in one file, without comics and lyrics)</a></li>
+      <li><a href="/llms-full.txt" tabindex="-1">llms-full.txt (about 6 MB, mostly comic text)</a></li>
       <li><a href="/sitemap.xml" tabindex="-1">sitemap.xml (all page URLs)</a></li>
     </ul>
   </nav>
@@ -46,7 +51,7 @@
       <p>Compute MD5, SHA-1, SHA-256 and CRC32 hashes of files of any size and compare them with an expected value.</p>
       <p lang="ko">크기 제한 없이 파일의 MD5·SHA-1·SHA-256·CRC32 해시를 계산하고, 기대 해시와 일치하는지 비교할 수 있습니다.</p>
       <p>This tool runs in the browser and needs JavaScript. <a href="/service.html">All services</a></p>
-      <p>Full text: <a href="/service.md">/service.md</a> · Site guide: <a href="/llms.txt">/llms.txt</a> · All content: <a href="/llms-full.txt">/llms-full.txt</a></p>
+      <p>Full text: <a href="/service.md">/service.md</a> · Site guide: <a href="/llms.txt">/llms.txt</a> · Search indexes: <a href="/ai/index.json">/ai/index.json</a> · Site text without comics: <a href="/ai/llms-core.txt">/ai/llms-core.txt</a> · Disaster guides: <a href="/ai/disaster/en.md">/ai/disaster/en.md</a></p>
     </div>
   </noscript>
   <!-- ai:body:end -->
@@ -83,7 +88,7 @@
     </div>
   </main>
   <div id="toastContainer" class="toast-container"></div>
-  <script src="/resources/js/core.js?v=11"></script>
+  <script src="/resources/js/core.js?v=12"></script>
   <script src="/resources/js/utils/toast.js?v=2"></script>
   <script src="/resources/lang/service/hash-check.js?v=6"></script>
   <script src="/resources/js/service/hash-check.js?v=8"></script>

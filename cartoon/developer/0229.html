@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="author" content="GoldBigDragon">
+  <meta name="description" content="늑대 귀 캐릭터가 &quot;강의실에 있는 존나 큰 분필칠판 연구실에 걸어두고 싶다&quot;라고 하자 다른 사람이 &quot;님네 연구실은 대체 어떻게 되어있길래 보드가 없음&quot;이라고 묻는다. &quot;책상만 빽빽하게 있음&quot;이라는 답에 GoldBigDragon이 &quot;대학원생으로 쌓아 올린 연구실&quot;이라며, &quot;시간 당 논문 생산량 388&quot;, &quot;대학원생 만족도 5%&quot;가 붙은 그림을 보여준다. 이어 &quot;@GoldBigDragon 정답 도커&quot;라는 답에 &quot;docker pull student&quot;라는 명령과 함께 &quot;절규하는 대학원생과 책상이 포함된 Docker 컨테이너&quot;가 그려지고, GoldBigDragon은 &quot;ㅋㅋㅋㅋㅋㅋㅋㅋ&quot;라고 웃는다.">
+  <meta name="theme-color" content="#101011">
+  <title>개발자 채팅방 229화 — 연구환경 복제 | GoldBigDragon</title>
+  <link rel="icon" href="/resources/img/favicon.ico">
+  <link rel="stylesheet" href="/resources/css/theme.css?v=8">
+  <link rel="stylesheet" href="/resources/css/pages/cartoon.css?v=6">
+  <link rel="stylesheet" href="/resources/css/pages/cartoon-episode.css?v=2">
+  <link rel="canonical" href="https://goldbigdragon.github.io/cartoon/developer/0229.html">
+  <link rel="alternate" type="text/markdown" href="/cartoon/developer/0229.md" title="Markdown version">
+  <link rel="help" type="text/plain" href="/llms.txt">
+  <link rel="prev" href="./0228.html">
+  <link rel="next" href="./0230.html">
+  <meta property="og:site_name" content="GoldBigDragon">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="개발자 채팅방 229화 — 연구환경 복제">
+  <meta property="og:description" content="늑대 귀 캐릭터가 &quot;강의실에 있는 존나 큰 분필칠판 연구실에 걸어두고 싶다&quot;라고 하자 다른 사람이 &quot;님네 연구실은 대체 어떻게 되어있길래 보드가 없음&quot;이라고 묻는다. &quot;책상만 빽빽하게 있음&quot;이라는 답에 GoldBigDragon이 &quot;대학원생으로 쌓아 올린 연구실&quot;이라며, &quot;시간 당 논문 생산량 388&quot;, &quot;대학원생 만족도 5%&quot;가 붙은 그림을 보여준다. 이어 &quot;@GoldBigDragon 정답 도커&quot;라는 답에 &quot;docker pull student&quot;라는 명령과 함께 &quot;절규하는 대학원생과 책상이 포함된 Docker 컨테이너&quot;가 그려지고, GoldBigDragon은 &quot;ㅋㅋㅋㅋㅋㅋㅋㅋ&quot;라고 웃는다.">
+  <meta property="og:url" content="https://goldbigdragon.github.io/cartoon/developer/0229.html">
+  <meta property="og:image" content="https://goldbigdragon.github.io/resources/img/cartoon/developer/kr/0229.png">
+  <meta property="og:locale" content="ko_KR">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"ComicIssue","name":"연구환경 복제","alternateName":["Cloning the Research Environment","研究環境の複製","复制研究环境","Клонирование исследовательской среды"],"issueNumber":229,"url":"https://goldbigdragon.github.io/cartoon/developer/0229.html","image":"https://goldbigdragon.github.io/resources/img/cartoon/developer/kr/0229.png","description":"늑대 귀 캐릭터가 \"강의실에 있는 존나 큰 분필칠판 연구실에 걸어두고 싶다\"라고 하자 다른 사람이 \"님네 연구실은 대체 어떻게 되어있길래 보드가 없음\"이라고 묻는다. \"책상만 빽빽하게 있음\"이라는 답에 GoldBigDragon이 \"대학원생으로 쌓아 올린 연구실\"이라며, \"시간 당 논문 생산량 388\", \"대학원생 만족도 5%\"가 붙은 그림을 보여준다. 이어 \"@GoldBigDragon 정답 도커\"라는 답에 \"docker pull student\"라는 명령과 함께 \"절규하는 대학원생과 책상이 포함된 Docker 컨테이너\"가 그려지고, GoldBigDragon은 \"ㅋㅋㅋㅋㅋㅋㅋㅋ\"라고 웃는다.","datePublished":"2024-04-27","inLanguage":["ko","en","ja","zh","ru"],"isPartOf":{"@type":"ComicSeries","name":"개발자 채팅방","alternateName":"Developer Chat Room","url":"https://goldbigdragon.github.io/cartoon.html?series=developer"},"author":{"@type":"Person","@id":"https://goldbigdragon.github.io/#person","name":"TaeRyong Kim","alternateName":["김태룡","GoldBigDragon"],"url":"https://goldbigdragon.github.io/"}}</script>
+</head>
+<body data-page="cartoon">
+  <button type="button" class="corner tl" id="menuBtn" aria-expanded="false"></button>
+  <button type="button" class="corner tr" id="langBtn" aria-expanded="false"></button>
+  <main class="page ce">
+    <article class="ce-lang" lang="ko">
+      <p class="eyebrow">개발자 채팅방 · 229화 · <time>2024-04-27</time></p>
+      <h1>연구환경 복제</h1>
+      <figure class="cx-stage"><img src="/resources/img/cartoon/developer/kr/0229.png" alt="연구환경 복제" width="1050" height="1485" loading="lazy" decoding="async"></figure>
+      <h2>장면 설명</h2>
+      <p>늑대 귀 캐릭터가 &quot;강의실에 있는 존나 큰 분필칠판 연구실에 걸어두고 싶다&quot;라고 하자 다른 사람이 &quot;님네 연구실은 대체 어떻게 되어있길래 보드가 없음&quot;이라고 묻는다. &quot;책상만 빽빽하게 있음&quot;이라는 답에 GoldBigDragon이 &quot;대학원생으로 쌓아 올린 연구실&quot;이라며, &quot;시간 당 논문 생산량 388&quot;, &quot;대학원생 만족도 5%&quot;가 붙은 그림을 보여준다. 이어 &quot;@GoldBigDragon 정답 도커&quot;라는 답에 &quot;docker pull student&quot;라는 명령과 함께 &quot;절규하는 대학원생과 책상이 포함된 Docker 컨테이너&quot;가 그려지고, GoldBigDragon은 &quot;ㅋㅋㅋㅋㅋㅋㅋㅋ&quot;라고 웃는다.</p>
+      <h2>대사</h2>
+      <ul>
+        <li><b>개발자A:</b> 강의실에 있는</li>
+        <li><b>개발자A:</b> 존나 큰</li>
+        <li><b>개발자A:</b> 분필칠판</li>
+        <li><b>개발자A:</b> 연구실에 걸어두고 싶다</li>
+        <li><b>하늘늑대:</b> 님네 연구실은</li>
+        <li><b>하늘늑대:</b> 대체 어떻게 되어있길래</li>
+        <li><b>하늘늑대:</b> 보드가 없음</li>
+        <li><b>개발자A:</b> 책상만</li>
+        <li><b>개발자A:</b> 빽빽하게 있음</li>
+        <li><b>GoldBigDragon:</b> 대학원생으로 쌓아 올린 연구실</li>
+        <li><b>하늘늑대:</b> 정답 도커</li>
+        <li><b>GoldBigDragon:</b> ㅋㅋㅋㅋㅋㅋㅋㅋ</li>
+      </ul>
+      <nav class="ce-nav">
+        <a class="btn" href="./0228.html">이전화</a>
+        <a class="btn primary" href="/cartoon.html?series=developer&amp;ep=229">뷰어로 보기</a>
+        <a class="btn" href="/cartoon.html?series=developer">목록</a>
+        <a class="btn" href="./0230.html">다음화</a>
+      </nav>
+    </article>
+    <article class="ce-lang" lang="en">
+      <p class="eyebrow">Developer Chat Room · Ep. 229 · <time>2024-04-27</time></p>
+      <h1>Cloning the Research Environment</h1>
+      <figure class="cx-stage"><img src="/resources/img/cartoon/developer/en/0229.png" alt="Cloning the Research Environment" width="1050" height="1579" loading="lazy" decoding="async"></figure>
+      <p class="cx-ai-note">This comic was translated with AI, so some meaning may not come across fully.</p>
+      <h2>Scene description</h2>
+      <p>The wolf-eared character says &quot;I want to hang one of those huge-ass chalkboards from lecture halls in our lab,&quot; and someone asks &quot;What on earth is your lab like that it has no board?&quot;. The answer is &quot;It's just packed with desks,&quot; and GoldBigDragon says &quot;A lab built out of grad students,&quot; showing a drawing labeled &quot;Papers per hour: 388&quot; and &quot;Grad student satisfaction: 5%&quot;. Then someone replies &quot;@GoldBigDragon Correct answer: Docker,&quot; with the command &quot;docker pull student&quot; and a drawing of &quot;a Docker container including screaming grad students and desks,&quot; and GoldBigDragon laughs.</p>
+      <h2>Dialogue</h2>
+      <ul>
+        <li><b>Developer A:</b> I want one of those</li>
+        <li><b>Developer A:</b> huge-ass</li>
+        <li><b>Developer A:</b> lecture chalkboards</li>
+        <li><b>Developer A:</b> in our lab</li>
+        <li><b>SkyWolf:</b> What on earth</li>
+        <li><b>SkyWolf:</b> is your lab like,</li>
+        <li><b>SkyWolf:</b> with no board?</li>
+        <li><b>Developer A:</b> Just desks,</li>
+        <li><b>Developer A:</b> packed tight</li>
+        <li><b>GoldBigDragon:</b> A lab built from grad students</li>
+        <li><b>SkyWolf:</b> Answer: Docker</li>
+        <li><b>GoldBigDragon:</b> Lmaoooo</li>
+      </ul>
+      <p class="ce-note">※ &quot;docker pull student&quot;: a joke on the Docker command that downloads an image — here, a container of grad students.</p>
+      <nav class="ce-nav">
+        <a class="btn" href="./0228.html">Previous</a>
+        <a class="btn primary" href="/cartoon.html?series=developer&amp;ep=229">Open in viewer</a>
+        <a class="btn" href="/cartoon.html?series=developer">Episode list</a>
+        <a class="btn" href="./0230.html">Next</a>
+      </nav>
+    </article>
+    <article class="ce-lang" lang="ja">
+      <p class="eyebrow">開発者チャットルーム · 第229話 · <time>2024-04-27</time></p>
+      <h1>研究環境の複製</h1>
+      <figure class="cx-stage"><img src="/resources/img/cartoon/developer/jp/0229.png" alt="研究環境の複製" width="1050" height="1579" loading="lazy" decoding="async"></figure>
+      <p class="cx-ai-note">AIで翻訳しているため、意味が正しく伝わらない場合があります。</p>
+      <h2>場面説明</h2>
+      <p>オオカミ耳のキャラが「講義室にあるクソでかいチョーク黒板を研究室にかけたい」と言うと、別の人が「そっちの研究室どうなってるんだよ、ボードがないって」と聞く。「机がぎっしりあるだけ」という答えにGoldBigDragonが「大学院生で積み上げた研究室」と言い、「1時間あたりの論文生産量 388」「大学院生満足度 5%」と書かれた絵を見せる。続いて「@GoldBigDragon 正解はDocker」という返信に「docker pull student」というコマンドと「絶叫する大学院生と机が含まれたDockerコンテナ」の絵が添えられ、GoldBigDragonは「ｗｗｗｗｗｗｗｗ」と笑う。</p>
+      <h2>セリフ</h2>
+      <ul>
+        <li><b>開発者A:</b> 講義室にある</li>
+        <li><b>開発者A:</b> クソでかい</li>
+        <li><b>開発者A:</b> チョーク黒板を</li>
+        <li><b>開発者A:</b> 研究室にかけたい</li>
+        <li><b>SkyWolf:</b> そっちの研究室</li>
+        <li><b>SkyWolf:</b> どうなってんだよ</li>
+        <li><b>SkyWolf:</b> ボードがないって</li>
+        <li><b>開発者A:</b> 机だけ</li>
+        <li><b>開発者A:</b> ぎっしり</li>
+        <li><b>GoldBigDragon:</b> 院生で積み上げた研究室</li>
+        <li><b>SkyWolf:</b> 正解はDocker</li>
+        <li><b>GoldBigDragon:</b> ｗｗｗｗｗｗｗ</li>
+      </ul>
+      <p class="ce-note">※ 「docker pull student」：Dockerイメージを取得するコマンドのもじりで、大学院生入りコンテナを取ってくるというジョーク。</p>
+      <nav class="ce-nav">
+        <a class="btn" href="./0228.html">前の話</a>
+        <a class="btn primary" href="/cartoon.html?series=developer&amp;ep=229">ビューアで見る</a>
+        <a class="btn" href="/cartoon.html?series=developer">一覧</a>
+        <a class="btn" href="./0230.html">次の話</a>
+      </nav>
+    </article>
+    <article class="ce-lang" lang="zh">
+      <p class="eyebrow">开发者聊天室 · 第229话 · <time>2024-04-27</time></p>
+      <h1>复制研究环境</h1>
+      <figure class="cx-stage"><img src="/resources/img/cartoon/developer/cn/0229.png" alt="复制研究环境" width="1050" height="1547" loading="lazy" decoding="async"></figure>
+      <p class="cx-ai-note">本漫画由AI翻译，可能无法完整传达原意。</p>
+      <h2>场景说明</h2>
+      <p>狼耳角色说“想把阶梯教室里那种超大的粉笔黑板挂到实验室”，另一个人问“你们实验室到底什么样，连块板都没有”。回答是“只有密密麻麻的桌子”，GoldBigDragon说“用研究生堆起来的实验室”，并展示标着“每小时论文产量 388”“研究生满意度 5%”的图。接着有人回复“@GoldBigDragon 正确答案是Docker”，配上“docker pull student”命令和“包含尖叫的研究生和桌子的Docker容器”的图，GoldBigDragon“哈哈哈哈哈哈哈哈”地笑。</p>
+      <h2>台词</h2>
+      <ul>
+        <li><b>开发者A:</b> 想把教室里那种</li>
+        <li><b>开发者A:</b> 超大的</li>
+        <li><b>开发者A:</b> 粉笔黑板</li>
+        <li><b>开发者A:</b> 挂到实验室</li>
+        <li><b>SkyWolf:</b> 你们实验室</li>
+        <li><b>SkyWolf:</b> 到底什么样</li>
+        <li><b>SkyWolf:</b> 连块板都没有</li>
+        <li><b>开发者A:</b> 只有桌子</li>
+        <li><b>开发者A:</b> 密密麻麻</li>
+        <li><b>GoldBigDragon:</b> 用研究生堆起来的实验室</li>
+        <li><b>SkyWolf:</b> 正确答案Docker</li>
+        <li><b>GoldBigDragon:</b> 哈哈哈哈哈哈哈</li>
+      </ul>
+      <p class="ce-note">※ “docker pull student”：模仿拉取Docker镜像的命令，意为拉取一个装着研究生的容器。</p>
+      <nav class="ce-nav">
+        <a class="btn" href="./0228.html">上一话</a>
+        <a class="btn primary" href="/cartoon.html?series=developer&amp;ep=229">在阅读器中查看</a>
+        <a class="btn" href="/cartoon.html?series=developer">目录</a>
+        <a class="btn" href="./0230.html">下一话</a>
+      </nav>
+    </article>
+    <article class="ce-lang" lang="ru">
+      <p class="eyebrow">Чат разработчиков · Вып. 229 · <time>2024-04-27</time></p>
+      <h1>Клонирование исследовательской среды</h1>
+      <figure class="cx-stage"><img src="/resources/img/cartoon/developer/ru/0229.png" alt="Клонирование исследовательской среды" width="1050" height="1579" loading="lazy" decoding="async"></figure>
+      <p class="cx-ai-note">Комикс переведён с помощью ИИ, поэтому смысл может передаваться не полностью.</p>
+      <h2>Описание сцены</h2>
+      <p>Персонаж с волчьими ушами говорит «Хочу повесить в лаборатории здоровенную меловую доску, как в аудитории», а кто-то спрашивает «Да что у вас за лаборатория, что даже доски нет?». Ответ: «Там только столы впритык», и GoldBigDragon говорит «Лаборатория, построенная из аспирантов», показывая рисунок с подписями «Статей в час: 388» и «Удовлетворённость аспирантов: 5%». Затем кто-то отвечает «@GoldBigDragon Правильный ответ — Docker», с командой «docker pull student» и рисунком «Docker-контейнер с кричащими аспирантами и столами», а GoldBigDragon смеётся.</p>
+      <h2>Реплики</h2>
+      <ul>
+        <li><b>Разработчик A:</b> Хочу повесить</li>
+        <li><b>Разработчик A:</b> здоровенную</li>
+        <li><b>Разработчик A:</b> меловую доску</li>
+        <li><b>Разработчик A:</b> в лаборатории</li>
+        <li><b>SkyWolf:</b> Что у вас</li>
+        <li><b>SkyWolf:</b> за лаборатория,</li>
+        <li><b>SkyWolf:</b> что нет доски?</li>
+        <li><b>Разработчик A:</b> Только столы,</li>
+        <li><b>Разработчик A:</b> впритык</li>
+        <li><b>GoldBigDragon:</b> Лаба из аспирантов</li>
+        <li><b>SkyWolf:</b> Ответ: Docker</li>
+        <li><b>GoldBigDragon:</b> Ахахахаха</li>
+      </ul>
+      <p class="ce-note">※ «docker pull student» — шутка над командой Docker для загрузки образа: тут скачивают контейнер с аспирантами.</p>
+      <nav class="ce-nav">
+        <a class="btn" href="./0228.html">Предыдущий</a>
+        <a class="btn primary" href="/cartoon.html?series=developer&amp;ep=229">Открыть в просмотрщике</a>
+        <a class="btn" href="/cartoon.html?series=developer">Список</a>
+        <a class="btn" href="./0230.html">Следующий</a>
+      </nav>
+    </article>
+  </main>
+  <script src="/resources/js/core.js?v=12"></script>
+</body>
+</html>

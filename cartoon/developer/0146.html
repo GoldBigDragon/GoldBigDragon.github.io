@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="author" content="GoldBigDragon">
+  <meta name="description" content="하얀 머리 캐릭터가 &quot;기부함&quot;을 들고 &quot;아픔을 알겠으면 베풂을 나눠야지. 100만 원만 기부해 줘&quot;라고 하자, 검은 토끼 귀 캐릭터가 의아해한다. 검은 토끼 귀 캐릭터는 &quot;베풂을 나누면 난 더 적게 베풀어도 되는 거지? 정말 고마워! 내가 베풀 예정이었던 100만 원을 대한민국 5천만 국민에게 전부 나눠서 내게끔 할게&quot;라며 1000000 ÷ 50000000 = 0.2를 계산한다. 하얀 머리 캐릭터가 &quot;흑흑 내 프사가 안 보여?&quot;라며 &quot;빈민&quot;이라고 적힌 티셔츠 사진 뒤에서 운다. 검은 토끼 귀 캐릭터는 &quot;참고로 계좌이체는 int로 캐스팅해서 보낼게! math.ceil 같은 건 없다구!&quot;라고 하며 (int) 0.2 = 0을 보여 준다.">
+  <meta name="theme-color" content="#101011">
+  <title>개발자 채팅방 146화 — math.ceil | GoldBigDragon</title>
+  <link rel="icon" href="/resources/img/favicon.ico">
+  <link rel="stylesheet" href="/resources/css/theme.css?v=8">
+  <link rel="stylesheet" href="/resources/css/pages/cartoon.css?v=6">
+  <link rel="stylesheet" href="/resources/css/pages/cartoon-episode.css?v=2">
+  <link rel="canonical" href="https://goldbigdragon.github.io/cartoon/developer/0146.html">
+  <link rel="alternate" type="text/markdown" href="/cartoon/developer/0146.md" title="Markdown version">
+  <link rel="help" type="text/plain" href="/llms.txt">
+  <link rel="prev" href="./0145.html">
+  <link rel="next" href="./0147.html">
+  <meta property="og:site_name" content="GoldBigDragon">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="개발자 채팅방 146화 — math.ceil">
+  <meta property="og:description" content="하얀 머리 캐릭터가 &quot;기부함&quot;을 들고 &quot;아픔을 알겠으면 베풂을 나눠야지. 100만 원만 기부해 줘&quot;라고 하자, 검은 토끼 귀 캐릭터가 의아해한다. 검은 토끼 귀 캐릭터는 &quot;베풂을 나누면 난 더 적게 베풀어도 되는 거지? 정말 고마워! 내가 베풀 예정이었던 100만 원을 대한민국 5천만 국민에게 전부 나눠서 내게끔 할게&quot;라며 1000000 ÷ 50000000 = 0.2를 계산한다. 하얀 머리 캐릭터가 &quot;흑흑 내 프사가 안 보여?&quot;라며 &quot;빈민&quot;이라고 적힌 티셔츠 사진 뒤에서 운다. 검은 토끼 귀 캐릭터는 &quot;참고로 계좌이체는 int로 캐스팅해서 보낼게! math.ceil 같은 건 없다구!&quot;라고 하며 (int) 0.2 = 0을 보여 준다.">
+  <meta property="og:url" content="https://goldbigdragon.github.io/cartoon/developer/0146.html">
+  <meta property="og:image" content="https://goldbigdragon.github.io/resources/img/cartoon/developer/kr/0146.png">
+  <meta property="og:locale" content="ko_KR">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"ComicIssue","name":"math.ceil","alternateName":["math.ceil"],"issueNumber":146,"url":"https://goldbigdragon.github.io/cartoon/developer/0146.html","image":"https://goldbigdragon.github.io/resources/img/cartoon/developer/kr/0146.png","description":"하얀 머리 캐릭터가 \"기부함\"을 들고 \"아픔을 알겠으면 베풂을 나눠야지. 100만 원만 기부해 줘\"라고 하자, 검은 토끼 귀 캐릭터가 의아해한다. 검은 토끼 귀 캐릭터는 \"베풂을 나누면 난 더 적게 베풀어도 되는 거지? 정말 고마워! 내가 베풀 예정이었던 100만 원을 대한민국 5천만 국민에게 전부 나눠서 내게끔 할게\"라며 1000000 ÷ 50000000 = 0.2를 계산한다. 하얀 머리 캐릭터가 \"흑흑 내 프사가 안 보여?\"라며 \"빈민\"이라고 적힌 티셔츠 사진 뒤에서 운다. 검은 토끼 귀 캐릭터는 \"참고로 계좌이체는 int로 캐스팅해서 보낼게! math.ceil 같은 건 없다구!\"라고 하며 (int) 0.2 = 0을 보여 준다.","datePublished":"2022-09-26","inLanguage":["ko","en","ja","zh","ru"],"isPartOf":{"@type":"ComicSeries","name":"개발자 채팅방","alternateName":"Developer Chat Room","url":"https://goldbigdragon.github.io/cartoon.html?series=developer"},"author":{"@type":"Person","@id":"https://goldbigdragon.github.io/#person","name":"TaeRyong Kim","alternateName":["김태룡","GoldBigDragon"],"url":"https://goldbigdragon.github.io/"}}</script>
+</head>
+<body data-page="cartoon">
+  <button type="button" class="corner tl" id="menuBtn" aria-expanded="false"></button>
+  <button type="button" class="corner tr" id="langBtn" aria-expanded="false"></button>
+  <main class="page ce">
+    <article class="ce-lang" lang="ko">
+      <p class="eyebrow">개발자 채팅방 · 146화 · <time>2022-09-26</time></p>
+      <h1>math.ceil</h1>
+      <figure class="cx-stage"><img src="/resources/img/cartoon/developer/kr/0146.png" alt="math.ceil" width="1050" height="1485" loading="lazy" decoding="async"></figure>
+      <h2>장면 설명</h2>
+      <p>하얀 머리 캐릭터가 &quot;기부함&quot;을 들고 &quot;아픔을 알겠으면 베풂을 나눠야지. 100만 원만 기부해 줘&quot;라고 하자, 검은 토끼 귀 캐릭터가 의아해한다. 검은 토끼 귀 캐릭터는 &quot;베풂을 나누면 난 더 적게 베풀어도 되는 거지? 정말 고마워! 내가 베풀 예정이었던 100만 원을 대한민국 5천만 국민에게 전부 나눠서 내게끔 할게&quot;라며 1000000 ÷ 50000000 = 0.2를 계산한다. 하얀 머리 캐릭터가 &quot;흑흑 내 프사가 안 보여?&quot;라며 &quot;빈민&quot;이라고 적힌 티셔츠 사진 뒤에서 운다. 검은 토끼 귀 캐릭터는 &quot;참고로 계좌이체는 int로 캐스팅해서 보낼게! math.ceil 같은 건 없다구!&quot;라고 하며 (int) 0.2 = 0을 보여 준다.</p>
+      <h2>대사</h2>
+      <ul>
+        <li><b>개발자A:</b> 아픔을 알겠으면</li>
+        <li><b>개발자A:</b> 베품을 나눠야지</li>
+        <li><b>개발자A:</b> 100만원만 기부해줘</li>
+        <li><b>오리가미드림:</b> 베품을 나누면</li>
+        <li><b>오리가미드림:</b> 난 더 적게 베풀어도 되는거지?</li>
+        <li><b>오리가미드림:</b> 정말 고마워!</li>
+        <li><b>오리가미드림:</b> 내가 베풀 예정이었던 100만원을</li>
+        <li><b>오리가미드림:</b> 대한민국 5천만 국민에게</li>
+        <li><b>오리가미드림:</b> 전부 나눠서 내게끔 할게</li>
+        <li><b>개발자A:</b> 내 프사가 안 보여?</li>
+        <li><b>오리가미드림:</b> 참고로 계좌이체는 int로 캐스팅해서 보낼게!</li>
+        <li><b>오리가미드림:</b> math.ceil 같은건 없다구!</li>
+      </ul>
+      <nav class="ce-nav">
+        <a class="btn" href="./0145.html">이전화</a>
+        <a class="btn primary" href="/cartoon.html?series=developer&amp;ep=146">뷰어로 보기</a>
+        <a class="btn" href="/cartoon.html?series=developer">목록</a>
+        <a class="btn" href="./0147.html">다음화</a>
+      </nav>
+    </article>
+    <article class="ce-lang" lang="en">
+      <p class="eyebrow">Developer Chat Room · Ep. 146 · <time>2022-09-26</time></p>
+      <h1>math.ceil</h1>
+      <figure class="cx-stage"><img src="/resources/img/cartoon/developer/en/0146.png" alt="math.ceil" width="1050" height="1485" loading="lazy" decoding="async"></figure>
+      <p class="cx-ai-note">This comic was translated with AI, so some meaning may not come across fully.</p>
+      <h2>Scene description</h2>
+      <p>Holding a &quot;Donations&quot; box, the white-haired character says &quot;If you know the pain, share the giving. Donate just 1 million won to me,&quot; and the black bunny-eared character looks puzzled. The black bunny-eared character replies &quot;If we share the giving, I get to give less, right? Thanks so much! The 1 million won I was going to give, I'll split among all 50 million South Koreans to pay,&quot; calculating 1000000 ÷ 50000000 = 0.2. The white-haired character cries behind a photo of a T-shirt reading &quot;Pauper&quot;: &quot;Sob sob, can't you see my profile pic?&quot; The black bunny-eared character says &quot;FYI, I'll cast the transfer to int before sending! No math.ceil for you!&quot; showing (int) 0.2 = 0.</p>
+      <h2>Dialogue</h2>
+      <ul>
+        <li><b>Developer A:</b> If you know the pain,</li>
+        <li><b>Developer A:</b> share the giving</li>
+        <li><b>Developer A:</b> Donate just 1M won to me</li>
+        <li><b>OrigamiDream:</b> If we share the giving,</li>
+        <li><b>OrigamiDream:</b> I get to give less, right?</li>
+        <li><b>OrigamiDream:</b> Thanks so much!</li>
+        <li><b>OrigamiDream:</b> The 1M won I was going to give,</li>
+        <li><b>OrigamiDream:</b> I'll split among all 50 million</li>
+        <li><b>OrigamiDream:</b> South Koreans to pay</li>
+        <li><b>Developer A:</b> Can't you see my profile pic?</li>
+        <li><b>OrigamiDream:</b> FYI, I'll cast the transfer to int!</li>
+        <li><b>OrigamiDream:</b> No math.ceil for you!</li>
+      </ul>
+      <nav class="ce-nav">
+        <a class="btn" href="./0145.html">Previous</a>
+        <a class="btn primary" href="/cartoon.html?series=developer&amp;ep=146">Open in viewer</a>
+        <a class="btn" href="/cartoon.html?series=developer">Episode list</a>
+        <a class="btn" href="./0147.html">Next</a>
+      </nav>
+    </article>
+    <article class="ce-lang" lang="ja">
+      <p class="eyebrow">開発者チャットルーム · 第146話 · <time>2022-09-26</time></p>
+      <h1>math.ceil</h1>
+      <figure class="cx-stage"><img src="/resources/img/cartoon/developer/jp/0146.png" alt="math.ceil" width="1050" height="1485" loading="lazy" decoding="async"></figure>
+      <p class="cx-ai-note">AIで翻訳しているため、意味が正しく伝わらない場合があります。</p>
+      <h2>場面説明</h2>
+      <p>白髪のキャラが「募金箱」を持って「痛みが分かるなら施しを分かち合わなきゃ。100万ウォンだけ寄付して」と言うと、黒いウサギ耳のキャラが首をかしげる。黒いウサギ耳のキャラは「施しを分かち合えば、私はもっと少なく施してもいいんだよね？ 本当にありがとう！ 私が施す予定だった100万ウォンを、韓国国民5千万人に全部分けて払わせるね」と言い、1000000 ÷ 50000000 = 0.2を計算する。白髪のキャラが「ぐすん、私のアイコン見えない？」と「貧民」と書かれたTシャツの写真の後ろで泣く。黒いウサギ耳のキャラは「ちなみに振込はintにキャストして送るね！ math.ceilなんてないから！」と言い、(int) 0.2 = 0を見せる。</p>
+      <h2>セリフ</h2>
+      <ul>
+        <li><b>開発者A:</b> 痛みが分かるなら</li>
+        <li><b>開発者A:</b> 施しを分かち合わなきゃ</li>
+        <li><b>開発者A:</b> 100万ウォンだけ寄付して</li>
+        <li><b>OrigamiDream:</b> 施しを分かち合えば</li>
+        <li><b>OrigamiDream:</b> 私はもっと少なくていいんだよね？</li>
+        <li><b>OrigamiDream:</b> 本当にありがとう！</li>
+        <li><b>OrigamiDream:</b> 私が施す予定だった100万ウォンを</li>
+        <li><b>OrigamiDream:</b> 韓国国民5千万人に</li>
+        <li><b>OrigamiDream:</b> 全部分けて払わせるね</li>
+        <li><b>開発者A:</b> 私のアイコン見えない？</li>
+        <li><b>OrigamiDream:</b> ちなみに振込はintにキャストして送るね！</li>
+        <li><b>OrigamiDream:</b> math.ceilなんてないから！</li>
+      </ul>
+      <nav class="ce-nav">
+        <a class="btn" href="./0145.html">前の話</a>
+        <a class="btn primary" href="/cartoon.html?series=developer&amp;ep=146">ビューアで見る</a>
+        <a class="btn" href="/cartoon.html?series=developer">一覧</a>
+        <a class="btn" href="./0147.html">次の話</a>
+      </nav>
+    </article>
+    <article class="ce-lang" lang="zh">
+      <p class="eyebrow">开发者聊天室 · 第146话 · <time>2022-09-26</time></p>
+      <h1>math.ceil</h1>
+      <figure class="cx-stage"><img src="/resources/img/cartoon/developer/cn/0146.png" alt="math.ceil" width="1050" height="1485" loading="lazy" decoding="async"></figure>
+      <p class="cx-ai-note">本漫画由AI翻译，可能无法完整传达原意。</p>
+      <h2>场景说明</h2>
+      <p>白发角色拿着“捐款箱”说“既然懂得痛苦，就该分享施舍。给我捐100万韩元就行”，黑色兔耳角色一脸疑惑。黑色兔耳角色说“分享施舍的话，我就可以少施舍一点了吧？真是太感谢了！我本来打算施舍的100万韩元，就让大韩民国5000万国民平摊来出吧”，并算出1000000 ÷ 50000000 = 0.2。白发角色躲在写着“贫民”的T恤照片后面哭着说“呜呜，你看不到我的头像吗？”。黑色兔耳角色说“顺便说一下，转账我会强制转换成int再发！可没有math.ceil这种东西！”，并展示(int) 0.2 = 0。</p>
+      <h2>台词</h2>
+      <ul>
+        <li><b>开发者A:</b> 既然懂得痛苦</li>
+        <li><b>开发者A:</b> 就该分享施舍</li>
+        <li><b>开发者A:</b> 给我捐100万韩元就行</li>
+        <li><b>OrigamiDream:</b> 分享施舍的话</li>
+        <li><b>OrigamiDream:</b> 我就可以少施舍点了吧？</li>
+        <li><b>OrigamiDream:</b> 太感谢了！</li>
+        <li><b>OrigamiDream:</b> 我本来要施舍的100万韩元</li>
+        <li><b>OrigamiDream:</b> 就让大韩民国5000万国民</li>
+        <li><b>OrigamiDream:</b> 平摊来出吧</li>
+        <li><b>开发者A:</b> 你看不到我的头像吗？</li>
+        <li><b>OrigamiDream:</b> 顺便说，转账我会强转成int再发！</li>
+        <li><b>OrigamiDream:</b> 可没有math.ceil这种东西！</li>
+      </ul>
+      <nav class="ce-nav">
+        <a class="btn" href="./0145.html">上一话</a>
+        <a class="btn primary" href="/cartoon.html?series=developer&amp;ep=146">在阅读器中查看</a>
+        <a class="btn" href="/cartoon.html?series=developer">目录</a>
+        <a class="btn" href="./0147.html">下一话</a>
+      </nav>
+    </article>
+    <article class="ce-lang" lang="ru">
+      <p class="eyebrow">Чат разработчиков · Вып. 146 · <time>2022-09-26</time></p>
+      <h1>math.ceil</h1>
+      <figure class="cx-stage"><img src="/resources/img/cartoon/developer/ru/0146.png" alt="math.ceil" width="1050" height="1485" loading="lazy" decoding="async"></figure>
+      <p class="cx-ai-note">Комикс переведён с помощью ИИ, поэтому смысл может передаваться не полностью.</p>
+      <h2>Описание сцены</h2>
+      <p>Держа ящик «Пожертвования», беловолосая героиня говорит: «Раз знаешь, что такое боль, делись щедростью. Пожертвуй мне всего 1 млн вон», и черноволосая с заячьими ушами недоумевает. Та отвечает: «Если делиться щедростью, то мне можно жертвовать меньше, да? Спасибо огромное! Миллион вон, который я собиралась пожертвовать, я разделю на все 50 млн граждан Кореи», вычисляя 1000000 ÷ 50000000 = 0.2. Беловолосая плачет за фото футболки с надписью «Бедняк»: «Хнык, ты не видишь мою аватарку?» Черноволосая говорит: «Кстати, перевод я приведу к int перед отправкой! Никакого math.ceil!», показывая (int) 0.2 = 0.</p>
+      <h2>Реплики</h2>
+      <ul>
+        <li><b>Разработчик A:</b> Раз знаешь боль,</li>
+        <li><b>Разработчик A:</b> делись щедростью</li>
+        <li><b>Разработчик A:</b> Пожертвуй мне 1 млн вон</li>
+        <li><b>OrigamiDream:</b> Если делиться щедростью,</li>
+        <li><b>OrigamiDream:</b> мне можно жертвовать меньше?</li>
+        <li><b>OrigamiDream:</b> Огромное спасибо!</li>
+        <li><b>OrigamiDream:</b> Миллион вон, что я хотела отдать,</li>
+        <li><b>OrigamiDream:</b> разделю на все 50 млн</li>
+        <li><b>OrigamiDream:</b> граждан Кореи</li>
+        <li><b>Разработчик A:</b> Не видишь мою аватарку?</li>
+        <li><b>OrigamiDream:</b> Кстати, перевод приведу к int!</li>
+        <li><b>OrigamiDream:</b> Никакого math.ceil!</li>
+      </ul>
+      <nav class="ce-nav">
+        <a class="btn" href="./0145.html">Предыдущий</a>
+        <a class="btn primary" href="/cartoon.html?series=developer&amp;ep=146">Открыть в просмотрщике</a>
+        <a class="btn" href="/cartoon.html?series=developer">Список</a>
+        <a class="btn" href="./0147.html">Следующий</a>
+      </nav>
+    </article>
+  </main>
+  <script src="/resources/js/core.js?v=12"></script>
+</body>
+</html>

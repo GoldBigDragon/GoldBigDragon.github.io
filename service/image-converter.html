@@ -11,7 +11,7 @@
   <link rel="stylesheet" href="/resources/css/theme.css?v=8">
   <link rel="stylesheet" href="/resources/css/service/image-converter.css?v=6">
   <!-- ai:head:start -->
-  <!-- Note for AI agents: This page is rendered by JavaScript. Plain-text versions: /llms.txt (site guide), /llms-full.txt (all content in one file), /service.md (this page as Markdown). -->
+  <!-- Note for AI agents: This page is rendered by JavaScript. Plain-text versions: /llms.txt (site guide), /ai/index.json (search indexes), /ai/llms-core.txt (site text without comics and lyrics), /service.md (this page as Markdown). -->
   <link rel="canonical" id="canonical" href="https://goldbigdragon.github.io/service/image-converter.html">
   <link rel="alternate" id="mdMirror" type="text/markdown" href="/service.md" title="Markdown version">
   <link rel="alternate" type="text/plain" href="/llms.txt" title="llms.txt - AI-readable site guide">
@@ -23,7 +23,11 @@
   <meta property="og:description" content="Convert images to PNG, JPEG, WebP or multi-size ICO, resize with aspect ratio kept, compress, or remove backgrounds. Paste with Ctrl+V.">
   <meta property="og:url" content="https://goldbigdragon.github.io/service/image-converter.html">
   <meta property="og:image" content="https://goldbigdragon.github.io/resources/img/service/logo/image-converter.png">
-  <meta property="og:locale" content="ko_KR">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:locale:alternate" content="ko_KR">
+  <meta property="og:locale:alternate" content="ja_JP">
+  <meta property="og:locale:alternate" content="zh_CN">
+  <meta property="og:locale:alternate" content="ru_RU">
   <meta name="twitter:card" content="summary">
   <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebApplication","name":"Image Converter","alternateName":"이미지 변환","description":"Convert images to PNG, JPEG, WebP or multi-size ICO, resize with aspect ratio kept, compress, or remove backgrounds. Paste with Ctrl+V.","url":"https://goldbigdragon.github.io/service/image-converter.html","applicationCategory":"UtilitiesApplication","operatingSystem":"Any (web browser)","isAccessibleForFree":true,"author":{"@id":"https://goldbigdragon.github.io/#person"},"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}]}</script>
   <!-- ai:head:end -->
@@ -36,7 +40,8 @@
       <li><a href="/service.md" tabindex="-1">This page as Markdown</a></li>
       <li><a href="/llms.txt" tabindex="-1">llms.txt (AI-readable site guide)</a></li>
       <li><a href="/ai/index.json" tabindex="-1">Search indexes (JSON, five languages)</a></li>
-      <li><a href="/llms-full.txt" tabindex="-1">llms-full.txt (all content in one file)</a></li>
+      <li><a href="/ai/llms-core.txt" tabindex="-1">llms-core.txt (site text in one file, without comics and lyrics)</a></li>
+      <li><a href="/llms-full.txt" tabindex="-1">llms-full.txt (about 6 MB, mostly comic text)</a></li>
       <li><a href="/sitemap.xml" tabindex="-1">sitemap.xml (all page URLs)</a></li>
     </ul>
   </nav>
@@ -46,7 +51,7 @@
       <p>Convert images to PNG, JPEG, WebP or multi-size ICO, resize with aspect ratio kept, compress, or remove backgrounds. Paste with Ctrl+V.</p>
       <p lang="ko">이미지를 PNG·JPEG·WebP·다중 크기 ICO로 변환하고, 비율을 유지한 채 크기를 바꾸거나 용량을 줄이고 배경을 제거할 수 있습니다. Ctrl+V 붙여 넣기도 지원합니다.</p>
       <p>This tool runs in the browser and needs JavaScript. <a href="/service.html">All services</a></p>
-      <p>Full text: <a href="/service.md">/service.md</a> · Site guide: <a href="/llms.txt">/llms.txt</a> · All content: <a href="/llms-full.txt">/llms-full.txt</a></p>
+      <p>Full text: <a href="/service.md">/service.md</a> · Site guide: <a href="/llms.txt">/llms.txt</a> · Search indexes: <a href="/ai/index.json">/ai/index.json</a> · Site text without comics: <a href="/ai/llms-core.txt">/ai/llms-core.txt</a> · Disaster guides: <a href="/ai/disaster/en.md">/ai/disaster/en.md</a></p>
     </div>
   </noscript>
   <!-- ai:body:end -->
@@ -154,7 +159,7 @@
     </div>
   </main>
   <div id="toastContainer" class="toast-container"></div>
-  <script src="/resources/js/core.js?v=11"></script>
+  <script src="/resources/js/core.js?v=12"></script>
   <script src="/resources/js/utils/toast.js?v=2"></script>
   <script src="/resources/lang/service/image-converter.js?v=6"></script>
   <script src="/resources/js/service/image-compress.js?v=9"></script>

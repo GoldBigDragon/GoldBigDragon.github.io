@@ -1,7 +1,8 @@
 # GoldBigDragon Cartoon
 
 Text mirrors of every comic episode on https://goldbigdragon.github.io/cartoon.html.
-Each episode has a web URL `cartoon.html?series={id}&ep={n}` and a Markdown mirror `/cartoon/{id}/{NNNN}.md`.
+Each episode has a static page `/cartoon/{id}/{NNNN}.html`, a Markdown mirror in five languages `/cartoon/{id}/{NNNN}.md`, and one-language mirrors `/cartoon/{id}/{lang}/{NNNN}.md` (kr, en, jp, cn, ru).
+`/cartoon/{id}/{lang}/all.md` holds a whole series in one language.
 
 | Series | Id | Episodes | Index |
 | --- | --- | --- | --- |

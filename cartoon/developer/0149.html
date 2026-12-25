@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="author" content="GoldBigDragon">
+  <meta name="description" content="GoldBigDragon이 &quot;SecurityConfig에서 AuthenticationManager 등록하고, UserService에서 DB 속 유저 패스워드 값 변경하고, Controller에서 유저 세션을 업데이트하는 코드인데, DB는 정상적으로 패스워드가 바뀌지만 세션은 그대로입니다. 무엇이 문제일까요?&quot;라고 물으며 &quot;헬프&quot;를 외친다. 이후 &quot;해결하였습니다..! getNewPassword를 getNowPassword랑 섞어 써서 이전 비밀번호가 새 비밀번호로 계속 등록되고 있었네요&quot;라고 한다. 비둘기가 &quot;Now&quot;와 &quot;New&quot;라고 적힌 표창을 들고 있고, 누군가 &quot;ㅋㅋㅋ 새로운 ninja code다... Now와 New를 혼용하라&quot;라고 하자, 다른 사람은 &quot;Now는 첨 보네. Current로 많이 썼는데&quot;라고 한다. 토끼 귀 캐릭터가 &quot;Current&quot; 팻말을 들고 &quot;ㅋㅋㅋ getPassword도 getCurrentPassword도 아니고 하필 Now면.. 헷갈릴 만..&quot;이라고 한다.">
+  <meta name="theme-color" content="#101011">
+  <title>개발자 채팅방 149화 — Ninja code | GoldBigDragon</title>
+  <link rel="icon" href="/resources/img/favicon.ico">
+  <link rel="stylesheet" href="/resources/css/theme.css?v=8">
+  <link rel="stylesheet" href="/resources/css/pages/cartoon.css?v=6">
+  <link rel="stylesheet" href="/resources/css/pages/cartoon-episode.css?v=2">
+  <link rel="canonical" href="https://goldbigdragon.github.io/cartoon/developer/0149.html">
+  <link rel="alternate" type="text/markdown" href="/cartoon/developer/0149.md" title="Markdown version">
+  <link rel="help" type="text/plain" href="/llms.txt">
+  <link rel="prev" href="./0148.html">
+  <link rel="next" href="./0150.html">
+  <meta property="og:site_name" content="GoldBigDragon">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="개발자 채팅방 149화 — Ninja code">
+  <meta property="og:description" content="GoldBigDragon이 &quot;SecurityConfig에서 AuthenticationManager 등록하고, UserService에서 DB 속 유저 패스워드 값 변경하고, Controller에서 유저 세션을 업데이트하는 코드인데, DB는 정상적으로 패스워드가 바뀌지만 세션은 그대로입니다. 무엇이 문제일까요?&quot;라고 물으며 &quot;헬프&quot;를 외친다. 이후 &quot;해결하였습니다..! getNewPassword를 getNowPassword랑 섞어 써서 이전 비밀번호가 새 비밀번호로 계속 등록되고 있었네요&quot;라고 한다. 비둘기가 &quot;Now&quot;와 &quot;New&quot;라고 적힌 표창을 들고 있고, 누군가 &quot;ㅋㅋㅋ 새로운 ninja code다... Now와 New를 혼용하라&quot;라고 하자, 다른 사람은 &quot;Now는 첨 보네. Current로 많이 썼는데&quot;라고 한다. 토끼 귀 캐릭터가 &quot;Current&quot; 팻말을 들고 &quot;ㅋㅋㅋ getPassword도 getCurrentPassword도 아니고 하필 Now면.. 헷갈릴 만..&quot;이라고 한다.">
+  <meta property="og:url" content="https://goldbigdragon.github.io/cartoon/developer/0149.html">
+  <meta property="og:image" content="https://goldbigdragon.github.io/resources/img/cartoon/developer/kr/0149.png">
+  <meta property="og:locale" content="ko_KR">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"ComicIssue","name":"Ninja code","alternateName":["Ninja code"],"issueNumber":149,"url":"https://goldbigdragon.github.io/cartoon/developer/0149.html","image":"https://goldbigdragon.github.io/resources/img/cartoon/developer/kr/0149.png","description":"GoldBigDragon이 \"SecurityConfig에서 AuthenticationManager 등록하고, UserService에서 DB 속 유저 패스워드 값 변경하고, Controller에서 유저 세션을 업데이트하는 코드인데, DB는 정상적으로 패스워드가 바뀌지만 세션은 그대로입니다. 무엇이 문제일까요?\"라고 물으며 \"헬프\"를 외친다. 이후 \"해결하였습니다..! getNewPassword를 getNowPassword랑 섞어 써서 이전 비밀번호가 새 비밀번호로 계속 등록되고 있었네요\"라고 한다. 비둘기가 \"Now\"와 \"New\"라고 적힌 표창을 들고 있고, 누군가 \"ㅋㅋㅋ 새로운 ninja code다... Now와 New를 혼용하라\"라고 하자, 다른 사람은 \"Now는 첨 보네. Current로 많이 썼는데\"라고 한다. 토끼 귀 캐릭터가 \"Current\" 팻말을 들고 \"ㅋㅋㅋ getPassword도 getCurrentPassword도 아니고 하필 Now면.. 헷갈릴 만..\"이라고 한다.","datePublished":"2022-10-03","inLanguage":["ko","en","ja","zh","ru"],"isPartOf":{"@type":"ComicSeries","name":"개발자 채팅방","alternateName":"Developer Chat Room","url":"https://goldbigdragon.github.io/cartoon.html?series=developer"},"author":{"@type":"Person","@id":"https://goldbigdragon.github.io/#person","name":"TaeRyong Kim","alternateName":["김태룡","GoldBigDragon"],"url":"https://goldbigdragon.github.io/"}}</script>
+</head>
+<body data-page="cartoon">
+  <button type="button" class="corner tl" id="menuBtn" aria-expanded="false"></button>
+  <button type="button" class="corner tr" id="langBtn" aria-expanded="false"></button>
+  <main class="page ce">
+    <article class="ce-lang" lang="ko">
+      <p class="eyebrow">개발자 채팅방 · 149화 · <time>2022-10-03</time></p>
+      <h1>Ninja code</h1>
+      <figure class="cx-stage"><img src="/resources/img/cartoon/developer/kr/0149.png" alt="Ninja code" width="1050" height="1485" loading="lazy" decoding="async"></figure>
+      <h2>장면 설명</h2>
+      <p>GoldBigDragon이 &quot;SecurityConfig에서 AuthenticationManager 등록하고, UserService에서 DB 속 유저 패스워드 값 변경하고, Controller에서 유저 세션을 업데이트하는 코드인데, DB는 정상적으로 패스워드가 바뀌지만 세션은 그대로입니다. 무엇이 문제일까요?&quot;라고 물으며 &quot;헬프&quot;를 외친다. 이후 &quot;해결하였습니다..! getNewPassword를 getNowPassword랑 섞어 써서 이전 비밀번호가 새 비밀번호로 계속 등록되고 있었네요&quot;라고 한다. 비둘기가 &quot;Now&quot;와 &quot;New&quot;라고 적힌 표창을 들고 있고, 누군가 &quot;ㅋㅋㅋ 새로운 ninja code다... Now와 New를 혼용하라&quot;라고 하자, 다른 사람은 &quot;Now는 첨 보네. Current로 많이 썼는데&quot;라고 한다. 토끼 귀 캐릭터가 &quot;Current&quot; 팻말을 들고 &quot;ㅋㅋㅋ getPassword도 getCurrentPassword도 아니고 하필 Now면.. 헷갈릴 만..&quot;이라고 한다.</p>
+      <h2>대사</h2>
+      <ul>
+        <li><b>GoldBigDragon:</b> Security Config에서 AuthenticationManagaer 등록 하고</li>
+        <li><b>GoldBigDragon:</b> UserService에서 DB속 유저 패스워드 값 변경하고</li>
+        <li><b>GoldBigDragon:</b> Controller에서 유저 세션을 업데이트 하는 코드인데,</li>
+        <li><b>GoldBigDragon:</b> DB는 정상적으로 패스워드가 바뀌지만 세션은 그대로입니다.</li>
+        <li><b>GoldBigDragon:</b> 무엇이 문제일까요?</li>
+        <li><b>GoldBigDragon:</b> 해결하였습니다..!</li>
+        <li><b>GoldBigDragon:</b> getNewPassword를 getNowPassword랑 섞어 써서</li>
+        <li><b>GoldBigDragon:</b> 이전 비밀번호가 새 비밀번호로 계속 등록되고 있었네요</li>
+        <li><b>개발자A:</b> 새로운 ninja code다 ...</li>
+        <li><b>개발자A:</b> Now와 New를 혼용하라</li>
+        <li><b>개발자B:</b> Now는 첨보네</li>
+        <li><b>개발자B:</b> Current로 많이 썼는데</li>
+        <li><b>개발자C:</b> getPassword도 getCurrentPassword도 아니고</li>
+        <li><b>개발자C:</b> 하필 Now면.. 헷갈릴만..</li>
+      </ul>
+      <nav class="ce-nav">
+        <a class="btn" href="./0148.html">이전화</a>
+        <a class="btn primary" href="/cartoon.html?series=developer&amp;ep=149">뷰어로 보기</a>
+        <a class="btn" href="/cartoon.html?series=developer">목록</a>
+        <a class="btn" href="./0150.html">다음화</a>
+      </nav>
+    </article>
+    <article class="ce-lang" lang="en">
+      <p class="eyebrow">Developer Chat Room · Ep. 149 · <time>2022-10-03</time></p>
+      <h1>Ninja code</h1>
+      <figure class="cx-stage"><img src="/resources/img/cartoon/developer/en/0149.png" alt="Ninja code" width="1050" height="1485" loading="lazy" decoding="async"></figure>
+      <p class="cx-ai-note">This comic was translated with AI, so some meaning may not come across fully.</p>
+      <h2>Scene description</h2>
+      <p>GoldBigDragon asks: &quot;I register AuthenticationManager in SecurityConfig, change the user's password in the DB in UserService, and update the user session in the Controller. The password changes in the DB just fine, but the session stays the same. What could be the problem?&quot; and cries &quot;Help.&quot; Later: &quot;Solved it..! I mixed up getNewPassword and getNowPassword, so the old password kept getting registered as the new one.&quot; A pigeon holds throwing stars labeled &quot;Now&quot; and &quot;New,&quot; and someone says &quot;Lol, a new ninja code... Mix Now and New,&quot; while another says &quot;Never seen 'Now' before. I mostly used Current.&quot; The bunny-eared character holds up a &quot;Current&quot; sign: &quot;Lol, not getPassword, not getCurrentPassword, but Now of all things.. no wonder you got confused..&quot;</p>
+      <h2>Dialogue</h2>
+      <ul>
+        <li><b>GoldBigDragon:</b> Registered AuthenticationManagaer in SecurityConfig,</li>
+        <li><b>GoldBigDragon:</b> changed the user's password in the DB in UserService,</li>
+        <li><b>GoldBigDragon:</b> and update the user session in the Controller,</li>
+        <li><b>GoldBigDragon:</b> The password changes in the DB, but the session stays the same.</li>
+        <li><b>GoldBigDragon:</b> What could be the problem?</li>
+        <li><b>GoldBigDragon:</b> Solved it..!</li>
+        <li><b>GoldBigDragon:</b> I mixed up getNewPassword and getNowPassword,</li>
+        <li><b>GoldBigDragon:</b> so the old password kept being saved as the new one</li>
+        <li><b>Developer A:</b> A new ninja code...</li>
+        <li><b>Developer A:</b> Mix Now and New</li>
+        <li><b>Developer B:</b> Never seen 'Now' before</li>
+        <li><b>Developer B:</b> I mostly used Current</li>
+        <li><b>Developer C:</b> Not getPassword, not getCurrentPassword,</li>
+        <li><b>Developer C:</b> but Now?.. no wonder..</li>
+      </ul>
+      <nav class="ce-nav">
+        <a class="btn" href="./0148.html">Previous</a>
+        <a class="btn primary" href="/cartoon.html?series=developer&amp;ep=149">Open in viewer</a>
+        <a class="btn" href="/cartoon.html?series=developer">Episode list</a>
+        <a class="btn" href="./0150.html">Next</a>
+      </nav>
+    </article>
+    <article class="ce-lang" lang="ja">
+      <p class="eyebrow">開発者チャットルーム · 第149話 · <time>2022-10-03</time></p>
+      <h1>Ninja code</h1>
+      <figure class="cx-stage"><img src="/resources/img/cartoon/developer/jp/0149.png" alt="Ninja code" width="1050" height="1485" loading="lazy" decoding="async"></figure>
+      <p class="cx-ai-note">AIで翻訳しているため、意味が正しく伝わらない場合があります。</p>
+      <h2>場面説明</h2>
+      <p>GoldBigDragonが「SecurityConfigでAuthenticationManagerを登録して、UserServiceでDBのユーザーパスワードの値を変更して、Controllerでユーザーセッションを更新するコードなんですが、DBではパスワードが正常に変わるのに、セッションはそのままです。何が問題でしょう？」と聞き、「ヘルプ」と叫ぶ。その後「解決しました..！ getNewPasswordとgetNowPasswordを混ぜて使っていて、古いパスワードが新しいパスワードとして登録され続けていました」と言う。ハトが「Now」と「New」と書かれた手裏剣を持っていて、誰かが「ｗｗｗ 新しい忍者コードだ… NowとNewを混用せよ」と言うと、別の人は「Nowは初めて見たな。Currentはよく使ってたけど」と言う。ウサギ耳のキャラが「Current」の札を持って「ｗｗｗ getPasswordでもgetCurrentPasswordでもなく、よりによってNowとは.. そりゃ紛らわしい..」と言う。</p>
+      <h2>セリフ</h2>
+      <ul>
+        <li><b>GoldBigDragon:</b> SecurityConfigでAuthenticationManagaerを登録して</li>
+        <li><b>GoldBigDragon:</b> UserServiceでDBのユーザーパスワードを変更して</li>
+        <li><b>GoldBigDragon:</b> Controllerでユーザーセッションを更新するコードですが</li>
+        <li><b>GoldBigDragon:</b> DBではパスワードが正常に変わるのに、セッションはそのままです。</li>
+        <li><b>GoldBigDragon:</b> 何が問題でしょう？</li>
+        <li><b>GoldBigDragon:</b> 解決しました..！</li>
+        <li><b>GoldBigDragon:</b> getNewPasswordとgetNowPasswordを混ぜて使っていて</li>
+        <li><b>GoldBigDragon:</b> 古いパスワードが新しいパスワードとして登録され続けていました</li>
+        <li><b>開発者A:</b> 新しい忍者コードだ…</li>
+        <li><b>開発者A:</b> NowとNewを混用せよ</li>
+        <li><b>開発者B:</b> Nowは初めて見た</li>
+        <li><b>開発者B:</b> Currentはよく使ってたけど</li>
+        <li><b>開発者C:</b> getPasswordでもgetCurrentPasswordでもなく</li>
+        <li><b>開発者C:</b> よりによってNowとは.. 紛らわしい..</li>
+      </ul>
+      <nav class="ce-nav">
+        <a class="btn" href="./0148.html">前の話</a>
+        <a class="btn primary" href="/cartoon.html?series=developer&amp;ep=149">ビューアで見る</a>
+        <a class="btn" href="/cartoon.html?series=developer">一覧</a>
+        <a class="btn" href="./0150.html">次の話</a>
+      </nav>
+    </article>
+    <article class="ce-lang" lang="zh">
+      <p class="eyebrow">开发者聊天室 · 第149话 · <time>2022-10-03</time></p>
+      <h1>Ninja code</h1>
+      <figure class="cx-stage"><img src="/resources/img/cartoon/developer/cn/0149.png" alt="Ninja code" width="1050" height="1485" loading="lazy" decoding="async"></figure>
+      <p class="cx-ai-note">本漫画由AI翻译，可能无法完整传达原意。</p>
+      <h2>场景说明</h2>
+      <p>GoldBigDragon问“我在SecurityConfig里注册了AuthenticationManager，在UserService里修改了DB中的用户密码，在Controller里更新用户会话，但DB里的密码正常修改了，会话却没变。是哪里出问题了？”，并喊着“救命”。之后他说“解决了..！我把getNewPassword和getNowPassword混着用，结果旧密码一直被注册成新密码”。鸽子拿着写有“Now”和“New”的飞镖，有人说“哈哈哈 新的忍者代码… Now和New混着用吧”，另一个人说“Now还是第一次见。我一般都用Current”。兔耳角色举着“Current”牌子说“哈哈哈 不是getPassword也不是getCurrentPassword，偏偏是Now.. 难怪会搞混..”。</p>
+      <h2>台词</h2>
+      <ul>
+        <li><b>GoldBigDragon:</b> 在SecurityConfig里注册AuthenticationManagaer</li>
+        <li><b>GoldBigDragon:</b> 在UserService里修改DB中的用户密码</li>
+        <li><b>GoldBigDragon:</b> 在Controller里更新用户会话的代码，</li>
+        <li><b>GoldBigDragon:</b> DB里的密码正常修改了，会话却没变。</li>
+        <li><b>GoldBigDragon:</b> 是哪里出问题了？</li>
+        <li><b>GoldBigDragon:</b> 解决了..！</li>
+        <li><b>GoldBigDragon:</b> 我把getNewPassword和getNowPassword混着用，</li>
+        <li><b>GoldBigDragon:</b> 结果旧密码一直被注册成新密码</li>
+        <li><b>开发者A:</b> 新的忍者代码…</li>
+        <li><b>开发者A:</b> Now和New混着用吧</li>
+        <li><b>开发者B:</b> Now还是第一次见</li>
+        <li><b>开发者B:</b> 我一般都用Current</li>
+        <li><b>开发者C:</b> 不是getPassword也不是getCurrentPassword</li>
+        <li><b>开发者C:</b> 偏偏是Now.. 难怪会搞混..</li>
+      </ul>
+      <nav class="ce-nav">
+        <a class="btn" href="./0148.html">上一话</a>
+        <a class="btn primary" href="/cartoon.html?series=developer&amp;ep=149">在阅读器中查看</a>
+        <a class="btn" href="/cartoon.html?series=developer">目录</a>
+        <a class="btn" href="./0150.html">下一话</a>
+      </nav>
+    </article>
+    <article class="ce-lang" lang="ru">
+      <p class="eyebrow">Чат разработчиков · Вып. 149 · <time>2022-10-03</time></p>
+      <h1>Ninja code</h1>
+      <figure class="cx-stage"><img src="/resources/img/cartoon/developer/ru/0149.png" alt="Ninja code" width="1050" height="1485" loading="lazy" decoding="async"></figure>
+      <p class="cx-ai-note">Комикс переведён с помощью ИИ, поэтому смысл может передаваться не полностью.</p>
+      <h2>Описание сцены</h2>
+      <p>GoldBigDragon спрашивает: «В SecurityConfig регистрирую AuthenticationManager, в UserService меняю пароль пользователя в БД, в Controller обновляю сессию. В БД пароль меняется нормально, а сессия остаётся прежней. В чём может быть проблема?» — и кричит «Помогите». Потом: «Решил..! Перепутал getNewPassword и getNowPassword, и старый пароль всё время записывался как новый». Голубь держит сюрикены с надписями «Now» и «New», кто-то пишет: «Ахах, новый ниндзя-код… Смешивай Now и New», а другой: «Now впервые вижу. Я обычно Current писал». Зайцеухая героиня с табличкой «Current»: «Ахах, не getPassword и не getCurrentPassword, а именно Now.. немудрено запутаться..»</p>
+      <h2>Реплики</h2>
+      <ul>
+        <li><b>GoldBigDragon:</b> В SecurityConfig регистрирую AuthenticationManagaer,</li>
+        <li><b>GoldBigDragon:</b> в UserService меняю пароль в БД,</li>
+        <li><b>GoldBigDragon:</b> в Controller обновляю сессию пользователя,</li>
+        <li><b>GoldBigDragon:</b> В БД пароль меняется, а сессия остаётся прежней.</li>
+        <li><b>GoldBigDragon:</b> В чём проблема?</li>
+        <li><b>GoldBigDragon:</b> Решил..!</li>
+        <li><b>GoldBigDragon:</b> Перепутал getNewPassword и getNowPassword,</li>
+        <li><b>GoldBigDragon:</b> и старый пароль всё время записывался как новый</li>
+        <li><b>Разработчик A:</b> Новый ниндзя-код…</li>
+        <li><b>Разработчик A:</b> Смешивай Now и New</li>
+        <li><b>Разработчик B:</b> Now впервые вижу</li>
+        <li><b>Разработчик B:</b> Я обычно писал Current</li>
+        <li><b>Разработчик C:</b> Не getPassword и не getCurrentPassword,</li>
+        <li><b>Разработчик C:</b> а именно Now.. немудрено..</li>
+      </ul>
+      <nav class="ce-nav">
+        <a class="btn" href="./0148.html">Предыдущий</a>
+        <a class="btn primary" href="/cartoon.html?series=developer&amp;ep=149">Открыть в просмотрщике</a>
+        <a class="btn" href="/cartoon.html?series=developer">Список</a>
+        <a class="btn" href="./0150.html">Следующий</a>
+      </nav>
+    </article>
+  </main>
+  <script src="/resources/js/core.js?v=12"></script>
+</body>
+</html>

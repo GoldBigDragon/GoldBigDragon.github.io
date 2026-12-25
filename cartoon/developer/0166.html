@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="author" content="GoldBigDragon">
+  <meta name="description" content="누군가 &quot;ChatGPT(AI 챗봇) 보면 제일 신기한 게, 뭔가 좀 애매하다 싶으면 바로 잘라 버리는 거&quot;라고 한다. 다른 사람이 &quot;사실 태룡 님도 ChatGPT 아님? OpenAI에서 만든 것 같은데&quot;라고 하자, 용이 &quot;저는 AI가 아닙니다?&quot;라며 당황한다. GoldBigDragon이 &quot;무슨..!&quot;이라고 하자, 누군가 &quot;좀 더 감정은 느껴지게 파인튜닝된 것 같아요&quot;라고 하고, 용은 키보드로 조종되고 있다.">
+  <meta name="theme-color" content="#101011">
+  <title>개발자 채팅방 166화 — 파인튜닝 | GoldBigDragon</title>
+  <link rel="icon" href="/resources/img/favicon.ico">
+  <link rel="stylesheet" href="/resources/css/theme.css?v=8">
+  <link rel="stylesheet" href="/resources/css/pages/cartoon.css?v=6">
+  <link rel="stylesheet" href="/resources/css/pages/cartoon-episode.css?v=2">
+  <link rel="canonical" href="https://goldbigdragon.github.io/cartoon/developer/0166.html">
+  <link rel="alternate" type="text/markdown" href="/cartoon/developer/0166.md" title="Markdown version">
+  <link rel="help" type="text/plain" href="/llms.txt">
+  <link rel="prev" href="./0165.html">
+  <link rel="next" href="./0167.html">
+  <meta property="og:site_name" content="GoldBigDragon">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="개발자 채팅방 166화 — 파인튜닝">
+  <meta property="og:description" content="누군가 &quot;ChatGPT(AI 챗봇) 보면 제일 신기한 게, 뭔가 좀 애매하다 싶으면 바로 잘라 버리는 거&quot;라고 한다. 다른 사람이 &quot;사실 태룡 님도 ChatGPT 아님? OpenAI에서 만든 것 같은데&quot;라고 하자, 용이 &quot;저는 AI가 아닙니다?&quot;라며 당황한다. GoldBigDragon이 &quot;무슨..!&quot;이라고 하자, 누군가 &quot;좀 더 감정은 느껴지게 파인튜닝된 것 같아요&quot;라고 하고, 용은 키보드로 조종되고 있다.">
+  <meta property="og:url" content="https://goldbigdragon.github.io/cartoon/developer/0166.html">
+  <meta property="og:image" content="https://goldbigdragon.github.io/resources/img/cartoon/developer/kr/0166.png">
+  <meta property="og:locale" content="ko_KR">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"ComicIssue","name":"파인튜닝","alternateName":["Fine-Tuning","ファインチューニング","微调","Файнтюнинг"],"issueNumber":166,"url":"https://goldbigdragon.github.io/cartoon/developer/0166.html","image":"https://goldbigdragon.github.io/resources/img/cartoon/developer/kr/0166.png","description":"누군가 \"ChatGPT(AI 챗봇) 보면 제일 신기한 게, 뭔가 좀 애매하다 싶으면 바로 잘라 버리는 거\"라고 한다. 다른 사람이 \"사실 태룡 님도 ChatGPT 아님? OpenAI에서 만든 것 같은데\"라고 하자, 용이 \"저는 AI가 아닙니다?\"라며 당황한다. GoldBigDragon이 \"무슨..!\"이라고 하자, 누군가 \"좀 더 감정은 느껴지게 파인튜닝된 것 같아요\"라고 하고, 용은 키보드로 조종되고 있다.","datePublished":"2022-12-31","inLanguage":["ko","en","ja","zh","ru"],"isPartOf":{"@type":"ComicSeries","name":"개발자 채팅방","alternateName":"Developer Chat Room","url":"https://goldbigdragon.github.io/cartoon.html?series=developer"},"author":{"@type":"Person","@id":"https://goldbigdragon.github.io/#person","name":"TaeRyong Kim","alternateName":["김태룡","GoldBigDragon"],"url":"https://goldbigdragon.github.io/"}}</script>
+</head>
+<body data-page="cartoon">
+  <button type="button" class="corner tl" id="menuBtn" aria-expanded="false"></button>
+  <button type="button" class="corner tr" id="langBtn" aria-expanded="false"></button>
+  <main class="page ce">
+    <article class="ce-lang" lang="ko">
+      <p class="eyebrow">개발자 채팅방 · 166화 · <time>2022-12-31</time></p>
+      <h1>파인튜닝</h1>
+      <figure class="cx-stage"><img src="/resources/img/cartoon/developer/kr/0166.png" alt="파인튜닝" width="1050" height="1485" loading="lazy" decoding="async"></figure>
+      <h2>장면 설명</h2>
+      <p>누군가 &quot;ChatGPT(AI 챗봇) 보면 제일 신기한 게, 뭔가 좀 애매하다 싶으면 바로 잘라 버리는 거&quot;라고 한다. 다른 사람이 &quot;사실 태룡 님도 ChatGPT 아님? OpenAI에서 만든 것 같은데&quot;라고 하자, 용이 &quot;저는 AI가 아닙니다?&quot;라며 당황한다. GoldBigDragon이 &quot;무슨..!&quot;이라고 하자, 누군가 &quot;좀 더 감정은 느껴지게 파인튜닝된 것 같아요&quot;라고 하고, 용은 키보드로 조종되고 있다.</p>
+      <h2>대사</h2>
+      <ul>
+        <li><b>개발자A:</b> ChatGPT 보면</li>
+        <li><b>개발자A:</b> 제일 신기한게</li>
+        <li><b>개발자A:</b> 뭔가 좀 애매하다 싶으면</li>
+        <li><b>개발자A:</b> 바로 잘라버리는거</li>
+        <li><b>개발자B:</b> 사실</li>
+        <li><b>개발자B:</b> 태룡님도</li>
+        <li><b>개발자B:</b> ChatGPT아님?</li>
+        <li><b>개발자B:</b> OpenAI에서 만든 것 같은데</li>
+        <li><b>GoldBigDragon:</b> 무슨..!</li>
+        <li><b>개발자B:</b> 좀 더 감정은 느껴지게 파인튜닝 된 것 같아요</li>
+      </ul>
+      <nav class="ce-nav">
+        <a class="btn" href="./0165.html">이전화</a>
+        <a class="btn primary" href="/cartoon.html?series=developer&amp;ep=166">뷰어로 보기</a>
+        <a class="btn" href="/cartoon.html?series=developer">목록</a>
+        <a class="btn" href="./0167.html">다음화</a>
+      </nav>
+    </article>
+    <article class="ce-lang" lang="en">
+      <p class="eyebrow">Developer Chat Room · Ep. 166 · <time>2022-12-31</time></p>
+      <h1>Fine-Tuning</h1>
+      <figure class="cx-stage"><img src="/resources/img/cartoon/developer/en/0166.png" alt="Fine-Tuning" width="1050" height="1485" loading="lazy" decoding="async"></figure>
+      <p class="cx-ai-note">This comic was translated with AI, so some meaning may not come across fully.</p>
+      <h2>Scene description</h2>
+      <p>Someone says &quot;The most amazing thing about ChatGPT (an AI chatbot) is that the moment something seems a bit iffy, it cuts it off right away.&quot; Another says &quot;Actually, isn't GoldBigDragon ChatGPT too? Seems like OpenAI made him,&quot; and the dragon panics: &quot;I'm not an AI?&quot; GoldBigDragon says &quot;What..!&quot; and someone adds &quot;He seems fine-tuned to show a bit more emotion,&quot; while the dragon is being controlled by a keyboard.</p>
+      <h2>Dialogue</h2>
+      <ul>
+        <li><b>Developer A:</b> With ChatGPT,</li>
+        <li><b>Developer A:</b> the most amazing thing is</li>
+        <li><b>Developer A:</b> the moment something seems iffy,</li>
+        <li><b>Developer A:</b> it cuts it off right away</li>
+        <li><b>Developer B:</b> Actually,</li>
+        <li><b>Developer B:</b> isn't GoldBigDragon</li>
+        <li><b>Developer B:</b> ChatGPT too?</li>
+        <li><b>Developer B:</b> Seems OpenAI made him</li>
+        <li><b>GoldBigDragon:</b> What..!</li>
+        <li><b>Developer B:</b> Seems fine-tuned to show more emotion</li>
+      </ul>
+      <nav class="ce-nav">
+        <a class="btn" href="./0165.html">Previous</a>
+        <a class="btn primary" href="/cartoon.html?series=developer&amp;ep=166">Open in viewer</a>
+        <a class="btn" href="/cartoon.html?series=developer">Episode list</a>
+        <a class="btn" href="./0167.html">Next</a>
+      </nav>
+    </article>
+    <article class="ce-lang" lang="ja">
+      <p class="eyebrow">開発者チャットルーム · 第166話 · <time>2022-12-31</time></p>
+      <h1>ファインチューニング</h1>
+      <figure class="cx-stage"><img src="/resources/img/cartoon/developer/jp/0166.png" alt="ファインチューニング" width="1050" height="1485" loading="lazy" decoding="async"></figure>
+      <p class="cx-ai-note">AIで翻訳しているため、意味が正しく伝わらない場合があります。</p>
+      <h2>場面説明</h2>
+      <p>誰かが「ChatGPT（AIチャットボット）を見て一番すごいと思うのは、ちょっと微妙だと思ったらすぐ切り捨てるところ」と言う。別の人が「実はGoldBigDragonさんもChatGPTじゃない？ OpenAIが作ったっぽいけど」と言うと、ドラゴンが「私はAIではありません？」と慌てる。GoldBigDragonが「何を..！」と言うと、誰かが「もう少し感情が感じられるようにファインチューニングされてるみたいです」と言い、ドラゴンはキーボードで操られている。</p>
+      <h2>セリフ</h2>
+      <ul>
+        <li><b>開発者A:</b> ChatGPTを見て</li>
+        <li><b>開発者A:</b> 一番すごいのは</li>
+        <li><b>開発者A:</b> ちょっと微妙だと思ったら</li>
+        <li><b>開発者A:</b> すぐ切り捨てるところ</li>
+        <li><b>開発者B:</b> 実は</li>
+        <li><b>開発者B:</b> GoldBigDragonさんも</li>
+        <li><b>開発者B:</b> ChatGPTじゃない？</li>
+        <li><b>開発者B:</b> OpenAIが作ったっぽいけど</li>
+        <li><b>GoldBigDragon:</b> 何を..！</li>
+        <li><b>開発者B:</b> もう少し感情が出るようにファインチューニングされたみたい</li>
+      </ul>
+      <nav class="ce-nav">
+        <a class="btn" href="./0165.html">前の話</a>
+        <a class="btn primary" href="/cartoon.html?series=developer&amp;ep=166">ビューアで見る</a>
+        <a class="btn" href="/cartoon.html?series=developer">一覧</a>
+        <a class="btn" href="./0167.html">次の話</a>
+      </nav>
+    </article>
+    <article class="ce-lang" lang="zh">
+      <p class="eyebrow">开发者聊天室 · 第166话 · <time>2022-12-31</time></p>
+      <h1>微调</h1>
+      <figure class="cx-stage"><img src="/resources/img/cartoon/developer/cn/0166.png" alt="微调" width="1050" height="1485" loading="lazy" decoding="async"></figure>
+      <p class="cx-ai-note">本漫画由AI翻译，可能无法完整传达原意。</p>
+      <h2>场景说明</h2>
+      <p>有人说“看ChatGPT（AI聊天机器人）最神奇的是，一觉得有点模棱两可就马上打断”。另一个人说“其实GoldBigDragon也是ChatGPT吧？好像是OpenAI做的”，龙慌张地说“我不是AI？”。GoldBigDragon说“什么..！”，有人说“好像是微调成更有感情的版本了”，龙正被键盘操控着。</p>
+      <h2>台词</h2>
+      <ul>
+        <li><b>开发者A:</b> 看ChatGPT</li>
+        <li><b>开发者A:</b> 最神奇的是</li>
+        <li><b>开发者A:</b> 一觉得有点模棱两可</li>
+        <li><b>开发者A:</b> 就马上打断</li>
+        <li><b>开发者B:</b> 其实</li>
+        <li><b>开发者B:</b> GoldBigDragon也是</li>
+        <li><b>开发者B:</b> ChatGPT吧？</li>
+        <li><b>开发者B:</b> 好像是OpenAI做的</li>
+        <li><b>GoldBigDragon:</b> 什么..！</li>
+        <li><b>开发者B:</b> 好像微调得更有感情了</li>
+      </ul>
+      <nav class="ce-nav">
+        <a class="btn" href="./0165.html">上一话</a>
+        <a class="btn primary" href="/cartoon.html?series=developer&amp;ep=166">在阅读器中查看</a>
+        <a class="btn" href="/cartoon.html?series=developer">目录</a>
+        <a class="btn" href="./0167.html">下一话</a>
+      </nav>
+    </article>
+    <article class="ce-lang" lang="ru">
+      <p class="eyebrow">Чат разработчиков · Вып. 166 · <time>2022-12-31</time></p>
+      <h1>Файнтюнинг</h1>
+      <figure class="cx-stage"><img src="/resources/img/cartoon/developer/ru/0166.png" alt="Файнтюнинг" width="1050" height="1485" loading="lazy" decoding="async"></figure>
+      <p class="cx-ai-note">Комикс переведён с помощью ИИ, поэтому смысл может передаваться не полностью.</p>
+      <h2>Описание сцены</h2>
+      <p>Кто-то пишет: «Самое удивительное в ChatGPT (ИИ-чатботе) — как только что-то кажется сомнительным, он сразу обрывает». Другой пишет: «Вообще-то, GoldBigDragon ведь тоже ChatGPT? Похоже, его сделали в OpenAI», и дракон паникует: «Я не ИИ?» GoldBigDragon пишет: «Что..!», а кто-то добавляет: «Похоже, его дообучили, чтобы было больше эмоций», пока дракона управляют с клавиатуры.</p>
+      <h2>Реплики</h2>
+      <ul>
+        <li><b>Разработчик A:</b> В ChatGPT</li>
+        <li><b>Разработчик A:</b> удивительнее всего,</li>
+        <li><b>Разработчик A:</b> что если что-то сомнительно,</li>
+        <li><b>Разработчик A:</b> он сразу обрывает</li>
+        <li><b>Разработчик B:</b> Вообще-то,</li>
+        <li><b>Разработчик B:</b> GoldBigDragon ведь</li>
+        <li><b>Разработчик B:</b> тоже ChatGPT?</li>
+        <li><b>Разработчик B:</b> Похоже, его сделали в OpenAI</li>
+        <li><b>GoldBigDragon:</b> Что..!</li>
+        <li><b>Разработчик B:</b> Похоже, дообучили на эмоции</li>
+      </ul>
+      <nav class="ce-nav">
+        <a class="btn" href="./0165.html">Предыдущий</a>
+        <a class="btn primary" href="/cartoon.html?series=developer&amp;ep=166">Открыть в просмотрщике</a>
+        <a class="btn" href="/cartoon.html?series=developer">Список</a>
+        <a class="btn" href="./0167.html">Следующий</a>
+      </nav>
+    </article>
+  </main>
+  <script src="/resources/js/core.js?v=12"></script>
+</body>
+</html>

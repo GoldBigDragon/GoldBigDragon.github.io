@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="author" content="GoldBigDragon">
+  <meta name="description" content="GoldBigDragon이 &quot;이런건 어디서 구하셨을까...&quot;라며 중고거래 판매 목록 화면을 보여준다. 판매물품은 전체 64, 판매중 16, 거래완료 48이고, &quot;지리서&quot;, &quot;제갈신괘비급&quot;, &quot;양공조명지학비결&quot; 같은 옛 비급서가 각각 20,000원에 거래완료되어 있다. 고서를 파는 토끼 옆에 &quot;상속&quot; 화살표로 이어진 토끼 조상들이 그려져 있고, 다른 사람이 &quot;super(super(self))&quot;라고 하자 GoldBigDragon은 &quot;엌ㅋㅋㅋ&quot;라며 웃는다.">
+  <meta name="theme-color" content="#101011">
+  <title>개발자 채팅방 230화 — 상속 | GoldBigDragon</title>
+  <link rel="icon" href="/resources/img/favicon.ico">
+  <link rel="stylesheet" href="/resources/css/theme.css?v=8">
+  <link rel="stylesheet" href="/resources/css/pages/cartoon.css?v=6">
+  <link rel="stylesheet" href="/resources/css/pages/cartoon-episode.css?v=2">
+  <link rel="canonical" href="https://goldbigdragon.github.io/cartoon/developer/0230.html">
+  <link rel="alternate" type="text/markdown" href="/cartoon/developer/0230.md" title="Markdown version">
+  <link rel="help" type="text/plain" href="/llms.txt">
+  <link rel="prev" href="./0229.html">
+  <link rel="next" href="./0231.html">
+  <meta property="og:site_name" content="GoldBigDragon">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="개발자 채팅방 230화 — 상속">
+  <meta property="og:description" content="GoldBigDragon이 &quot;이런건 어디서 구하셨을까...&quot;라며 중고거래 판매 목록 화면을 보여준다. 판매물품은 전체 64, 판매중 16, 거래완료 48이고, &quot;지리서&quot;, &quot;제갈신괘비급&quot;, &quot;양공조명지학비결&quot; 같은 옛 비급서가 각각 20,000원에 거래완료되어 있다. 고서를 파는 토끼 옆에 &quot;상속&quot; 화살표로 이어진 토끼 조상들이 그려져 있고, 다른 사람이 &quot;super(super(self))&quot;라고 하자 GoldBigDragon은 &quot;엌ㅋㅋㅋ&quot;라며 웃는다.">
+  <meta property="og:url" content="https://goldbigdragon.github.io/cartoon/developer/0230.html">
+  <meta property="og:image" content="https://goldbigdragon.github.io/resources/img/cartoon/developer/kr/0230.png">
+  <meta property="og:locale" content="ko_KR">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"ComicIssue","name":"상속","alternateName":["Inheritance","継承","继承","Наследование"],"issueNumber":230,"url":"https://goldbigdragon.github.io/cartoon/developer/0230.html","image":"https://goldbigdragon.github.io/resources/img/cartoon/developer/kr/0230.png","description":"GoldBigDragon이 \"이런건 어디서 구하셨을까...\"라며 중고거래 판매 목록 화면을 보여준다. 판매물품은 전체 64, 판매중 16, 거래완료 48이고, \"지리서\", \"제갈신괘비급\", \"양공조명지학비결\" 같은 옛 비급서가 각각 20,000원에 거래완료되어 있다. 고서를 파는 토끼 옆에 \"상속\" 화살표로 이어진 토끼 조상들이 그려져 있고, 다른 사람이 \"super(super(self))\"라고 하자 GoldBigDragon은 \"엌ㅋㅋㅋ\"라며 웃는다.","datePublished":"2024-05-11","inLanguage":["ko","en","ja","zh","ru"],"isPartOf":{"@type":"ComicSeries","name":"개발자 채팅방","alternateName":"Developer Chat Room","url":"https://goldbigdragon.github.io/cartoon.html?series=developer"},"author":{"@type":"Person","@id":"https://goldbigdragon.github.io/#person","name":"TaeRyong Kim","alternateName":["김태룡","GoldBigDragon"],"url":"https://goldbigdragon.github.io/"}}</script>
+</head>
+<body data-page="cartoon">
+  <button type="button" class="corner tl" id="menuBtn" aria-expanded="false"></button>
+  <button type="button" class="corner tr" id="langBtn" aria-expanded="false"></button>
+  <main class="page ce">
+    <article class="ce-lang" lang="ko">
+      <p class="eyebrow">개발자 채팅방 · 230화 · <time>2024-05-11</time></p>
+      <h1>상속</h1>
+      <figure class="cx-stage"><img src="/resources/img/cartoon/developer/kr/0230.png" alt="상속" width="1050" height="1485" loading="lazy" decoding="async"></figure>
+      <h2>장면 설명</h2>
+      <p>GoldBigDragon이 &quot;이런건 어디서 구하셨을까...&quot;라며 중고거래 판매 목록 화면을 보여준다. 판매물품은 전체 64, 판매중 16, 거래완료 48이고, &quot;지리서&quot;, &quot;제갈신괘비급&quot;, &quot;양공조명지학비결&quot; 같은 옛 비급서가 각각 20,000원에 거래완료되어 있다. 고서를 파는 토끼 옆에 &quot;상속&quot; 화살표로 이어진 토끼 조상들이 그려져 있고, 다른 사람이 &quot;super(super(self))&quot;라고 하자 GoldBigDragon은 &quot;엌ㅋㅋㅋ&quot;라며 웃는다.</p>
+      <h2>대사</h2>
+      <ul>
+        <li><b>GoldBigDragon:</b> 이런건 어디서 구하셨을까...</li>
+        <li><i>(화면 글자)</i> 님 판매물품</li>
+        <li><i>(화면 글자)</i> 전체 64</li>
+        <li><i>(화면 글자)</i> 판매중 16</li>
+        <li><i>(화면 글자)</i> 거래완료 48</li>
+        <li><i>(화면 글자)</i> 지리서</li>
+        <li><i>(화면 글자)</i> 신설동 · 1년 전</li>
+        <li><i>(화면 글자)</i> 거래완료</li>
+        <li><i>(화면 글자)</i> 20,000원</li>
+        <li><i>(화면 글자)</i> 제갈신괘비급</li>
+        <li><i>(화면 글자)</i> 양공조명지학비결</li>
+        <li><b>GoldBigDragon:</b> 엌ㅋㅋㅋ</li>
+      </ul>
+      <nav class="ce-nav">
+        <a class="btn" href="./0229.html">이전화</a>
+        <a class="btn primary" href="/cartoon.html?series=developer&amp;ep=230">뷰어로 보기</a>
+        <a class="btn" href="/cartoon.html?series=developer">목록</a>
+        <a class="btn" href="./0231.html">다음화</a>
+      </nav>
+    </article>
+    <article class="ce-lang" lang="en">
+      <p class="eyebrow">Developer Chat Room · Ep. 230 · <time>2024-05-11</time></p>
+      <h1>Inheritance</h1>
+      <figure class="cx-stage"><img src="/resources/img/cartoon/developer/en/0230.png" alt="Inheritance" width="1050" height="1579" loading="lazy" decoding="async"></figure>
+      <p class="cx-ai-note">This comic was translated with AI, so some meaning may not come across fully.</p>
+      <h2>Scene description</h2>
+      <p>GoldBigDragon wonders &quot;Where would someone even get stuff like this...&quot; and shows a secondhand-market seller page: 64 listings in total, 16 for sale, 48 sold, with old secret manuals like &quot;Geography Book&quot;, &quot;Zhuge's Divine Hexagram Manual&quot;, and &quot;Yang Gong's Geomancy Secrets&quot;, each sold for ₩20,000. Next to the rabbit selling old books, its rabbit ancestors are drawn linked by &quot;Inherit&quot; arrows; someone comments &quot;super(super(self))&quot; and GoldBigDragon bursts out laughing.</p>
+      <h2>Dialogue</h2>
+      <ul>
+        <li><b>GoldBigDragon:</b> Where do people even get these...</li>
+        <li><i>(On-screen text)</i> 's listings</li>
+        <li><i>(On-screen text)</i> All 64</li>
+        <li><i>(On-screen text)</i> Selling 16</li>
+        <li><i>(On-screen text)</i> Sold 48</li>
+        <li><i>(On-screen text)</i> Geography Book</li>
+        <li><i>(On-screen text)</i> Sinseol-dong · 1y ago</li>
+        <li><i>(On-screen text)</i> Sold</li>
+        <li><i>(On-screen text)</i> ₩20,000</li>
+        <li><i>(On-screen text)</i> Zhuge's Divine Hexagram Manual</li>
+        <li><i>(On-screen text)</i> Yang Gong's Geomancy Secrets</li>
+        <li><b>GoldBigDragon:</b> Pfft lmao</li>
+      </ul>
+      <p class="ce-note">※ super(super(self)): a programming joke — calling the parent of the parent class, i.e. the books were &quot;inherited&quot; from grandparents.</p>
+      <nav class="ce-nav">
+        <a class="btn" href="./0229.html">Previous</a>
+        <a class="btn primary" href="/cartoon.html?series=developer&amp;ep=230">Open in viewer</a>
+        <a class="btn" href="/cartoon.html?series=developer">Episode list</a>
+        <a class="btn" href="./0231.html">Next</a>
+      </nav>
+    </article>
+    <article class="ce-lang" lang="ja">
+      <p class="eyebrow">開発者チャットルーム · 第230話 · <time>2024-05-11</time></p>
+      <h1>継承</h1>
+      <figure class="cx-stage"><img src="/resources/img/cartoon/developer/jp/0230.png" alt="継承" width="1050" height="1579" loading="lazy" decoding="async"></figure>
+      <p class="cx-ai-note">AIで翻訳しているため、意味が正しく伝わらない場合があります。</p>
+      <h2>場面説明</h2>
+      <p>GoldBigDragonが「こういうのどこで手に入れたんだろう…」と中古取引アプリの出品一覧を見せる。出品は全体64、販売中16、取引完了48で、「地理書」「諸葛神卦秘笈」「楊公照明地学秘訣」といった古い秘伝書がそれぞれ20,000ウォンで取引完了になっている。古書を売るウサギの横には「継承」の矢印でつながったウサギの先祖たちが描かれ、別の人が「super(super(self))」と言うと、GoldBigDragonは「ぶはｗｗｗ」と笑う。</p>
+      <h2>セリフ</h2>
+      <ul>
+        <li><b>GoldBigDragon:</b> こういうのどこで手に入れたんだろう…</li>
+        <li><i>(画面の文字)</i> さんの出品</li>
+        <li><i>(画面の文字)</i> 全体 64</li>
+        <li><i>(画面の文字)</i> 販売中 16</li>
+        <li><i>(画面の文字)</i> 取引完了 48</li>
+        <li><i>(画面の文字)</i> 地理書</li>
+        <li><i>(画面の文字)</i> 新設洞・1年前</li>
+        <li><i>(画面の文字)</i> 取引完了</li>
+        <li><i>(画面の文字)</i> 20,000ウォン</li>
+        <li><i>(画面の文字)</i> 諸葛神卦秘笈</li>
+        <li><i>(画面の文字)</i> 楊公照明地学秘訣</li>
+        <li><b>GoldBigDragon:</b> ぶはｗｗｗ</li>
+      </ul>
+      <p class="ce-note">※ super(super(self))：親クラスのさらに親を呼ぶというプログラミングのジョークで、本が祖父母から「継承」されたという意味。</p>
+      <nav class="ce-nav">
+        <a class="btn" href="./0229.html">前の話</a>
+        <a class="btn primary" href="/cartoon.html?series=developer&amp;ep=230">ビューアで見る</a>
+        <a class="btn" href="/cartoon.html?series=developer">一覧</a>
+        <a class="btn" href="./0231.html">次の話</a>
+      </nav>
+    </article>
+    <article class="ce-lang" lang="zh">
+      <p class="eyebrow">开发者聊天室 · 第230话 · <time>2024-05-11</time></p>
+      <h1>继承</h1>
+      <figure class="cx-stage"><img src="/resources/img/cartoon/developer/cn/0230.png" alt="继承" width="1050" height="1547" loading="lazy" decoding="async"></figure>
+      <p class="cx-ai-note">本漫画由AI翻译，可能无法完整传达原意。</p>
+      <h2>场景说明</h2>
+      <p>GoldBigDragon说“这种东西是从哪儿弄来的…”，展示了二手交易应用的卖家页面：全部64件，在售16件，已成交48件，“地理书”“诸葛神卦秘籍”“杨公照明地学秘诀”等古老秘籍各以20,000韩元成交。卖古书的兔子旁边画着用“继承”箭头连起来的兔子祖先们，有人说“super(super(self))”，GoldBigDragon笑道“噗哈哈哈”。</p>
+      <h2>台词</h2>
+      <ul>
+        <li><b>GoldBigDragon:</b> 这种东西从哪儿弄来的…</li>
+        <li><i>(画面文字)</i> 的在售商品</li>
+        <li><i>(画面文字)</i> 全部 64</li>
+        <li><i>(画面文字)</i> 在售 16</li>
+        <li><i>(画面文字)</i> 已成交 48</li>
+        <li><i>(画面文字)</i> 地理书</li>
+        <li><i>(画面文字)</i> 新设洞·1年前</li>
+        <li><i>(画面文字)</i> 已成交</li>
+        <li><i>(画面文字)</i> 20,000韩元</li>
+        <li><i>(画面文字)</i> 诸葛神卦秘籍</li>
+        <li><i>(画面文字)</i> 杨公照明地学秘诀</li>
+        <li><b>GoldBigDragon:</b> 噗哈哈哈</li>
+      </ul>
+      <p class="ce-note">※ super(super(self))：编程梗，调用父类的父类，意思是这些书是从祖辈那里“继承”来的。</p>
+      <nav class="ce-nav">
+        <a class="btn" href="./0229.html">上一话</a>
+        <a class="btn primary" href="/cartoon.html?series=developer&amp;ep=230">在阅读器中查看</a>
+        <a class="btn" href="/cartoon.html?series=developer">目录</a>
+        <a class="btn" href="./0231.html">下一话</a>
+      </nav>
+    </article>
+    <article class="ce-lang" lang="ru">
+      <p class="eyebrow">Чат разработчиков · Вып. 230 · <time>2024-05-11</time></p>
+      <h1>Наследование</h1>
+      <figure class="cx-stage"><img src="/resources/img/cartoon/developer/ru/0230.png" alt="Наследование" width="1050" height="1579" loading="lazy" decoding="async"></figure>
+      <p class="cx-ai-note">Комикс переведён с помощью ИИ, поэтому смысл может передаваться не полностью.</p>
+      <h2>Описание сцены</h2>
+      <p>GoldBigDragon удивляется «Где вообще такое достают...» и показывает страницу продавца на барахолке: всего 64 объявления, 16 в продаже, 48 продано, среди них старинные тайные трактаты «Книга геомантии», «Тайный трактат Чжугэ» и «Тайны геомантии Ян-гуна», каждый продан за 20 000 вон. Рядом с кроликом, продающим старые книги, нарисованы его предки-кролики, связанные стрелками «Наследование»; кто-то пишет «super(super(self))», и GoldBigDragon хохочет.</p>
+      <h2>Реплики</h2>
+      <ul>
+        <li><b>GoldBigDragon:</b> Где такое вообще берут...</li>
+        <li><i>(Текст на экране)</i> — объявления</li>
+        <li><i>(Текст на экране)</i> Все 64</li>
+        <li><i>(Текст на экране)</i> В продаже 16</li>
+        <li><i>(Текст на экране)</i> Продано 48</li>
+        <li><i>(Текст на экране)</i> Книга геомантии</li>
+        <li><i>(Текст на экране)</i> Синсоль-дон · год назад</li>
+        <li><i>(Текст на экране)</i> Продано</li>
+        <li><i>(Текст на экране)</i> 20 000 вон</li>
+        <li><i>(Текст на экране)</i> Тайный трактат Чжугэ</li>
+        <li><i>(Текст на экране)</i> Тайны геомантии Ян-гуна</li>
+        <li><b>GoldBigDragon:</b> Пфф, ахах</li>
+      </ul>
+      <p class="ce-note">※ super(super(self)) — программистская шутка: вызов родителя родительского класса, то есть книги «унаследованы» от дедов.</p>
+      <nav class="ce-nav">
+        <a class="btn" href="./0229.html">Предыдущий</a>
+        <a class="btn primary" href="/cartoon.html?series=developer&amp;ep=230">Открыть в просмотрщике</a>
+        <a class="btn" href="/cartoon.html?series=developer">Список</a>
+        <a class="btn" href="./0231.html">Следующий</a>
+      </nav>
+    </article>
+  </main>
+  <script src="/resources/js/core.js?v=12"></script>
+</body>
+</html>

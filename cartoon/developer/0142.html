@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="author" content="GoldBigDragon">
+  <meta name="description" content="누군가 &quot;파일 포맷 분석하실 분&quot;이라며 사람을 찾는다. 토끼 귀 캐릭터가 자물쇠가 그려진 &quot;FILE&quot;을 들고 &quot;어렵진 않다구요?&quot;라고 하고, 용은 고개를 갸웃한다. 누군가 &quot;드림핵 기초 수준이래요. 근데 자칭 핵 개발자들이 2시간째 못 풀고 있음&quot;이라고 하고, 토끼 귀 캐릭터가 &quot;? 거기 아직도 진전 없음?&quot;이라고 묻는다. 회색 머리 캐릭터가 울며 사르르 사라지고, &quot;많은 사람들이 저 파일에 도전했다는 시간선이 있었으나, 시간선이 지워져 없는 일이 되었답니다&quot;라는 설명이 붙는다. 용이 팔짱을 끼고 &quot;줘도 못 풀 것 같은데요 ㅋㅋㅋ&quot;라고 하자, 누군가 &quot;시간선 머지 실패&quot;라고 한다.">
+  <meta name="theme-color" content="#101011">
+  <title>개발자 채팅방 142화 — 시간선 merge 실패 | GoldBigDragon</title>
+  <link rel="icon" href="/resources/img/favicon.ico">
+  <link rel="stylesheet" href="/resources/css/theme.css?v=8">
+  <link rel="stylesheet" href="/resources/css/pages/cartoon.css?v=6">
+  <link rel="stylesheet" href="/resources/css/pages/cartoon-episode.css?v=2">
+  <link rel="canonical" href="https://goldbigdragon.github.io/cartoon/developer/0142.html">
+  <link rel="alternate" type="text/markdown" href="/cartoon/developer/0142.md" title="Markdown version">
+  <link rel="help" type="text/plain" href="/llms.txt">
+  <link rel="prev" href="./0141.html">
+  <link rel="next" href="./0143.html">
+  <meta property="og:site_name" content="GoldBigDragon">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="개발자 채팅방 142화 — 시간선 merge 실패">
+  <meta property="og:description" content="누군가 &quot;파일 포맷 분석하실 분&quot;이라며 사람을 찾는다. 토끼 귀 캐릭터가 자물쇠가 그려진 &quot;FILE&quot;을 들고 &quot;어렵진 않다구요?&quot;라고 하고, 용은 고개를 갸웃한다. 누군가 &quot;드림핵 기초 수준이래요. 근데 자칭 핵 개발자들이 2시간째 못 풀고 있음&quot;이라고 하고, 토끼 귀 캐릭터가 &quot;? 거기 아직도 진전 없음?&quot;이라고 묻는다. 회색 머리 캐릭터가 울며 사르르 사라지고, &quot;많은 사람들이 저 파일에 도전했다는 시간선이 있었으나, 시간선이 지워져 없는 일이 되었답니다&quot;라는 설명이 붙는다. 용이 팔짱을 끼고 &quot;줘도 못 풀 것 같은데요 ㅋㅋㅋ&quot;라고 하자, 누군가 &quot;시간선 머지 실패&quot;라고 한다.">
+  <meta property="og:url" content="https://goldbigdragon.github.io/cartoon/developer/0142.html">
+  <meta property="og:image" content="https://goldbigdragon.github.io/resources/img/cartoon/developer/kr/0142.png">
+  <meta property="og:locale" content="ko_KR">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"ComicIssue","name":"시간선 merge 실패","alternateName":["Timeline Merge Failed","時間軸のmerge失敗","时间线merge失败","Не удалось сделать merge временных линий"],"issueNumber":142,"url":"https://goldbigdragon.github.io/cartoon/developer/0142.html","image":"https://goldbigdragon.github.io/resources/img/cartoon/developer/kr/0142.png","description":"누군가 \"파일 포맷 분석하실 분\"이라며 사람을 찾는다. 토끼 귀 캐릭터가 자물쇠가 그려진 \"FILE\"을 들고 \"어렵진 않다구요?\"라고 하고, 용은 고개를 갸웃한다. 누군가 \"드림핵 기초 수준이래요. 근데 자칭 핵 개발자들이 2시간째 못 풀고 있음\"이라고 하고, 토끼 귀 캐릭터가 \"? 거기 아직도 진전 없음?\"이라고 묻는다. 회색 머리 캐릭터가 울며 사르르 사라지고, \"많은 사람들이 저 파일에 도전했다는 시간선이 있었으나, 시간선이 지워져 없는 일이 되었답니다\"라는 설명이 붙는다. 용이 팔짱을 끼고 \"줘도 못 풀 것 같은데요 ㅋㅋㅋ\"라고 하자, 누군가 \"시간선 머지 실패\"라고 한다.","datePublished":"2022-09-18","inLanguage":["ko","en","ja","zh","ru"],"isPartOf":{"@type":"ComicSeries","name":"개발자 채팅방","alternateName":"Developer Chat Room","url":"https://goldbigdragon.github.io/cartoon.html?series=developer"},"author":{"@type":"Person","@id":"https://goldbigdragon.github.io/#person","name":"TaeRyong Kim","alternateName":["김태룡","GoldBigDragon"],"url":"https://goldbigdragon.github.io/"}}</script>
+</head>
+<body data-page="cartoon">
+  <button type="button" class="corner tl" id="menuBtn" aria-expanded="false"></button>
+  <button type="button" class="corner tr" id="langBtn" aria-expanded="false"></button>
+  <main class="page ce">
+    <article class="ce-lang" lang="ko">
+      <p class="eyebrow">개발자 채팅방 · 142화 · <time>2022-09-18</time></p>
+      <h1>시간선 merge 실패</h1>
+      <figure class="cx-stage"><img src="/resources/img/cartoon/developer/kr/0142.png" alt="시간선 merge 실패" width="1050" height="1485" loading="lazy" decoding="async"></figure>
+      <h2>장면 설명</h2>
+      <p>누군가 &quot;파일 포맷 분석하실 분&quot;이라며 사람을 찾는다. 토끼 귀 캐릭터가 자물쇠가 그려진 &quot;FILE&quot;을 들고 &quot;어렵진 않다구요?&quot;라고 하고, 용은 고개를 갸웃한다. 누군가 &quot;드림핵 기초 수준이래요. 근데 자칭 핵 개발자들이 2시간째 못 풀고 있음&quot;이라고 하고, 토끼 귀 캐릭터가 &quot;? 거기 아직도 진전 없음?&quot;이라고 묻는다. 회색 머리 캐릭터가 울며 사르르 사라지고, &quot;많은 사람들이 저 파일에 도전했다는 시간선이 있었으나, 시간선이 지워져 없는 일이 되었답니다&quot;라는 설명이 붙는다. 용이 팔짱을 끼고 &quot;줘도 못 풀 것 같은데요 ㅋㅋㅋ&quot;라고 하자, 누군가 &quot;시간선 머지 실패&quot;라고 한다.</p>
+      <h2>대사</h2>
+      <ul>
+        <li><b>개발자A:</b> 파일 포맷 분석하실</li>
+        <li><b>개발자B:</b> 드림핵 기초 수준이래요</li>
+        <li><b>개발자B:</b> 근데 자칭 핵 개발자들이 2시간째 못 풀고 있음</li>
+        <li><b>개발자A:</b> ? 거기 아직도 진전 없음?</li>
+        <li><b>하늘늑대:</b> 많은 사람들이 저 파일에</li>
+        <li><b>하늘늑대:</b> 도전했다는 시간선이 있었으나</li>
+        <li><b>하늘늑대:</b> 시간선이 지워져 없는 일이 되었답니다</li>
+        <li><b>GoldBigDragon:</b> 줘도 못 풀 것 같은데요</li>
+        <li><b>하늘늑대:</b> 시간선 머지 실패</li>
+      </ul>
+      <nav class="ce-nav">
+        <a class="btn" href="./0141.html">이전화</a>
+        <a class="btn primary" href="/cartoon.html?series=developer&amp;ep=142">뷰어로 보기</a>
+        <a class="btn" href="/cartoon.html?series=developer">목록</a>
+        <a class="btn" href="./0143.html">다음화</a>
+      </nav>
+    </article>
+    <article class="ce-lang" lang="en">
+      <p class="eyebrow">Developer Chat Room · Ep. 142 · <time>2022-09-18</time></p>
+      <h1>Timeline Merge Failed</h1>
+      <figure class="cx-stage"><img src="/resources/img/cartoon/developer/en/0142.png" alt="Timeline Merge Failed" width="1050" height="1485" loading="lazy" decoding="async"></figure>
+      <p class="cx-ai-note">This comic was translated with AI, so some meaning may not come across fully.</p>
+      <h2>Scene description</h2>
+      <p>Someone is looking for &quot;anyone to analyze a file format.&quot; The bunny-eared character holds a &quot;FILE&quot; with a padlock: &quot;Not hard, you say?&quot; and the dragon tilts its head. Someone says: &quot;They say it's Dreamhack basic level. But self-proclaimed hackers have been stuck on it for 2 hours,&quot; and the bunny-eared character asks &quot;? Still no progress there?&quot; The grey-haired character fades away in tears, captioned: &quot;There was a timeline where many people took on that file, but the timeline was erased and it never happened.&quot; The dragon, arms crossed, says &quot;I couldn't solve it even if you gave it to me lol,&quot; and someone says &quot;Timeline merge failed.&quot;</p>
+      <h2>Dialogue</h2>
+      <ul>
+        <li><b>Developer A:</b> Anyone to analyze a file format?</li>
+        <li><b>Developer B:</b> They say it's Dreamhack basic level</li>
+        <li><b>Developer B:</b> but self-proclaimed hackers are stuck for 2 hours</li>
+        <li><b>Developer A:</b> ? Still no progress there?</li>
+        <li><b>SkyWolf:</b> There was a timeline where many people</li>
+        <li><b>SkyWolf:</b> took on that file, but the timeline</li>
+        <li><b>SkyWolf:</b> was erased and it never happened</li>
+        <li><b>GoldBigDragon:</b> I couldn't solve it even if you gave it to me</li>
+        <li><b>SkyWolf:</b> Timeline merge failed</li>
+      </ul>
+      <nav class="ce-nav">
+        <a class="btn" href="./0141.html">Previous</a>
+        <a class="btn primary" href="/cartoon.html?series=developer&amp;ep=142">Open in viewer</a>
+        <a class="btn" href="/cartoon.html?series=developer">Episode list</a>
+        <a class="btn" href="./0143.html">Next</a>
+      </nav>
+    </article>
+    <article class="ce-lang" lang="ja">
+      <p class="eyebrow">開発者チャットルーム · 第142話 · <time>2022-09-18</time></p>
+      <h1>時間軸のmerge失敗</h1>
+      <figure class="cx-stage"><img src="/resources/img/cartoon/developer/jp/0142.png" alt="時間軸のmerge失敗" width="1050" height="1485" loading="lazy" decoding="async"></figure>
+      <p class="cx-ai-note">AIで翻訳しているため、意味が正しく伝わらない場合があります。</p>
+      <h2>場面説明</h2>
+      <p>誰かが「ファイルフォーマットを解析できる人」を探している。ウサギ耳のキャラが南京錠の描かれた「FILE」を持って「難しくないって？」と言い、ドラゴンは首をかしげる。誰かが「Dreamhackの基礎レベルだそうです。でも自称ハッカー開発者たちが2時間解けずにいる」と言い、ウサギ耳のキャラが「？ そっちまだ進展ないの？」と聞く。灰色の髪のキャラが泣きながらスーッと消え、「多くの人があのファイルに挑んだという時間軸がありましたが、時間軸が消されてなかったことになりました」という説明が付く。ドラゴンが腕を組んで「渡されても解けなさそうですｗｗｗ」と言うと、誰かが「時間軸のマージ失敗」と言う。</p>
+      <h2>セリフ</h2>
+      <ul>
+        <li><b>開発者A:</b> ファイル形式を解析できる人</li>
+        <li><b>開発者B:</b> Dreamhackの基礎レベルだそうです</li>
+        <li><b>開発者B:</b> でも自称ハッカーたちが2時間解けずにいる</li>
+        <li><b>開発者A:</b> ？ そっちまだ進展ないの？</li>
+        <li><b>SkyWolf:</b> 多くの人があのファイルに</li>
+        <li><b>SkyWolf:</b> 挑んだという時間軸がありましたが</li>
+        <li><b>SkyWolf:</b> 時間軸が消されてなかったことになりました</li>
+        <li><b>GoldBigDragon:</b> 渡されても解けなさそうです</li>
+        <li><b>SkyWolf:</b> 時間軸のマージ失敗</li>
+      </ul>
+      <nav class="ce-nav">
+        <a class="btn" href="./0141.html">前の話</a>
+        <a class="btn primary" href="/cartoon.html?series=developer&amp;ep=142">ビューアで見る</a>
+        <a class="btn" href="/cartoon.html?series=developer">一覧</a>
+        <a class="btn" href="./0143.html">次の話</a>
+      </nav>
+    </article>
+    <article class="ce-lang" lang="zh">
+      <p class="eyebrow">开发者聊天室 · 第142话 · <time>2022-09-18</time></p>
+      <h1>时间线merge失败</h1>
+      <figure class="cx-stage"><img src="/resources/img/cartoon/developer/cn/0142.png" alt="时间线merge失败" width="1050" height="1485" loading="lazy" decoding="async"></figure>
+      <p class="cx-ai-note">本漫画由AI翻译，可能无法完整传达原意。</p>
+      <h2>场景说明</h2>
+      <p>有人在找“会分析文件格式的人”。兔耳角色拿着画有锁的“FILE”说“你说不难？”，龙歪着头。有人说“据说是Dreamhack基础水平。但自称黑客开发者的人已经2个小时没解出来了”，兔耳角色问“？那边还没进展吗？”。灰发角色哭着慢慢消失，旁边写着“曾经存在许多人挑战那个文件的时间线，但时间线被抹去，一切都没发生过”。龙抱着胳膊说“给我我也解不出来吧哈哈哈”，有人说“时间线合并失败”。</p>
+      <h2>台词</h2>
+      <ul>
+        <li><b>开发者A:</b> 有人会分析文件格式吗</li>
+        <li><b>开发者B:</b> 据说是Dreamhack基础水平</li>
+        <li><b>开发者B:</b> 但自称黑客的人已经2小时没解出来</li>
+        <li><b>开发者A:</b> ？那边还没进展吗？</li>
+        <li><b>SkyWolf:</b> 曾经存在许多人</li>
+        <li><b>SkyWolf:</b> 挑战那个文件的时间线，但</li>
+        <li><b>SkyWolf:</b> 时间线被抹去，一切都没发生过</li>
+        <li><b>GoldBigDragon:</b> 给我我也解不出来吧</li>
+        <li><b>SkyWolf:</b> 时间线合并失败</li>
+      </ul>
+      <nav class="ce-nav">
+        <a class="btn" href="./0141.html">上一话</a>
+        <a class="btn primary" href="/cartoon.html?series=developer&amp;ep=142">在阅读器中查看</a>
+        <a class="btn" href="/cartoon.html?series=developer">目录</a>
+        <a class="btn" href="./0143.html">下一话</a>
+      </nav>
+    </article>
+    <article class="ce-lang" lang="ru">
+      <p class="eyebrow">Чат разработчиков · Вып. 142 · <time>2022-09-18</time></p>
+      <h1>Не удалось сделать merge временных линий</h1>
+      <figure class="cx-stage"><img src="/resources/img/cartoon/developer/ru/0142.png" alt="Не удалось сделать merge временных линий" width="1050" height="1485" loading="lazy" decoding="async"></figure>
+      <p class="cx-ai-note">Комикс переведён с помощью ИИ, поэтому смысл может передаваться не полностью.</p>
+      <h2>Описание сцены</h2>
+      <p>Кто-то ищет, «кто разберёт формат файла». Зайцеухая героиня держит «FILE» с замком: «Говоришь, несложно?», а дракон склоняет голову. Кто-то пишет: «Говорят, это базовый уровень Dreamhack. Но самопровозглашённые хакеры уже 2 часа не могут решить», и зайцеухая спрашивает: «? Там всё ещё без прогресса?» Сероволосая героиня в слезах тает в воздухе с подписью: «Была временная линия, где многие пытались взломать этот файл, но её стёрли, и этого никогда не было». Дракон, скрестив руки: «Мне хоть дай — не решу, ахах», а кто-то пишет: «Слияние временных линий не удалось».</p>
+      <h2>Реплики</h2>
+      <ul>
+        <li><b>Разработчик A:</b> Кто разберёт формат файла?</li>
+        <li><b>Разработчик B:</b> Говорят, базовый уровень Dreamhack</li>
+        <li><b>Разработчик B:</b> но «хакеры» уже 2 часа не могут решить</li>
+        <li><b>Разработчик A:</b> ? Там всё ещё без прогресса?</li>
+        <li><b>SkyWolf:</b> Была временная линия, где многие</li>
+        <li><b>SkyWolf:</b> пытались взломать файл, но её</li>
+        <li><b>SkyWolf:</b> стёрли, и этого никогда не было</li>
+        <li><b>GoldBigDragon:</b> Мне хоть дай — не решу</li>
+        <li><b>SkyWolf:</b> Слияние линий не удалось</li>
+      </ul>
+      <nav class="ce-nav">
+        <a class="btn" href="./0141.html">Предыдущий</a>
+        <a class="btn primary" href="/cartoon.html?series=developer&amp;ep=142">Открыть в просмотрщике</a>
+        <a class="btn" href="/cartoon.html?series=developer">Список</a>
+        <a class="btn" href="./0143.html">Следующий</a>
+      </nav>
+    </article>
+  </main>
+  <script src="/resources/js/core.js?v=12"></script>
+</body>
+</html>

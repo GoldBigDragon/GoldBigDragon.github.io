@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="author" content="GoldBigDragon">
+  <meta name="description" content="GoldBigDragon(로봇)이 &quot;참고로 저는 FPS 못합니다&quot;라며 배틀그라운드 Steam 도전 과제 화면을 보여 준다. 획득한 과제는 &quot;비폭력 평화주의(누구도 해치지 않고 0킬 상태에서 10위 안에 드십시오)&quot;, &quot;수호천사(쓰러진 팀원을 부활시키십시오)&quot;, &quot;왕자와 거지(죽은 사람의 옷으로 갈아입으십시오)&quot;이고, &quot;탑 10(10위 안에 10번 드십시오)&quot;은 8/10, &quot;피에 물든 손(수단과 방법을 가리지 말고 1명을 처치하십시오)&quot;은 0/1이다. 헬멧을 버린 비둘기가 &quot;ㄷㄷ 님 정도면 종교적 신념에 의한 병역 거부 가능할 듯. 비폭력 존버로 탑10 8번 ㄷㄷ&quot;이라고 하자, 로봇은 &quot;팀이면 붕대만 챙기고, 혼자면 도망만 다닙니다. 붕대 고블린...&quot;이라며 총알 사이로 붕대를 안고 도망친다.">
+  <meta name="theme-color" content="#101011">
+  <title>개발자 채팅방 128화 — 종교적 신념에 의한 병역 거부 | GoldBigDragon</title>
+  <link rel="icon" href="/resources/img/favicon.ico">
+  <link rel="stylesheet" href="/resources/css/theme.css?v=8">
+  <link rel="stylesheet" href="/resources/css/pages/cartoon.css?v=6">
+  <link rel="stylesheet" href="/resources/css/pages/cartoon-episode.css?v=2">
+  <link rel="canonical" href="https://goldbigdragon.github.io/cartoon/developer/0128.html">
+  <link rel="alternate" type="text/markdown" href="/cartoon/developer/0128.md" title="Markdown version">
+  <link rel="help" type="text/plain" href="/llms.txt">
+  <link rel="prev" href="./0127.html">
+  <link rel="next" href="./0129.html">
+  <meta property="og:site_name" content="GoldBigDragon">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="개발자 채팅방 128화 — 종교적 신념에 의한 병역 거부">
+  <meta property="og:description" content="GoldBigDragon(로봇)이 &quot;참고로 저는 FPS 못합니다&quot;라며 배틀그라운드 Steam 도전 과제 화면을 보여 준다. 획득한 과제는 &quot;비폭력 평화주의(누구도 해치지 않고 0킬 상태에서 10위 안에 드십시오)&quot;, &quot;수호천사(쓰러진 팀원을 부활시키십시오)&quot;, &quot;왕자와 거지(죽은 사람의 옷으로 갈아입으십시오)&quot;이고, &quot;탑 10(10위 안에 10번 드십시오)&quot;은 8/10, &quot;피에 물든 손(수단과 방법을 가리지 말고 1명을 처치하십시오)&quot;은 0/1이다. 헬멧을 버린 비둘기가 &quot;ㄷㄷ 님 정도면 종교적 신념에 의한 병역 거부 가능할 듯. 비폭력 존버로 탑10 8번 ㄷㄷ&quot;이라고 하자, 로봇은 &quot;팀이면 붕대만 챙기고, 혼자면 도망만 다닙니다. 붕대 고블린...&quot;이라며 총알 사이로 붕대를 안고 도망친다.">
+  <meta property="og:url" content="https://goldbigdragon.github.io/cartoon/developer/0128.html">
+  <meta property="og:image" content="https://goldbigdragon.github.io/resources/img/cartoon/developer/kr/0128.png">
+  <meta property="og:locale" content="ko_KR">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"ComicIssue","name":"종교적 신념에 의한 병역 거부","alternateName":["Conscientious Objection on Religious Grounds","宗教的信念による兵役拒否","因宗教信仰拒服兵役","Отказ от военной службы по религиозным убеждениям"],"issueNumber":128,"url":"https://goldbigdragon.github.io/cartoon/developer/0128.html","image":"https://goldbigdragon.github.io/resources/img/cartoon/developer/kr/0128.png","description":"GoldBigDragon(로봇)이 \"참고로 저는 FPS 못합니다\"라며 배틀그라운드 Steam 도전 과제 화면을 보여 준다. 획득한 과제는 \"비폭력 평화주의(누구도 해치지 않고 0킬 상태에서 10위 안에 드십시오)\", \"수호천사(쓰러진 팀원을 부활시키십시오)\", \"왕자와 거지(죽은 사람의 옷으로 갈아입으십시오)\"이고, \"탑 10(10위 안에 10번 드십시오)\"은 8/10, \"피에 물든 손(수단과 방법을 가리지 말고 1명을 처치하십시오)\"은 0/1이다. 헬멧을 버린 비둘기가 \"ㄷㄷ 님 정도면 종교적 신념에 의한 병역 거부 가능할 듯. 비폭력 존버로 탑10 8번 ㄷㄷ\"이라고 하자, 로봇은 \"팀이면 붕대만 챙기고, 혼자면 도망만 다닙니다. 붕대 고블린...\"이라며 총알 사이로 붕대를 안고 도망친다.","datePublished":"2022-08-14","inLanguage":["ko","en","ja","zh","ru"],"isPartOf":{"@type":"ComicSeries","name":"개발자 채팅방","alternateName":"Developer Chat Room","url":"https://goldbigdragon.github.io/cartoon.html?series=developer"},"author":{"@type":"Person","@id":"https://goldbigdragon.github.io/#person","name":"TaeRyong Kim","alternateName":["김태룡","GoldBigDragon"],"url":"https://goldbigdragon.github.io/"}}</script>
+</head>
+<body data-page="cartoon">
+  <button type="button" class="corner tl" id="menuBtn" aria-expanded="false"></button>
+  <button type="button" class="corner tr" id="langBtn" aria-expanded="false"></button>
+  <main class="page ce">
+    <article class="ce-lang" lang="ko">
+      <p class="eyebrow">개발자 채팅방 · 128화 · <time>2022-08-14</time></p>
+      <h1>종교적 신념에 의한 병역 거부</h1>
+      <figure class="cx-stage"><img src="/resources/img/cartoon/developer/kr/0128.png" alt="종교적 신념에 의한 병역 거부" width="1000" height="1600" loading="lazy" decoding="async"></figure>
+      <h2>장면 설명</h2>
+      <p>GoldBigDragon(로봇)이 &quot;참고로 저는 FPS 못합니다&quot;라며 배틀그라운드 Steam 도전 과제 화면을 보여 준다. 획득한 과제는 &quot;비폭력 평화주의(누구도 해치지 않고 0킬 상태에서 10위 안에 드십시오)&quot;, &quot;수호천사(쓰러진 팀원을 부활시키십시오)&quot;, &quot;왕자와 거지(죽은 사람의 옷으로 갈아입으십시오)&quot;이고, &quot;탑 10(10위 안에 10번 드십시오)&quot;은 8/10, &quot;피에 물든 손(수단과 방법을 가리지 말고 1명을 처치하십시오)&quot;은 0/1이다. 헬멧을 버린 비둘기가 &quot;ㄷㄷ 님 정도면 종교적 신념에 의한 병역 거부 가능할 듯. 비폭력 존버로 탑10 8번 ㄷㄷ&quot;이라고 하자, 로봇은 &quot;팀이면 붕대만 챙기고, 혼자면 도망만 다닙니다. 붕대 고블린...&quot;이라며 총알 사이로 붕대를 안고 도망친다.</p>
+      <h2>대사</h2>
+      <ul>
+        <li><b>GoldBigDragon:</b> 참고로 저는 FPS 못합니다</li>
+        <li><b>개발자A:</b> ㄷㄷ</li>
+        <li><b>개발자A:</b> 님정도면 종교적 신념에 의한 병역거부 가능할듯</li>
+        <li><b>개발자A:</b> 비폭력 존버로 탑10 8번 ㄷㄷ</li>
+        <li><b>GoldBigDragon:</b> 팀이면 붕대만 챙기고,</li>
+        <li><b>GoldBigDragon:</b> 혼자면 도망만 다닙니다.</li>
+        <li><b>GoldBigDragon:</b> 붕대 고블린..</li>
+      </ul>
+      <nav class="ce-nav">
+        <a class="btn" href="./0127.html">이전화</a>
+        <a class="btn primary" href="/cartoon.html?series=developer&amp;ep=128">뷰어로 보기</a>
+        <a class="btn" href="/cartoon.html?series=developer">목록</a>
+        <a class="btn" href="./0129.html">다음화</a>
+      </nav>
+    </article>
+    <article class="ce-lang" lang="en">
+      <p class="eyebrow">Developer Chat Room · Ep. 128 · <time>2022-08-14</time></p>
+      <h1>Conscientious Objection on Religious Grounds</h1>
+      <figure class="cx-stage"><img src="/resources/img/cartoon/developer/en/0128.png" alt="Conscientious Objection on Religious Grounds" width="1000" height="1600" loading="lazy" decoding="async"></figure>
+      <p class="cx-ai-note">This comic was translated with AI, so some meaning may not come across fully.</p>
+      <h2>Scene description</h2>
+      <p>GoldBigDragon (the robot) says &quot;For the record, I'm bad at FPS games,&quot; and shows his PUBG Steam achievements. Unlocked: &quot;Nonviolent Pacifist (finish in the top 10 without harming anyone, with 0 kills),&quot; &quot;Guardian Angel (revive a downed teammate),&quot; and &quot;The Prince and the Pauper (change into a dead player's clothes)&quot;; &quot;Top 10 (finish in the top 10 ten times)&quot; is at 8/10 and &quot;Blood-Stained Hands (kill 1 enemy by any means necessary)&quot; is at 0/1. A pigeon that has thrown away its helmet says &quot;Yikes, someone like you could claim conscientious objection on religious grounds. Top 10 eight times by nonviolently hanging on, wow,&quot; and the robot, running through gunfire clutching bandages, says &quot;On a team I only carry bandages; solo I just run away. A bandage goblin...&quot;</p>
+      <h2>Dialogue</h2>
+      <ul>
+        <li><b>GoldBigDragon:</b> For the record, I'm bad at FPS</li>
+        <li><b>Developer A:</b> Yikes</li>
+        <li><b>Developer A:</b> You could claim conscientious objection on religious grounds</li>
+        <li><b>Developer A:</b> Top 10 eight times by nonviolently hanging on, wow</li>
+        <li><b>GoldBigDragon:</b> On a team I only carry bandages,</li>
+        <li><b>GoldBigDragon:</b> solo I just run away.</li>
+        <li><b>GoldBigDragon:</b> A bandage goblin..</li>
+      </ul>
+      <nav class="ce-nav">
+        <a class="btn" href="./0127.html">Previous</a>
+        <a class="btn primary" href="/cartoon.html?series=developer&amp;ep=128">Open in viewer</a>
+        <a class="btn" href="/cartoon.html?series=developer">Episode list</a>
+        <a class="btn" href="./0129.html">Next</a>
+      </nav>
+    </article>
+    <article class="ce-lang" lang="ja">
+      <p class="eyebrow">開発者チャットルーム · 第128話 · <time>2022-08-14</time></p>
+      <h1>宗教的信念による兵役拒否</h1>
+      <figure class="cx-stage"><img src="/resources/img/cartoon/developer/jp/0128.png" alt="宗教的信念による兵役拒否" width="1000" height="1600" loading="lazy" decoding="async"></figure>
+      <p class="cx-ai-note">AIで翻訳しているため、意味が正しく伝わらない場合があります。</p>
+      <h2>場面説明</h2>
+      <p>GoldBigDragon（ロボット）が「ちなみに私はFPSが下手です」と言って、PUBGのSteam実績画面を見せる。獲得した実績は「非暴力平和主義（誰も傷つけず0キルのままトップ10に入る）」「守護天使（倒れたチームメイトを蘇生する）」「王子と乞食（死んだ人の服に着替える）」で、「トップ10（トップ10に10回入る）」は8/10、「血に染まった手（手段を選ばず1人を倒す）」は0/1。ヘルメットを捨てたハトが「ひえっ、あなたくらいなら宗教的信念による兵役拒否ができそう。非暴力の粘りでトップ10を8回とか（震）」と言うと、ロボットは「チームなら包帯だけ持って、ソロなら逃げ回るだけです。包帯ゴブリン…」と言い、銃弾の中を包帯を抱えて逃げる。</p>
+      <h2>セリフ</h2>
+      <ul>
+        <li><b>GoldBigDragon:</b> ちなみに私はFPSが下手です</li>
+        <li><b>開発者A:</b> ひえっ</li>
+        <li><b>開発者A:</b> あなたなら宗教的信念による兵役拒否ができそう</li>
+        <li><b>開発者A:</b> 非暴力の粘りでトップ10を8回とか（震）</li>
+        <li><b>GoldBigDragon:</b> チームなら包帯だけ持って</li>
+        <li><b>GoldBigDragon:</b> ソロなら逃げ回るだけです。</li>
+        <li><b>GoldBigDragon:</b> 包帯ゴブリン…</li>
+      </ul>
+      <nav class="ce-nav">
+        <a class="btn" href="./0127.html">前の話</a>
+        <a class="btn primary" href="/cartoon.html?series=developer&amp;ep=128">ビューアで見る</a>
+        <a class="btn" href="/cartoon.html?series=developer">一覧</a>
+        <a class="btn" href="./0129.html">次の話</a>
+      </nav>
+    </article>
+    <article class="ce-lang" lang="zh">
+      <p class="eyebrow">开发者聊天室 · 第128话 · <time>2022-08-14</time></p>
+      <h1>因宗教信仰拒服兵役</h1>
+      <figure class="cx-stage"><img src="/resources/img/cartoon/developer/cn/0128.png" alt="因宗教信仰拒服兵役" width="1000" height="1600" loading="lazy" decoding="async"></figure>
+      <p class="cx-ai-note">本漫画由AI翻译，可能无法完整传达原意。</p>
+      <h2>场景说明</h2>
+      <p>GoldBigDragon（机器人）说“顺带一提，我不会玩FPS”，并展示了绝地求生的Steam成就页面。已获得的成就是“非暴力和平主义（不伤害任何人，以0击杀进入前10名）”、“守护天使（救起倒地的队友）”、“王子与乞丐（换上死人的衣服）”，“前10名（进入前10名10次）”为8/10，“沾满鲜血的手（不择手段击杀1人）”为0/1。扔掉头盔的鸽子说“我去，你这样都可以以宗教信仰为由拒服兵役了吧。靠非暴力苟进前10名8次，抖抖”，机器人抱着绷带在枪林弹雨中逃跑，说“组队时只带绷带，单排时只会逃跑。绷带哥布林……”。</p>
+      <h2>台词</h2>
+      <ul>
+        <li><b>GoldBigDragon:</b> 顺带一提，我不会玩FPS</li>
+        <li><b>开发者A:</b> 我去</li>
+        <li><b>开发者A:</b> 你这样都能以宗教信仰为由拒服兵役了</li>
+        <li><b>开发者A:</b> 靠非暴力苟进前10名8次 抖抖</li>
+        <li><b>GoldBigDragon:</b> 组队时只带绷带</li>
+        <li><b>GoldBigDragon:</b> 单排时只会逃跑。</li>
+        <li><b>GoldBigDragon:</b> 绷带哥布林……</li>
+      </ul>
+      <nav class="ce-nav">
+        <a class="btn" href="./0127.html">上一话</a>
+        <a class="btn primary" href="/cartoon.html?series=developer&amp;ep=128">在阅读器中查看</a>
+        <a class="btn" href="/cartoon.html?series=developer">目录</a>
+        <a class="btn" href="./0129.html">下一话</a>
+      </nav>
+    </article>
+    <article class="ce-lang" lang="ru">
+      <p class="eyebrow">Чат разработчиков · Вып. 128 · <time>2022-08-14</time></p>
+      <h1>Отказ от военной службы по религиозным убеждениям</h1>
+      <figure class="cx-stage"><img src="/resources/img/cartoon/developer/ru/0128.png" alt="Отказ от военной службы по религиозным убеждениям" width="1000" height="1600" loading="lazy" decoding="async"></figure>
+      <p class="cx-ai-note">Комикс переведён с помощью ИИ, поэтому смысл может передаваться не полностью.</p>
+      <h2>Описание сцены</h2>
+      <p>GoldBigDragon (робот) говорит: «К слову, я не умею в шутеры», и показывает свои достижения PUBG в Steam. Получены: «Ненасильственный пацифизм (попасть в топ-10, никому не навредив, с 0 убийств)», «Ангел-хранитель (поднять упавшего напарника)» и «Принц и нищий (переодеться в одежду мёртвого)»; «Топ-10 (10 раз попасть в топ-10)» — 8/10, «Руки в крови (убить 1 врага любыми средствами)» — 0/1. Голубь, выбросивший шлем, говорит: «Ого, с таким послужным списком можно отказаться от армии по религиозным убеждениям. Восемь раз в топ-10 на ненасильственном выживании, жесть», а робот, убегая под пулями с бинтами в обнимку: «В команде я таскаю только бинты, а в соло только бегаю. Бинтовый гоблин…»</p>
+      <h2>Реплики</h2>
+      <ul>
+        <li><b>GoldBigDragon:</b> К слову, я не умею в шутеры</li>
+        <li><b>Разработчик A:</b> Ого</li>
+        <li><b>Разработчик A:</b> С таким можно откосить от армии по религиозным мотивам</li>
+        <li><b>Разработчик A:</b> Восемь раз в топ-10 без насилия, жесть</li>
+        <li><b>GoldBigDragon:</b> В команде таскаю только бинты,</li>
+        <li><b>GoldBigDragon:</b> в соло только бегаю.</li>
+        <li><b>GoldBigDragon:</b> Бинтовый гоблин..</li>
+      </ul>
+      <nav class="ce-nav">
+        <a class="btn" href="./0127.html">Предыдущий</a>
+        <a class="btn primary" href="/cartoon.html?series=developer&amp;ep=128">Открыть в просмотрщике</a>
+        <a class="btn" href="/cartoon.html?series=developer">Список</a>
+        <a class="btn" href="./0129.html">Следующий</a>
+      </nav>
+    </article>
+  </main>
+  <script src="/resources/js/core.js?v=12"></script>
+</body>
+</html>

@@ -2456,7 +2456,7 @@ const CARTOON_LIST = [
 					"ru": "Cold Dragon"
 				},
 				"img": "0222.png",
-				"created-at": "2024-02-31"
+				"created-at": "2024-03-18"
 			},
 			{
 				"title":{
@@ -2467,7 +2467,7 @@ const CARTOON_LIST = [
 					"ru": "Apple Vision Pro"
 				},
 				"img": "0223.png",
-				"created-at": "2024-02-31"
+				"created-at": "2024-03-18"
 			},
 			{
 				"title":{
@@ -2478,7 +2478,7 @@ const CARTOON_LIST = [
 					"ru": "Вдвое дороже обычного"
 				},
 				"img": "0224.png",
-				"created-at": "2024-02-31"
+				"created-at": "2024-03-18"
 			},
 			{
 				"title":{
@@ -2489,7 +2489,7 @@ const CARTOON_LIST = [
 					"ru": "Даунгрейд расы"
 				},
 				"img": "0225.png",
-				"created-at": "2024-02-31"
+				"created-at": "2024-03-18"
 			},
 			{
 				"title":{

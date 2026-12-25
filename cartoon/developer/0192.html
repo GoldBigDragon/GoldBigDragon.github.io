@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="author" content="GoldBigDragon">
+  <meta name="description" content="누군가 &quot;구글 머신러닝 부트캠프 2023&quot; 링크(구글 코리아에서 머신러닝에 관심 있는 개발자를 양성하여 관련 인력을 찾고 있는 국내 IT 회사들에 연결해 드리는 프로그램)를 공유하고, 뿔 달린 캐릭터가 &quot;Google 머신러닝 캠프&quot; 팻말을 들고 &quot;오..?&quot;라고 한다. GoldBigDragon이 &quot;오.. 나 이거 지원해도 되는지 대표님에게 물어봐야겠다. 머신러닝 배워서 내 일 대신 시켜야지&quot;라고 하자, 갈색 머리 캐릭터가 &quot;ㅋㅋ 기계학습은 사람이 할 일을 덜하게 해 주는 게 아니라 없던 일도 만드는 기적이라 일이 늘지 않을까요&quot;라고 한다. GoldBigDragon은 &quot;나 신청 안 해&quot;라고 하고, 보고서·레이어·데이터시트 더미에 파묻힌 갈색 머리 캐릭터가 울면서 &quot;모든 것은 실험 재료라고, IT 종사자군. 너도, 데이터도, 나 자신도!&quot;라고 외친다.">
+  <meta name="theme-color" content="#101011">
+  <title>개발자 채팅방 192화 — 업무 향상을 위해 머신러닝 공부하지 마세요 | GoldBigDragon</title>
+  <link rel="icon" href="/resources/img/favicon.ico">
+  <link rel="stylesheet" href="/resources/css/theme.css?v=8">
+  <link rel="stylesheet" href="/resources/css/pages/cartoon.css?v=6">
+  <link rel="stylesheet" href="/resources/css/pages/cartoon-episode.css?v=2">
+  <link rel="canonical" href="https://goldbigdragon.github.io/cartoon/developer/0192.html">
+  <link rel="alternate" type="text/markdown" href="/cartoon/developer/0192.md" title="Markdown version">
+  <link rel="help" type="text/plain" href="/llms.txt">
+  <link rel="prev" href="./0191.html">
+  <link rel="next" href="./0193.html">
+  <meta property="og:site_name" content="GoldBigDragon">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="개발자 채팅방 192화 — 업무 향상을 위해 머신러닝 공부하지 마세요">
+  <meta property="og:description" content="누군가 &quot;구글 머신러닝 부트캠프 2023&quot; 링크(구글 코리아에서 머신러닝에 관심 있는 개발자를 양성하여 관련 인력을 찾고 있는 국내 IT 회사들에 연결해 드리는 프로그램)를 공유하고, 뿔 달린 캐릭터가 &quot;Google 머신러닝 캠프&quot; 팻말을 들고 &quot;오..?&quot;라고 한다. GoldBigDragon이 &quot;오.. 나 이거 지원해도 되는지 대표님에게 물어봐야겠다. 머신러닝 배워서 내 일 대신 시켜야지&quot;라고 하자, 갈색 머리 캐릭터가 &quot;ㅋㅋ 기계학습은 사람이 할 일을 덜하게 해 주는 게 아니라 없던 일도 만드는 기적이라 일이 늘지 않을까요&quot;라고 한다. GoldBigDragon은 &quot;나 신청 안 해&quot;라고 하고, 보고서·레이어·데이터시트 더미에 파묻힌 갈색 머리 캐릭터가 울면서 &quot;모든 것은 실험 재료라고, IT 종사자군. 너도, 데이터도, 나 자신도!&quot;라고 외친다.">
+  <meta property="og:url" content="https://goldbigdragon.github.io/cartoon/developer/0192.html">
+  <meta property="og:image" content="https://goldbigdragon.github.io/resources/img/cartoon/developer/kr/0192.png">
+  <meta property="og:locale" content="ko_KR">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"ComicIssue","name":"업무 향상을 위해 머신러닝 공부하지 마세요","alternateName":["Don't Study Machine Learning to Get Better at Your Job","業務改善のために機械学習を勉強するな","别为了提升工作效率去学机器学习","Не учите машинное обучение ради работы"],"issueNumber":192,"url":"https://goldbigdragon.github.io/cartoon/developer/0192.html","image":"https://goldbigdragon.github.io/resources/img/cartoon/developer/kr/0192.png","description":"누군가 \"구글 머신러닝 부트캠프 2023\" 링크(구글 코리아에서 머신러닝에 관심 있는 개발자를 양성하여 관련 인력을 찾고 있는 국내 IT 회사들에 연결해 드리는 프로그램)를 공유하고, 뿔 달린 캐릭터가 \"Google 머신러닝 캠프\" 팻말을 들고 \"오..?\"라고 한다. GoldBigDragon이 \"오.. 나 이거 지원해도 되는지 대표님에게 물어봐야겠다. 머신러닝 배워서 내 일 대신 시켜야지\"라고 하자, 갈색 머리 캐릭터가 \"ㅋㅋ 기계학습은 사람이 할 일을 덜하게 해 주는 게 아니라 없던 일도 만드는 기적이라 일이 늘지 않을까요\"라고 한다. GoldBigDragon은 \"나 신청 안 해\"라고 하고, 보고서·레이어·데이터시트 더미에 파묻힌 갈색 머리 캐릭터가 울면서 \"모든 것은 실험 재료라고, IT 종사자군. 너도, 데이터도, 나 자신도!\"라고 외친다.","datePublished":"2023-08-13","inLanguage":["ko","en","ja","zh","ru"],"isPartOf":{"@type":"ComicSeries","name":"개발자 채팅방","alternateName":"Developer Chat Room","url":"https://goldbigdragon.github.io/cartoon.html?series=developer"},"author":{"@type":"Person","@id":"https://goldbigdragon.github.io/#person","name":"TaeRyong Kim","alternateName":["김태룡","GoldBigDragon"],"url":"https://goldbigdragon.github.io/"}}</script>
+</head>
+<body data-page="cartoon">
+  <button type="button" class="corner tl" id="menuBtn" aria-expanded="false"></button>
+  <button type="button" class="corner tr" id="langBtn" aria-expanded="false"></button>
+  <main class="page ce">
+    <article class="ce-lang" lang="ko">
+      <p class="eyebrow">개발자 채팅방 · 192화 · <time>2023-08-13</time></p>
+      <h1>업무 향상을 위해 머신러닝 공부하지 마세요</h1>
+      <figure class="cx-stage"><img src="/resources/img/cartoon/developer/kr/0192.png" alt="업무 향상을 위해 머신러닝 공부하지 마세요" width="1050" height="1485" loading="lazy" decoding="async"></figure>
+      <h2>장면 설명</h2>
+      <p>누군가 &quot;구글 머신러닝 부트캠프 2023&quot; 링크(구글 코리아에서 머신러닝에 관심 있는 개발자를 양성하여 관련 인력을 찾고 있는 국내 IT 회사들에 연결해 드리는 프로그램)를 공유하고, 뿔 달린 캐릭터가 &quot;Google 머신러닝 캠프&quot; 팻말을 들고 &quot;오..?&quot;라고 한다. GoldBigDragon이 &quot;오.. 나 이거 지원해도 되는지 대표님에게 물어봐야겠다. 머신러닝 배워서 내 일 대신 시켜야지&quot;라고 하자, 갈색 머리 캐릭터가 &quot;ㅋㅋ 기계학습은 사람이 할 일을 덜하게 해 주는 게 아니라 없던 일도 만드는 기적이라 일이 늘지 않을까요&quot;라고 한다. GoldBigDragon은 &quot;나 신청 안 해&quot;라고 하고, 보고서·레이어·데이터시트 더미에 파묻힌 갈색 머리 캐릭터가 울면서 &quot;모든 것은 실험 재료라고, IT 종사자군. 너도, 데이터도, 나 자신도!&quot;라고 외친다.</p>
+      <h2>대사</h2>
+      <ul>
+        <li><i>(화면 글자)</i> 구글 머신러닝 부트캠프 2023</li>
+        <li><b>GoldBigDragon:</b> 오.. 나 이거 지원해도 되는지 대표님에게 물어봐야겠따</li>
+        <li><b>GoldBigDragon:</b> 머신러닝 배워서 내 일 대신 시켜야지</li>
+        <li><b>개발자A:</b> 기계학습은</li>
+        <li><b>개발자A:</b> 사람이 할 일을 덜하게 해주는게 아니라</li>
+        <li><b>개발자A:</b> 없던일도 만드는 기적이라</li>
+        <li><b>개발자A:</b> 일이 늘지 않을까요</li>
+        <li><b>GoldBigDragon:</b> 나 신청 안해</li>
+      </ul>
+      <nav class="ce-nav">
+        <a class="btn" href="./0191.html">이전화</a>
+        <a class="btn primary" href="/cartoon.html?series=developer&amp;ep=192">뷰어로 보기</a>
+        <a class="btn" href="/cartoon.html?series=developer">목록</a>
+        <a class="btn" href="./0193.html">다음화</a>
+      </nav>
+    </article>
+    <article class="ce-lang" lang="en">
+      <p class="eyebrow">Developer Chat Room · Ep. 192 · <time>2023-08-13</time></p>
+      <h1>Don't Study Machine Learning to Get Better at Your Job</h1>
+      <figure class="cx-stage"><img src="/resources/img/cartoon/developer/en/0192.png" alt="Don't Study Machine Learning to Get Better at Your Job" width="1050" height="1485" loading="lazy" decoding="async"></figure>
+      <p class="cx-ai-note">This comic was translated with AI, so some meaning may not come across fully.</p>
+      <h2>Scene description</h2>
+      <p>Someone shares a link to &quot;Google Machine Learning Bootcamp 2023&quot; (a Google Korea program that trains developers interested in machine learning and connects them with Korean IT companies looking for such talent), and a horned character holding a &quot;Google Machine Learning Camp&quot; sign says &quot;Oh..?&quot; GoldBigDragon says &quot;Ooh.. I should ask my CEO if I can apply. I'll learn ML and make it do my work for me.&quot; The brown-haired character says &quot;Lol, machine learning doesn't lighten people's work. It's a miracle that creates work out of nothing, so won't you just get more?&quot; GoldBigDragon says &quot;I'm not applying.&quot; Buried under reports, layers and datasheets, the brown-haired character cries &quot;Everything is experimental material, IT worker. You, the data, even myself!&quot;</p>
+      <h2>Dialogue</h2>
+      <ul>
+        <li><i>(On-screen text)</i> Google Machine Learning Bootcamp 2023</li>
+        <li><b>GoldBigDragon:</b> Ooh.. gotta ask my CEO if I can apply</li>
+        <li><b>GoldBigDragon:</b> I'll learn ML and make it do my job</li>
+        <li><b>Developer A:</b> Machine learning</li>
+        <li><b>Developer A:</b> doesn't lighten our work, it's</li>
+        <li><b>Developer A:</b> a miracle that creates new work,</li>
+        <li><b>Developer A:</b> so you'll just get more?</li>
+        <li><b>GoldBigDragon:</b> I'm not applying</li>
+      </ul>
+      <nav class="ce-nav">
+        <a class="btn" href="./0191.html">Previous</a>
+        <a class="btn primary" href="/cartoon.html?series=developer&amp;ep=192">Open in viewer</a>
+        <a class="btn" href="/cartoon.html?series=developer">Episode list</a>
+        <a class="btn" href="./0193.html">Next</a>
+      </nav>
+    </article>
+    <article class="ce-lang" lang="ja">
+      <p class="eyebrow">開発者チャットルーム · 第192話 · <time>2023-08-13</time></p>
+      <h1>業務改善のために機械学習を勉強するな</h1>
+      <figure class="cx-stage"><img src="/resources/img/cartoon/developer/jp/0192.png" alt="業務改善のために機械学習を勉強するな" width="1050" height="1485" loading="lazy" decoding="async"></figure>
+      <p class="cx-ai-note">AIで翻訳しているため、意味が正しく伝わらない場合があります。</p>
+      <h2>場面説明</h2>
+      <p>誰かが「Google機械学習ブートキャンプ2023」のリンク（Google Koreaが機械学習に関心のある開発者を育成し、人材を探している国内IT企業につなぐプログラム）を共有し、角のあるキャラが「Google機械学習キャンプ」の看板を持って「お..？」と言う。GoldBigDragonが「お..これ応募していいか社長に聞いてみなきゃ。機械学習を学んで自分の仕事を代わりにやらせよう」と言うと、茶髪のキャラが「ｗｗ 機械学習は人の仕事を減らしてくれるんじゃなくて、なかった仕事まで生み出す奇跡だから、仕事が増えるんじゃないですか」と言う。GoldBigDragonは「僕、申し込まない」と言い、報告書・レイヤー・データシートの山に埋もれた茶髪のキャラが泣きながら「すべては実験材料だと、IT従事者よ。お前も、データも、私自身も！」と叫ぶ。</p>
+      <h2>セリフ</h2>
+      <ul>
+        <li><i>(画面の文字)</i> Google機械学習ブートキャンプ2023</li>
+        <li><b>GoldBigDragon:</b> お..応募していいか社長に聞かなきゃ</li>
+        <li><b>GoldBigDragon:</b> 機械学習で仕事を代わりにやらせよう</li>
+        <li><b>開発者A:</b> 機械学習は</li>
+        <li><b>開発者A:</b> 人の仕事を減らすんじゃなくて</li>
+        <li><b>開発者A:</b> ない仕事まで生む奇跡だから</li>
+        <li><b>開発者A:</b> 仕事増えるんじゃ？</li>
+        <li><b>GoldBigDragon:</b> 申し込まない</li>
+      </ul>
+      <nav class="ce-nav">
+        <a class="btn" href="./0191.html">前の話</a>
+        <a class="btn primary" href="/cartoon.html?series=developer&amp;ep=192">ビューアで見る</a>
+        <a class="btn" href="/cartoon.html?series=developer">一覧</a>
+        <a class="btn" href="./0193.html">次の話</a>
+      </nav>
+    </article>
+    <article class="ce-lang" lang="zh">
+      <p class="eyebrow">开发者聊天室 · 第192话 · <time>2023-08-13</time></p>
+      <h1>别为了提升工作效率去学机器学习</h1>
+      <figure class="cx-stage"><img src="/resources/img/cartoon/developer/cn/0192.png" alt="别为了提升工作效率去学机器学习" width="1050" height="1485" loading="lazy" decoding="async"></figure>
+      <p class="cx-ai-note">本漫画由AI翻译，可能无法完整传达原意。</p>
+      <h2>场景说明</h2>
+      <p>有人分享了“谷歌机器学习训练营2023”的链接（谷歌韩国培养对机器学习感兴趣的开发者，并对接正在招人的韩国IT公司的项目），长角角色举着“Google机器学习训练营”的牌子说“哦..？”。GoldBigDragon说“哦..我得问问老板能不能报这个。学了机器学习让它替我干活”，棕发角色说“哈哈 机器学习不是减少人的工作，而是连原本没有的活都能创造出来的奇迹，活儿不会变多吗”。GoldBigDragon说“我不报了”，被报告、图层、数据表淹没的棕发角色哭着喊“一切都是实验材料，IT从业者啊。你、数据、连我自己也是！”</p>
+      <h2>台词</h2>
+      <ul>
+        <li><i>(画面文字)</i> 谷歌机器学习训练营2023</li>
+        <li><b>GoldBigDragon:</b> 哦..得问问老板能不能报</li>
+        <li><b>GoldBigDragon:</b> 学了机器学习让它替我干活</li>
+        <li><b>开发者A:</b> 机器学习</li>
+        <li><b>开发者A:</b> 不是减少人的工作</li>
+        <li><b>开发者A:</b> 而是无中生有造活儿的奇迹</li>
+        <li><b>开发者A:</b> 活儿只会更多吧？</li>
+        <li><b>GoldBigDragon:</b> 我不报了</li>
+      </ul>
+      <nav class="ce-nav">
+        <a class="btn" href="./0191.html">上一话</a>
+        <a class="btn primary" href="/cartoon.html?series=developer&amp;ep=192">在阅读器中查看</a>
+        <a class="btn" href="/cartoon.html?series=developer">目录</a>
+        <a class="btn" href="./0193.html">下一话</a>
+      </nav>
+    </article>
+    <article class="ce-lang" lang="ru">
+      <p class="eyebrow">Чат разработчиков · Вып. 192 · <time>2023-08-13</time></p>
+      <h1>Не учите машинное обучение ради работы</h1>
+      <figure class="cx-stage"><img src="/resources/img/cartoon/developer/ru/0192.png" alt="Не учите машинное обучение ради работы" width="1050" height="1485" loading="lazy" decoding="async"></figure>
+      <p class="cx-ai-note">Комикс переведён с помощью ИИ, поэтому смысл может передаваться не полностью.</p>
+      <h2>Описание сцены</h2>
+      <p>Кто-то делится ссылкой на «Google Machine Learning Bootcamp 2023» (программа Google Korea, которая готовит разработчиков, интересующихся машинным обучением, и знакомит их с корейскими IT-компаниями, ищущими таких специалистов), а рогатая героиня с табличкой «Google: лагерь машинного обучения» говорит: «О..?» GoldBigDragon: «О.. надо спросить у директора, можно ли мне подать. Выучу ML и заставлю его работать за меня». Шатенка: «Ахах, машинное обучение не уменьшает работу людей, это чудо, которое создаёт работу из ничего, так что её разве не станет больше?» GoldBigDragon: «Я не подаю». Заваленная отчётами, слоями и даташитами шатенка плачет: «Всё — материал для экспериментов, айтишник. И ты, и данные, и я сама!»</p>
+      <h2>Реплики</h2>
+      <ul>
+        <li><i>(Текст на экране)</i> Google: буткемп по ML 2023</li>
+        <li><b>GoldBigDragon:</b> О.. надо спросить директора, можно ли</li>
+        <li><b>GoldBigDragon:</b> Выучу ML — пусть работает за меня</li>
+        <li><b>Разработчик A:</b> Машинное обучение</li>
+        <li><b>Разработчик A:</b> не облегчает работу, а это</li>
+        <li><b>Разработчик A:</b> чудо, создающее работу из ничего,</li>
+        <li><b>Разработчик A:</b> так её станет больше?</li>
+        <li><b>GoldBigDragon:</b> Я не подаю</li>
+      </ul>
+      <nav class="ce-nav">
+        <a class="btn" href="./0191.html">Предыдущий</a>
+        <a class="btn primary" href="/cartoon.html?series=developer&amp;ep=192">Открыть в просмотрщике</a>
+        <a class="btn" href="/cartoon.html?series=developer">Список</a>
+        <a class="btn" href="./0193.html">Следующий</a>
+      </nav>
+    </article>
+  </main>
+  <script src="/resources/js/core.js?v=12"></script>
+</body>
+</html>

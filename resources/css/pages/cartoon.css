@@ -225,6 +225,8 @@ body.is-reading .page { max-width: 960px; padding-bottom: calc(96px + var(--safe
 .cx-script summary { cursor: pointer; color: var(--fg); }
 .cx-script p { margin: var(--space-3) 0 0; }
 .cx-script ol { margin: var(--space-3) 0 0; padding-left: 1.4em; }
+.cx-script li b { color: var(--fg); }
+.cx-script li i { color: var(--fg-subtle); font-style: normal; }
 .cx-script .cx-note { color: var(--fg-subtle); font-size: var(--text-xs); }
 .cx-foot a:hover { color: var(--gold); }
 .cx-reader-nav {

@@ -121,6 +121,7 @@
   line-height: 1.7;
   overflow-x: auto;
 }
+.sx-ai-note code { overflow-wrap: anywhere; color: var(--fg); }
 .sx-ai-links { display: flex; flex-wrap: wrap; gap: var(--space-3) var(--space-5); }
 .sx-ai-links a { color: var(--gold); }
 .sx-ai p:last-child { margin-bottom: 0; }

@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="author" content="GoldBigDragon">
+  <meta name="description" content="감자가 &quot;그래서 어떻게 해야 세액공제 많이 받는다구요?&quot;라고 묻자, 파란 용이 &quot;우리는 카드 사용량이 절대 연봉의 25%를 넘을 수 없기 때문에 카드 공제는 사실상 무의미함. 25퍼가 넘어야 공제를 해 주는데&quot;라고 답한다. 감자는 &quot;연봉의 25% 이상을 카드로 긁으면 된다고? 메이플 ON&quot;이라며 버섯에게 카드를 내밀고, 용은 &quot;돈 째끔 공제받을려고 카드를 펑펑 쓰는 건 쪼큼...&quot;이라고 한다. 용이 &quot;님이 카드 1600만 원 쓰면 100만 원만 공제받을 수 있음. 100만 원 환급이 아니라 100만 원어치 소득공제일 거임 아마&quot;라고 설명하자 감자는 지출 1600, 공제 100을 보고 굳는다. &quot;개손해네&quot;, &quot;에바지&quot;라는 대화 뒤에 &quot;메이플 과금 전사 되는 상상했던 감자 시무룩&quot;이라는 말과 함께 감자가 시무룩해지고, 용은 &quot;직장인 유리지갑. 개손해. 청약이나 넣자...&quot;라고 한다.">
+  <meta name="theme-color" content="#101011">
+  <title>개발자 채팅방 145화 — 유리지갑 | GoldBigDragon</title>
+  <link rel="icon" href="/resources/img/favicon.ico">
+  <link rel="stylesheet" href="/resources/css/theme.css?v=8">
+  <link rel="stylesheet" href="/resources/css/pages/cartoon.css?v=6">
+  <link rel="stylesheet" href="/resources/css/pages/cartoon-episode.css?v=2">
+  <link rel="canonical" href="https://goldbigdragon.github.io/cartoon/developer/0145.html">
+  <link rel="alternate" type="text/markdown" href="/cartoon/developer/0145.md" title="Markdown version">
+  <link rel="help" type="text/plain" href="/llms.txt">
+  <link rel="prev" href="./0144.html">
+  <link rel="next" href="./0146.html">
+  <meta property="og:site_name" content="GoldBigDragon">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="개발자 채팅방 145화 — 유리지갑">
+  <meta property="og:description" content="감자가 &quot;그래서 어떻게 해야 세액공제 많이 받는다구요?&quot;라고 묻자, 파란 용이 &quot;우리는 카드 사용량이 절대 연봉의 25%를 넘을 수 없기 때문에 카드 공제는 사실상 무의미함. 25퍼가 넘어야 공제를 해 주는데&quot;라고 답한다. 감자는 &quot;연봉의 25% 이상을 카드로 긁으면 된다고? 메이플 ON&quot;이라며 버섯에게 카드를 내밀고, 용은 &quot;돈 째끔 공제받을려고 카드를 펑펑 쓰는 건 쪼큼...&quot;이라고 한다. 용이 &quot;님이 카드 1600만 원 쓰면 100만 원만 공제받을 수 있음. 100만 원 환급이 아니라 100만 원어치 소득공제일 거임 아마&quot;라고 설명하자 감자는 지출 1600, 공제 100을 보고 굳는다. &quot;개손해네&quot;, &quot;에바지&quot;라는 대화 뒤에 &quot;메이플 과금 전사 되는 상상했던 감자 시무룩&quot;이라는 말과 함께 감자가 시무룩해지고, 용은 &quot;직장인 유리지갑. 개손해. 청약이나 넣자...&quot;라고 한다.">
+  <meta property="og:url" content="https://goldbigdragon.github.io/cartoon/developer/0145.html">
+  <meta property="og:image" content="https://goldbigdragon.github.io/resources/img/cartoon/developer/kr/0145.png">
+  <meta property="og:locale" content="ko_KR">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"ComicIssue","name":"유리지갑","alternateName":["The Glass Wallet","ガラス張りの財布","透明钱包","Прозрачный кошелёк"],"issueNumber":145,"url":"https://goldbigdragon.github.io/cartoon/developer/0145.html","image":"https://goldbigdragon.github.io/resources/img/cartoon/developer/kr/0145.png","description":"감자가 \"그래서 어떻게 해야 세액공제 많이 받는다구요?\"라고 묻자, 파란 용이 \"우리는 카드 사용량이 절대 연봉의 25%를 넘을 수 없기 때문에 카드 공제는 사실상 무의미함. 25퍼가 넘어야 공제를 해 주는데\"라고 답한다. 감자는 \"연봉의 25% 이상을 카드로 긁으면 된다고? 메이플 ON\"이라며 버섯에게 카드를 내밀고, 용은 \"돈 째끔 공제받을려고 카드를 펑펑 쓰는 건 쪼큼...\"이라고 한다. 용이 \"님이 카드 1600만 원 쓰면 100만 원만 공제받을 수 있음. 100만 원 환급이 아니라 100만 원어치 소득공제일 거임 아마\"라고 설명하자 감자는 지출 1600, 공제 100을 보고 굳는다. \"개손해네\", \"에바지\"라는 대화 뒤에 \"메이플 과금 전사 되는 상상했던 감자 시무룩\"이라는 말과 함께 감자가 시무룩해지고, 용은 \"직장인 유리지갑. 개손해. 청약이나 넣자...\"라고 한다.","datePublished":"2022-09-26","inLanguage":["ko","en","ja","zh","ru"],"isPartOf":{"@type":"ComicSeries","name":"개발자 채팅방","alternateName":"Developer Chat Room","url":"https://goldbigdragon.github.io/cartoon.html?series=developer"},"author":{"@type":"Person","@id":"https://goldbigdragon.github.io/#person","name":"TaeRyong Kim","alternateName":["김태룡","GoldBigDragon"],"url":"https://goldbigdragon.github.io/"}}</script>
+</head>
+<body data-page="cartoon">
+  <button type="button" class="corner tl" id="menuBtn" aria-expanded="false"></button>
+  <button type="button" class="corner tr" id="langBtn" aria-expanded="false"></button>
+  <main class="page ce">
+    <article class="ce-lang" lang="ko">
+      <p class="eyebrow">개발자 채팅방 · 145화 · <time>2022-09-26</time></p>
+      <h1>유리지갑</h1>
+      <figure class="cx-stage"><img src="/resources/img/cartoon/developer/kr/0145.png" alt="유리지갑" width="1050" height="1485" loading="lazy" decoding="async"></figure>
+      <h2>장면 설명</h2>
+      <p>감자가 &quot;그래서 어떻게 해야 세액공제 많이 받는다구요?&quot;라고 묻자, 파란 용이 &quot;우리는 카드 사용량이 절대 연봉의 25%를 넘을 수 없기 때문에 카드 공제는 사실상 무의미함. 25퍼가 넘어야 공제를 해 주는데&quot;라고 답한다. 감자는 &quot;연봉의 25% 이상을 카드로 긁으면 된다고? 메이플 ON&quot;이라며 버섯에게 카드를 내밀고, 용은 &quot;돈 째끔 공제받을려고 카드를 펑펑 쓰는 건 쪼큼...&quot;이라고 한다. 용이 &quot;님이 카드 1600만 원 쓰면 100만 원만 공제받을 수 있음. 100만 원 환급이 아니라 100만 원어치 소득공제일 거임 아마&quot;라고 설명하자 감자는 지출 1600, 공제 100을 보고 굳는다. &quot;개손해네&quot;, &quot;에바지&quot;라는 대화 뒤에 &quot;메이플 과금 전사 되는 상상했던 감자 시무룩&quot;이라는 말과 함께 감자가 시무룩해지고, 용은 &quot;직장인 유리지갑. 개손해. 청약이나 넣자...&quot;라고 한다.</p>
+      <h2>대사</h2>
+      <ul>
+        <li><b>개발자A:</b> 그래서 어떻게 해야지 세액공제 많이 받는다구요?</li>
+        <li><b>개발자B:</b> 우리는 카드 사용량이 절대</li>
+        <li><b>개발자B:</b> 연봉의 25%를 넘을 수 없기 때문에</li>
+        <li><b>개발자B:</b> 카드 공제는 사실상 무의미함</li>
+        <li><b>개발자B:</b> 25퍼가 넘어야 공제를 해주는데</li>
+        <li><b>개발자A:</b> 연봉의 25% 이상을</li>
+        <li><b>개발자A:</b> 카드로 긁으면 된다고?</li>
+        <li><b>개발자A:</b> 메이플 ON</li>
+        <li><b>개발자B:</b> 돈 째끔 공제받을려고</li>
+        <li><b>개발자B:</b> 카드를 펑펑 쓰는건 쪼큼…</li>
+        <li><b>개발자B:</b> 님이 카드 1600만원 쓰면</li>
+        <li><b>개발자B:</b> 100만원만 공제받을수있음</li>
+        <li><b>개발자B:</b> 100만원 환급이 아니라</li>
+        <li><b>개발자B:</b> 100만원어치 소득공제일꺼임 아마</li>
+        <li><b>개발자A:</b> 개손해네</li>
+        <li><b>개발자B:</b> 에바지</li>
+        <li><b>개발자C:</b> 메이플 과금전사되는 상상했던 감자 시무룩</li>
+        <li><b>개발자B:</b> 직장인 유리지갑</li>
+        <li><b>개발자B:</b> 개손해</li>
+        <li><b>개발자B:</b> 청약이나 넣자…</li>
+      </ul>
+      <nav class="ce-nav">
+        <a class="btn" href="./0144.html">이전화</a>
+        <a class="btn primary" href="/cartoon.html?series=developer&amp;ep=145">뷰어로 보기</a>
+        <a class="btn" href="/cartoon.html?series=developer">목록</a>
+        <a class="btn" href="./0146.html">다음화</a>
+      </nav>
+    </article>
+    <article class="ce-lang" lang="en">
+      <p class="eyebrow">Developer Chat Room · Ep. 145 · <time>2022-09-26</time></p>
+      <h1>The Glass Wallet</h1>
+      <figure class="cx-stage"><img src="/resources/img/cartoon/developer/en/0145.png" alt="The Glass Wallet" width="1050" height="1611" loading="lazy" decoding="async"></figure>
+      <p class="cx-ai-note">This comic was translated with AI, so some meaning may not come across fully.</p>
+      <h2>Scene description</h2>
+      <p>The potato asks &quot;So what do I do to get a big tax deduction?&quot; and the blue dragon answers: &quot;Our card spending can never exceed 25% of our salary, so the card deduction is basically meaningless. You only get it once you pass 25%.&quot; The potato says &quot;So I just swipe more than 25% of my salary on cards? MapleStory ON,&quot; handing a card to a mushroom, and the dragon says &quot;Blowing money on cards just to get a tiny deduction is a bit...&quot; The dragon explains: &quot;If you spend 16 million won on cards, you can only deduct 1 million won. Not a 1 million won refund, but probably 1 million won worth of income deduction,&quot; and the potato freezes at &quot;Spent 1600, Deducted 100.&quot; After &quot;Total loss&quot; and &quot;That's too much,&quot; the potato sulks with the caption &quot;The potato who imagined becoming a MapleStory whale is sulking,&quot; and the dragon says &quot;Salaried workers' glass wallets. Total loss. Let's just put money into a housing subscription...&quot;</p>
+      <h2>Dialogue</h2>
+      <ul>
+        <li><b>Developer A:</b> So what do I do to get a big tax deduction?</li>
+        <li><b>Developer B:</b> Our card spending can never</li>
+        <li><b>Developer B:</b> exceed 25% of our salary,</li>
+        <li><b>Developer B:</b> so the card deduction is meaningless</li>
+        <li><b>Developer B:</b> You only get it past 25%</li>
+        <li><b>Developer A:</b> So I just swipe over 25%</li>
+        <li><b>Developer A:</b> of my salary on cards?</li>
+        <li><b>Developer A:</b> MapleStory ON</li>
+        <li><b>Developer B:</b> Blowing money on cards</li>
+        <li><b>Developer B:</b> for a tiny deduction is a bit…</li>
+        <li><b>Developer B:</b> If you spend 16M won on cards</li>
+        <li><b>Developer B:</b> you can only deduct 1M won</li>
+        <li><b>Developer B:</b> Not a 1M won refund,</li>
+        <li><b>Developer B:</b> but 1M won of income deduction, probably</li>
+        <li><b>Developer A:</b> Total loss</li>
+        <li><b>Developer B:</b> That's too much</li>
+        <li><b>Developer C:</b> Potato dreamed of whaling in Maple: sulking</li>
+        <li><b>Developer B:</b> Salaried workers' glass wallets</li>
+        <li><b>Developer B:</b> Total loss</li>
+        <li><b>Developer B:</b> Let's just do a housing subscription…</li>
+      </ul>
+      <p class="ce-note">※ &quot;Glass wallet&quot; (유리지갑) is a Korean expression for salaried workers, whose income is fully visible and taxed at the source, leaving nothing to hide. &quot;Housing subscription&quot; (주택청약) is a Korean savings account used to apply for new apartments.</p>
+      <nav class="ce-nav">
+        <a class="btn" href="./0144.html">Previous</a>
+        <a class="btn primary" href="/cartoon.html?series=developer&amp;ep=145">Open in viewer</a>
+        <a class="btn" href="/cartoon.html?series=developer">Episode list</a>
+        <a class="btn" href="./0146.html">Next</a>
+      </nav>
+    </article>
+    <article class="ce-lang" lang="ja">
+      <p class="eyebrow">開発者チャットルーム · 第145話 · <time>2022-09-26</time></p>
+      <h1>ガラス張りの財布</h1>
+      <figure class="cx-stage"><img src="/resources/img/cartoon/developer/jp/0145.png" alt="ガラス張りの財布" width="1050" height="1579" loading="lazy" decoding="async"></figure>
+      <p class="cx-ai-note">AIで翻訳しているため、意味が正しく伝わらない場合があります。</p>
+      <h2>場面説明</h2>
+      <p>ジャガイモが「で、どうすれば税額控除をたくさん受けられるんですか？」と聞くと、青いドラゴンが「僕らはカードの使用額が年収の25%を超えることは絶対ないから、カード控除は実質無意味。25%を超えて初めて控除してくれるんだけど」と答える。ジャガイモは「年収の25%以上をカードで切ればいいって？ メイプルON」とキノコにカードを差し出し、ドラゴンは「ちょっと控除を受けるためにカードをバンバン使うのはちょっと…」と言う。ドラゴンが「君がカードで1600万ウォン使っても、控除されるのは100万ウォンだけ。100万ウォン還付じゃなくて、たぶん100万ウォン分の所得控除だよ」と説明すると、ジャガイモは支出1600、控除100を見て固まる。「大損だね」「ありえない」というやり取りの後、「メイプル課金戦士になるのを想像していたジャガイモ、しょんぼり」という言葉とともにジャガイモがしょんぼりし、ドラゴンは「会社員はガラスの財布。大損。住宅請約でも申し込もう…」と言う。</p>
+      <h2>セリフ</h2>
+      <ul>
+        <li><b>開発者A:</b> で、どうすれば税額控除をたくさん受けられるの？</li>
+        <li><b>開発者B:</b> 僕らはカード使用額が絶対に</li>
+        <li><b>開発者B:</b> 年収の25%を超えないから</li>
+        <li><b>開発者B:</b> カード控除は実質無意味</li>
+        <li><b>開発者B:</b> 25%超えて初めて控除されるんだけど</li>
+        <li><b>開発者A:</b> 年収の25%以上を</li>
+        <li><b>開発者A:</b> カードで切ればいいって？</li>
+        <li><b>開発者A:</b> メイプルON</li>
+        <li><b>開発者B:</b> ちょっと控除を受けるために</li>
+        <li><b>開発者B:</b> カードをバンバン使うのはちょっと…</li>
+        <li><b>開発者B:</b> 君がカードで1600万ウォン使っても</li>
+        <li><b>開発者B:</b> 控除は100万ウォンだけ</li>
+        <li><b>開発者B:</b> 100万ウォン還付じゃなくて</li>
+        <li><b>開発者B:</b> たぶん100万ウォン分の所得控除</li>
+        <li><b>開発者A:</b> 大損だね</li>
+        <li><b>開発者B:</b> ありえない</li>
+        <li><b>開発者C:</b> メイプル課金戦士を夢見たジャガイモ、しょんぼり</li>
+        <li><b>開発者B:</b> 会社員はガラスの財布</li>
+        <li><b>開発者B:</b> 大損</li>
+        <li><b>開発者B:</b> 住宅請約でも申し込もう…</li>
+      </ul>
+      <p class="ce-note">※ 「ガラスの財布（유리지갑）」は、収入がすべて把握され源泉徴収される会社員を指す韓国の表現。「住宅請約（주택청약）」は新築マンションの分譲に申し込むための韓国の積立口座。</p>
+      <nav class="ce-nav">
+        <a class="btn" href="./0144.html">前の話</a>
+        <a class="btn primary" href="/cartoon.html?series=developer&amp;ep=145">ビューアで見る</a>
+        <a class="btn" href="/cartoon.html?series=developer">一覧</a>
+        <a class="btn" href="./0146.html">次の話</a>
+      </nav>
+    </article>
+    <article class="ce-lang" lang="zh">
+      <p class="eyebrow">开发者聊天室 · 第145话 · <time>2022-09-26</time></p>
+      <h1>透明钱包</h1>
+      <figure class="cx-stage"><img src="/resources/img/cartoon/developer/cn/0145.png" alt="透明钱包" width="1050" height="1579" loading="lazy" decoding="async"></figure>
+      <p class="cx-ai-note">本漫画由AI翻译，可能无法完整传达原意。</p>
+      <h2>场景说明</h2>
+      <p>土豆问“那到底怎么做才能多拿税额抵扣？”，蓝龙回答“我们的刷卡额绝对不可能超过年薪的25%，所以信用卡抵扣基本没意义。要超过25%才给抵扣”。土豆说“那年薪25%以上都刷卡就行了？冒险岛启动”，把卡递给蘑菇，龙说“为了抵扣那么一点点钱狂刷卡有点……”。龙解释“你刷卡1600万韩元，也只能抵扣100万韩元。不是退100万韩元，大概是100万韩元的所得扣除”，土豆看着支出1600、抵扣100愣住了。在“亏大了”“太离谱了”的对话之后，配上“幻想成为冒险岛氪金战士的土豆委屈了”，土豆垂头丧气，龙说“上班族是玻璃钱包。亏大了。还是去存住房认购吧……”。</p>
+      <h2>台词</h2>
+      <ul>
+        <li><b>开发者A:</b> 那怎么做才能多拿税额抵扣？</li>
+        <li><b>开发者B:</b> 我们的刷卡额绝对</li>
+        <li><b>开发者B:</b> 不可能超过年薪的25%</li>
+        <li><b>开发者B:</b> 所以信用卡抵扣基本没意义</li>
+        <li><b>开发者B:</b> 要超过25%才给抵扣</li>
+        <li><b>开发者A:</b> 年薪25%以上</li>
+        <li><b>开发者A:</b> 都刷卡就行了？</li>
+        <li><b>开发者A:</b> 冒险岛启动</li>
+        <li><b>开发者B:</b> 为了抵扣那么一点点</li>
+        <li><b>开发者B:</b> 狂刷卡有点……</li>
+        <li><b>开发者B:</b> 你刷卡1600万韩元</li>
+        <li><b>开发者B:</b> 也只能抵扣100万韩元</li>
+        <li><b>开发者B:</b> 不是退100万韩元</li>
+        <li><b>开发者B:</b> 大概是100万韩元的所得扣除</li>
+        <li><b>开发者A:</b> 亏大了</li>
+        <li><b>开发者B:</b> 太离谱了</li>
+        <li><b>开发者C:</b> 幻想当冒险岛氪金战士的土豆委屈了</li>
+        <li><b>开发者B:</b> 上班族是玻璃钱包</li>
+        <li><b>开发者B:</b> 亏大了</li>
+        <li><b>开发者B:</b> 还是去存住房认购吧……</li>
+      </ul>
+      <p class="ce-note">※ “玻璃钱包（유리지갑）”是韩国对上班族的说法，指收入完全透明、税款源头扣缴，无处可藏。“住房认购（주택청약）”是韩国用于申请新建公寓的储蓄账户。</p>
+      <nav class="ce-nav">
+        <a class="btn" href="./0144.html">上一话</a>
+        <a class="btn primary" href="/cartoon.html?series=developer&amp;ep=145">在阅读器中查看</a>
+        <a class="btn" href="/cartoon.html?series=developer">目录</a>
+        <a class="btn" href="./0146.html">下一话</a>
+      </nav>
+    </article>
+    <article class="ce-lang" lang="ru">
+      <p class="eyebrow">Чат разработчиков · Вып. 145 · <time>2022-09-26</time></p>
+      <h1>Прозрачный кошелёк</h1>
+      <figure class="cx-stage"><img src="/resources/img/cartoon/developer/ru/0145.png" alt="Прозрачный кошелёк" width="1050" height="1611" loading="lazy" decoding="async"></figure>
+      <p class="cx-ai-note">Комикс переведён с помощью ИИ, поэтому смысл может передаваться не полностью.</p>
+      <h2>Описание сцены</h2>
+      <p>Картофелина спрашивает: «Так что делать, чтобы получить большой налоговый вычет?», и синий дракон отвечает: «Наши траты по карте никогда не превысят 25% годовой зарплаты, так что вычет по карте фактически бесполезен. Его дают только сверх 25%». Картофелина говорит: «Значит, просто потратить по карте больше 25% зарплаты? MapleStory ON», протягивая карту грибу, а дракон: «Тратить деньги направо и налево ради крошечного вычета — это как-то…» Дракон объясняет: «Если потратишь по карте 16 млн вон, вычет будет всего 1 млн вон. Это не возврат 1 млн, а, скорее всего, налоговый вычет из дохода на 1 млн», и картофелина застывает перед «Расход 1600, вычет 100». После «Сплошной убыток» и «Это уже слишком» картофелина грустит с подписью «Картофелина, мечтавшая стать донатером в MapleStory, приуныла», а дракон: «Кошелёк офисного работника стеклянный. Сплошной убыток. Лучше вложусь в жилищную подписку…»</p>
+      <h2>Реплики</h2>
+      <ul>
+        <li><b>Разработчик A:</b> Так как получить большой налоговый вычет?</li>
+        <li><b>Разработчик B:</b> Наши траты по карте никогда</li>
+        <li><b>Разработчик B:</b> не превысят 25% зарплаты,</li>
+        <li><b>Разработчик B:</b> так что вычет по карте бесполезен</li>
+        <li><b>Разработчик B:</b> Его дают только сверх 25%</li>
+        <li><b>Разработчик A:</b> Значит, больше 25% зарплаты</li>
+        <li><b>Разработчик A:</b> просто потратить по карте?</li>
+        <li><b>Разработчик A:</b> MapleStory ON</li>
+        <li><b>Разработчик B:</b> Сорить деньгами по карте</li>
+        <li><b>Разработчик B:</b> ради копеечного вычета…</li>
+        <li><b>Разработчик B:</b> Потратишь по карте 16 млн вон —</li>
+        <li><b>Разработчик B:</b> вычет всего 1 млн вон</li>
+        <li><b>Разработчик B:</b> Не возврат 1 млн,</li>
+        <li><b>Разработчик B:</b> а вычет из дохода на 1 млн, наверное</li>
+        <li><b>Разработчик A:</b> Сплошной убыток</li>
+        <li><b>Разработчик B:</b> Это перебор</li>
+        <li><b>Разработчик C:</b> Картошка мечтала донатить — приуныла</li>
+        <li><b>Разработчик B:</b> Стеклянный кошелёк офисника</li>
+        <li><b>Разработчик B:</b> Сплошной убыток</li>
+        <li><b>Разработчик B:</b> Лучше в жилищную подписку…</li>
+      </ul>
+      <p class="ce-note">※ «Стеклянный кошелёк» (유리지갑) — корейское выражение об офисных работниках, чей доход полностью прозрачен и облагается налогом у источника. «Жилищная подписка» (주택청약) — корейский накопительный счёт для заявки на новые квартиры.</p>
+      <nav class="ce-nav">
+        <a class="btn" href="./0144.html">Предыдущий</a>
+        <a class="btn primary" href="/cartoon.html?series=developer&amp;ep=145">Открыть в просмотрщике</a>
+        <a class="btn" href="/cartoon.html?series=developer">Список</a>
+        <a class="btn" href="./0146.html">Следующий</a>
+      </nav>
+    </article>
+  </main>
+  <script src="/resources/js/core.js?v=12"></script>
+</body>
+</html>

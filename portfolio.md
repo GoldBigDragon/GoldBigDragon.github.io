@@ -45,8 +45,8 @@ Tasks (en):
 Tasks (kr):
 
 - MITRE ATT&CK 프레임워크 기반 훈련 시나리오 연구 및 개발
-- Chainlaysis Reactor 기반 암호화폐 추적
-- Chainlaysis IAPI 기반 암호화폐 추적 서비스 개발
+- Chainalysis Reactor 기반 암호화폐 추적
+- Chainalysis IAPI 기반 암호화폐 추적 서비스 개발
 - vSphere 기반 Learning Management System (LMS) 유지보수
 - Spring Boot 기반 Web Application Server (WAS) 개발
 
