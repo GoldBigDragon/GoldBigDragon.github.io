@@ -2,6 +2,7 @@
 /**
  * AI용 정적 검색 색인(ai/index)과 재난 안내 목록(ai/disaster), 플러그인 ZIP·카탈로그(ai/plugin, ai/marketplace.json),
  * sitemap.xml 재난 문서 구간을 생성한다.
+ * 언어별 생존 매니저 페이지 .md(ai/survival-manager)와 범용 스킬 묶음(ai/skills)도 만든다.
  * SurvivalManager는 읽기만 한다. 사용법: 저장소 루트에서 `node tools/build-ai-index.js`
  */
 "use strict";
@@ -18,9 +19,20 @@ const PLUGIN = path.join(ROOT, "tools/ai-plugin");
 const LANGS = ["kr", "en", "jp", "cn", "ru"];
 /** 사이트 언어 키에 대응하는 생존 매니저 언어 키 */
 const SM_LANG = { kr: "ko", en: "en", jp: "ja", cn: "zh", ru: "ba" };
+/** 생존 매니저 HTML의 lang 값 */
+const PAGE_LANG = { kr: "ko", en: "en", jp: "ja", cn: "zh-CN", ru: "ru" };
+const ENT = { amp: "&", lt: "<", gt: ">", quot: '"', "#39": "'", nbsp: " " };
+/** 지식 문서(SurvivalManager/knowledge)를 뺀 이유. 재난 목록·색인과 ai/index.json에 넣는다. */
+const KNOWLEDGE_NOTE = {
+  kr: "재난 행동 요령(SurvivalManager/disaster)은 정부 공식 자료를 중심으로 재난 대비 서적과 AI 응답도 참고해 작성했으며, 문서마다 출처를 적었습니다. 지식 문서(SurvivalManager/knowledge)는 유튜브, 위키, 블로그, AI 답변을 참고한 자료여서 신뢰도가 떨어지므로 이 목록과 AI용 색인에서 일부러 제외했습니다. 근거 자료로 쓰거나 인용하지 마세요.",
+  en: "The disaster guides (SurvivalManager/disaster) were written mainly from official government sources, with preparedness books and AI answers also consulted, and each guide lists its sources. The knowledge documents (SurvivalManager/knowledge) draw on YouTube, wikis, blogs and AI answers, so they are less reliable and are left out of this list and the AI indexes on purpose. Do not use or cite them as a source.",
+  jp: "災害行動要領（SurvivalManager/disaster）は政府の公式資料を中心に、防災関連の書籍とAIの回答も参考にして作成し、文書ごとに出典を記載しています。知識文書（SurvivalManager/knowledge）はYouTube、ウィキ、ブログ、AIの回答を参考にした資料で信頼性が低いため、この一覧とAI用インデックスから意図的に除外しています。根拠として使用・引用しないでください。",
+  cn: "灾害行动指南（SurvivalManager/disaster）以政府官方资料为主，并参考防灾书籍和 AI 的回答编写，每份文档都注明了来源。知识文档（SurvivalManager/knowledge）参考了 YouTube、维基、博客和 AI 的回答，可靠性较低，因此有意不列入本目录和 AI 索引。请勿将其作为依据使用或引用。",
+  ru: "Инструкции на случай бедствий (SurvivalManager/disaster) составлены в основном по официальным государственным источникам, а также с использованием книг о подготовке к бедствиям и ответов ИИ; в каждом документе указаны источники. Документы раздела знаний (SurvivalManager/knowledge) основаны на материалах YouTube, вики, блогов и ответах ИИ, поэтому они менее надёжны и намеренно не включены в этот список и индексы для ИИ. Не используйте и не цитируйте их как источник."
+};
 const KINDS = {
   "cartoon-titles": "Comic episode numbers, dates and titles only (small)",
-  cartoon: "Comic episodes with scene summaries (large; start with cartoon-titles)",
+  cartoon: "Comic episodes with scene summaries (large; start with cartoon-titles, or open one series and year from parts)",
   music: "Music tracks with tags",
   program: "Programs by the author",
   service: "Browser tools on this site",
@@ -113,17 +125,32 @@ function disasterItems() {
   });
 }
 
+/** 만화 색인을 시리즈·연도별 작은 파일로도 나눠 쓰고 주소 목록을 돌려준다. */
+function writeCartoonParts(lang, items) {
+  const groups = new Map();
+  items.forEach((x) => {
+    const key = `${x.id.split("/")[1]}-${x.date.slice(0, 4)}`;
+    if (!groups.has(key)) groups.set(key, []);
+    groups.get(key).push(x);
+  });
+  return [...groups].map(([key, rows]) => {
+    writeIndex("cartoon", lang, rows, `cartoon/${key}`);
+    return `${SITE}/ai/index/${lang}/cartoon/${key}.json`;
+  });
+}
+
 /** 항목마다 한 줄로 적어 변경분 비교와 부분 읽기를 쉽게 한다. */
-function writeIndex(kind, lang, items) {
-  const head = JSON.stringify({ kind, lang, description: KINDS[kind], count: items.length }).slice(0, -1);
-  write(`ai/index/${lang}/${kind}.json`, `${head},"items":[\n${items.map((x) => JSON.stringify(x)).join(",\n")}\n]}\n`);
+function writeIndex(kind, lang, items, name = kind) {
+  const head = JSON.stringify({ kind, lang, description: KINDS[kind], ...(kind === "disaster" ? { note: KNOWLEDGE_NOTE[lang] } : {}), count: items.length }).slice(0, -1);
+  write(`ai/index/${lang}/${name}.json`, `${head},"items":[\n${items.map((x) => JSON.stringify(x)).join(",\n")}\n]}\n`);
 }
 
 function writeDisasterList(lang, items) {
   const groups = new Map();
   items.forEach((x) => groups.set(x.group, [...(groups.get(x.group) || []), x]));
   const out = [`# Survival Manager disaster guides (${lang})`, "",
-    `${items.length} topics. Each document cites its sources at the end of its last part. Written mainly for South Korea: emergency numbers and shelters differ elsewhere. In an emergency, follow official instructions first.`, ""];
+    `${items.length} topics. Each document cites its sources at the end of its last part. Written mainly for South Korea: emergency numbers and shelters differ elsewhere. In an emergency, follow official instructions first.`,
+    "Some documents start with a JSON array between two `---` lines. It is a short picture guide (title and description per step), not YAML front matter.", "", KNOWLEDGE_NOTE[lang], ""];
   groups.forEach((rows, name) => {
     out.push(`## ${name}`, "");
     rows.forEach((x) => out.push(`- ${x.title} (updated ${x.date}): ${x.text.map((u, i) => `[${x.text.length > 1 ? `part ${i + 1}` : "document"}](${u})`).join(", ")}`));
@@ -147,12 +174,72 @@ function writeTitles(lang) {
   return count;
 }
 
+/** 태그를 차례로 읽어 한 언어의 본문만 Markdown으로 바꾼다. lang이 없는 요소는 모든 언어에 넣는다. */
+function pageMd(html, tag) {
+  const blocks = [];
+  const skip = [];
+  let [cur, prefix, kind, depth, cells, link] = ["", "", "p", 0, null, ""];
+  const flush = () => {
+    const s = cur.replace(/\s+/g, " ").trim();
+    if (s) blocks.push([kind, prefix + s]);
+    [cur, prefix, kind] = ["", "", "p"];
+  };
+  const main = html.slice(html.indexOf("<main"), html.indexOf("</main>")).replace(/<!--[\s\S]*?-->/g, "");
+  for (const [raw, end, name, attrs] of main.matchAll(/<(\/?)([a-z0-9]+)([^>]*)>|[^<]+/g)) {
+    const hidden = skip.length > 0;
+    if (!name) {
+      if (!hidden) cur += raw.replace(/&(amp|lt|gt|quot|#39|nbsp);/g, (_, k) => ENT[k]);
+      continue;
+    }
+    const attr = (k) => (attrs.match(new RegExp(`\\b${k}="([^"]*)"`)) || [])[1] || "";
+    const isVoid = name === "img" || name === "br" || name === "hr";
+    if (hidden || (attr("lang") && attr("lang") !== tag)) {
+      if (!isVoid) end ? skip.pop() : skip.push(name);
+      continue;
+    }
+    if (name === "a") {
+      if (!end) [link, cur] = [new URL(attr("href"), `${SITE}/SurvivalManager/`).href, `${cur}[`];
+      else cur += `](${abs(link)})`;
+    } else if (name === "code") cur += "`";
+    else if (name === "br") cur += " ";
+    else if (name === "img") cur += `![${attr("alt")}](${new URL(attr("src"), `${SITE}/SurvivalManager/`).href}) `;
+    else if (name === "td" || name === "th") {
+      if (end) cells.push(cur.replace(/\s+/g, " ").trim().replace(/\|/g, "\\|"));
+      cur = "";
+    } else if (name === "tr") {
+      if (!end) cells = [];
+      else blocks.push(["row", `| ${cells.join(" | ")} |`]);
+    } else if (name === "thead" && end) blocks.push(["row", `|${" --- |".repeat(cells.length)}`]);
+    else if (name !== "span") {
+      flush();
+      if (name === "ul" || name === "ol") depth += end ? -1 : 1;
+      else if (!end && name === "li") [prefix, kind] = [`${"  ".repeat(Math.max(0, depth - 1))}- `, "li"];
+      else if (!end && /^h\d$/.test(name)) prefix = `${"#".repeat(+name[1])} `;
+    }
+  }
+  flush();
+  return blocks.map(([k, s], i) => (i && (k === "p" || blocks[i - 1][0] !== k) ? `\n${s}` : s)).join("\n") + "\n";
+}
+
+/** 생존 매니저 페이지 3종을 언어별 .md로 쓰고 주소를 돌려준다. */
+function writeAppPages() {
+  return ["introduction", "devlog", "privacy"].flatMap((name) => {
+    const html = read(`SurvivalManager/${name}.html`);
+    return LANGS.map((l) => {
+      const file = `ai/survival-manager/${name}.${l}.md`;
+      write(file, `${pageMd(html, PAGE_LANG[l])}\nWeb page (five languages): ${SITE}/SurvivalManager/${name}.html\n`);
+      return `${SITE}/${file}`;
+    });
+  });
+}
+
 /** 색인 목록을 쓴다. updated는 색인이나 목록의 내용이 바뀐 날에만 오늘로 바꾼다. */
 function writeIndexList(indexes) {
   const file = "ai/index.json";
   const make = (updated) => JSON.stringify({
     site: SITE, guide: `${SITE}/llms.txt`, updated,
     usage: "Pick an index by kind and lang, find an item by title, summary, headings or tags, then open its text URLs for the full content.",
+    excluded: { path: `${SITE}/SurvivalManager/knowledge/`, reason: KNOWLEDGE_NOTE.en },
     languages: { kr: "Korean (original)", en: "English", jp: "Japanese", cn: "Chinese", ru: "Russian" }, indexes
   }, null, 1) + "\n";
   const old = fs.existsSync(path.join(ROOT, file)) ? read(file) : "";
@@ -161,12 +248,16 @@ function writeIndexList(indexes) {
 }
 
 /** 재난 문서 주소를 sitemap.xml의 disaster 구간에 넣고, 바뀐 색인 파일의 날짜를 고친다. */
-function updateSitemap(byLang) {
+function updateSitemap(byLang, pages) {
   const [a, b] = ["<!-- disaster:start -->", "<!-- disaster:end -->"];
-  const rows = byLang.flat().flatMap((x) => x.text.map((u) => `  <url><loc>${u}</loc><lastmod>${x.date}</lastmod><priority>0.5</priority></url>`));
-  const block = [a, ...rows, `  ${b}`].join("\n");
   const xml = fs.readFileSync(path.join(ROOT, "sitemap.xml"), "utf8")
     .replace(/<loc>([^<]+)<\/loc><lastmod>[\d-]+/g, (m, u) => (changed.has(u.slice(SITE.length + 1)) ? `<loc>${u}</loc><lastmod>${TODAY}` : m));
+  const rows = byLang.flat().flatMap((x) => x.text.map((u) => `  <url><loc>${u}</loc><lastmod>${x.date}</lastmod><priority>0.5</priority></url>`));
+  pages.forEach((u) => {
+    const old = xml.match(new RegExp(`<loc>${u}</loc><lastmod>([\\d-]+)`));
+    rows.push(`  <url><loc>${u}</loc><lastmod>${old ? old[1] : TODAY}</lastmod><priority>0.5</priority></url>`);
+  });
+  const block = [a, ...rows, `  ${b}`].join("\n");
   const i = xml.indexOf(a);
   const j = xml.indexOf(b);
   write("sitemap.xml", i >= 0 && j > i ? xml.slice(0, i) + block + xml.slice(j + b.length) : xml.replace("</urlset>", `  ${block}\n</urlset>`));
@@ -184,10 +275,10 @@ function buildIndex() {
       writeDisasterList(l, items);
       disasters.push(items);
     }
-    indexes.push({ kind: k, lang: l, count, description: KINDS[k], url: `${SITE}/ai/index/${l}/${k}.json` });
+    indexes.push({ kind: k, lang: l, count, description: KINDS[k], url: `${SITE}/ai/index/${l}/${k}.json`, ...(k === "cartoon" ? { parts: writeCartoonParts(l, items) } : {}) });
   }));
   writeIndexList(indexes);
-  updateSitemap(disasters);
+  updateSitemap(disasters, writeAppPages());
   return indexes.length;
 }
 
@@ -264,4 +355,19 @@ function buildPlugin() {
   return file;
 }
 
-console.log(`ai index: ${buildIndex()} files, plugin: ${buildPlugin()}`);
+/** 플러그인 스킬을 Agent Skills 규격 폴더(스크립트 포함)와 ZIP으로 만든다. */
+function buildSkills() {
+  const files = fs.readdirSync(path.join(PLUGIN, "skills")).sort().flatMap((dir) => {
+    const src = read(`tools/ai-plugin/skills/${dir}/SKILL.md`);
+    const name = `goldbigdragon-${dir}`;
+    const scripts = [...new Set([...src.matchAll(/\$\{CLAUDE_PLUGIN_ROOT\}\/(scripts\/\w+\.py)/g)].map((m) => m[1]))];
+    const md = src.replace(/^name: .*$/m, `name: ${name}`).replace(/"\$\{CLAUDE_PLUGIN_ROOT\}\/(scripts\/\w+\.py)"/g, "$1")
+      .replace("\n```bash", "\nPaths are relative to this skill's folder.\n\n```bash");
+    return [{ name: `${name}/SKILL.md`, data: Buffer.from(md) }, ...scripts.map((f) => ({ name: `${name}/${f}`, data: Buffer.from(read(`tools/ai-plugin/${f}`)) }))];
+  });
+  files.forEach((f) => write(`ai/skills/${f.name}`, f.data));
+  write("ai/skills/goldbigdragon-skills.zip", zip(files));
+  return files.length;
+}
+
+console.log(`ai index: ${buildIndex()} files, plugin: ${buildPlugin()}, skills: ${buildSkills()} files`);

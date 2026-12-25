@@ -1,6 +1,9 @@
 # Survival Manager disaster guides (jp)
 
 41 topics. Each document cites its sources at the end of its last part. Written mainly for South Korea: emergency numbers and shelters differ elsewhere. In an emergency, follow official instructions first.
+Some documents start with a JSON array between two `---` lines. It is a short picture guide (title and description per step), not YAML front matter.
+
+災害行動要領（SurvivalManager/disaster）は政府の公式資料を中心に、防災関連の書籍とAIの回答も参考にして作成し、文書ごとに出典を記載しています。知識文書（SurvivalManager/knowledge）はYouTube、ウィキ、ブログ、AIの回答を参考にした資料で信頼性が低いため、この一覧とAI用インデックスから意図的に除外しています。根拠として使用・引用しないでください。
 
 ## 戦争
 

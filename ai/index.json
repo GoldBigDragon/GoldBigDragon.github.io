@@ -3,6 +3,10 @@
  "guide": "https://goldbigdragon.github.io/llms.txt",
  "updated": "2026-12-25",
  "usage": "Pick an index by kind and lang, find an item by title, summary, headings or tags, then open its text URLs for the full content.",
+ "excluded": {
+  "path": "https://goldbigdragon.github.io/SurvivalManager/knowledge/",
+  "reason": "The disaster guides (SurvivalManager/disaster) were written mainly from official government sources, with preparedness books and AI answers also consulted, and each guide lists its sources. The knowledge documents (SurvivalManager/knowledge) draw on YouTube, wikis, blogs and AI answers, so they are less reliable and are left out of this list and the AI indexes on purpose. Do not use or cite them as a source."
+ },
  "languages": {
   "kr": "Korean (original)",
   "en": "English",
@@ -22,8 +26,24 @@
    "kind": "cartoon",
    "lang": "kr",
    "count": 708,
-   "description": "Comic episodes with scene summaries (large; start with cartoon-titles)",
-   "url": "https://goldbigdragon.github.io/ai/index/kr/cartoon.json"
+   "description": "Comic episodes with scene summaries (large; start with cartoon-titles, or open one series and year from parts)",
+   "url": "https://goldbigdragon.github.io/ai/index/kr/cartoon.json",
+   "parts": [
+    "https://goldbigdragon.github.io/ai/index/kr/cartoon/developer-2021.json",
+    "https://goldbigdragon.github.io/ai/index/kr/cartoon/developer-2022.json",
+    "https://goldbigdragon.github.io/ai/index/kr/cartoon/developer-2023.json",
+    "https://goldbigdragon.github.io/ai/index/kr/cartoon/developer-2024.json",
+    "https://goldbigdragon.github.io/ai/index/kr/cartoon/developer-2025.json",
+    "https://goldbigdragon.github.io/ai/index/kr/cartoon/gameplay-2022.json",
+    "https://goldbigdragon.github.io/ai/index/kr/cartoon/gameplay-2023.json",
+    "https://goldbigdragon.github.io/ai/index/kr/cartoon/gameplay-2024.json",
+    "https://goldbigdragon.github.io/ai/index/kr/cartoon/daily-2021.json",
+    "https://goldbigdragon.github.io/ai/index/kr/cartoon/daily-2022.json",
+    "https://goldbigdragon.github.io/ai/index/kr/cartoon/daily-2023.json",
+    "https://goldbigdragon.github.io/ai/index/kr/cartoon/daily-2024.json",
+    "https://goldbigdragon.github.io/ai/index/kr/cartoon/daily-2025.json",
+    "https://goldbigdragon.github.io/ai/index/kr/cartoon/daily-2026.json"
+   ]
   },
   {
    "kind": "music",
@@ -64,8 +84,24 @@
    "kind": "cartoon",
    "lang": "en",
    "count": 708,
-   "description": "Comic episodes with scene summaries (large; start with cartoon-titles)",
-   "url": "https://goldbigdragon.github.io/ai/index/en/cartoon.json"
+   "description": "Comic episodes with scene summaries (large; start with cartoon-titles, or open one series and year from parts)",
+   "url": "https://goldbigdragon.github.io/ai/index/en/cartoon.json",
+   "parts": [
+    "https://goldbigdragon.github.io/ai/index/en/cartoon/developer-2021.json",
+    "https://goldbigdragon.github.io/ai/index/en/cartoon/developer-2022.json",
+    "https://goldbigdragon.github.io/ai/index/en/cartoon/developer-2023.json",
+    "https://goldbigdragon.github.io/ai/index/en/cartoon/developer-2024.json",
+    "https://goldbigdragon.github.io/ai/index/en/cartoon/developer-2025.json",
+    "https://goldbigdragon.github.io/ai/index/en/cartoon/gameplay-2022.json",
+    "https://goldbigdragon.github.io/ai/index/en/cartoon/gameplay-2023.json",
+    "https://goldbigdragon.github.io/ai/index/en/cartoon/gameplay-2024.json",
+    "https://goldbigdragon.github.io/ai/index/en/cartoon/daily-2021.json",
+    "https://goldbigdragon.github.io/ai/index/en/cartoon/daily-2022.json",
+    "https://goldbigdragon.github.io/ai/index/en/cartoon/daily-2023.json",
+    "https://goldbigdragon.github.io/ai/index/en/cartoon/daily-2024.json",
+    "https://goldbigdragon.github.io/ai/index/en/cartoon/daily-2025.json",
+    "https://goldbigdragon.github.io/ai/index/en/cartoon/daily-2026.json"
+   ]
   },
   {
    "kind": "music",
@@ -106,8 +142,24 @@
    "kind": "cartoon",
    "lang": "jp",
    "count": 708,
-   "description": "Comic episodes with scene summaries (large; start with cartoon-titles)",
-   "url": "https://goldbigdragon.github.io/ai/index/jp/cartoon.json"
+   "description": "Comic episodes with scene summaries (large; start with cartoon-titles, or open one series and year from parts)",
+   "url": "https://goldbigdragon.github.io/ai/index/jp/cartoon.json",
+   "parts": [
+    "https://goldbigdragon.github.io/ai/index/jp/cartoon/developer-2021.json",
+    "https://goldbigdragon.github.io/ai/index/jp/cartoon/developer-2022.json",
+    "https://goldbigdragon.github.io/ai/index/jp/cartoon/developer-2023.json",
+    "https://goldbigdragon.github.io/ai/index/jp/cartoon/developer-2024.json",
+    "https://goldbigdragon.github.io/ai/index/jp/cartoon/developer-2025.json",
+    "https://goldbigdragon.github.io/ai/index/jp/cartoon/gameplay-2022.json",
+    "https://goldbigdragon.github.io/ai/index/jp/cartoon/gameplay-2023.json",
+    "https://goldbigdragon.github.io/ai/index/jp/cartoon/gameplay-2024.json",
+    "https://goldbigdragon.github.io/ai/index/jp/cartoon/daily-2021.json",
+    "https://goldbigdragon.github.io/ai/index/jp/cartoon/daily-2022.json",
+    "https://goldbigdragon.github.io/ai/index/jp/cartoon/daily-2023.json",
+    "https://goldbigdragon.github.io/ai/index/jp/cartoon/daily-2024.json",
+    "https://goldbigdragon.github.io/ai/index/jp/cartoon/daily-2025.json",
+    "https://goldbigdragon.github.io/ai/index/jp/cartoon/daily-2026.json"
+   ]
   },
   {
    "kind": "music",
@@ -148,8 +200,24 @@
    "kind": "cartoon",
    "lang": "cn",
    "count": 708,
-   "description": "Comic episodes with scene summaries (large; start with cartoon-titles)",
-   "url": "https://goldbigdragon.github.io/ai/index/cn/cartoon.json"
+   "description": "Comic episodes with scene summaries (large; start with cartoon-titles, or open one series and year from parts)",
+   "url": "https://goldbigdragon.github.io/ai/index/cn/cartoon.json",
+   "parts": [
+    "https://goldbigdragon.github.io/ai/index/cn/cartoon/developer-2021.json",
+    "https://goldbigdragon.github.io/ai/index/cn/cartoon/developer-2022.json",
+    "https://goldbigdragon.github.io/ai/index/cn/cartoon/developer-2023.json",
+    "https://goldbigdragon.github.io/ai/index/cn/cartoon/developer-2024.json",
+    "https://goldbigdragon.github.io/ai/index/cn/cartoon/developer-2025.json",
+    "https://goldbigdragon.github.io/ai/index/cn/cartoon/gameplay-2022.json",
+    "https://goldbigdragon.github.io/ai/index/cn/cartoon/gameplay-2023.json",
+    "https://goldbigdragon.github.io/ai/index/cn/cartoon/gameplay-2024.json",
+    "https://goldbigdragon.github.io/ai/index/cn/cartoon/daily-2021.json",
+    "https://goldbigdragon.github.io/ai/index/cn/cartoon/daily-2022.json",
+    "https://goldbigdragon.github.io/ai/index/cn/cartoon/daily-2023.json",
+    "https://goldbigdragon.github.io/ai/index/cn/cartoon/daily-2024.json",
+    "https://goldbigdragon.github.io/ai/index/cn/cartoon/daily-2025.json",
+    "https://goldbigdragon.github.io/ai/index/cn/cartoon/daily-2026.json"
+   ]
   },
   {
    "kind": "music",
@@ -190,8 +258,24 @@
    "kind": "cartoon",
    "lang": "ru",
    "count": 708,
-   "description": "Comic episodes with scene summaries (large; start with cartoon-titles)",
-   "url": "https://goldbigdragon.github.io/ai/index/ru/cartoon.json"
+   "description": "Comic episodes with scene summaries (large; start with cartoon-titles, or open one series and year from parts)",
+   "url": "https://goldbigdragon.github.io/ai/index/ru/cartoon.json",
+   "parts": [
+    "https://goldbigdragon.github.io/ai/index/ru/cartoon/developer-2021.json",
+    "https://goldbigdragon.github.io/ai/index/ru/cartoon/developer-2022.json",
+    "https://goldbigdragon.github.io/ai/index/ru/cartoon/developer-2023.json",
+    "https://goldbigdragon.github.io/ai/index/ru/cartoon/developer-2024.json",
+    "https://goldbigdragon.github.io/ai/index/ru/cartoon/developer-2025.json",
+    "https://goldbigdragon.github.io/ai/index/ru/cartoon/gameplay-2022.json",
+    "https://goldbigdragon.github.io/ai/index/ru/cartoon/gameplay-2023.json",
+    "https://goldbigdragon.github.io/ai/index/ru/cartoon/gameplay-2024.json",
+    "https://goldbigdragon.github.io/ai/index/ru/cartoon/daily-2021.json",
+    "https://goldbigdragon.github.io/ai/index/ru/cartoon/daily-2022.json",
+    "https://goldbigdragon.github.io/ai/index/ru/cartoon/daily-2023.json",
+    "https://goldbigdragon.github.io/ai/index/ru/cartoon/daily-2024.json",
+    "https://goldbigdragon.github.io/ai/index/ru/cartoon/daily-2025.json",
+    "https://goldbigdragon.github.io/ai/index/ru/cartoon/daily-2026.json"
+   ]
   },
   {
    "kind": "music",

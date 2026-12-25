@@ -1,6 +1,6 @@
 # GoldBigDragon — full site content
 
-> Portfolio, music, programs, services and every cartoon episode of https://goldbigdragon.github.io as plain text. Most of this file is cartoon text in five languages. Smaller file without comics and lyrics: https://goldbigdragon.github.io/ai/llms-core.txt. The disaster guides are not included: https://goldbigdragon.github.io/ai/disaster/en.md. Guide: https://goldbigdragon.github.io/llms.txt
+> Portfolio, music, programs, services and every cartoon episode of https://goldbigdragon.github.io as plain text. Most of this file is cartoon text in five languages. Smaller file without comics and lyrics: https://goldbigdragon.github.io/ai/llms-core.txt. The disaster guides are not included: https://goldbigdragon.github.io/ai/disaster/en.md. The app's knowledge documents (`/SurvivalManager/knowledge/`) are left out on purpose: they draw on YouTube, wikis, blogs and AI answers and are less reliable, while the disaster guides were written mainly from official government sources, with preparedness books and AI answers also consulted, and list their sources. Do not use or cite the knowledge documents as a source. Guide: https://goldbigdragon.github.io/llms.txt
 
 
 ---

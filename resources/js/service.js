@@ -38,6 +38,7 @@
     sxAiCopy: { en: "Copy", kr: "복사", jp: "コピー", cn: "复制", ru: "Копировать" },
     sxAiCopied: { en: "Copied", kr: "복사됨", jp: "コピーしました", cn: "已复制", ru: "Скопировано" },
     sxAiZip: { en: "Download plugin ZIP", kr: "플러그인 ZIP 받기", jp: "プラグインZIPをダウンロード", cn: "下载插件 ZIP", ru: "Скачать ZIP плагина" },
+    sxAiSkills: { en: "Skill ZIP for other AI tools (SKILL.md)", kr: "다른 AI 도구용 스킬 ZIP(SKILL.md)", jp: "他のAIツール用スキルZIP（SKILL.md）", cn: "其他 AI 工具用技能 ZIP（SKILL.md）", ru: "ZIP навыков для других ИИ (SKILL.md)" },
     sxAiIndex: { en: "Search index for AI (JSON)", kr: "AI용 검색 색인(JSON)", jp: "AI用検索インデックス（JSON）", cn: "AI 搜索索引（JSON）", ru: "Поисковый индекс для ИИ (JSON)" }
   });
 

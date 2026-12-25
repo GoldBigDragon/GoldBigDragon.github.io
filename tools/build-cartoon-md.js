@@ -205,12 +205,13 @@ function episodeHtml(series, i, sc) {
     '  <meta name="theme-color" content="#101011">',
     `  <title>${html(title)} | GoldBigDragon</title>`,
     '  <link rel="icon" href="/resources/img/favicon.ico">',
-    '  <link rel="stylesheet" href="/resources/css/theme.css?v=8">',
+    '  <link rel="stylesheet" href="/resources/css/theme.css?v=9">',
     '  <link rel="stylesheet" href="/resources/css/pages/cartoon.css?v=6">',
     '  <link rel="stylesheet" href="/resources/css/pages/cartoon-episode.css?v=2">',
     `  <link rel="canonical" href="${url}">`,
-    `  <link rel="alternate" type="text/markdown" href="/cartoon/${u}/${num(n)}.md" title="Markdown version">`,
-    '  <link rel="help" type="text/plain" href="/llms.txt">'
+    `  <link rel="alternate" type="text/markdown" href="/cartoon/${u}/${num(n)}.md" title="Markdown version (five languages)">`,
+    ...LANGS.map(([l]) => `  <link rel="alternate" type="text/markdown" hreflang="${LABEL[l].tag}" href="/cartoon/${u}/${l}/${num(n)}.md">`),
+    '  <link rel="describedby" type="text/plain" href="/llms.txt">'
   ];
   if (i > 0) out.push(`  <link rel="prev" href="./${num(n - 1)}.html">`);
   if (n < total) out.push(`  <link rel="next" href="./${num(n + 1)}.html">`);
@@ -244,7 +245,7 @@ function episodeHtml(series, i, sc) {
     if (n < total) out.push(`        <a class="btn" href="./${num(n + 1)}.html">${L.next}</a>`);
     out.push("      </nav>", "    </article>");
   });
-  out.push("  </main>", '  <script src="/resources/js/core.js?v=12"></script>', "</body>", "</html>");
+  out.push("  </main>", '  <script src="/resources/js/core.js?v=13"></script>', "</body>", "</html>");
   return out.join("\n") + "\n";
 }
 

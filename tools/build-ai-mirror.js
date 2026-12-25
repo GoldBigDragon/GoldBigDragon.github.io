@@ -220,7 +220,7 @@ function serviceMd() {
 /** 모든 미러를 한 파일로 합친다(만화 화별 미러의 이미지 목록은 뺀다). */
 function fullTxt(mds) {
   const parts = [
-    `# GoldBigDragon — full site content\n\n> Portfolio, music, programs, services and every cartoon episode of ${SITE} as plain text. Most of this file is cartoon text in five languages. Smaller file without comics and lyrics: ${SITE}/ai/llms-core.txt. The disaster guides are not included: ${SITE}/ai/disaster/en.md. Guide: ${SITE}/llms.txt\n`,
+    `# GoldBigDragon — full site content\n\n> Portfolio, music, programs, services and every cartoon episode of ${SITE} as plain text. Most of this file is cartoon text in five languages. Smaller file without comics and lyrics: ${SITE}/ai/llms-core.txt. The disaster guides are not included: ${SITE}/ai/disaster/en.md. The app's knowledge documents (\`/SurvivalManager/knowledge/\`) are left out on purpose: they draw on YouTube, wikis, blogs and AI answers and are less reliable, while the disaster guides were written mainly from official government sources, with preparedness books and AI answers also consulted, and list their sources. Do not use or cite the knowledge documents as a source. Guide: ${SITE}/llms.txt\n`,
     ...mds
   ];
   parts.push(read("cartoon/index.md"));
@@ -241,7 +241,7 @@ function coreTxt() {
     `# GoldBigDragon — core site content\n\n> Portfolio, programs, services, music (without lyrics) and the cartoon series list of ${SITE}. Guide: ${SITE}/llms.txt\n`,
     portfolioMd(), programMd(), serviceMd(), musicMd(false),
     `# Cartoon — GoldBigDragon\n\n${cartoons.map((s) => `- [${both(s.title)}](${SITE}/cartoon/${encodeURIComponent(s.uid)}/index.md): ${s.pages.length} episodes`).join("\n")}\n`,
-    `# Disaster guides — Survival Manager\n\nAction guides with cited sources. Document lists: ${LANGS.map(([l, name]) => `[${name}](${SITE}/ai/disaster/${l}.md)`).join(", ")}\n`
+    `# Disaster guides — Survival Manager\n\nAction guides with cited sources. The app's knowledge documents (\`/SurvivalManager/knowledge/\`) are left out on purpose: they draw on YouTube, wikis, blogs and AI answers and are less reliable, while the disaster guides were written mainly from official government sources, with preparedness books and AI answers also consulted, and list their sources. Do not use or cite the knowledge documents as a source.\n\nDocument lists: ${LANGS.map(([l, name]) => `[${name}](${SITE}/ai/disaster/${l}.md)`).join(", ")}\n`
   ].join("\n\n---\n\n");
 }
 
@@ -401,8 +401,7 @@ function headBlock(p) {
     ...(p.query ? [] : [`  <link rel="canonical" id="canonical" href="${url}">`]),
     `  <link rel="alternate" id="mdMirror" type="text/markdown" href="${p.md}" title="Markdown version">`,
     ...(p.feed ? [`  <link rel="alternate" type="application/atom+xml" href="/cartoon/feed.xml" title="GoldBigDragon Cartoon (Atom)">`] : []),
-    `  <link rel="alternate" type="text/plain" href="/llms.txt" title="llms.txt - AI-readable site guide">`,
-    `  <link rel="help" type="text/plain" href="/llms.txt">`,
+    `  <link rel="describedby" type="text/plain" href="/llms.txt" title="llms.txt - AI-readable site guide">`,
     `  <link rel="sitemap" type="application/xml" href="/sitemap.xml" title="Sitemap">`,
     `  <meta property="og:site_name" content="GoldBigDragon">`,
     `  <meta property="og:type" content="${p.type}">`,
@@ -491,6 +490,8 @@ function updateLlms(coreBytes) {
 function main() {
   const mds = [["portfolio.md", portfolioMd()], ["music.md", musicMd()], ["program.md", programMd()], ["service.md", serviceMd()]];
   mds.forEach(([f, s]) => write(f, s));
+  // 파일명이 없는 홈 주소의 Markdown 관례 경로(llms.txt 규격)
+  write("index.md", mds[0][1]);
   const full = fullTxt(mds.map((x) => x[1]));
   write("llms-full.txt", full);
   fullSize = `about ${Math.max(1, Math.round(Buffer.byteLength(full) / 1e6))} MB`;

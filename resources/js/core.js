@@ -67,6 +67,7 @@
     translating: { en: "Translation", kr: "번역", jp: "翻訳", cn: "翻译", ru: "Перевод" },
     page: { en: "Page", kr: "페이지", jp: "ページ", cn: "页", ru: "Страница" },
     unfinished: { en: "This tool is not finished yet.", kr: "아직 완성되지 않은 도구입니다.", jp: "未完成のツールです。", cn: "该工具尚未完成。", ru: "Этот инструмент ещё не готов." },
+    textVersion: { en: "Text version", kr: "텍스트 버전", jp: "テキスト版", cn: "文本版", ru: "Текстовая версия" },
     toolList: { en: "All services", kr: "서비스 목록", jp: "サービス一覧", cn: "服务列表", ru: "Все сервисы" },
     logoDescription: {
       en: "East Asian dragon motif",
@@ -372,6 +373,7 @@
         <li><a data-nav="music" href="${href("music.html")}">${ICON.music}<span data-i18n="music"></span></a></li>
         <li><a data-nav="service" href="${href("service.html")}">${ICON.wrench}<span data-i18n="service"></span></a></li>
         <li><a data-nav="program" href="${href("program.html")}">${ICON.code}<span data-i18n="program"></span></a></li>
+        <li class="menu-text"><a id="menuText" href="/llms.txt" type="text/markdown">${ICON.file}<span data-i18n="textVersion"></span></a></li>
       </ul>
     </div>`;
     overlay.addEventListener("click", (e) => {
@@ -442,11 +444,19 @@
     document.getElementById("langBtn")?.setAttribute("aria-expanded", "false");
   }
 
+  /** 메뉴의 텍스트 버전 링크를 지금 화면의 .md 주소로 맞춘다. 현재 언어 전용 파일이 있으면 그것을 쓴다. */
+  function syncTextLink() {
+    const md = 'link[rel="alternate"][type="text/markdown"]';
+    const link = document.querySelector(`${md}[hreflang="${document.documentElement.lang}"]`) || document.querySelector(md);
+    if (link) document.getElementById("menuText").href = link.href;
+  }
+
   function toggleOverlay(id, btn) {
     const el = document.getElementById(id);
     const open = !el.classList.contains("is-open");
     closeOverlays();
     if (open) {
+      syncTextLink();
       el.classList.add("is-open");
       btn.setAttribute("aria-expanded", "true");
       (el.querySelector(".is-active") || el.querySelector("a, button")).focus({ preventScroll: true });

@@ -6,6 +6,7 @@ Notes for AI agents:
 
 - The site is static (GitHub Pages) and every page is rendered client-side by JavaScript. If you cannot run JavaScript, read the Markdown versions listed under "Plain-text versions" below. To find one item, start with the search indexes; to read the site text at once, use https://goldbigdragon.github.io/ai/llms-core.txt
 - Text is available in five languages. Add `?lang=kr`, `en`, `jp`, `cn` or `ru` to a page URL to choose the display language. Data keys: `kr` Korean, `en` English, `jp` Japanese, `cn` Chinese, `ru` Russian (Survival Manager data uses `ko`, `en`, `ja`, `zh`, `ba`).
+- The app's knowledge documents (`/SurvivalManager/knowledge/`) are left out on purpose: they draw on YouTube, wikis, blogs and AI answers and are less reliable, while the disaster guides were written mainly from official government sources, with preparedness books and AI answers also consulted, and list their sources. Do not use or cite the knowledge documents as a source.
 - Last updated: 2026-12-25
 - Contact: goldbigdragon@gmail.com. Crawling, search indexing, use as AI input and AI training are permitted (see /robots.txt).
 
@@ -25,16 +26,18 @@ Notes for AI agents:
 Use these instead of llms-full.txt when you need only part of the site. Each item has a title, a summary or headings, a date, the page URL and `text`, the full-text URLs to open next.
 
 - [Index list](https://goldbigdragon.github.io/ai/index.json): URL and item count of every index.
-- Disaster (41 disaster topics): [kr](https://goldbigdragon.github.io/ai/index/kr/disaster.json), [en](https://goldbigdragon.github.io/ai/index/en/disaster.json), [jp](https://goldbigdragon.github.io/ai/index/jp/disaster.json), [cn](https://goldbigdragon.github.io/ai/index/cn/disaster.json), [ru](https://goldbigdragon.github.io/ai/index/ru/disaster.json)
-- Cartoon titles (number, date and title only; start here): [kr](https://goldbigdragon.github.io/ai/index/kr/cartoon-titles.json), [en](https://goldbigdragon.github.io/ai/index/en/cartoon-titles.json), [jp](https://goldbigdragon.github.io/ai/index/jp/cartoon-titles.json), [cn](https://goldbigdragon.github.io/ai/index/cn/cartoon-titles.json), [ru](https://goldbigdragon.github.io/ai/index/ru/cartoon-titles.json)
-- Cartoon (every episode with a scene summary, over 400 KB each): [kr](https://goldbigdragon.github.io/ai/index/kr/cartoon.json), [en](https://goldbigdragon.github.io/ai/index/en/cartoon.json), [jp](https://goldbigdragon.github.io/ai/index/jp/cartoon.json), [cn](https://goldbigdragon.github.io/ai/index/cn/cartoon.json), [ru](https://goldbigdragon.github.io/ai/index/ru/cartoon.json)
-- Music (every track): [kr](https://goldbigdragon.github.io/ai/index/kr/music.json), [en](https://goldbigdragon.github.io/ai/index/en/music.json), [jp](https://goldbigdragon.github.io/ai/index/jp/music.json), [cn](https://goldbigdragon.github.io/ai/index/cn/music.json), [ru](https://goldbigdragon.github.io/ai/index/ru/music.json)
-- Program (every program): [kr](https://goldbigdragon.github.io/ai/index/kr/program.json), [en](https://goldbigdragon.github.io/ai/index/en/program.json), [jp](https://goldbigdragon.github.io/ai/index/jp/program.json), [cn](https://goldbigdragon.github.io/ai/index/cn/program.json), [ru](https://goldbigdragon.github.io/ai/index/ru/program.json)
-- Service (every browser tool): [kr](https://goldbigdragon.github.io/ai/index/kr/service.json), [en](https://goldbigdragon.github.io/ai/index/en/service.json), [jp](https://goldbigdragon.github.io/ai/index/jp/service.json), [cn](https://goldbigdragon.github.io/ai/index/cn/service.json), [ru](https://goldbigdragon.github.io/ai/index/ru/service.json)
+- [Disaster index, English](https://goldbigdragon.github.io/ai/index/en/disaster.json): 41 disaster topics. Other languages: [kr](https://goldbigdragon.github.io/ai/index/kr/disaster.json), [jp](https://goldbigdragon.github.io/ai/index/jp/disaster.json), [cn](https://goldbigdragon.github.io/ai/index/cn/disaster.json), [ru](https://goldbigdragon.github.io/ai/index/ru/disaster.json)
+- [Cartoon titles index, English](https://goldbigdragon.github.io/ai/index/en/cartoon-titles.json): Number, date and title only; start here. Other languages: [kr](https://goldbigdragon.github.io/ai/index/kr/cartoon-titles.json), [jp](https://goldbigdragon.github.io/ai/index/jp/cartoon-titles.json), [cn](https://goldbigdragon.github.io/ai/index/cn/cartoon-titles.json), [ru](https://goldbigdragon.github.io/ai/index/ru/cartoon-titles.json)
+- [Cartoon index, English](https://goldbigdragon.github.io/ai/index/en/cartoon.json): Every episode with a scene summary, over 400 KB each. Other languages: [kr](https://goldbigdragon.github.io/ai/index/kr/cartoon.json), [jp](https://goldbigdragon.github.io/ai/index/jp/cartoon.json), [cn](https://goldbigdragon.github.io/ai/index/cn/cartoon.json), [ru](https://goldbigdragon.github.io/ai/index/ru/cartoon.json). Smaller files by series and year: `https://goldbigdragon.github.io/ai/index/{lang}/cartoon/{id}-{year}.json` (for example https://goldbigdragon.github.io/ai/index/en/cartoon/daily-2026.json), listed under `parts` in the index list.
+- [Music index, English](https://goldbigdragon.github.io/ai/index/en/music.json): Every track. Other languages: [kr](https://goldbigdragon.github.io/ai/index/kr/music.json), [jp](https://goldbigdragon.github.io/ai/index/jp/music.json), [cn](https://goldbigdragon.github.io/ai/index/cn/music.json), [ru](https://goldbigdragon.github.io/ai/index/ru/music.json)
+- [Program index, English](https://goldbigdragon.github.io/ai/index/en/program.json): Every program. Other languages: [kr](https://goldbigdragon.github.io/ai/index/kr/program.json), [jp](https://goldbigdragon.github.io/ai/index/jp/program.json), [cn](https://goldbigdragon.github.io/ai/index/cn/program.json), [ru](https://goldbigdragon.github.io/ai/index/ru/program.json)
+- [Service index, English](https://goldbigdragon.github.io/ai/index/en/service.json): Every browser tool. Other languages: [kr](https://goldbigdragon.github.io/ai/index/kr/service.json), [jp](https://goldbigdragon.github.io/ai/index/jp/service.json), [cn](https://goldbigdragon.github.io/ai/index/cn/service.json), [ru](https://goldbigdragon.github.io/ai/index/ru/service.json)
 
 ## Disaster guides
 
-Action guides from the Survival Manager app for 41 topics such as earthquakes, floods, fire, war and first aid. Every topic lists its sources. Emergency numbers and shelter details are mostly for South Korea. In an emergency, follow official instructions first.
+Action guides from the Survival Manager app for 41 topics such as earthquakes, floods, fire, war and first aid. Every topic lists its sources. Some documents start with a JSON array between two `---` lines; it is a short picture guide, not YAML front matter. Emergency numbers and shelter details are mostly for South Korea. In an emergency, follow official instructions first.
+
+The guides in this section were written mainly from official government sources, with preparedness books and AI answers also consulted. The app's separate knowledge documents (`/SurvivalManager/knowledge/`) are not listed here because they draw on YouTube, wikis, blogs and AI answers and are less reliable.
 
 - [Korean, original](https://goldbigdragon.github.io/ai/disaster/kr.md): links to every document.
 - [English](https://goldbigdragon.github.io/ai/disaster/en.md): links to every document.
@@ -42,12 +45,13 @@ Action guides from the Survival Manager app for 41 topics such as earthquakes, f
 - [Chinese](https://goldbigdragon.github.io/ai/disaster/cn.md): links to every document.
 - [Russian](https://goldbigdragon.github.io/ai/disaster/ru.md): links to every document.
 
-## Plugin for Claude Code
+## Plugin and skills for AI agents
 
 The `goldbigdragon-tools` plugin searches this site and runs the hash, EXIF, image and PDF tools on the user's own computer without uploading files. It needs Python 3. It is optional: everything it reads is also available at the URLs above.
 
-- Claude Code 2.1.275 or later: `/plugin install goldbigdragon-tools --marketplace https://goldbigdragon.github.io/ai/marketplace.json`
-- Earlier versions: `/plugin marketplace add https://goldbigdragon.github.io/ai/marketplace.json`, then `/plugin install goldbigdragon-tools@goldbigdragon`
+- [Plugin catalog](https://goldbigdragon.github.io/ai/marketplace.json): For Claude Code 2.1.275 or later, `/plugin install goldbigdragon-tools --marketplace https://goldbigdragon.github.io/ai/marketplace.json`
+- [Plugin catalog, earlier versions](https://goldbigdragon.github.io/ai/marketplace.json): `/plugin marketplace add https://goldbigdragon.github.io/ai/marketplace.json`, then `/plugin install goldbigdragon-tools@goldbigdragon`
+- [Skill ZIP for other agents](https://goldbigdragon.github.io/ai/skills/goldbigdragon-skills.zip): The same two skills in the open Agent Skills format (`SKILL.md` plus Python scripts). Unzip into the agent's skills folder, for example `~/.agents/skills/` for Codex and Gemini CLI. Read online: [site search](https://goldbigdragon.github.io/ai/skills/goldbigdragon-site-search/SKILL.md), [file tools](https://goldbigdragon.github.io/ai/skills/goldbigdragon-file-tools/SKILL.md)
 
 ## Pages
 
@@ -61,14 +65,14 @@ The `goldbigdragon-tools` plugin searches this site and runs the hash, EXIF, ima
 
 Every episode has a static HTML page and Markdown mirrors that need no JavaScript. The mirror lists the episode title in five languages, a scene description and the full dialogue in five languages with a speaker label on every line (and notes explaining Korean wordplay), the publish date, the image URL for each language, and links to the previous and next episodes.
 
-- Script data pattern (JSON, for TTS and AI use): `https://goldbigdragon.github.io/resources/data/cartoon/script/{id}/{image name}.json` with keys `desc` (scene description per language), `lines` (dialogue in reading order, each line in five languages plus `who`, the speaker id) and `notes` (wordplay and fact notes per language). `~~text~~` in a line is struck through in the drawing: the author crossed it out, usually as a joke or a dropped item, so do not read it as a statement of fact. Example: https://goldbigdragon.github.io/resources/data/cartoon/script/developer/0012.json
+- [Script data example](https://goldbigdragon.github.io/resources/data/cartoon/script/developer/0012.json): JSON for TTS and AI use. Pattern `https://goldbigdragon.github.io/resources/data/cartoon/script/{id}/{image name}.json` with keys `desc` (scene description per language), `lines` (dialogue in reading order, each line in five languages plus `who`, the speaker id) and `notes` (wordplay and fact notes per language). `~~text~~` in a line is struck through in the drawing: the author crossed it out, usually as a joke or a dropped item, so do not read it as a statement of fact
 - [Speaker names](https://goldbigdragon.github.io/resources/data/cartoon/speakers.json): `who` id to `kind` (`speech`, `narration`, `text`, `sfx`), full name and short name in five languages. SkyWolf, OrigamiDream, Kimjang and GoldBigDragon (the author) are recurring characters. Ids such as `DeveloperA` or `PersonA` are unnamed characters, lettered in order of appearance within one episode, so the same letter in another episode is not the same person.
-- Image names in the `daily` series contain Korean letters and a space, and one image is one episode. Percent-encode the name (for example https://goldbigdragon.github.io/resources/data/cartoon/script/daily/%EC%9D%BC%EC%83%81%20048-02.json), or take the exact URLs from the Markdown mirror.
+- [Script data example, daily series](https://goldbigdragon.github.io/resources/data/cartoon/script/daily/%EC%9D%BC%EC%83%81%20048-02.json): Image names in the `daily` series contain Korean letters and a space, and one image is one episode. Percent-encode the name, or take the exact URLs from the Markdown mirror.
 
-- Static page pattern: `https://goldbigdragon.github.io/cartoon/{id}/{NNNN}.html` (for example https://goldbigdragon.github.io/cartoon/developer/0012.html): image, scene description and dialogue in five languages.
-- One-language Markdown pattern, about a fifth of the size: `https://goldbigdragon.github.io/cartoon/{id}/{lang}/{NNNN}.md` (for example https://goldbigdragon.github.io/cartoon/developer/en/0012.md)
-- Interactive viewer pattern (needs JavaScript): `https://goldbigdragon.github.io/cartoon.html?series={id}&ep={n}`
-- Five-language Markdown pattern: `https://goldbigdragon.github.io/cartoon/{id}/{NNNN}.md` (for example https://goldbigdragon.github.io/cartoon/developer/0012.md or https://goldbigdragon.github.io/cartoon/daily/0111.md)
+- [Static page example](https://goldbigdragon.github.io/cartoon/developer/0012.html): Pattern `https://goldbigdragon.github.io/cartoon/{id}/{NNNN}.html`: image, scene description and dialogue in five languages.
+- [One-language Markdown example](https://goldbigdragon.github.io/cartoon/developer/en/0012.md): About a fifth of the size. Pattern `https://goldbigdragon.github.io/cartoon/{id}/{lang}/{NNNN}.md`
+- [Interactive viewer example](https://goldbigdragon.github.io/cartoon.html?series=developer&ep=12): Needs JavaScript. Pattern `https://goldbigdragon.github.io/cartoon.html?series={id}&ep={n}`
+- [Five-language Markdown example](https://goldbigdragon.github.io/cartoon/developer/0012.md): Pattern `https://goldbigdragon.github.io/cartoon/{id}/{NNNN}.md`
 - [All series](https://goldbigdragon.github.io/cartoon/index.md)
 - [Developer Chat Room index](https://goldbigdragon.github.io/cartoon/developer/index.md): 255 episodes, id `developer`. Whole series in one language: [kr](https://goldbigdragon.github.io/cartoon/developer/kr/all.md) (290 KB), [en](https://goldbigdragon.github.io/cartoon/developer/en/all.md) (270 KB), [jp](https://goldbigdragon.github.io/cartoon/developer/jp/all.md) (330 KB), [cn](https://goldbigdragon.github.io/cartoon/developer/cn/all.md) (250 KB), [ru](https://goldbigdragon.github.io/cartoon/developer/ru/all.md) (410 KB)
 - [Gameplay index](https://goldbigdragon.github.io/cartoon/gameplay/index.md): 27 episodes, id `gameplay`. Whole series in one language: [kr](https://goldbigdragon.github.io/cartoon/gameplay/kr/all.md) (50 KB), [en](https://goldbigdragon.github.io/cartoon/gameplay/en/all.md) (50 KB), [jp](https://goldbigdragon.github.io/cartoon/gameplay/jp/all.md) (60 KB), [cn](https://goldbigdragon.github.io/cartoon/gameplay/cn/all.md) (50 KB), [ru](https://goldbigdragon.github.io/cartoon/gameplay/ru/all.md) (80 KB)
@@ -85,12 +89,15 @@ Every episode has a static HTML page and Markdown mirrors that need no JavaScrip
 ## Programs
 
 - [Survival Manager](https://goldbigdragon.github.io/SurvivalManager/introduction.html): Android disaster preparedness app (Java 17), free and without ads. The introduction page holds the full text in five languages in its HTML, so it needs no JavaScript. [Google Play](https://play.google.com/store/apps/details?id=goldbigdragon.github.io.SurvivalManager), [Development log](https://goldbigdragon.github.io/SurvivalManager/devlog.html), [Privacy policy](https://goldbigdragon.github.io/SurvivalManager/privacy.html).
-- GoldBigDragon RPG: Minecraft RPG plugin. [Video](https://youtu.be/slzghzo4My4)
-- Minecraft Resourcepack Compactor: Reduces the size of image and .json files in Minecraft resource packs. [Video](https://youtu.be/62uqfHo_SQE)
-- Minecraft Resourcepack Sound Player: Plays .ogg files from a Minecraft resource pack to players.
-- NuriCHAIN: Web crawler built for reporting harmful websites. [Report](https://goldbigdragon.github.io/resources/files/program/NuriCHAIN/NuriCHAIN_Report.pdf), [Video](https://youtu.be/BkHq69RD9l4)
-- Science Convergence Police Training Program: Computes statistics from crime data and weights to identify areas of concern. [Video](https://youtu.be/4Dzo4vluiL4)
-- ARIA Algorithm Ransomware: Write-up of a 2020 Digital Forensics Challenge problem.
+- [Survival Manager introduction, Markdown](https://goldbigdragon.github.io/ai/survival-manager/introduction.en.md): One language per file. Other languages: [kr](https://goldbigdragon.github.io/ai/survival-manager/introduction.kr.md), [jp](https://goldbigdragon.github.io/ai/survival-manager/introduction.jp.md), [cn](https://goldbigdragon.github.io/ai/survival-manager/introduction.cn.md), [ru](https://goldbigdragon.github.io/ai/survival-manager/introduction.ru.md)
+- [Survival Manager development log, Markdown](https://goldbigdragon.github.io/ai/survival-manager/devlog.en.md): One language per file. Other languages: [kr](https://goldbigdragon.github.io/ai/survival-manager/devlog.kr.md), [jp](https://goldbigdragon.github.io/ai/survival-manager/devlog.jp.md), [cn](https://goldbigdragon.github.io/ai/survival-manager/devlog.cn.md), [ru](https://goldbigdragon.github.io/ai/survival-manager/devlog.ru.md)
+- [Survival Manager privacy policy, Markdown](https://goldbigdragon.github.io/ai/survival-manager/privacy.en.md): One language per file. Other languages: [kr](https://goldbigdragon.github.io/ai/survival-manager/privacy.kr.md), [jp](https://goldbigdragon.github.io/ai/survival-manager/privacy.jp.md), [cn](https://goldbigdragon.github.io/ai/survival-manager/privacy.cn.md), [ru](https://goldbigdragon.github.io/ai/survival-manager/privacy.ru.md)
+- [GoldBigDragon RPG](https://youtu.be/slzghzo4My4): Minecraft RPG plugin.
+- [Minecraft Resourcepack Compactor](https://youtu.be/62uqfHo_SQE): Reduces the size of image and .json files in Minecraft resource packs.
+- [Minecraft Resourcepack Sound Player](https://goldbigdragon.github.io/program.md): Plays .ogg files from a Minecraft resource pack to players.
+- [NuriCHAIN](https://goldbigdragon.github.io/resources/files/program/NuriCHAIN/NuriCHAIN_Report.pdf): Web crawler built for reporting harmful websites. [Video](https://youtu.be/BkHq69RD9l4)
+- [Science Convergence Police Training Program](https://youtu.be/4Dzo4vluiL4): Computes statistics from crime data and weights to identify areas of concern.
+- [ARIA Algorithm Ransomware](https://goldbigdragon.github.io/program.md): Write-up of a 2020 Digital Forensics Challenge problem.
 - [dcinside crawler](https://github.com/GoldBigDragon/dcinside-crawler): Web crawler for the dcinside community, built at a police officer's request.
 
 ## Raw data
