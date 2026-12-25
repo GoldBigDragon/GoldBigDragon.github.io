@@ -12,11 +12,11 @@
 	};
 	/** 언어별 페이지 버튼 문구 */
 	const NAV_LABELS = {
-		ko: { introduction: '소개', devlog: '개발 기록', privacy: '개인정보 처리방침' },
-		en: { introduction: 'Introduction', devlog: 'Development Log', privacy: 'Privacy Policy' },
-		zh: { introduction: '游戏介绍', devlog: '开发日志', privacy: '隐私政策' },
-		ja: { introduction: 'ゲーム紹介', devlog: '開発記録', privacy: 'プライバシーポリシー' },
-		ru: { introduction: 'Описание', devlog: 'Журнал разработки', privacy: 'Конфиденциальность' }
+		ko: { introduction: '소개', devlog: '개발 기록', terms: '이용약관', privacy: '개인정보 처리방침' },
+		en: { introduction: 'Introduction', devlog: 'Development Log', terms: 'Terms of Service', privacy: 'Privacy Policy' },
+		zh: { introduction: '游戏介绍', devlog: '开发日志', terms: '服务条款', privacy: '隐私政策' },
+		ja: { introduction: 'ゲーム紹介', devlog: '開発記録', terms: '利用規約', privacy: 'プライバシーポリシー' },
+		ru: { introduction: 'Описание', devlog: 'Журнал разработки', terms: 'Условия', privacy: 'Конфиденциальность' }
 	};
 
 	const root = document.documentElement;

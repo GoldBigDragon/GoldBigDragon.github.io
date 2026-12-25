@@ -1,6 +1,7 @@
 #!/usr/bin/env node
 /**
- * AI용 정적 검색 색인(ai/index)과 재난 안내 목록(ai/disaster), 플러그인 ZIP·카탈로그(ai/plugin, ai/marketplace.json)를 생성한다.
+ * AI용 정적 검색 색인(ai/index)과 재난 안내 목록(ai/disaster), 플러그인 ZIP·카탈로그(ai/plugin, ai/marketplace.json),
+ * sitemap.xml 재난 문서 구간을 생성한다.
  * SurvivalManager는 읽기만 한다. 사용법: 저장소 루트에서 `node tools/build-ai-index.js`
  */
 "use strict";
@@ -18,7 +19,8 @@ const LANGS = ["kr", "en", "jp", "cn", "ru"];
 /** 사이트 언어 키에 대응하는 생존 매니저 언어 키 */
 const SM_LANG = { kr: "ko", en: "en", jp: "ja", cn: "zh", ru: "ba" };
 const KINDS = {
-  cartoon: "Comic episodes with scene summaries",
+  "cartoon-titles": "Comic episode numbers, dates and titles only (small)",
+  cartoon: "Comic episodes with scene summaries (large; start with cartoon-titles)",
   music: "Music tracks with tags",
   program: "Programs by the author",
   service: "Browser tools on this site",
@@ -26,13 +28,19 @@ const KINDS = {
 };
 
 const read = (f) => fs.readFileSync(path.join(ROOT, f), "utf8").replace(/^\uFEFF/, "").replace(/\r\n/g, "\n");
+const TODAY = new Date().toISOString().slice(0, 10);
 const num = (n) => String(n).padStart(4, "0");
-const abs = (u) => (!u ? undefined : /^https?:/.test(u) ? u : SITE + encodeURI(u));
+const abs = (u) => (!u ? undefined : /^https?:/.test(u) ? u : SITE + encodeURI(u).replace(/\(/g, "%28").replace(/\)/g, "%29"));
 const pick = (o, l) => (o == null ? "" : typeof o === "string" ? o : o[l] || o.en || "");
 const plain = (s) => String(s || "").replace(/<[^>]+>/g, " ").replace(/&nbsp;|\p{Extended_Pictographic}|\uFE0F/gu, " ").replace(/\s+/g, " ").trim();
 
+/** 이번 실행에서 내용이 달라진 파일. 갱신 날짜를 실제 변경이 있을 때만 바꾸는 데 쓴다. */
+const changed = new Set();
+/** 내용이 같으면 쓰지 않고, 다르면 changed에 기록한다. */
 function write(f, data) {
   const p = path.join(ROOT, f);
+  if (fs.existsSync(p) && fs.readFileSync(p).equals(Buffer.from(data))) return;
+  changed.add(f);
   fs.mkdirSync(path.dirname(p), { recursive: true });
   fs.writeFileSync(p, data);
 }
@@ -51,8 +59,8 @@ function cartoonItems() {
     out.push((l) => ({
       id: `cartoon/${s.uid}/${num(i + 1)}`, title: plain(pick(p.title, l)), group: plain(pick(s.title, l)),
       summary: plain(pick(script.desc, l)), date: p["created-at"],
-      url: `${SITE}/cartoon.html?series=${encodeURIComponent(s.uid)}&ep=${i + 1}`,
-      text: [`${SITE}/cartoon/${encodeURIComponent(s.uid)}/${num(i + 1)}.md`]
+      url: `${SITE}/cartoon/${encodeURIComponent(s.uid)}/${num(i + 1)}.html`,
+      text: [`${SITE}/cartoon/${encodeURIComponent(s.uid)}/${l}/${num(i + 1)}.md`]
     }));
   }));
   return out;
@@ -62,7 +70,7 @@ function musicItems() {
   const out = [];
   load("music/music_list.js", "PLAY_LIST").forEach((p, i) => p.music.forEach((m, j) => out.push((l) => ({
     id: `music/${i + 1}/${j + 1}`, title: plain(pick(m.title, l)), group: plain(pick(p.title, l)), tags: m.tag,
-    date: m["composed-at"], url: `${SITE}/music.html`, text: [`${SITE}/music.md`], audio: abs(m.mp3 || m.wav)
+    date: m["composed-at"], url: `${SITE}/music.html`, text: [`${SITE}/ai/music/${i + 1}-${j + 1}.md`], audio: abs(m.mp3 || m.wav)
   }))));
   return out;
 }
@@ -124,20 +132,62 @@ function writeDisasterList(lang, items) {
   write(`ai/disaster/${lang}.md`, out.join("\n"));
 }
 
+/** 만화 제목만 담은 경량 색인. 주소는 화마다 적지 않고 규칙으로 알린다. */
+function writeTitles(lang) {
+  const list = load("cartoon/cartoon_list.js", "CARTOON_LIST");
+  const count = list.reduce((n, s) => n + s.pages.length, 0);
+  const head = JSON.stringify({
+    kind: "cartoon-titles", lang, description: KINDS["cartoon-titles"], count,
+    usage: "Each episode row is [number, date, title]. Pad the number to four digits for {NNNN}.",
+    url: `${SITE}/cartoon/{series}/{NNNN}.html`, text: `${SITE}/cartoon/{series}/${lang}/{NNNN}.md`
+  }).slice(0, -1);
+  const rows = list.map((s) => `{"series":${JSON.stringify(s.uid)},"title":${JSON.stringify(plain(pick(s.title, lang)))},"episodes":[\n${s.pages
+    .map((p, i) => JSON.stringify([i + 1, p["created-at"], plain(pick(p.title, lang))])).join(",\n")}\n]}`);
+  write(`ai/index/${lang}/cartoon-titles.json`, `${head},"items":[\n${rows.join(",\n")}\n]}\n`);
+  return count;
+}
+
+/** 색인 목록을 쓴다. updated는 색인이나 목록의 내용이 바뀐 날에만 오늘로 바꾼다. */
+function writeIndexList(indexes) {
+  const file = "ai/index.json";
+  const make = (updated) => JSON.stringify({
+    site: SITE, guide: `${SITE}/llms.txt`, updated,
+    usage: "Pick an index by kind and lang, find an item by title, summary, headings or tags, then open its text URLs for the full content.",
+    languages: { kr: "Korean (original)", en: "English", jp: "Japanese", cn: "Chinese", ru: "Russian" }, indexes
+  }, null, 1) + "\n";
+  const old = fs.existsSync(path.join(ROOT, file)) ? read(file) : "";
+  const same = old && make(JSON.parse(old).updated) === old;
+  if (!same || [...changed].some((f) => /^ai\/(index|disaster)\//.test(f))) write(file, make(TODAY));
+}
+
+/** 재난 문서 주소를 sitemap.xml의 disaster 구간에 넣고, 바뀐 색인 파일의 날짜를 고친다. */
+function updateSitemap(byLang) {
+  const [a, b] = ["<!-- disaster:start -->", "<!-- disaster:end -->"];
+  const rows = byLang.flat().flatMap((x) => x.text.map((u) => `  <url><loc>${u}</loc><lastmod>${x.date}</lastmod><priority>0.5</priority></url>`));
+  const block = [a, ...rows, `  ${b}`].join("\n");
+  const xml = fs.readFileSync(path.join(ROOT, "sitemap.xml"), "utf8")
+    .replace(/<loc>([^<]+)<\/loc><lastmod>[\d-]+/g, (m, u) => (changed.has(u.slice(SITE.length + 1)) ? `<loc>${u}</loc><lastmod>${TODAY}` : m));
+  const i = xml.indexOf(a);
+  const j = xml.indexOf(b);
+  write("sitemap.xml", i >= 0 && j > i ? xml.slice(0, i) + block + xml.slice(j + b.length) : xml.replace("</urlset>", `  ${block}\n</urlset>`));
+}
+
 function buildIndex() {
   const src = { cartoon: cartoonItems(), music: musicItems(), program: programItems(), service: serviceItems(), disaster: disasterItems() };
   const indexes = [];
+  const disasters = [];
   LANGS.forEach((l) => Object.keys(KINDS).forEach((k) => {
-    const items = src[k].map((f) => f(l));
-    writeIndex(k, l, items);
-    if (k === "disaster") writeDisasterList(l, items);
-    indexes.push({ kind: k, lang: l, count: items.length, description: KINDS[k], url: `${SITE}/ai/index/${l}/${k}.json` });
+    const items = src[k] ? src[k].map((f) => f(l)) : [];
+    const count = src[k] ? items.length : writeTitles(l);
+    if (src[k]) writeIndex(k, l, items);
+    if (k === "disaster") {
+      writeDisasterList(l, items);
+      disasters.push(items);
+    }
+    indexes.push({ kind: k, lang: l, count, description: KINDS[k], url: `${SITE}/ai/index/${l}/${k}.json` });
   }));
-  write("ai/index.json", JSON.stringify({
-    site: SITE, guide: `${SITE}/llms.txt`,
-    usage: "Pick an index by kind and lang, find an item by title, summary, headings or tags, then open its text URLs for the full content.",
-    languages: { kr: "Korean (original)", en: "English", jp: "Japanese", cn: "Chinese", ru: "Russian" }, indexes
-  }, null, 1) + "\n");
+  writeIndexList(indexes);
+  updateSitemap(disasters);
   return indexes.length;
 }
 

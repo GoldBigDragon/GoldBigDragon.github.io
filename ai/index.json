@@ -1,6 +1,7 @@
 {
  "site": "https://goldbigdragon.github.io",
  "guide": "https://goldbigdragon.github.io/llms.txt",
+ "updated": "2026-12-25",
  "usage": "Pick an index by kind and lang, find an item by title, summary, headings or tags, then open its text URLs for the full content.",
  "languages": {
   "kr": "Korean (original)",

@@ -9,7 +9,7 @@
 
 Scene description:
 
-An EVE Online story. A character next to a pile of crates says "The time to start selling the bundle deals I planned long ago is getting close." Another character asks "Lol, a Black Friday set discount?" Holding "SALE -30%" and "SALE -20%" signs, the first character explains: "I fit out the ships, announce a special sale, and quietly raise the prices by about 3% each. The shady merchant's trick." The others shout "It's a scam!!!", and the first character replies "Now, now! I'm just an honest merchant."
+An EVE Online story. SkyWolf, next to a pile of crates, says "The time to start selling the bundle deals I planned long ago is getting close." Another character (Person A) asks "Lol, a Black Friday set discount?" Holding "SALE -30%" and "SALE -20%" signs, SkyWolf explains: "I fit out the ships, announce a special sale, and quietly raise the prices by about 3% each. The shady merchant's trick." Person A shouts "It's a scam!!!", and SkyWolf replies "Now, now! I'm just an honest merchant."
 
 Dialogue:
 
@@ -36,7 +36,7 @@ Dialogue:
 
 Scene description:
 
-A Monster Hunter Rise story. "Monster Hunter—no, games you play by inserting a cartridge at all—I first experienced them in January 2022." The yellow dragon (GoldBigDragon) holds up a game card, laughing "Bought with my own money~", and says "As a student I couldn't afford it, but now I'm an adult~". A silver-haired character excitedly explains in a speech box: "Pretty much every 'Elder Dragon' (a monster class that fits nowhere else / a natural disaster just by existing) has a story. My favorite Elder Dragon is Chameleos! I love it most! So cute! Its powers: invisibility, wind pressure that pushes away hunters who hit it, and a tongue that licks you and steals an item!" "I bought Monster Hunter because a friend I'd been gaming with had talked about it a lot since 2014." The yellow dragon thinks, "They're already a Monster Hunter expert..!" "And so, Monster Hunter with my friend finally happened (after 8 years)..!" The yellow dragon with a shield and scythe stands with a rabbit-eared character. Then the yellow dragon's blunders are drawn: "Carting 3 times on a hunt that was almost done," "Raising my guard (shield) against an instant-kill move," "Waking a sleeping monster with a normal attack," "Hunting with gear that has no decorations slotted." "Honestly, I might have to buy my friend some cancer medicine."
+A Monster Hunter Rise story. "Monster Hunter—no, games you play by inserting a cartridge at all—I first experienced them in January 2022." The yellow dragon (GoldBigDragon) holds up a game card, laughing "Bought with my own money~", and says "As a student I couldn't afford it, but now I'm an adult~". A silver-haired character (Rabbit Dango) excitedly explains in a speech box: "Pretty much every 'Elder Dragon' (a monster class that fits nowhere else / a natural disaster just by existing) has a story. My favorite Elder Dragon is Chameleos! I love it most! So cute! Its powers: invisibility, wind pressure that pushes away hunters who hit it, and a tongue that licks you and steals an item!" "I bought Monster Hunter because a friend I'd been gaming with had talked about it a lot since 2014." The yellow dragon thinks, "They're already a Monster Hunter expert..!" "And so, Monster Hunter with my friend finally happened (after 8 years)..!" The yellow dragon with a shield and a pickaxe-like weapon stands with a rabbit-eared character. Then the yellow dragon's blunders are drawn: "Carting 3 times on a hunt that was almost done," "Raising my guard (shield) against an instant-kill move," "Waking a sleeping monster with a normal attack," "Hunting with gear that has no decorations slotted." "Honestly, I might have to buy my friend some cancer medicine."
 
 Dialogue:
 
@@ -72,7 +72,7 @@ Dialogue:
 
 Scene description:
 
-A Monster Hunter Rise story. "When I first started Monster Hunter, I picked up the Gunlance. If I block in front with my shield, my teammates won't get hit! (a beginner's delusion)" The yellow dragon grins holding a star-shaped shield, but next to it, teammates lie collapsed under "Reality (can't block area attacks)." "However, after Sunbreak, every time I used Bullet Barrage," the yellow dragon fires the gunlance wildly shouting "Full of fighting spirit!!!", and "my teammates vanished one by one," flying away while apologies are scrawled: "Eokae, I'm sorry!", "Dango, I'm sorry!", "Omega, I'm sorry!" Finally, the sweating yellow dragon holds two daggers: "Now I use Dual Blades."
+A Monster Hunter Rise story. "When I first started Monster Hunter, I picked up the Gunlance. If I block in front with my shield, my teammates won't get hit! (a beginner's delusion)" The yellow dragon (GoldBigDragon) grins holding a star-shaped shield, but next to it, teammates lie collapsed under "Reality (can't block area attacks)." "However, after Sunbreak, every time I used Bullet Barrage," the yellow dragon fires the gunlance wildly shouting "Full of fighting spirit!!!", and "my teammates vanished one by one," flying away while apologies are scrawled: "Eokae, I'm sorry!", "Dango, I'm sorry!", "Omega, I'm sorry!" Finally, the sweating yellow dragon holds two daggers: "Now I use Dual Blades."
 
 Dialogue:
 
@@ -83,9 +83,9 @@ Dialogue:
 - (Narration) (a beginner's delusion)
 - (Narration) Reality
 - (Narration) (can't block AoE)
-- GoldBigDragon: Fired up!!!
 - (Narration) But after Sunbreak,
 - (Narration) every time I used Bullet Barrage,
+- GoldBigDragon: Fired up!!!
 - (Narration) my teammates
 - (Narration) one by one
 - (Narration) vanished.
@@ -104,7 +104,7 @@ Dialogue:
 
 Scene description:
 
-A Monster Hunter Rise story. "In Monster Hunter, when a hunt ends, I often press the B button to [Crouch] as a way of saying 'good work' to the teammates who cleared the quest with me." The yellow dragon bows with a B-button icon. Among teammates, the yellow dragon bows again and again, but the rabbit-eared character is standing right behind. "※ Warning: to the person behind you, it may look like teabagging." The yellow dragon's rear wiggles, and the rabbit-eared character looks annoyed. In a KakaoTalk chat, the rabbit-eared character sends "Why", "did Monster Hunter get rid of the kick button", "I want to kick Golbig" (9:19 PM), and the author replies "Uh-oh", "Did I do something wrong..!" (9:19 PM).
+A Monster Hunter Rise story. "In Monster Hunter, when a hunt ends, I often press the B button to [Crouch] as a way of saying 'good work' to the teammates who cleared the quest with me." The yellow dragon (GoldBigDragon) bows with a B-button icon. Among teammates, the yellow dragon bows again and again, but the rabbit-eared character is standing right behind. "※ Warning: to the person behind you, it may look like teabagging." The yellow dragon's rear wiggles, and the rabbit-eared character looks annoyed. In a KakaoTalk chat, the rabbit-eared character sends "Why", "did Monster Hunter get rid of the kick button", "I want to kick Golbig" (9:19 PM), and the author replies "Uh-oh", "Did I do something wrong..!" (9:19 PM).
 
 Dialogue:
 
@@ -130,15 +130,15 @@ Dialogue:
 
 Scene description:
 
-A Monster Hunter Rise story. In the game chat, GoldBigDragon writes "I'll go for status ailments!", and the angry-looking yellow dragon grabs a "Sleeptoad." The sleeping gas spreads and knocks out the yellow dragon and the teammates, and in the chat GoldBigDragon, Teammate 1 and Teammate 2 each write "I can't move!" "My Hunter Rank may be low, but my Hinder Rank must be high." Beside the sleeping hunters the monster looks puzzled, while the dog companion runs over going "Woof...! Woof woof..!" and the cat going "Master's in danger, meow..!"
+A Monster Hunter Rise story. In the game chat, GoldBigDragon writes "I'll go for status ailments!", and the angry-looking yellow dragon (GoldBigDragon) grabs a "Sleeptoad." The sleeping gas spreads and knocks out the yellow dragon and the teammates, and in the chat GoldBigDragon, Teammate 1 and Teammate 2 each write "I can't move!" "My Hunter Rank may be low, but my Hinder Rank must be high." Beside the sleeping hunters the monster looks puzzled, while the dog companion runs over going "Woof...! Woof woof..!" and the cat going "Master's in danger, meow..!"
 
 Dialogue:
 
 - GoldBigDragon: I'll go for status ailments!
-- GoldBigDragon: I can't move!
-- (On-screen text) Teammate 1
-- (On-screen text) Teammate 2
 - (On-screen text) Sleeptoad
+- GoldBigDragon: I can't move!
+- (On-screen text) Teammate 1: I can't move!
+- (On-screen text) Teammate 2: I can't move!
 - (Narration) My Hunter Rank is low,
 - (Narration) but my Hinder Rank is high
 - Person A: Master's in danger, meow..!
@@ -153,7 +153,7 @@ Dialogue:
 
 Scene description:
 
-A Monster Hunter Rise story titled "Let's Keep It Hush-Hush." In KakaoTalk, GoldBigDragon sends "Had fun again today thanks to you two" (11:57 PM), while Rabbit Dango, Ruu and the yellow dragon stand together. Ruu sends "Today I was the one who woke up all the sleeping monsters, so relax~" (11:58 PM), and GoldBigDragon replies "LOL", "Was it really you, Ruu..!", "I think I woke them up at least 3 times." Ruu laughs holding a bloody hammer (ouch), and the yellow dragon laughs in a cold sweat. Ruu says "Anyone could see I'm the one who woke them LOL" (11:59 PM), and GoldBigDragon answers "If we say any more we might both get hit, so let's keep it hush-hush" and "LOLOL". In the last scene, as Ruu and the yellow dragon play innocent, Rabbit Dango glares from the dark, furious, holding a barrel bomb.
+A Monster Hunter Rise story titled "Let's Keep It Hush-Hush." In KakaoTalk, GoldBigDragon sends "Had fun again today thanks to you two" (11:57 PM), while Rabbit Dango, Ruu and the yellow dragon (GoldBigDragon) stand together. Ruu sends "Today I was the one who woke up all the sleeping monsters, so relax~" (11:58 PM), and GoldBigDragon replies "LOL", "Was it really you, Ruu..!", "I think I woke them up at least 3 times." Ruu laughs holding a bloody hammer (ouch), and the yellow dragon laughs in a cold sweat. Ruu says "Anyone could see I'm the one who woke them LOL" (11:59 PM), and GoldBigDragon answers "If we say any more we might both get hit, so let's keep it hush-hush" and "LOLOL". In the last scene, as Ruu and the yellow dragon play innocent, Rabbit Dango glares from the dark, furious, holding a barrel bomb.
 
 Dialogue:
 
@@ -179,7 +179,7 @@ Dialogue:
 
 Scene description:
 
-A Monster Hunter Rise story titled "A Chance Not to Be Missed." In KakaoTalk, Ruu sends "I really don't want to do Gaismagorm twice" (10:36 PM), and Ruu whines "Three people takes forever!" Next to her lies Gaismagorm, knocked out by her hammer, having left a message in blood: "I don't want to be hunted twice." On the game screen, Lulica Ω says "The delivery box is here," and a grinning LulicaΩ appears holding a "Fugen's Diner" delivery box. In KakaoTalk, Rabbit Dango fires off "Now's our chance," "Gaisma-go," "Gaisma-gotta-go~" (10:46 PM), and Lulica Ω laughs "LOLOLOLOLOL" (10:46 PM). Rabbit Dango excitedly scribbles something with a brush ("swish swish"), while GoldBigDragon and Ruu tie up the confused Lulica Ω with a rope and drag them along.
+A Monster Hunter Rise story titled "A Chance Not to Be Missed." In KakaoTalk, Ruu sends "I really don't want to do Gaismagorm twice" (10:36 PM), and Ruu whines "Three people takes forever!" Next to her lies Gaismagorm, knocked out by her hammer, having left a message in blood: "I don't want to be hunted twice." On the game screen, Lulica Ω says "The delivery box is here," and a grinning LulicaΩ appears holding a "Pukei's Diner" delivery box. In KakaoTalk, Rabbit Dango fires off "Now's our chance," "Gaisma-go," "Gaisma-gotta-go~" (10:46 PM), and Ruu laughs "LOLOLOLOLOL" (10:46 PM). Rabbit Dango excitedly scribbles something with a brush ("swish swish"), while GoldBigDragon and Ruu tie up the confused Lulica Ω with a rope and drag them along.
 
 Dialogue:
 
@@ -188,7 +188,7 @@ Dialogue:
 - (On-screen text) Ruu
 - Ruu: 3 takes forever!
 - Lulica Ω: Delivery's here!
-- (On-screen text) Fugen's Diner
+- (On-screen text) Pukei's Diner
 - Rabbit Dango: Now!
 - Rabbit Dango: Gaisma-go
 - Rabbit Dango: Gaisma~!
@@ -200,6 +200,8 @@ Dialogue:
 
 ※ Lulica Ω seems to be a fourth player, roped in so the quest would take less time.
 
+※ "Pukei's Diner" (푸케반점) is a pun on the monster Pukei-Pukei (푸케푸케) and the Korean word for a Chinese restaurant (반점).
+
 ## Gameplay Ep. 8 — \[Monster Hunter Rise\] Let's b1ow up together
 
 - Published: 2022-10-30
@@ -207,13 +209,13 @@ Dialogue:
 
 Scene description:
 
-A Monster Hunter Rise story titled "Let's Blow Up 2gether." Below the face of a man with a grave expression, the subtitle reads "Lay down your arms, take your hunters, and leave this swamp." At the feet of a giant teal monster, the yellow dragon stands beside a barrel bomb and says "Otherwise, let us blow up together." In the last scene, Rabbit Dango and Ruu stand in front of the monster charred black by the explosion, while GoldBigDragon appears in the sky grinning with a thumbs-up.
+A Monster Hunter Rise story titled "Let's Blow Up 2gether." Below the grave face of a man covered in the teal monster's scales and horns (a movie parody drawing the monster with a human face), the subtitle reads "Lay down your arms, take your hunters, and leave this swamp." At the feet of a giant teal monster, the yellow dragon (GoldBigDragon) stands beside a barrel bomb and says "Otherwise, let us blow up together." In the last scene, Rabbit Dango and Ruu stand in front of the monster charred black by the explosion, while GoldBigDragon appears in the sky grinning with a thumbs-up.
 
 Dialogue:
 
 - (On-screen text) Let's Blow Up 2gether
 - Person A: Disarm, take your hunters, and leave this swamp
-- Person A: Or we blow up together.
+- GoldBigDragon: Or we blow up together.
 - (On-screen text) Rabbit Dango
 - (On-screen text) Ruu
 
@@ -259,8 +261,8 @@ Dialogue:
 - Lulica Ω: Bought this, good buy I think
 - (On-screen text) MH Meals
 - GoldBigDragon: Oh..! I joined the MonHun café just to see the MH Meals recovery potion recipe!
-- (Narration) (friend's birthday soon)
-- (Narration) Special MonHun gift set ingredient (1/3)
+- GoldBigDragon: (friend's birthday soon)
+- GoldBigDragon: Special MonHun gift set ingredient (1/3)
 - Lulica Ω: I'll tell you once my hand heals. If I say it here, that weakling will flip out and argue it's no real recovery potion...
 - Lulica Ω: I paid for it, no nagging pls...
 - (On-screen text) Overtime fatigue
@@ -277,7 +279,7 @@ Dialogue:
 
 Scene description:
 
-A Monster Hunter Rise story titled "Foresight." October 30, 2022: Rabbit Dango says "The bow skins are so meh... I don't like the paid ones... isn't there something like a teddy bear that shoots buttons...", and GoldBigDragon, imagining a button-shooting teddy bear, says "Oh..? That'd be cute." The bows nearby sniffle "Aww..." November 18, 2022 – Paid plushie skin update –: Rabbit Dango holds a growling ("grr, grr") Rajang plushie bow (Bow: Rajang plushie) and shouts "It IS a plushie, but not the one I wanted!!" Quest accepted: cat-eared Lulica Ω holds an "Anomaly: Chameleos" request and says "It's the one you like, Rabbit Dango. The tongue-flicker. You like it, right." Holding an "Anomaly: Diablos" request, Rabbit Dango says "But you'll die, Lulica," and Lulica Ω shoots back "Die of love, you mean? Isn't that you?" Result: the collapsed Lulica Ω says "Oh. I'm the one dying?", a Palico with half its body gone says "Half my body is gone...", Rabbit Dango says "My prophecy came true somehow..", and Ruu says "You took all 3 carts LOLOL."
+A Monster Hunter Rise story titled "Foresight." October 30, 2022: Rabbit Dango says "The bow skins are so meh... I don't like the paid ones... isn't there something like a teddy bear that shoots buttons...", and GoldBigDragon, imagining a button-shooting teddy bear, says "Oh..? That'd be cute." The bows nearby sniffle "Aww..." November 18, 2022 – Paid plushie skin update –: Rabbit Dango holds a growling ("grr, grr") Rajang plushie bow (Bow: Rajang plushie) and shouts "It IS a plushie, but not the one I wanted!!" Quest accepted: cat-eared Lulica Ω holds an "Anomaly: Chameleos" request and says "It's the one you like, Rabbit Dango. The tongue-flicker. You like it, right." Holding an "Anomaly: Diablos" request, Rabbit Dango says "But you'll die, Lulica," and Lulica Ω shoots back "Die of love, you mean? Isn't that you?" Result: the collapsed Lulica Ω says "Oh. I'm the one dying?", a Palico looking at Lulica Ω says "Half the body is gone...", Rabbit Dango says "My prophecy came true somehow..", and Ruu says "You took all 3 carts LOLOL."
 
 Dialogue:
 
@@ -297,7 +299,7 @@ Dialogue:
 - Lulica Ω: Die of love, you say? Isn't that you?
 - (Narration) Result
 - Lulica Ω: Oh. I'm dying?
-- Lulica Ω: Half my body's gone...
+- Person B: Half the body is gone...
 - Rabbit Dango: My prophecy came true..
 - Ruu: You took all 3 carts LOLOL
 - (On-screen text) Ruu
@@ -330,7 +332,7 @@ Dialogue:
 
 Scene description:
 
-A Monster Hunter Rise story titled "AI! What kind of weapon are Dual Blades?" Holding a microphone, the yellow dragon asks the ChatGPT robot, "What are the advantages of using Dual Blades in the Monster Hunter game?" Answer: "In the Monster Hunter series, Dual Blades provide fast and precise attacks." Beside it, the yellow dragon's dual blades are chipped and the sharpness gauge has melted into red (※ Sharpness that melts away fast and precisely). Answer: "Dual Blades have lower attack power than other weapons, but because they are fast, you can attack more." While the yellow dragons deal many small hits in the 20s, a teammate with a great sword lands 432 in one blow. Answer: "Also, Dual Blades are one of the only weapons that can use many elemental follow-up attacks, and because these extra attacks, unlike other weapons, can apply damage of different elements, they can be useful in various situations." In the last panel the yellow dragon is frozen solid, while Rabbit Dango, holding "Piercing Ice Ammo," looks away.
+A Monster Hunter Rise story titled "AI! What kind of weapon are Dual Blades?" Holding a microphone, the yellow dragon (GoldBigDragon) asks the ChatGPT robot, "What are the advantages of using Dual Blades in the Monster Hunter game?" Answer: "In the Monster Hunter series, Dual Blades provide fast and precise attacks." Beside it, the yellow dragon's dual blades are chipped and the sharpness gauge has melted into red (※ Sharpness that melts away fast and precisely). Answer: "Dual Blades have lower attack power than other weapons, but because they are fast, you can attack more." While the yellow dragons deal many small hits in the 20s, a teammate with a great sword lands 432 in one blow. Answer: "Also, Dual Blades are one of the only weapons that can use many elemental follow-up attacks, and because these extra attacks, unlike other weapons, can apply damage of different elements, they can be useful in various situations." In the last panel the yellow dragon is frozen solid, while Rabbit Dango, holding "Piercing Ice Ammo," looks away. This is a joke about how ChatGPT's answer does not match the real game. The claim that Dual Blades are one of the only weapons with elemental follow-up attacks is not true.
 
 Dialogue:
 
@@ -354,7 +356,7 @@ Dialogue:
 
 Scene description:
 
-A Monster Hunter Rise story titled "AI! Who is the Palico?" The yellow dragon asks the ChatGPT robot, "What kind of creature is the Palico in the Monster Hunter game?" Answer: "The Palico is a creature that appears in the Monster Hunter game series. Unlike most creatures, the Palico is not a carnivore but a herbivore, and like typical herbivores it is a small creature" — a caped cat (Palico) looks surprised at some dango. Answer: "and has the appearance of a bird." The Palico has turned into a caped black bird. Answer: "The Palico is a creature that mainly feeds on fine particles in the air, which keep it alive. Also, the Palico mainly attacks with its long tail, using it to attack enemies or run away." The black birds open their beaks wide to swallow air, attack with their tails, and spin their tails like propellers to fly away.
+A Monster Hunter Rise story titled "AI! Who is the Palico?" The yellow dragon (GoldBigDragon) asks the ChatGPT robot, "What kind of creature is the Palico in the Monster Hunter game?" Answer: "The Palico is a creature that appears in the Monster Hunter game series. Unlike most creatures, the Palico is not a carnivore but a herbivore, and like typical herbivores it is a small creature" — a caped cat (Palico) looks surprised at some dango. Answer: "and has the appearance of a bird." The Palico has turned into a caped black bird. Answer: "The Palico is a creature that mainly feeds on fine particles in the air, which keep it alive. Also, the Palico mainly attacks with its long tail, using it to attack enemies or run away." The black birds open their beaks wide to swallow air, attack with their tails, and spin their tails like propellers to fly away. ChatGPT's answer is made up. The real Palico is a cat-like companion, and the joke is that the author draws the wrong answer literally.
 
 Dialogue:
 
@@ -378,7 +380,7 @@ Dialogue:
 
 Scene description:
 
-A Monster Hunter Rise story titled "AI! Who is the Palamute?" Sweating from last time, the yellow dragon asks the ChatGPT robot, "What kind of creature is the Palamute in the Monster Hunter game?" Answer: "The Palamute is a creature that appears in the Monster Hunter game series." A blue dog in a scarf (Palamute) smiles. Answer: "The Palamute is a Dragon-element creature, and it looks exactly like a dragon." The Palamute has become a blue dragon in a scarf. Answer: "The Palamute mainly attacks while flying, using its wings to breathe fire or perform new Dragon-element attacks." The dragon Palamute flies off blasting fire from jets on its wings, and the yellow dragon is burnt to a crisp.
+A Monster Hunter Rise story titled "AI! Who is the Palamute?" Sweating from last time, the yellow dragon (GoldBigDragon) asks the ChatGPT robot, "What kind of creature is the Palamute in the Monster Hunter game?" Answer: "The Palamute is a creature that appears in the Monster Hunter game series." A blue dog in a scarf (Palamute) smiles. Answer: "The Palamute is a Dragon-element creature, and it looks exactly like a dragon." The Palamute has become a blue dragon in a scarf. Answer: "The Palamute mainly attacks while flying, using its wings to breathe fire or perform new Dragon-element attacks." The dragon Palamute flies off blasting fire from jets on its wings, and the yellow dragon is burnt to a crisp. ChatGPT's answer is made up. The real Palamute is a dog-like companion, and the joke is that the wrong answer is drawn literally.
 
 Dialogue:
 
@@ -400,16 +402,16 @@ Dialogue:
 
 Scene description:
 
-Two Mabinogi stories. Left, "Time Distortion": the yellow-helmeted character opens boxes, hoping "Okay, this time it'll drop..!", "Really, this time for sure..!", "It's coming..! It's coming..!", but only duds pour out while "Grandmaster Gambler, Bottom-Deal Master Karazek" grins beside them. In the last panel, "Kit Reward Time Distortion," only poop comes out of the boxes. Right, "Do You Know 'You Died'": a pink-hooded character sees the yellow-helmeted character, says "Uh, uh...!?", points with "That's it, that one!", and shouts "Da○k Souls, Praise the Sun!!!" In the last panel, "Gesture - Help Me," the yellow-helmeted character raises both arms in the "Praise the Sun" pose.
+Two Mabinogi stories. Left, "Time Distortion": the yellow-helmeted character (GoldBigDragon) opens boxes, hoping "Okay, this time it'll drop..!", "Really, this time for sure..!", "It's coming..! It's coming..!", but only duds pour out while "Grandmaster Gambler, Bottom-Deal Master Karazek" grins beside them. In the last panel, "Kit Reward Time Distortion," only poop comes out of the boxes. Right, "Do You Know 'You Died'": a pink-hooded character (Person A) sees the yellow-helmeted character, says "Uh, uh...!?", points with "That's it, that one!", and shouts "Da○k Souls, Praise the Sun!!!" In the last panel, "Gesture - Help Me," the yellow-helmeted character raises both arms in the "Praise the Sun" pose.
 
 Dialogue:
 
 - (On-screen text) Time Distortion
-- (On-screen text) Do You Know "You Died"
 - GoldBigDragon: Okay, this time it drops..!
 - GoldBigDragon: Really, this time for sure..!
 - GoldBigDragon: It's coming..! Coming..!
 - (On-screen text) Kit Reward Time Distortion
+- (On-screen text) Do You Know "You Died"
 - Person A: Uh, uh...!?
 - Person A: That's it, that!
 - Person A: Da○k Souls Praise the Sun!!!
@@ -426,16 +428,16 @@ Dialogue:
 
 Scene description:
 
-Two Mabinogi stories. Left, "So Pretty": someone calls "Hey, hey!" to the yellow-helmeted character and asks "I changed my hair, how is it?" But on the yellow-helmeted character's screen the other player is only a white outline blob, so after a silent "..." the answer is "Ve.ry.pret.ty.", and the other player says "Turn off simplified mode..." Right, "Madness": the gear seems impressive, "Spirit Weapon Level 100," "Rank 1 Reforge, 3 Lines," "One-Hit-Kill Caliburn," but the last panel reveals it is a "Beginner Flute Short Sword."
+Two Mabinogi stories. Left, "So Pretty": someone (Person A) calls "Hey, hey!" to the yellow-helmeted character (GoldBigDragon) and asks "I changed my hair, how is it?" But on the yellow-helmeted character's screen the other player is only a white outline blob, so after a silent "..." the answer is "Ve.ry.pret.ty.", and the other player says "Turn off simplified mode..." Right, "Madness": the gear seems impressive, "Spirit Weapon Level 100," "Rank 1 Reforge, 3 Lines," "One-Hit-Kill Caliburn," but the last panel reveals it is a "Beginner Flute Short Sword."
 
 Dialogue:
 
 - (On-screen text) So Pretty
-- (On-screen text) Madness
 - Person A: Hey, hey!
 - Person A: I changed my hair, how is it?
 - GoldBigDragon: Ve.ry.pret.ty.
 - Person A: Turn off simple mode...
+- (On-screen text) Madness
 - (On-screen text) Spirit Weapon Lv. 100
 - (On-screen text) Rank 1 Reforge, 3 Lines
 - (On-screen text) One-Hit-Kill Caliburn
@@ -450,7 +452,7 @@ Dialogue:
 
 Scene description:
 
-A KakaoTalk chat. The cat-eared character says "Legendary: someone invited you to see their cat, and you only saw the cat and left.." (※ see Dev Room Chat ep. 67). The yellow-helmeted character replies "What's even stranger is there was no cat when I went..!" and "Only the cat's 'peanuts' in a jar..." The cat-eared character says "Oops, of course there might be no cat..." and the yellow-helmeted character scratches his head: "Aha?" The cat-eared character shows an anonymous post found by searching "#Wanna come see my cat?": "To pick up a guy, people usually say 'Wanna come up for ramen?', but that's a line from a drama 25 years ago and way too old. What works these days is 'Wanna come see my cat?' Bring him home with the cat as an excuse; when he asks 'Where's the cat?', whisper 'meow' in his ear and it's done." Then she asks "Didn't the person who invited you say meow?", and the yellow-helmeted character is flustered: "Huh???" In the last panel the cat-eared character goes "NYANG."
+A KakaoTalk chat. The cat-eared character (Person A) says "Legendary: someone invited you to see their cat, and you only saw the cat and left.." (※ see Dev Room Chat ep. 67). The yellow-helmeted character (GoldBigDragon) replies "What's even stranger is there was no cat when I went..!" and "Only the cat's 'peanuts' in a jar..." The cat-eared character says "Oops, of course there might be no cat..." and the yellow-helmeted character scratches his head: "Aha?" The cat-eared character shows an anonymous post found by searching "#Wanna come see my cat?": "To pick up a guy, people usually say 'Wanna come up for ramen?', but that's a line from a drama 25 years ago and way too old. What works these days is 'Wanna come see my cat?' Bring him home with the cat as an excuse; when he asks 'Where's the cat?', whisper 'meow' in his ear and it's done." Then she asks "Didn't the person who invited you say meow?", and the yellow-helmeted character is flustered: "Huh???" In the last panel the cat-eared character goes "NYANG."
 
 Dialogue:
 
@@ -483,7 +485,7 @@ Dialogue:
 
 Scene description:
 
-A KakaoTalk chat. The cat-eared character, picturing the yellow-helmeted robot, says "LOLOLOL why does GoldBigDragon seem like a robot..." GoldBigDragon answers "I hear that a lot, didn't expect to hear it here too," and asks "Which part seems robot-like?" The cat-eared character hesitates, "Hmm, it's hard to explain," then says "No. GoldBigDragon is a warm-hearted person. I take back the robot thing!" Then someone else says "GBD-chan is a warm-hearted robot..", and in the last panel the yellow-helmeted robot's eyes glow red.
+A KakaoTalk chat. The cat-eared character (Person A), picturing the yellow-helmeted robot, says "LOLOLOL why does GoldBigDragon seem like a robot..." GoldBigDragon answers "I hear that a lot, didn't expect to hear it here too," and asks "Which part seems robot-like?" The cat-eared character hesitates, "Hmm, it's hard to explain," then says "No. GoldBigDragon is a warm-hearted person. I take back the robot thing!" Then someone else (Person B) says "GBD-chan is a warm-hearted robot..", and in the last panel the yellow-helmeted robot's eyes glow red.
 
 Dialogue:
 
@@ -506,7 +508,7 @@ Dialogue:
 
 Scene description:
 
-The yellow-helmeted character plops a dish oozing purple broth onto a plate and says "It is not poisoned." Then, holding it out: "Really, go ahead and eat." The in-game item window reads: "Poison Mushroom Stew — 2019-04-29 22:58:21, at Dugald Aisle. A dish made with burnt knight mushrooms, which are poisonous. It seems to have some special effect. A word from the finest chef GoldBigDragon: It is not poisoned. Really, go ahead and eat."
+The yellow-helmeted character (GoldBigDragon) plops a dish oozing purple broth onto a plate and says "It is not poisoned." Then, holding it out: "Really, go ahead and eat." The in-game item window reads: "Poison Mushroom Stew — 2019-04-29 22:58:21, at Dugald Aisle. A dish made with burnt knight mushrooms, which are poisonous. It seems to have some special effect. A word from the finest chef GoldBigDragon: It is not poisoned. Really, go ahead and eat." The joke is that a dish made with poisonous mushrooms is insisted to be poison-free.
 
 Dialogue:
 
@@ -527,7 +529,7 @@ Dialogue:
 
 Scene description:
 
-The yellow-helmeted character, "after lovingly making tofu," slams it onto the floor with a "splat," crushing it. The in-game item window reads: "Mandolin's Finest Crushed Peeled Soybean-Flour Tofu — A word from the finest chef GoldBigDragon: Completed the finest crushed peeled soybean-flour tofu. I crushed it the very best."
+The yellow-helmeted character (GoldBigDragon), "after lovingly making tofu," slams it onto the floor with a "splat," crushing it. The in-game item window reads: "Mandolin's Finest Crushed Peeled Soybean-Flour Tofu — A word from the finest chef GoldBigDragon: Completed the finest crushed peeled soybean-flour tofu. I crushed it the very best."
 
 Dialogue:
 
@@ -550,20 +552,11 @@ Dialogue:
 
 Scene description:
 
-Two short comics. First, "Charity Work": Tracy asks for 30 logs in a speech bubble, and the yellow-helmeted character hums a tune, carrying a huge pile of logs past a tree stump. Then they stand in the forest shadow going "...", and the last panel shows in big letters "Reward for fetching 30 logs: 90 logs" with a chain-letter parody: "This log began in England and went around the world once a year, bringing luck to whoever received it. Now it has come to you, and it must leave your side within 4 days. Send it, including this log, to 7 people who need luck. You may also copy it with alchemy." Second, "Simplified Mode Off": "Thanks to living with simplified mode on, there is less lag." A faceless character in a pink hood says "Ooh, so you can look at people without prejudice?", the yellow-helmeted character answers "My PC is junk...", and the other goes "pat pat." "However, when drawing a specific person, I need to see what they look like." Looking at a gray-hooded character, the yellow-helmeted one thinks "I should use that person in today's [Chat with a Years-Long Game Friend] comic." (* A very personal diary-style comic.) With simplified mode off, the person turns out to be an intricate silver-haired character with cat ears: "They look so hard to draw..!", "I'm doomed..!"
+Two short comics. First, "Charity Work": Tracy asks for 30 logs in a speech bubble, and the yellow-helmeted character (GoldBigDragon) hums a tune, carrying a huge pile of logs past a tree stump. Then they stand in the forest shadow going "...", and the last panel shows in big letters "Reward for fetching 30 logs: 90 logs" with a chain-letter parody: "This log began in England and went around the world once a year, bringing luck to whoever received it. Now it has come to you, and it must leave your side within 4 days. Send it, including this log, to 7 people who need luck. You may also copy it with alchemy." Second, "Simplified Mode Off": "Thanks to living with simplified mode on, there is less lag." A faceless character in a pink hood (Person A) says "Ooh, so you can look at people without prejudice?", the yellow-helmeted character answers "My PC is junk...", and the other, let down, spits: "Ptui, ptui." "However, when drawing a specific person, I need to see what they look like." Looking at a gray-hooded character, the yellow-helmeted one thinks "I should use that person in today's [Chat with a Years-Long Game Friend] comic." (* A very personal diary-style comic.) With simplified mode off, the person turns out to be an intricate silver-haired character with cat ears: "They look so hard to draw..!", "I'm doomed..!"
 
 Dialogue:
 
 - (On-screen text) Charity Work
-- (On-screen text) Simplified Off
-- (Narration) Simplified mode on = less lag.
-- Person A: Ooh, so you see people without prejudice?
-- GoldBigDragon: My PC is junk...
-- Person A: Pat pat
-- (Narration) However, when drawing a specific person,
-- (Narration) I need to see their actual look.
-- GoldBigDragon: That person goes in today's [Old Game Friend]* comic.
-- (Narration) * A very personal diary-style comic
 - (On-screen text) Reward for 30 logs:
 - (On-screen text) 90 Logs
 - (Narration) This log began in England
@@ -573,6 +566,15 @@ Dialogue:
 - (Narration) Send it, with this log,
 - (Narration) to 7 people who need luck.
 - (Narration) You may copy it with alchemy.
+- (On-screen text) Simplified Off
+- (Narration) Simplified mode on = less lag.
+- Person A: Ooh, so you see people without prejudice?
+- GoldBigDragon: My PC is junk...
+- Person A: Ptui, ptui
+- (Narration) However, when drawing a specific person,
+- (Narration) I need to see their actual look.
+- GoldBigDragon: That person goes in today's [Old Game Friend]* comic.
+- (Narration) * A very personal diary-style comic
 - GoldBigDragon: They look so hard to draw..!
 - GoldBigDragon: I'm doomed..!
 
@@ -587,12 +589,11 @@ Dialogue:
 
 Scene description:
 
-Two short comics. First, "Death Sentence": "Got a Moon Bunny Plua from the sky lantern event." A fairy pet in a bunny costume holds a sign reading "Costume gig XXX-XXXX." "????" But the same pet came out "three of them?!" "The first is named Moon Bunny Plua. Very honest naming." The pet window shows "Moon Bunny Plua / Summon time today: 180 min." "As for the rest..." the other two are named "Fynn Sync Standby 2" and "Fynn Sync Standby 1" (doomed to be used up by the Fynn Sync skill), and the pets huddle in tears or over a puddle of pee. Second, "Aiming for Next Season": a jar labeled "Gimme money" with "[Tonic of Good Fortune] Quest completion rewards doubled for 1 hour," a bottle with "[Mysterious Elixir of Abundance] Society quest completion rewards doubled for 1 hour," and the yellow-helmeted character holding a sack with "[Preseason] Society completion rewards doubled during the preseason." "If these stack well, I might squeeze some money out of the Society next preseason..?" An NPC in a cap mutters, "Nemesis of my gold... When that time comes, I'll take only E-rank quests and force you to buy 20 potatoes for 80,000..."
+Two short comics. First, "Death Sentence": "Got a Moon Bunny Plua from the sky lantern event." A fairy pet in a bunny costume holds a sign reading "Costume gig XXX-XXXX." "????" But the same pet came out "three of them?!" "The first is named Moon Bunny Plua. Very honest naming." The pet window shows "Moon Bunny Plua / Summon time today: 180 min." "As for the rest..." the other two are named "Fynn Sync Standby 2" and "Fynn Sync Standby 1" (doomed to be used up by the Fynn Sync skill), and one pet is crying while the other lies face-down in a puddle of tears. Second, "Aiming for Next Season": a jar labeled "Gimme money" with "[Tonic of Good Fortune] Quest completion rewards doubled for 1 hour," a bottle with "[Mysterious Elixir of Abundance] Society quest completion rewards doubled for 1 hour," and the yellow-helmeted character (GoldBigDragon) holding a sack with "[Preseason] Society completion rewards doubled during the preseason." "If these stack well, I might squeeze some money out of the Society next preseason..?" Looking at an NPC in a cap, the yellow-helmeted character vows, "Nemesis of my gold... When that time comes, I'll take only E-rank quests and force you to buy 20 potatoes for 80,000..." The NPC just looks puzzled with a "?".
 
 Dialogue:
 
 - (On-screen text) Death Sentence
-- (On-screen text) Aim for Next Season
 - (Narration) Got a Moon Bunny Plua from the lantern event.
 - (Narration) Three?!
 - (Narration) The first is Moon Bunny Plua.
@@ -601,6 +602,7 @@ Dialogue:
 - (Narration) As for the rest...
 - (On-screen text) Fynn Sync Standby 2
 - (On-screen text) Fynn Sync Standby 1
+- (On-screen text) Aim for Next Season
 - (On-screen text) [Tonic of Good Fortune]
 - (On-screen text) Quest rewards ×2 for 1 hour
 - (On-screen text) [Mysterious Elixir of Abundance]
@@ -622,12 +624,11 @@ Dialogue:
 
 Scene description:
 
-Two short comics. First, "Still in Service": "Sometimes I want to edit a music score." The yellow-helmeted character plays a flute, but "The performance was good, but it was a 9-player score..." "Every time, I casually edited the code with the 3MLE (ver2) program," and the score editor's screen is shown. "Then I realized I've been using a program made in Mabinogi's early days all this time." In the file list, 3MLE.exe shows a modified date of 2008-06-22. With a blonde twin-tailed character, the text reads "ALOE, Grandmaster Bard — 3MLEver2, born on the 5th anniversary," "From Windows XP to Windows 11," "Anyway, I'm using it gratefully." Second, "Magic Bean": when the yellow-helmeted character pulls out a sparkling bean, a teal-haired elf drops something saying "Drop It!", a character in glasses lifts a GIFT box while crying "D...Drop It...!!!", and finally a white-haired character shouts through a megaphone, "DROP YOUR WEAPONS! PUT YOUR HANDS ON YOUR HEADS!"
+Two short comics. First, "Still in Service": "Sometimes I want to edit a music score." The yellow-helmeted character (GoldBigDragon) plays a flute, but "The performance was good, but it was a 9-player score..." "Every time, I casually edited the code with the 3MLE (ver2) program," and the score editor's screen is shown. "Then I realized I've been using a program made in Mabinogi's early days all this time." In the file list, 3MLE.exe shows a modified date of 2008-06-22. With a blonde twin-tailed character, the text reads "ALOE, Grandmaster Bard — 3MLEver2, born on the 5th anniversary," "From Windows XP to Windows 11," "Anyway, I'm using it gratefully." Second, "Magic Bean": when the yellow-helmeted character holds out a sparkling bean, a teal-haired elf (Person A) says "Drop It!", and a black-haired character (Person B) lifting a GIFT box overhead cries "D...Drop It...!!!" Finally a white-haired character (Person C) shouts through a megaphone, "DROP YOUR WEAPONS! PUT YOUR HANDS ON YOUR HEADS!" All of them are telling the holder to put the bean down.
 
 Dialogue:
 
 - (On-screen text) Still in Service
-- (On-screen text) Magic Bean
 - (Narration) Sometimes I want to edit a score.
 - (Narration) Nice playing, but it was a 9-player score...
 - (Narration) Each time, without much thought,
@@ -639,6 +640,10 @@ Dialogue:
 - (On-screen text) From Windows XP
 - (On-screen text) to Windows 11
 - GoldBigDragon: Anyway, I use it with gratitude.
+- (On-screen text) Magic Bean
+- Person A: Drop It!
+- Person B: D...Drop It...!!!
+- Person C: DROP YOUR WEAPONS! PUT YOUR HANDS ON YOUR HEADS!
 
 ※ 3MLE: a fan-made editor for the MML music scores used by Mabinogi's instruments.
 
@@ -649,12 +654,11 @@ Dialogue:
 
 Scene description:
 
-Two short comics. First, "The Mad Head Chef": the game caption reads "Baked moderately." A "Flour" sack sits in roaring flames while the yellow-helmeted character holds out a hand. "The ingredient ratio was appropriate." Berries 50%, Seafood 40%, Flour 10%. "The quantity is too large." Rats are buried under a giant heap of dough. "The head chef (Glewyas) who kept dumping ingredients until the dish ended up like this is also to blame..." The cooking result window reads "Mix 59 berries, 47 seafood and 11 spoons of flour for 20 minutes to make a delicious caviar canapé. Details: cooking time 18 min 46 s, Berries 1154, Seafood 948, Flour 225, Sewer Rats 104, Silver Tableware 20" and "Baked moderately. The ingredient ratio was appropriate. The quantity is too large. Too much is worse than too little." Second, "Slit Full Helm Totem": "Got a ton of pet stat totems from an event." A white pet, a snake pet and a car pet are shown. "Of those, I decided to give all the mana totems to the sheep." The yellow-helmeted character approaches a black sheep, passes a star-shaped pet, and says "All right, you're the last one. Open your inventory." "Its inventory was so dazzling that I couldn't fit the totems in." The "Cosmic Radiation Sheep's Inventory" window is packed with yellow slit full helms.
+Two short comics. First, "The Mad Head Chef": the game caption reads "Baked moderately." A "Flour" sack sits in roaring flames while the yellow-helmeted character (GoldBigDragon) holds out a hand. "The ingredient ratio was appropriate." Berries 50%, Seafood 40%, Flour 10%. "The quantity is too large." Rats are buried under a giant heap of dough. "The head chef (Glewyas) who kept dumping ingredients until the dish ended up like this is also to blame..." The cooking result window reads "Mix 59 berries, 47 seafood and 11 spoons of flour for 20 minutes to make a delicious caviar canapé. Details: cooking time 18 min 46 s, Berries 1154, Seafood 948, Flour 225, Sewer Rats 104, Silver Tableware 20" and "Baked moderately. The ingredient ratio was appropriate. The quantity is too large. Too much is worse than too little." Second, "Slit Full Helm Totem": "Got a ton of pet stat totems from an event." A white pet, a snake pet and a car pet are shown. "Of those, I decided to give all the mana totems to the sheep." The yellow-helmeted character approaches a black sheep, and finally tells a sheep with star decorations (the Cosmic Radiation Sheep) "All right, you're the last one. Open your inventory." "Its inventory was so dazzling that I couldn't fit the totems in." The "Cosmic Radiation Sheep's Inventory" window is packed with yellow slit full helms.
 
 Dialogue:
 
 - (On-screen text) The Mad Head Chef
-- (On-screen text) Slit Full Helm Totem
 - (On-screen text) Baked moderately.
 - (On-screen text) The ratio was appropriate.
 - (On-screen text) Way too much.
@@ -672,6 +676,7 @@ Dialogue:
 - (On-screen text) Sewer Rats: 104
 - (On-screen text) Silverware: 20
 - (On-screen text) Baked moderately. The ratio was right. Way too much. Excess is no better than lack.
+- (On-screen text) Slit Full Helm Totem
 - (Narration) Got tons of pet stat totems from an event.
 - (Narration) I gave all the mana totems to the sheep.
 - GoldBigDragon: All right, you're the last one.
@@ -687,32 +692,32 @@ Dialogue:
 
 Scene description:
 
-Two short comics. First, "Not a Cosmetic": the character wears a yellow helmet for "Melee Combat," a black helmet for "Alchemy," and a white helmet for "Bard." A red-hooded character says "I want to see GoldBigDragon without the helmet cosmetic...", and the yellow-helmeted character answers "I'm showing it with the cosmetic off..." (* Cosmetic: Slit Full Helm XL). The red-hooded character is shocked: "They all have different reforges and enchants..!" Second, "Beginner's Grit": "Sometimes when a raid pops up and I go," a flaming skull boss holds a mace. "With a beginner's Flute Short Sword it takes 20 minutes of hitting to bring it down." "Sometimes it doesn't even get a scratch," and the dragon is at "99% HP after 20 minutes of hitting." "Still, if you keep hitting, sometimes you come in 1st in contribution among the pros..." (* Only possible because the pros arrived with 5 minutes left in the raid...) The ranking shows "Name GoldBigDragon, Contribution 532,145, Rank 1," and the sweating yellow-helmeted character says "There was no reward, but there was romance..."
+Two short comics. First, "Not a Cosmetic": the character wears a yellow helmet for "Melee Combat," a black helmet for "Alchemy," and a white helmet for "Bard." A red-hooded character (Person A) says "I want to see GoldBigDragon without the helmet cosmetic...", and the yellow-helmeted character (GoldBigDragon) answers "I'm showing it with the cosmetic off..." (* Cosmetic: Slit Full Helm XL). The yellow-helmeted character protests further, "They all have different reforges and enchants..!", meaning the three helmets are all different real gear. Second, "Beginner's Grit": "Sometimes when a raid pops up and I go," a flaming skull boss holds a mace. "With a beginner's Flute Short Sword it takes 20 minutes of hitting to bring it down." "Sometimes it doesn't even get a scratch," and the dragon is at "99% HP after 20 minutes of hitting." "Still, if you keep hitting, sometimes you come in 1st in contribution among the pros..." (* Only possible because the pros arrived with 5 minutes left in the raid...) The ranking shows "Name GoldBigDragon, Contribution 532,145, Rank 1," and the sweating yellow-helmeted character says "There was no reward, but there was romance..."
 
 Dialogue:
 
 - (On-screen text) Not a Cosmetic
-- (On-screen text) Beginner's Grit
 - (On-screen text) Melee Combat
 - (On-screen text) Alchemy
 - (On-screen text) Bard
-- (Narration) Sometimes when a raid pops up and I go,
-- (Narration) With a beginner Flute Short Sword
-- (Narration) it takes 20 min of hitting to kill.
-- (Narration) Sometimes it doesn't even get a scratch,
-- (Narration) 20 min of hits, still 99% HP
 - Person A: I wanna see GoldBigDragon
 - Person A: without the helmet skin...
 - GoldBigDragon: The skin is
 - GoldBigDragon: already off...
 - GoldBigDragon: But they all differ in reforge and enchant..!
+- (On-screen text) Beginner's Grit
+- (Narration) Sometimes when a raid pops up and I go,
+- (Narration) With a beginner Flute Short Sword
+- (Narration) it takes 20 min of hitting to kill.
+- (Narration) Sometimes it doesn't even get a scratch,
+- (Narration) 20 min of hits, still 99% HP
 - (Narration) Still, if you keep hitting, among the pros
 - (Narration) you sometimes rank 1st in contribution...
 - (On-screen text) Name
 - (On-screen text) Contrib.
 - (On-screen text) Rank
 - (On-screen text) GoldBigDragon
-- (Narration) No reward, but there was romance...
+- GoldBigDragon: No reward, but there was romance...
 
 ※ Cosmetic (의장): a Mabinogi slot that changes only an item's look. Reforging and enchanting are equipment upgrades, so these helmets are real gear.
 
@@ -723,8 +728,13 @@ Dialogue:
 
 Scene description:
 
-A HELLDIVERS 2 parody in two columns of four panels. Left, "Which": a Helldiver asks "Which sentry can you place?", three others shout "Y.E.S", sentry stratagem icons line up, and the message "You have been kicked from the game." appears. Right, "No Safe Zone": a bug targets GoldBigDragon (a dragon Helldiver) on a cliff, but a sentry opens fire, a skull x16 kill count appears, and next to the fallen dragon the notice "Reinforcing soon" is shown.
+Two HELLDIVERS 2 parody comics. Left, "Which": a Helldiver (Person A) asks "Which sentry can you place?" GoldBigDragon (the horned Helldiver), standing among sentries, answers "Y.E.S" and shows four sentry icons. Then the message "You have been kicked from the game." appears and only GoldBigDragon is left. The joke is that he answers "which one" with "all of them" and gets kicked. Right, "No Safe Zone": a bug is startled by a noise from the cliff, and GoldBigDragon shoots it from the top. A kill count of 16 appears and he relaxes, but in the last panel a bug dripping venom shows up behind him with the notice "Reinforcing soon" (meaning the player has died). The joke is that even high ground is not safe.
 
 Dialogue:
 
+- (On-screen text) Which
+- Person A: Which sentry can you place?
+- GoldBigDragon: Y.E.S
+- (On-screen text) You have been kicked from the game.
 - (On-screen text) No Safe Zone
+- (On-screen text) Reinforcing soon

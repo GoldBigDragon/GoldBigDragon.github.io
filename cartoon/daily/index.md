@@ -4,7 +4,7 @@
 - Episodes: 426 (2021-07-04 to 2026-12-19)
 - Translation status: kr 번역 완료, en Translated, jp 翻訳完了, cn 翻译完成, ru Перевод завершён
 - Translation note: The original is Korean (kr). The en, jp, cn and ru versions were translated with AI, so some meaning may not come across fully.
-- Dialogue format: Each line starts with its speaker. (On-screen text), (Narration) and (Sound effect) mark lines nobody speaks. Developer A, B... and Person A, B... are characters without a fixed name, lettered in order of appearance within one episode.
+- Dialogue format: Each line starts with its speaker. (On-screen text), (Narration) and (Sound effect) mark lines nobody speaks. Developer A, B... and Person A, B... are characters without a fixed name, lettered in order of appearance within one episode. ~~Text~~ is struck through in the drawing: the author crossed it out, usually as a joke or a dropped item, so do not read it as a statement of fact.
 - Web: https://goldbigdragon.github.io/cartoon.html?series=daily
 - Cover: https://goldbigdragon.github.io/resources/img/cartoon/daily/kr/cover.png
 - Whole series in one file, one language: [한국어](./kr/all.md) · [English](./en/all.md) · [日本語](./jp/all.md) · [中文](./cn/all.md) · [Русский](./ru/all.md)
@@ -331,7 +331,7 @@
 | 318 | 2025-01-25 | [판도라의 상자 · 기억을 지우는 하드웨어](./0318.html) | Pandora's Box · Memory-Erasing Hardware | [md](./0318.md) |
 | 319 | 2025-01-25 | [선생님은 모든걸 알고 계신대 · 배우고 싶은게 너무 많아](./0319.html) | Teacher Knows Everything · So Much I Want to Learn | [md](./0319.md) |
 | 320 | 2025-03-17 | [칭찬은 AI도 춤추게 한다 · 취중진담](./0320.html) | Praise Makes Even AI Dance · Drunken Truth | [md](./0320.md) |
-| 321 | 2025-04-07 | [잘 하는거](./0321.html) | What I'm Good At | [md](./0321.md) |
+| 321 | 2025-04-07 | [Thankyou for your service · 잘 하는거](./0321.html) | Thankyou for your service · What I'm Good At | [md](./0321.md) |
 | 322 | 2025-04-07 | [지옥 · 어어... 대체된다...](./0322.html) | Hell · Uh-oh... Being Replaced... | [md](./0322.md) |
 | 323 | 2025-04-26 | [일을 만드는 타입 · 발자취 남기기](./0323.html) | The Type Who Makes Work · Leaving a Footprint | [md](./0323.md) |
 | 324 | 2025-04-26 | [단어 선택 실패 · 패기](./0324.html) | Wrong Choice of Words · Boldness | [md](./0324.md) |

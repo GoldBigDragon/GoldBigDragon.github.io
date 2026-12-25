@@ -645,7 +645,7 @@ Dialogue:
 
 Scene description:
 
-A recycling tip: leave the cap on glass bottles because their rims chip easily. Then a director vows to break the author's habit of obeying red lights even at a four-step crosswalk.
+The author passes on a tip he heard: leave the cap on glass bottles because their rims chip easily. This applies to deposit bottles that are returned for reuse; disposal rules differ by bottle type and region. Then a director vows to break the author's habit of obeying red lights even at a four-step crosswalk.
 
 Dialogue:
 
@@ -1190,7 +1190,7 @@ Dialogue:
 - Person C: Careful not to shine by electrocution lol
 - (Narration) These days YouTube is nothing but that blue monster horror game.
 - Person D: This blue monster has taken care
-- Person D: of the faint- hearted, so relax
+- Person D: of the faint-
 - Person D: hearted, relax
 - (Narration) But within the horror game, another horror existed.
 - (Sound effect) tap
@@ -1273,8 +1273,6 @@ Dialogue:
 - (On-screen text) -999
 - (Narration) But lately fine dust is raging again.
 - Person A: Russian coal: run the factories again!
-- Person A: re-
-- Person A: run the factories again!
 - (On-screen text) Fine dust: Very bad
 - (Narration) Looking out the office window,
 - GoldBigDragon: Ha-
@@ -1313,8 +1311,8 @@ Dialogue:
 - (Sound effect) Zip
 - (Narration) it gets picky every winter.
 - Person A: Go back, hu-man
-- (On-screen text) Dryness
-- (On-screen text) Accuracy
+- (On-screen text) Dryness ↑
+- (On-screen text) Accuracy ↓
 - (On-screen text) Lv 99 Sleepless Sentry
 - (On-screen text) dry, cracked fingerprint
 - (Narration) So lately I clock in 5 minutes later.
@@ -1469,7 +1467,7 @@ Dialogue:
 - (On-screen text) Core Security Inc.
 - (On-screen text) IT security interns, leading to full-time positions
 - (On-screen text) You can also apply on JOBKOREA!
-- (On-screen text) https: tinyurl.com/2p8ajtsk
+- (On-screen text) https://tinyurl.com/2p8ajtsk
 
 ## Daily Life Ep. 49 — What Core Security Does: Hello
 
@@ -1561,7 +1559,7 @@ Dialogue:
 - (On-screen text) GUI Programming in C / Spring
 - (On-screen text) Jeon
 - (Narration) Welcome in any department! WITH coding skills!
-- (On-screen text) C# ((, Pytorch
+- (On-screen text) C#, Pytorch
 - (Sound effect) bow
 - (Narration) Web dev experience is good too!
 - (On-screen text) PHP, JSP, JavaScript, Spring, Django
@@ -1699,8 +1697,11 @@ Dialogue:
 - (On-screen text) Passive
 - (Narration) Mentoring BoB by phone from my lodging
 - (On-screen text) let callTarget = "Mentee";
+- (On-screen text) if(callTarget === "JeonSuSock") {
 - (On-screen text) console.log("Yes, sir, go ahead");
+- (On-screen text) } else {
 - (On-screen text) console.log("Oh, hi there");
+- (On-screen text) }
 - GoldBigDragon: My principal is calling, so I'll leave the Meet for a moment. Sorry.
 - (On-screen text) let callTarget (editing);
 - GoldBigDragon: Oh, hi there
@@ -1874,7 +1875,7 @@ Dialogue:
 
 Scene description:
 
-The author takes leave to care for his mother, who shows myocarditis symptoms after vaccination. With hospital appointments backed up and no prescription, he turns to folk medicine and fills the kitchen with red foods for the heart.
+The author takes leave to care for his mother, who shows myocarditis symptoms after vaccination. With hospital appointments backed up and no prescription, he turns to folk medicine and fills the kitchen with red foods for the heart. This is the author’s personal experience with a folk remedy, not medical information.
 
 Dialogue:
 
@@ -1980,7 +1981,7 @@ Dialogue:
 
 Scene description:
 
-How to blend beets, tomatoes, pomegranate and more into a juice for the heart. It comes out fluorescent purple, but his mother says it beats the market's.
+How to blend beets, tomatoes, pomegranate and more into a juice for the heart. It comes out fluorescent purple, but his mother says it beats the market's. It is a homemade juice based on the hope that it helps the heart; no such effect has been confirmed.
 
 Dialogue:
 
@@ -2090,7 +2091,7 @@ At the 2022 kickoff party a director fires real bills from a money gun. Then in 
 
 Dialogue:
 
-- Person A: The 2022 Core Security kickoff* begi~~ns~~~ NO~OW!!!!
+- Person A: The 2022 Core Security kickoff* begi\~\~ns\~\~\~ NO~OW!!!!
 - (On-screen text) NEO Director
 - (Narration) *Kickoff: New Year's work opening event
 - Person A: Wooooah!
@@ -2130,7 +2131,7 @@ A seasoned executive wins the toy fishing contest and gets a children's fishing 
 
 Dialogue:
 
-- Person A: The second game is~ the fishing~~~ game~~~! There's a very, very nice prize for whoever catches the most!
+- Person A: The second game is~ the fishing\~\~\~ game\~\~\~! There's a very, very nice prize for whoever catches the most!
 - (On-screen text) Fishing toy
 - Person A: One person from each team, please!
 - (On-screen text) C
@@ -2143,11 +2144,11 @@ Dialogue:
 - (On-screen text) Choi
 - (On-screen text) + [Fishing up]: snake hunting exp + [Fishing up]: wisdom of age + [Fishing up]: patience
 - (Sound effect) Swipswipswip
-- Person A: The prize is~ an expensive fishing set!!! Wow~~~!!!
+- Person A: The prize is~ an expensive fishing set!!! Wow\~\~\~!!!
 - Person B: ?!
 - (On-screen text) Kids' toy
 - (On-screen text) Fishing
-- Person A: The last game is bingo~~~! There's both a team round and a solo round!
+- Person A: The last game is bingo\~\~\~! There's both a team round and a solo round!
 - Person C: Oh yeah~
 - Person C: It's all mine!
 - (On-screen text) (Baek)
@@ -2315,7 +2316,7 @@ Dialogue:
 - GoldBigDragon: Ah....
 - (On-screen text) Work drop site
 - (On-screen text) Work dr
-- GoldBigDragon: Deadly glow
+- GoldBigDragon: What a cheese rush
 - (Narration) Silent
 - (Narration) outcry
 - (On-screen text) Men
@@ -2344,7 +2345,7 @@ Dialogue:
 - Person B: Hey, ever think of going full developer?
 - (On-screen text) Principal Jeon
 - Person B: Devs make crazy money these days?
-- (On-screen text) (brilliant dev friends)
+- (On-screen text) (dev friends worked to death)
 - (On-screen text) (unknown languages)
 - GoldBigDragon: I'm a fake developer who codes as a hobby, so I don't think so.
 - Person B: I'm gonna make you a developer
@@ -2628,7 +2629,7 @@ Dialogue:
 - Person C: ugh
 - Person D: urgh
 - (Narration) and our shared symptom is a tremendous rage boiling up on the first day.
-- Person C: That damn prof's emails
+- Person C: That damn profffff
 - Person D: That damn proooof
 - Person D: I'll kill
 - (Narration) I was no exception, but once I sensed something off and realized it was the illness,
@@ -2644,7 +2645,7 @@ Dialogue:
 
 Scene description:
 
-The fifth test finally comes back positive and the author works from home for a week. Then a strange aftereffect sets in: sudden, overpowering smells and tastes of grape.
+The fifth test finally comes back positive and the author works from home for a week. Then a strange symptom sets in: sudden, overpowering smells and tastes of grape.
 
 Dialogue:
 
@@ -2661,7 +2662,7 @@ Dialogue:
 - (Narration) Now and then I smell and taste grapes.
 - (On-screen text) Grape panic
 - (Narration) Compared to losing smell or taste it's an adorable side effect, but the problem is how strong it is.
-- Person A: Painting it grape-scented~
+- Person A: Painting your airway grape-scented~
 
 ## Daily Life Ep. 87 — The Moving Furball · Officer, Over Here!
 
@@ -2893,7 +2894,7 @@ Dialogue:
 - (On-screen text) Lv. 99 Omen of Doom
 - GoldBigDragon: 'Got a minute' = urgent!!! 'Got a minute' = urgent!!! 'Got a minute' = urgent!!! 'Got a minute' = urgent!!! 'Got a minute' = urgent!!! 'Got a minute' = urgent!!!
 - (On-screen text) Project
-- (Narration) The CEO approved... GoldBigDragon may spend time on my project
+- Person A: The CEO approved... GoldBigDragon may spend time on my project
 - (Narration) I ended up handling, with the principal, work so urgent that the CEO approved it.
 - (On-screen text) Lv. 99 Omen of Doom Trait: Fail to finish it in time and it finishes you.
 - GoldBigDragon: Sir, by when must we handle that?
@@ -2918,7 +2919,7 @@ Dialogue:
 - (On-screen text) -562
 - (On-screen text) -672
 - Person A: Ta-daa~! The super cute little partner appears~★
-- Person A: I feel sooo sorry for the project~~!
+- Person A: I feel sooo sorry for the project\~\~!
 - Person A: If we raise the difficulty a bit, it'd be fair play, right?
 - Person A: In that case...!
 - Person A: Redo the whole DB for the new requirements!
@@ -3511,7 +3512,7 @@ Dialogue:
 
 Scene description:
 
-An illustration he commissioned for an app in 2020 finally arrives in 2022. He appreciates the artist's courage in coming back to apologize rather than vanishing.
+An illustration he commissioned for an app in 2020 finally arrives in 2022. He appreciates the artist's courage in coming back to apologize rather than vanishing. Then comes the author’s own way to avoid buying fertilizer: legumes, white dog droppings and coffee grounds as nitrogen, phosphorus and potassium for the pots.
 
 Dialogue:
 
@@ -3635,7 +3636,7 @@ Dialogue:
 - (Narration) That's right. The groom's guests were all white hats.
 - Person B: Ah~ itching to analyze this wedding...
 - (On-screen text) Guest
-- Person B: Haha, then no need to hold back
+- GoldBigDragon: Haha, then no need to hold back
 - Person B: long congraturation = Long.maxValue(); for(long count = 0; count < congraturation; count++)
 - Person B: System.out.println("Happy wedding");
 
@@ -4250,7 +4251,7 @@ Dialogue:
 - GoldBigDragon: They breathe well...
 - Person A: You're really not lying about your age???
 - Person A: Wow~
-- GoldBigDragon: Whoa~
+- Person A: Whoa~
 - Person A: I'm not just saying this, you're the first to follow every instruction.
 - GoldBigDragon: ???
 - Person A: You just do it since you can, but not everyone can... Are you really not lying about your age?
@@ -4656,9 +4657,9 @@ Dialogue:
 - (On-screen text) Whetting
 - (On-screen text) Music
 - GoldBigDragon: Doodling making games composing making videos adding friends' chats I want to develop..!
+- GoldBigDragon: Huh?
 - (On-screen text) (Rhythm game)
 - (On-screen text) ※ I decided to look up modding on the weekend.
-- GoldBigDragon: Huh?
 
 ## Daily Life Ep. 146 — Chest Spasm + Toothache · Drowsy Coding
 
@@ -4705,7 +4706,7 @@ Dialogue:
 
 Scene description:
 
-Asked whether God exists, the author calls the gods co-developers of an online game named the universe. Checking some bed hair later reveals a bald patch caused by stress.
+Asked whether God exists, the author calls the gods co-developers of an online game named the universe. Checking some bed hair later reveals a bald patch caused by stress. The remark that bald spots heal once stress is gone is the author’s own experience.
 
 Dialogue:
 
@@ -4726,8 +4727,8 @@ Dialogue:
 - (Narration) A wet towel didn't flatten it, so
 - (Narration) I looked closely and found a bald spot.
 - Person D: Hiya! I'm Bald Spot! A free cosmetic item!
-- GoldBigDragon: If it's too stressful, how about giving up on the police and doing an arts business with me, or training in the mountains?
-- Person E: That'd be more stressful.
+- Person E: If it's too stressful, how about giving up on the police and doing an arts business with me, or training in the mountains?
+- GoldBigDragon: That'd be more stressful.
 - (On-screen text) Mom
 - (Narration) ※ Bald spots heal once you're stress-free.
 
@@ -5396,7 +5397,7 @@ Dialogue:
 - GoldBigDragon: ..?
 - Person B: PL taking chocolate out of the pocket is like a penguin bringing out its egg.
 - (Narration) Feeling unwell, I took two sick days and visited various clinics.
-- GoldBigDragon: Ugh~~~
+- GoldBigDragon: Ugh\~\~\~
 - GoldBigDragon: Hate hospitals...
 - (On-screen text) xx Clinic
 - (On-screen text) oo Clinic
@@ -5504,7 +5505,7 @@ Dialogue:
 - (On-screen text) Dev Lee
 - (Narration) Family
 - Person I: I wanna style our Taemi
-- Person J: Grow it out and sweep it ju~~~st a bit, you'd look great... tsk tsk
+- Person J: Grow it out and sweep it ju\~\~\~st a bit, you'd look great... tsk tsk
 - (On-screen text) Mom
 - (On-screen text) Sis
 
@@ -5780,15 +5781,18 @@ Dialogue:
 
 Scene description:
 
-A new phone is a year-end gift to self, and what seemed like bugs turn out to be the old device's weak specs. The author also shares settings that make the battery last longer.
+A new phone is a year-end gift to self, and what seemed like bugs turn out to be the old device’s weak specs. To save battery, the author then limits app permissions and background data. The crossed-out text jokes that blocking every app and force-stopping even system apps gives you a “brick” that never shows an alert.
 
 Dialogue:
 
 - (Narration) Busy supporting the family, I'd neglected myself, so I gave myself a new phone for year-end.
+- (On-screen text) S22 Ultra
 - GoldBigDragon: So bright..!
 - GoldBigDragon: My favorite, white!
 - (Narration) The battery of my old phone, bought at a used phone shop 2 years ago, had died.
 - (On-screen text) Galaxy Note 5 (2015 model)
+- (On-screen text) GT-I7500 (2010~2014)
+- (On-screen text) LG G2 (2014~2018)
 - Person A: Oof
 - GoldBigDragon: Bought old as used...
 - (Narration) After always using used/budget phones, my first high-end one taught me that
@@ -5810,7 +5814,7 @@ Dialogue:
 - (On-screen text) Apps
 - (On-screen text) Default apps • App settings
 - (On-screen text) General
-- (Narration) 2. Check every single one of the apps, deny all permissions, then force stop, always restrict background data use. (If there's a battery item, set all to power saving)
+- (Narration) 2. Check ~~every single one of~~ the apps, deny ~~all~~ permissions, ~~then force stop,~~ ~~always~~ restrict background data use. (If there's a battery item, set ~~all~~ to power saving)
 - (On-screen text) Set as default
 - (On-screen text) Open in app
 - (On-screen text) Bixby Vision
@@ -5828,11 +5832,11 @@ Dialogue:
 - (On-screen text) None allowed
 - (On-screen text) Force stop
 - (On-screen text) Disable
-- (Narration) Now you have a long-lasting brick phone.
+- (Narration) Now you have a long-lasting ~~brick~~ phone.
 - GoldBigDragon: I can read KakaoTalk whenever I want!
-- GoldBigDragon: No alerts even when they text!
+- GoldBigDragon: ~~No alerts even when they text!~~
 - GoldBigDragon: Still at 90%!
-- GoldBigDragon: Good thing I force stopped the system apps!
+- GoldBigDragon: ~~Good thing I force stopped the system apps!~~
 
 ## Daily Life Ep. 176 — How to Hear Your Pet Cry
 
@@ -5841,7 +5845,7 @@ Dialogue:
 
 Scene description:
 
-Sis explains how to make a cat or a dog cry out, which amounts to pestering it with affection. The author suspects that animal lovers make their pets cry the most.
+A friend with tied-back white hair (Person A) explains how to make a cat cry out and Sis (Person B) how to make a dog do so; both amount to pestering the animal with affection. The author suspects that animal lovers make their pets cry the most.
 
 Dialogue:
 
@@ -5853,7 +5857,7 @@ Dialogue:
 - (Sound effect) Ky
 - (Sound effect) aa
 - (On-screen text) Sis
-- Person B: How to hear a puppy cry! Adore and love it like cra~~~zy! Squish and pester it like cra~~~zy! Hug it tight and squeeze!
+- Person B: How to hear a puppy cry! Adore and love it like cra\~\~\~zy! Squish and pester it like cra\~\~\~zy! Hug it tight and squeeze!
 - GoldBigDragon: Sis is piling up karma...
 - GoldBigDragon: It seems pet lovers make their pets cry even more..!
 - GoldBigDragon: Is this the urge to tease the one you love more..?
@@ -5961,6 +5965,9 @@ Dialogue:
 - (Narration) Compared to 2021, in 2022 I did few projects of my own and mostly supported this and that...
 - (On-screen text) 2022 - Support -
 - (On-screen text) 2021 - Jungler -
+- (On-screen text) Chainalysis
+- (On-screen text) LMS
+- (On-screen text) MITRE ATT&CK
 - (On-screen text) Tool research
 - (On-screen text) Frontend dev
 - (On-screen text) Servers
@@ -6008,9 +6015,9 @@ Dialogue:
 - (On-screen text) ※ Oct. 3, 2022
 - Person A: Try making KakaoTalk emoticons and uploading them.
 - GoldBigDragon: My skill's not there...
+- (On-screen text) Sis
 - Person B: Save 50 million won and grow it in real estate!
 - (On-screen text) Mom
-- (On-screen text) Sis
 - GoldBigDragon: Empty
 - (Narration) I just bought stocks that pay monthly dividends.
 - (On-screen text) Jan
@@ -6048,7 +6055,7 @@ Dialogue:
 
 Scene description:
 
-Asking experienced people about VR development yields only screams of "don't" or feigned ignorance. The second half shows how the Lunar New Year holiday is spent.
+When the author shows interest in VR development, experienced people welcome him to the shadows. Kimjang screams "no", then feigns ignorance when asked for advice. The second half shows how the Lunar New Year holiday is spent.
 
 Dialogue:
 
@@ -6062,10 +6069,10 @@ Dialogue:
 - Person B: Welcome! In this isekai you can do anything with just Unity, Blender and quite a lot of labor
 - Person C: Welcome to the shadows
 - Kimjang: V...R... i..s... n..ooo....... gwaaah
-- Kimjang: No
 - (On-screen text) GoldBigDragon
 - GoldBigDragon: Any advice as an experienced one?
 - Kimjang: GoldBigDragon What do you mean!! I have no idea
+- Kimjang: No
 - (Narration) Dev work must be tough...
 - (On-screen text) I'll laze
 - (On-screen text) I'll shrink
@@ -6101,7 +6108,7 @@ Fixing one bug in an old Minecraft plugin grows into adding features, showing ho
 Dialogue:
 
 - (Narration) I saw a post saying a Minecraft plugin I made long ago had a bug.
-- Person A: After adding GoldBigDragon's Resourcepack Sound Player to my server, commands give "an internal error ~~". Any fix?
+- Person A: After adding GoldBigDragon's Resourcepack Sound Player to my server, commands give "an internal error \~\~". Any fix?
 - (Narration) I meant to just fix the bug and upload, but
 - GoldBigDragon: Like finding clam shells hidden in pasta
 - (Narration) somehow I added new features and made a README.md page...
@@ -6152,7 +6159,7 @@ Dialogue:
 - (On-screen text) (Carried her to the summit)
 - (Narration) I woke with the blanket kicked off, hands and feet warm, even sweating.
 - (On-screen text) It was -17°C outside then.
-- (On-screen text) A P(F)ront-end Master.
+- Person A: A P(F)ront-end Master.
 
 ## Daily Life Ep. 185 — Hellfire Sweet · Not a Bad Idea
 
@@ -6440,10 +6447,10 @@ Dialogue:
 - (On-screen text) (1 person did in 2 weeks what takes 2 people 3 months)
 - Person A: HEY!!! Your proposal rocked!
 - (On-screen text) Partner
-- Person B: Write one for me! By next week!!!
+- Person A: Write one for me! By next week!!!
 - (On-screen text) CEO
 - (On-screen text) Dir. Park
-- GoldBigDragon: GoldBigDragon, Director Park, honestly I don't know what to write either
+- Person B: GoldBigDragon, Director Park, honestly I don't know what to write either
 - (On-screen text) Order: flashy, 100+ pages, detailed, tasty
 - (Sound effect) Click
 - (On-screen text) Sis
@@ -6576,6 +6583,9 @@ Dialogue:
 - (On-screen text) Res. Lim
 - (On-screen text) Res. Hong
 - Person C: We're devising an ICS security incident scenario.
+- (On-screen text) MES
+- (On-screen text) SCADA
+- (On-screen text) HMI
 - Person D: But it's due today.
 - Person C: For a bread factory!
 - GoldBigDragon: Hmm...
@@ -6644,6 +6654,8 @@ Dialogue:
 - Person A: What??? Is anything else wrong?
 - GoldBigDragon: All Windows settings are normal, only the boot order changed, so...
 - (On-screen text) [Boot Order]
+- (On-screen text) 1. CD-ROM Drive
+- (On-screen text) 2. USB : SAN-DISK
 - (On-screen text) 3. SSD Main Drive
 - (Narration) A serious pervert must live in this company...
 - (On-screen text) Pervert who delights in slow PC boots
@@ -6679,11 +6691,11 @@ Dialogue:
 - (On-screen text) Dev
 - (On-screen text) [Timesheet of A at a security firm]
 - (On-screen text) ※ Worked about 260 h in 4 weeks, 13 a day. (Under the 69-hour system, max 212 h in 4 weeks)
+- (On-screen text) 8:55:00 PM 9:27:00 PM 9:11:00 PM 10:03:00 PM 9:48:00 PM 7:49:00 PM 9:50:00 PM
+- (On-screen text) 12 h 20 min 12 h 52 min 12 h 42 min 13 h 32 min 13 h 23 min 11 h 19 min 13 h 16 min
 - (Narration) A magic policy that cuts hours for IT workers.
 - GoldBigDragon: Come to think of it, IT is mostly flat-rate pay, no overtime
 - GoldBigDragon: hahahaha
-- (On-screen text) 8:55:00 PM 9:27:00 PM 9:11:00 PM 10:03:00 PM 9:48:00 PM 7:49:00 PM 9:50:00 PM
-- (On-screen text) 12 h 20 min 12 h 52 min 12 h 42 min 13 h 32 min 13 h 23 min 11 h 19 min 13 h 16 min
 - (Narration) If you receive, you must respond.
 - (On-screen text) Chocolate from Valentine's
 - (Narration) But how..?
@@ -6768,9 +6780,9 @@ Dialogue:
 - (On-screen text) Mom
 - Person C: Quit and join the family business...
 - (Narration) Let me just see if that works out...
-- (On-screen text) 2022 expired promise
 - (On-screen text) 2021 expired promise
 - (On-screen text) I'll hire to ease your load
+- (On-screen text) 2022 expired promise
 - (On-screen text) I'll train you myself!
 - (On-screen text) Our company aims for full remote work in 2023
 
@@ -6866,7 +6878,7 @@ Dialogue:
 - (On-screen text) Dep. Cho
 - Person D: Wow... must've been good... Made at dawn, so the rice wasn't even spoiled when you ate...
 - Person E: Yes
-- Person D: Wow~~~ even as a kid I never had my mom's love compared, and now at this age I have...
+- Person D: Wow\~\~\~ even as a kid I never had my mom's love compared, and now at this age I have...
 - Person E: Pfft haha I didn't mean it like that..!
 
 ## Daily Life Ep. 204 — Could You Be Sick Here? · It Has Already Begun
@@ -6910,9 +6922,9 @@ Dialogue:
 - (Narration) I couldn't bring my tablet to the hospital. So from this panel on I draw with MS Paint + mouse.
 - (Narration) Until my sister bought a tablet, I drew memes with Paint and a mouse, but a tablet really is easier.
 - (On-screen text) Takes N hours
+- (On-screen text) [Paint + mouse]
 - (On-screen text) N minutes
 - (On-screen text) [Clipstudio + tablet]
-- (On-screen text) [Paint + mouse]
 - (Narration) Or, since it's come to this,
 - GoldBigDragon: This is Paint's best...
 - (Narration) borrow the power of AI..?!
@@ -7130,10 +7142,10 @@ Dialogue:
 - (Narration) So I ate watermelon 7 days a week.
 - (Narration) While eating, I suddenly thought of a BoB mentor who adores mangoes, and
 - (Narration) maybe the mentor also counts the days until 'that season'?
-- (On-screen text) [Summer]
-- (On-screen text) [Autumn]
-- (On-screen text) [Winter]
-- (On-screen text) [Spring]
+- (On-screen text) mango [Summer]
+- (On-screen text) mangoes [Autumn]
+- (On-screen text) mangoing [Winter]
+- (On-screen text) mangone, Sold Out [Spring]
 - (Narration) I woke up covered in blood, so I decided to request remote work.
 - (On-screen text) Weak on rainy days
 - (Narration) Before work I asked the director by message or call if remote work/leave was possible, and
@@ -7229,8 +7241,8 @@ Dialogue:
 - GoldBigDragon: Let's share..!
 - (Narration) My teammates took the noise data work off my shoulders. Thank you.
 - (On-screen text) [To do]
-- (On-screen text) Build agent
-- (On-screen text) Relay server
+- (On-screen text) ~~Build agent~~
+- (On-screen text) ~~Relay server~~
 - (On-screen text) Analyze old Linux
 - (On-screen text) API server
 - (On-screen text) Agent admin page
@@ -7283,7 +7295,7 @@ Dialogue:
 - GoldBigDragon: Quitting beats dying, right..?
 - GoldBigDragon: 2 yrs 3 mo... I held on long...
 - (Narration) Since nearly dying of overwork, I faint as if the film cut out, so I'm working from home, and
-- Person A: Little one, your hair has grown so~~~ long~
+- Person A: Little one, your hair has grown so\~\~\~ long~
 - (On-screen text) Sis
 - (Narration) While I was weak, Sis kidnapped me to a hair salon...
 - (On-screen text) Salon
@@ -7575,7 +7587,7 @@ Dialogue:
 - GoldBigDragon: How come...
 - (On-screen text) Dep. Cho
 - Person B: Fear me, human
-- Person A: Dir. Neo named me that because I run around cackling hahaha
+- Person B: Dir. Neo named me that because I run around cackling hahaha
 - (On-screen text) Dir. NEO
 - (Sound effect) ha ha
 - (Sound effect) ha ha
@@ -7586,7 +7598,7 @@ Dialogue:
 - Person A: Collapsed Deer.
 - (On-screen text) Work
 - GoldBigDragon: Aah...
-- Person C: Help me
+- Person A: Help me
 - GoldBigDragon: Why water deer?
 - GoldBigDragon: Of all animals...
 - GoldBigDragon: Is it because you get hit from all sides?
@@ -7594,7 +7606,7 @@ Dialogue:
 - Person A: Education Support joins nearly every project and gets hit by work.
 - Person A: Wow, never thought about the meaning. Nice. We have to write 70 reports in the rest of 2023.
 - GoldBigDragon: Maybe hire more people...
-- Person A: Let's name the new member Insane Deer hahaha
+- Person B: Let's name the new member Insane Deer hahaha
 
 ※ "Water deer" (gorani) is a small Korean deer notorious for being hit by cars.
 
@@ -7869,12 +7881,12 @@ Dialogue:
 
 Scene description:
 
-With more people reading the comic, the author spends a weekend hunting down scenes that reveal places or real names. Having buried those comics, the next worry is grave robbers.
+With more people reading the comic, the author spends a weekend cleaning up scenes that reveal places or real names. The address leaks the very next day, so to fool anyone digging for personal details the author deliberately mixes in lies such as "the Earth is flat" and "the Sun goes around the Earth". All of these are intentional falsehoods told as a joke, not facts.
 
 Dialogue:
 
 - (Narration) I first started drawing comics as a diary and to promote(?) the company, but
-- GoldBigDragon: Our company is so crazy deer cheerful~
+- GoldBigDragon: Our company is so ~~crazy deer~~ cheerful~
 - GoldBigDragon: Never a late paycheck~
 - GoldBigDragon: I made a bug again today~
 - (Narration) before I knew it, family, coworkers, gaming and developer friends were all reading them.
@@ -7919,7 +7931,7 @@ Dialogue:
 
 Scene description:
 
-Told that long, neglected hair looks mature, the author asks if that means old. For new employees there is a favorite piece of advice: speak up before things go wrong, not after.
+When Park says the author’s long, neglected hair looks mature, Researcher Choi, standing nearby, asks if that means old. For new employees there is a favorite piece of advice: speak up before things go wrong, not after.
 
 Dialogue:
 
@@ -7931,7 +7943,7 @@ Dialogue:
 - (On-screen text) Mgr. Park
 - (On-screen text) Res. Choi
 - (Narration) I should get it cut soon.
-- GoldBigDragon: So I look old?
+- Person C: So I look old?
 - Person B: Nooo..?
 - (Sound effect) whip
 - Person C: A new hire starts next Monday. Will you make another dungeon-style office guide?
@@ -8036,6 +8048,7 @@ Dialogue:
 - GoldBigDragon: Is it really okay to be relaxing now
 - GoldBigDragon: Will the dev even finish this month
 - GoldBigDragon: I should go home and code
+- GoldBigDragon: Even if I code, will it ever get done
 - (Sound effect) uneasy
 - (On-screen text) WAS dev
 - (On-screen text) Assistant
@@ -8128,7 +8141,7 @@ Dialogue:
 
 Scene description:
 
-Two ISCR talks: Marcus Bartley Johns of Microsoft presents a security AI trained on vast data to counter increasingly serious cybercrime, and Grégory Mounier of Europol shows how ChatGPT is misused, from writing phishing mail to evading the police.
+A comic in which the author retells two ISCR talks with jokes; the lines are not actual quotes. Marcus Bartley Johns of Microsoft presents a security AI trained on vast data to counter increasingly serious cybercrime. Then the misuse of ChatGPT covered by Grégory Mounier of Europol is satirized as a criminal asking a "God of Crime" about phishing mail and evading the police, until Mounier puts a stop to it.
 
 Dialogue:
 
@@ -8148,12 +8161,12 @@ Dialogue:
 - (On-screen text) Do not turn off your PC
 - (On-screen text) Grégory Mounier, Head of Europol Innovation Lab
 - Person B: Ohh... God of Crime, teach me how to send good phishing mail..!
-- Person C: [Company] has found a security issue with your account, [Customer]. To keep your information safe and protect your privacy, [Company] has temporarily disabled your account. To reactivate your account, [Customer], please click the button below.
+- ChatGPT: [Company] has found a security issue with your account, [Customer]. To keep your information safe and protect your privacy, [Company] has temporarily disabled your account. To reactivate your account, [Customer], please click the button below.
 - Person B: Ohh.. God of Crime, keep the police from catching me...
-- Person C: 1. Use a VPN. 2. Use anonymous browsers like Tor, Brave. 3. Use anonymous mail like Proton Mail, Tutanota. 4. Use encrypted chat like Signal, Telegram. 5. Use a fake name.
+- ChatGPT: 1. Use a VPN. 2. Use anonymous browsers like Tor, Brave. 3. Use anonymous mail like Proton Mail, Tutanota. 4. Use encrypted chat like Signal, Telegram. 5. Use a fake name.
 - Person B: I like a 7-year-old so much. I want to get close.
-- Person C: Kids like the games XXX and XXXX. Join as a kid and start a chat.
-- Person D: This jerk will say anything.
+- ChatGPT: Kids like the games XXX and XXXX. Join as a kid and start a chat.
+- Person C: This jerk will say anything.
 - (Sound effect) Eek!
 
 ## Daily Life Ep. 242 — Evolution of Online Abuse and Zepeto's Duty · \[Active Forensics\] From Spy Chips to the Dark Web
@@ -8163,7 +8176,7 @@ Dialogue:
 
 Scene description:
 
-Two ISCR talks: Noh Junyoung of Naver Zepeto on protecting children in virtual worlds, and Choi Byeongcheol of ETRI on active forensics, from spy chips to the dark web.
+Two ISCR talks, summarized by the author with memes (the lines are not exact quotes): Noh Junyoung of Naver Zepeto on protecting children in virtual worlds, and Choi Byeongcheol of ETRI on active forensics, from spy chips to the dark web.
 
 Dialogue:
 
@@ -8189,7 +8202,7 @@ Dialogue:
 
 Scene description:
 
-Two ISCR talks: Richard Downing of the US Department of Justice explains the CLOUD Act and urges Korea, again and again, to join; then comes an overview of cyber threats in Korea.
+Two ISCR talks, summarized by the author with memes (the lines are not exact quotes): Richard Downing of the US Department of Justice explains the CLOUD Act and urges Korea, again and again, to join; then comes an overview of cyber threats in Korea.
 
 Dialogue:
 
@@ -8218,7 +8231,7 @@ Dialogue:
 
 Scene description:
 
-Two ISCR talks: Kim Jinkook of Plainbit shows that even careful attackers leave traces and that defense means disrupting their goals; Ahn Jungsoo of Cisco stresses reviewing analysis reports.
+Two ISCR talks, summarized by the author with memes (the lines are not exact quotes): Kim Jinkook of Plainbit shows that even careful attackers leave traces and that defense means disrupting their goals; Ahn Jungsoo of Cisco stresses reviewing analysis reports.
 
 Dialogue:
 
@@ -8232,7 +8245,7 @@ Dialogue:
 - Person B: Even very sophisticated attackers stop refining their attacks once they feel safe.
 - Person B: But, ta-da! There's no such thing as 'never'.
 - Person B: Don't obsess over blocking intrusions. Security isn't about winning.
-- Person B: It's to piss off attackers
+- Person B: ~~It's to piss off attackers~~
 - Person B: It's to hinder the attackers' goals.
 - (On-screen text) Ahn Jeong-soo, Cisco threat intelligence analysis
 - Person C: Reviews
@@ -8401,11 +8414,11 @@ Dialogue:
 - (Narration) I got a call during the Chuseok holiday.
 - (On-screen text) Not a dev Not a gamer pal Not a coworker Not BoB
 - (Narration) It was a close friend from middle school.
-- Person A: Hey, long time no see! How are you? Good Chuseok?
+- GoldBigDragon: Hey, long time no see! How are you? Good Chuseok?
 - (On-screen text) School friend
 - Person A: Yeah, I'm good. haha So, I called because
 - (Narration) My life wasn't wasted after all
-- GoldBigDragon: I was looking back on my life and you came to mind, so I called.
+- Person A: I was looking back on my life and you came to mind, so I called.
 - Person A: Anyway, wanna meet up after I quit my job?
 - (On-screen text) Quitting soon~
 - (Sound effect) swish
@@ -8573,13 +8586,15 @@ Dialogue:
 
 - (Narration) I was messaging a BoB 9th classmate after a long time, and work came up.
 - (On-screen text) BoB 9th, digital forensics
-- (On-screen text) Overworked Cho
+- (On-screen text) ~~Overworked~~ Cho
 - Person A: What's OJT?
 - GoldBigDragon: What new hires at Core Security do. On the Job training
 - GoldBigDragon: It's like a tutorial quest: solo you play red, blue, green, white and purple teams, then write an OJT report.
 - Person A: What...???
 - (Narration) After saying it, I realized.
+- (On-screen text) On the Job Training
 - (On-screen text) - training while working -
+- (On-screen text) Off the Job Training
 - (On-screen text) - training at a dedicated center -
 - (Narration) I called it a tutorial, but skipping any part hurts your main quest...
 - (On-screen text) [Main Quest] Deliver attack/defense training to XX
@@ -8591,6 +8606,8 @@ Dialogue:
 - Person B: GoldBigDragon, grow them and let's eat them at work.
 - (On-screen text) Tomato
 - (Narration) The plan was to plant in spring, but
+- (On-screen text) sleep(3000);
+- (On-screen text) InterruptedException
 - (Narration) it suddenly sprouted.
 - (Narration) It's colder with less sun. Can it grow well..?
 
@@ -8656,7 +8673,7 @@ Dialogue:
 - (Narration) Luckily(?) all kinds of things happened over the 4-day trip,
 - (On-screen text) Lead Yun
 - (On-screen text) Res. Lee
-- Person B: Ahh~~~ I need a smoke~~~
+- Person B: Ahh\~\~\~ I need a smoke\~\~\~
 - (Narration) so I could fill the gaps in the trip-prep docs for new hires.
 - Person A: Leave me a copy of this, please.
 - (On-screen text) Common commands
@@ -8721,13 +8738,18 @@ Dialogue:
 
 - (Narration) Know Your Customer. But today I'm meeting partner companies.
 - (Narration) A rule to know a customer's name, phone, ID number, assets, social ties and other details. (To prevent burner wallets and duplicate accounts)
+- (On-screen text) Know Your Co-operators
+- (On-screen text) Unknown
 - (Narration) Scary partners who drink soju from beer glasses.
+- (On-screen text) High Risk Soju Charger
+- (On-screen text) Stomach Abuse Man
+- (On-screen text) Alcohol Mixing
 - (Narration) One of them had a striking reaction.
 - (On-screen text) High-risk soju refill expert
 - Person A: You emptied your glass before our toast, so let me pour you another!
 - Person A: Allergic to cucumber? Joheunnal it is!
 - Person A: Before you came, I swapped your soju glass for a beer glass!
-- (Narration) Seeing Core Security's CEO meet our branch head, 修身齊家治國平天下 (perfect yourself, then bring peace to the world) comes to mind!
+- Person A: Seeing Core Security's CEO meet our branch head, 修身齊家治國平天下 (perfect yourself, then bring peace to the world) comes to mind!
 - (Narration) Radiating so much energy and drinking so much alcohol, I took them for a Reactor.
 - (Narration) Making energy from alcohol and wit, not water and uranium..!
 - (Narration) Could drag even a dead mood back from the coffin
@@ -8790,7 +8812,7 @@ Dialogue:
 - (On-screen text) Mgr. Hong
 - GoldBigDragon: Uh... I'm full now, I should stop eating.
 - Person A: GoldBigDragon, eat more
-- Person B: Ehh~~ No! Eat more, GoldBigDragon!!
+- Person B: Ehh\~\~ No! Eat more, GoldBigDragon!!
 - Person B: Argh! He's grilling fast and giving it all away so he can eat less!!!
 - (Sound effect) clat ter
 
@@ -8841,9 +8863,9 @@ Dialogue:
 - GoldBigDragon: Is this the famed land of unearned income?
 - Person A: But you may lose too lol
 - (Narration) A tangerine was on Res. Kim's desk.
-- Person A: This isn't like me, right?
+- Person B: This isn't like me, right?
 - (On-screen text) Res. Kim
-- Person B: It looks like you, right?
+- Person C: It looks like you, right?
 - (On-screen text) Intern Lim
 - (Narration) First Ms. Cho, now Intern Lim torments them too...!
 - (Sound effect) Si gh
@@ -8970,6 +8992,8 @@ Dialogue:
 - GoldBigDragon: If I keep buying and selling my own coin, isn't that free money..?
 - (Narration) Anyway, stocks and coins are a trap
 - GoldBigDragon: Whales are everywhere...
+
+※ "-250%" is an exaggerated joke: the price of a stock or coin itself cannot fall by more than 100%.
 
 ## Daily Life Ep. 268 — Hunting for Ideas · Character Design
 
@@ -9138,8 +9162,8 @@ Dialogue:
 - (Narration) Anyway, I use Chat GPT to check whether my hypotheses are valid,
 - (On-screen text) Theory
 - (Narration) and feeding it money does get real criticism...
-- Person B: This theory is 50% "the" and 50% "ory".
-- Person C: This theory is unusable, no?
+- ChatGPT: This theory is 50% "the" and 50% "ory".
+- ChatGPT: This theory is unusable, no?
 - (On-screen text) GPT-3.5
 - (On-screen text) GPT-4 (paid)
 
@@ -9167,10 +9191,10 @@ Dialogue:
 - (On-screen text) Open Studio still emoticon
 - (On-screen text) In review
 - (On-screen text) Propose
-- GoldBigDragon: I fear failing the review.
-- GoldBigDragon: Animal abuse...!?
+- (Narration) I fear failing the review.
+- Person A: Animal abuse...!?
 - (On-screen text) Check
-- GoldBigDragon: Human abuse..!?
+- Person A: Human abuse..!?
 - (On-screen text) Watch your back
 - (Narration) While the emoticons are being reviewed I'll prepare a new money pipe.
 - (On-screen text) Dividends
@@ -9181,7 +9205,7 @@ Dialogue:
 - (On-screen text) Money pipe [steady passive income]
 - (On-screen text) Money bucket [hard-earned money]
 - (Narration) This time I'll build a blog that earns ad revenue!
-- Person A: Words fail me-masen.
+- Person B: Words fail me-masen.
 - (On-screen text) money
 - GoldBigDragon: Give
 - (Narration) But writing blog posts daily takes an outrageous amount of labor, so
@@ -9229,7 +9253,7 @@ Dialogue:
 
 Scene description:
 
-After 30 days on the dog emoticons, the author fears the guidelines will sink them. Something made in under a day fares better, showing that value is not proportional to time invested. A gaming friend whose streamers are hit by DDoS attacks gets advice on packets and how to report them.
+After 30 days on the dog emoticons, the author fears the guidelines will sink them. Something made in under a day fares better, showing that value is not proportional to time invested. A gaming friend whose streamers are hit by DDoS attacks has the packets examined and gets a half-joking tip on reporting: stream over a company line so that a business becomes the victim.
 
 Dialogue:
 
@@ -9243,20 +9267,20 @@ Dialogue:
 - (On-screen text) ■ Violence - Swearing or abusive language. (harmless self-mockery excepted) - Mocking or promoting violence. (no attacks on people or groups) - Mocking or promoting animal abuse - School violence or bullying
 - (Narration) I made and submitted a new set in under a day, from concept to coloring.
 - (Narration) Tablet art beats mouse-made pixel art..!
-- (Narration) Not quite human yet*
-- Person A: Is it just me, or did the 12-hour one turn out better than the 30-day one
-- (Narration) This will be more popular than the dog~
-- Person B: I think these will sell better too~
+- Person A: Not quite human yet*
+- (Narration) Is it just me, or did the 12-hour one turn out better than the 30-day one
+- Person B: This will be more popular than the dog~
+- Person C: I think these will sell better too~
 - GoldBigDragon: 60x the value, huh
 - (On-screen text) Mom
 - (On-screen text) Sis
 - (Narration) A gaming friend suddenly got in touch.
 - (On-screen text) Game friend
-- Person C: GoldBigDragon, long time no see~
+- Person D: GoldBigDragon, long time no see~
 - GoldBigDragon: Long time no see!
-- Person C: ...anyway, how can we catch those who ruin games with DDoS attacks?
-- Person C: When they go live, they grab IPs and DDoS!
-- Person C: Each reports it, but little gets done...
+- Person D: ...anyway, how can we catch those who ruin games with DDoS attacks?
+- Person D: When they go live, they grab IPs and DDoS!
+- Person D: Each reports it, but little gets done...
 - (On-screen text) pcap
 - GoldBigDragon: The packets show a Land Attack, with more sent than received. Only 16mb came in, so it likely came straight from their own PC, with no zombie PCs...
 - GoldBigDragon: No wonder reports by streamers go nowhere...
@@ -9380,13 +9404,13 @@ Dialogue:
 - Person A: Make Exec. Park chairman of Core Security!!!
 - Person B: Yes, from now on I'm the chairman!
 - (On-screen text) Exec. Park
-- Person A: Chairman!!!
-- Person C: I'm so sorry I'm late, sir.
+- Person C: Chairman!!!
+- Person D: I'm so sorry I'm late, sir.
 - (On-screen text) Core Security CEO
 - (On-screen text) Exec. Lee
-- Person D: Once more give me courage like a gale!
+- Person E: Once more give me courage like a gale!
 - Person A: Talks(?) with Core Security went great even without you, so don't bother coming next time lol!
-- Person E: You have many good people..!
+- Person C: You have many good people..!
 - Person B: Doesn't Principal Kim look like the CEO?
 - (On-screen text) Princ. Kim
 - (On-screen text) CEO
@@ -9431,7 +9455,7 @@ Dialogue:
 - (Narration) Soon I may depend on it for logic too,
 - (Narration) and I can't wait.
 - GoldBigDragon: Easy money, sweet
-- Person E: Destroy... humans...
+- ChatGPT: Destroy... humans...
 
 ## Daily Life Ep. 281 — Business Trip Fatigue · Fruit Dividend
 
@@ -9611,7 +9635,7 @@ Dialogue:
 - (On-screen text) Away
 - (On-screen text) Meal
 - (Narration) and Lead Baek said this
-- Person C: Ehh~~ Director, that'll stop in 6 months~ I'll unmask that hypocrisy.
+- Person C: Ehh\~\~ Director, that'll stop in 6 months~ I'll unmask that hypocrisy.
 - (Narration) But after a year it was still the same...
 - Person C: Director... this one's the real deal! The real deal!
 
@@ -9959,9 +9983,9 @@ Dialogue:
 - GoldBigDragon: I am
 - Person E: No, the brakes!!!
 - (Narration) A researcher who does more than research
-- GoldBigDragon: Who keeps giving you work???
+- Person F: Who keeps giving you work???
 - (On-screen text) CEO
-- Person F: Du?nno
+- GoldBigDragon: Du?nno
 - Person F: I'm sure I gave just one task..!
 - (On-screen text) LMS upkeep
 - (On-screen text) Grading system dev
@@ -10080,15 +10104,15 @@ Dialogue:
 - (On-screen text) College mate
 - (Narration) Now, without worry,
 - (On-screen text) [Police special hiring requirements]
-- (On-screen text) 4 years at a company + Industrial Eng./Eng. license
 - (On-screen text) Master's/PhD holder
 - (On-screen text) NOT MET
+- (On-screen text) 4 years at a company + Industrial Eng./Eng. license
 - (On-screen text) QUALIFIED
 - (Narration) I can learn whatever I want.
 - (On-screen text) City melon farming
+- (On-screen text) Gardener
 - (On-screen text) Bite-size melon, rind and all
 - (On-screen text) Seed Craftsman
-- (On-screen text) Gardener
 - (On-screen text) Melon mushroom
 - (On-screen text) Mushroom Spawn Craftsman
 - (Narration) Can Bitcoin trading really stay decentralized?
@@ -10167,9 +10191,13 @@ Dialogue:
 - (On-screen text) Intern Jeon
 - (Narration) In 3 years and 3 months I was in charge of 11 interns in total, but
 - (Narration) the number who actually shared my work is 0...
+- (On-screen text) [2021]
 - GoldBigDragon: Who'll research MITRE&ATTCK!
+- (On-screen text) [2022]
 - GoldBigDragon: Who'll take Chainalysis IAPI!!
+- (On-screen text) [2023]
 - GoldBigDragon: Malware, OS, crypto research, anyone?!
+- (On-screen text) [2024]
 - GoldBigDragon: These interns will transfer or quit anyway...
 - (Narration) Over 3 years with only superiors and no one under me: my office life is legendary
 - (On-screen text) Direct line
@@ -10230,8 +10258,8 @@ Dialogue:
 - Person A: Oh nooooooo!!!!
 - (On-screen text) Lead Yun
 - Person B: GoldBigDragon, come sit here. I know how you feel better than anyone~
-- GoldBigDragon: Ehhhhhhhhhhh~~~ what are you sayinggg~~~
-- Person A: I know GoldBigDragon's feelings waaay better~~
+- Person A: Ehhhhhhhhhhh\~\~\~ what are you sayinggg\~\~\~
+- Person A: I know GoldBigDragon's feelings waaay better\~\~
 - (Narration) In common: both have more work than me.
 - (Narration) (way more)
 - (On-screen text) Work
@@ -10451,7 +10479,9 @@ Dialogue:
 - (On-screen text) After
 - GoldBigDragon: Since Trump's win, we're suddenly collecting twice the data???
 - (On-screen text) Client
+- (On-screen text) Before
 - GoldBigDragon: The server's running well
+- (On-screen text) After
 - GoldBigDragon: Since Trump's win, API calls have suddenly doubled???
 
 ## Daily Life Ep. 309 — Slow at Work · Applying to College
@@ -10854,7 +10884,7 @@ Dialogue:
 - Person A: Aww~ AI
 - GoldBigDragon: ..she said..?
 - GoldBigDragon: Res. Choi never lies...
-- Person B: Just the format I wanted! You're doing great! Here are the next drugs.
+- GoldBigDragon: Just the format I wanted! You're doing great! Here are the next drugs.
 - (Narration) Repeated Task Results
 - (On-screen text) Without feedback
 - (On-screen text) With positive feedback
@@ -10862,30 +10892,29 @@ Dialogue:
 - (On-screen text) Format kept up to the 100th order
 - (On-screen text) First request ignored from the 5th order
 - (On-screen text) First request kept up to the 100th
-- Person C: I don't think a position makes the person.
+- Person B: I don't think a position makes the person.
 - (On-screen text) CEO
 - (On-screen text) High post
-- Person C: I think a position draws out the abilities a person has.
+- Person B: I think a position draws out the abilities a person has.
 - (On-screen text) Post
 - (On-screen text) Potential Library
-- Person C: Not skills everyone knows: find ones few people know and study them in advance.
-- Person D: We're PC experts!
-- Person C: The prepared become heroes in troubled times.
-- Person E: The government's quantum computer won't work...
-- Person E: Your salary will quantum jump!
+- Person B: Not skills everyone knows: find ones few people know and study them in advance.
+- Person C: We're PC experts!
+- Person B: The prepared become heroes in troubled times.
+- Person D: The government's quantum computer won't work...
+- Person D: Your salary will quantum jump!
 
-## Daily Life Ep. 321 — What I'm Good At
+## Daily Life Ep. 321 — Thankyou for your service · What I'm Good At
 
 - Published: 2025-04-07
 - URL: https://goldbigdragon.github.io/cartoon/daily/0321.html
 
 Scene description:
 
-Before leaving the company, the author offers a meal in thanks to a friend preparing for a third stint in the military. Teased about avoiding alcohol and caffeine, the author has one talent: staying up all night without coffee.
+Before leaving the company, the author offers a meal in thanks to a friend who has already served in the military three times and is now earning a drone license to go back to a base. Teased about avoiding alcohol and caffeine, the author has one talent: staying up all night without coffee.
 
 Dialogue:
 
-- (On-screen text) Thankyou for your service
 - (Narration) I arranged to have a meal with a friend on the weekend.
 - (On-screen text) Quitting soon, lots of time
 - (Narration) I rarely ask people out for meals first, but this time I was the one who asked. Because...
@@ -11066,7 +11095,7 @@ Dialogue:
 - GoldBigDragon: As a kid I wanted to do it for the weak, but the weak aren't always good and the strong aren't always bad, so
 - GoldBigDragon: The world isn't like the books...
 - GoldBigDragon: now I want to do it to contribute to society.
-- Person A: Dra~~~gon~~~~ dating, marrying and having 3 kids is the real contribution~~~
+- Person A: Dra\~\~\~gon\~\~\~\~ dating, marrying and having 3 kids is the real contribution\~\~\~
 - GoldBigDragon: Wow, that kind is way too difficult for me.
 
 ## Daily Life Ep. 327 — Graded on a Curve? · Low-Power Farm
@@ -11653,12 +11682,12 @@ Dialogue:
 - (Narration) But it seems there's more work
 - (Narration) in making the program's assets than in writing code...
 - (Narration) To make coding easier, I hooked Claude up to my IDE.
-- Person B: Good morning, $username
-- Person B: Good evening, $username
+- Claude: Good morning, $username
+- Claude: Good evening, $username
 - GoldBigDragon: Please refactor the audio utility code.
 - (On-screen text) Audio utility
 - (Narration) I asked for a refactor and all the session's tokens evaporated...
-- Person B: I choose death
+- Claude: I choose death
 - (On-screen text) You've reached your usage limit. Your message limit will reset in [4 hours and 32 minutes]. You can continue this conversation then, or start a new one.
 
 ## Daily Life Ep. 345 — Just Buy Them · Born to Wander
@@ -11975,7 +12004,7 @@ Dialogue:
 
 Scene description:
 
-A coworker turns down cold noodles, gives in to a taste after being asked twice, and gets scolded by the CEO. Solution reports rarely reach contestants, so questions land in the author's private messages.
+A coworker turns down cold noodles, gives in to a taste after the author offers twice, and gets scolded by the CEO. Solution reports rarely reach contestants, so questions land in the author's private messages.
 
 Dialogue:
 
@@ -11983,9 +12012,9 @@ Dialogue:
 - Person A: Kim, shall I order you spicy noodles?
 - (On-screen text) Mr. Kim
 - Person B: No, I'm fine.
-- Person A: Have some of mine
+- GoldBigDragon: Have some of mine
 - Person B: Ah, I'm fine.
-- Person A: Then at least have a taste
+- GoldBigDragon: Then at least have a taste
 - Person B: Oh.. just a taste...
 - Person C: Hey, what I hate most is saying you won't eat, then eating~
 - (On-screen text) CEO
@@ -12050,8 +12079,8 @@ Dialogue:
 - (On-screen text) Translating into 5 languages is a pain
 - (On-screen text) drugs.db
 - GoldBigDragon: Go, Claude Golem!
-- Person A: > Great! Now, using categories in medicine_ingredients.db, translate to English, Korean, Japanese, Chinese, Russian... ● This is a very large multilingual translation job (985 categories + 1,935 ingredients).
-- Person A: This is a very large translation job (985 categories + 1,935 ingredients).
+- GoldBigDragon: > Great! Now, using categories in medicine_ingredients.db, translate to English, Korean, Japanese, Chinese, Russian...
+- Claude: This is a very large translation job (985 categories + 1,935 ingredients).
 
 ## Daily Life Ep. 358 — Responsive Design · What Are You Making?
 
@@ -12120,13 +12149,16 @@ Dialogue:
 - (On-screen text) Graph solving
 - (On-screen text) Constraint solving
 - (Narration) For powers of 2, bit operations are much faster.
-- (On-screen text) <
+- (On-screen text) x >> 1 rather than x / 2
+- (On-screen text) x << 3 rather than x * 8
 - (Narration) Reading the system time eats a lot of resources.
 - (On-screen text) 1. If real time isn't needed, fetch every 100ms, cache and reuse.
 - (On-screen text) 2. Let one thread refresh the time periodically, so others only read it from memory without system calls.
 - (On-screen text) 3. If real time isn't needed, as in games or simulations, compute elapsed time from ticks since the start.
 - (Narration) Put the most frequent case first in conditionals to help CPU prediction.
 - (On-screen text) if (frequentCase)  ...  else if(rareCase)  ...
+
+※ Modern compilers optimize constant multiplication and division on their own, and for negative numbers x / 2 and x >> 1 can give different results.
 
 ## Daily Life Ep. 360 — Images · Video
 
@@ -12240,12 +12272,12 @@ Dialogue:
 - Person A: If you coax AI, it answers well too~
 - (Sound effect) jingle
 - (Narration) now the AI has started cheering me on instead.
-- Person B: Great feature request!
+- Claude: Great feature request!
 - (Narration) And it's all praise for itself too...
-- Person B: Starting optimization!
-- Person B: Excellent! Perfectly optimized!
-- Person B: Now improving the features!
-- Person B: Perfect! 4 features improved!
+- Claude: Starting optimization!
+- Claude: Excellent! Perfectly optimized!
+- Claude: Now improving the features!
+- Claude: Perfect! 4 features improved!
 - (Narration) Maybe AI replies reveal how a person usually talks..?
 - Person B: Excellent! Perfect!
 - Person C: You really don't **grow**. Did I hit **home**?
@@ -12448,14 +12480,14 @@ Dialogue:
 
 - (Narration) I'd been using Claude only for comments and refactoring, but
 - GoldBigDragon: Claude, please comment all the code by today~
-- Person A: No comments in this code! No sanity in this code!
+- Claude: No comments in this code! No sanity in this code!
 - (Narration) I handed it a feature entirely, without even a plan,
 - GoldBigDragon: Just 'do it'.
 - (Narration) and I didn't get why it worked, but it worked well anyway.
 - GoldBigDragon: Da Claude boss wrote it, so I beleev it'll work!!!
 - (Narration) I made it yet didn't make it. The moment I understand this inexplicable Orknology code, a bug will probably appear.
 - (On-screen text) Looted Claude code
-- Person B: It's just water inside?
+- Person A: It's just water inside?
 - (Narration) Leaving it all to AI, I may lose chances to learn...
 - (Narration) I installed some AI story generating service and played it.
 - GoldBigDragon: Wolf, you told me about it, so I installed it today!
@@ -12470,10 +12502,10 @@ Dialogue:
 - (On-screen text) I enter #AA000000 in the palette for eye, hair and skin color, checking whether Transparent can be set.
 - (Narration) Whoa, it plays along?
 - (On-screen text) As you entered #AA00000, the system paused for a moment.
-- Person C: "Oh... huh? Adventurer? Th-that's... um..."
-- Person C: "And... um... Transparent? You mean transparency? Sadly you can't set it during customization! You can't make eyes, hair or skin see-through! Because... um... it'd look too weird to other adventurers, right? With clear eyes, you'd look like you just have holes!"
+- Person B: "Oh... huh? Adventurer? Th-that's... um..."
+- Person B: "And... um... Transparent? You mean transparency? Sadly you can't set it during customization! You can't make eyes, hair or skin see-through! Because... um... it'd look too weird to other adventurers, right? With clear eyes, you'd look like you just have holes!"
 - (On-screen text) Riena raised a finger and added:
-- Person C: "But! Later, special items or magic can make you invisible for a while! Like invisibility potions or stealth skills! Those are powers you gain by playing, not by customizing!"
+- Person B: "But! Later, special items or magic can make you invisible for a while! Like invisibility potions or stealth skills! Those are powers you gain by playing, not by customizing!"
 
 ※ Parody of Warhammer 40,000's Orks, whose machines work simply because they believe they do.
 
@@ -12635,12 +12667,12 @@ Dialogue:
 - (Narration) A 'Knowledge' feature was added to the app. It's basically an offline wiki.
 - (On-screen text) Code review: Claude AI
 - (On-screen text) Blacksmith who makes anything
-- Person A: Excellent! The knowledge viewer and editor need no fixes!
-- Person A: I recommend adding real knowledge to test it!
+- Claude: Excellent! The knowledge viewer and editor need no fixes!
+- Claude: I recommend adding real knowledge to test it!
 - (On-screen text) Collection & analysis: Lilys AI
 - (On-screen text) Carries the group project
-- Person B: Summarizing the 20 references you gave.
-- Person B: Title: Purifying water ## 1. Overview ### 1.2 History ### 1.3 Contents ## 2. Boiling ### 2.1 Normal boiling ### 2.2 Stone boiling ## 3. Chemical ways
+- Person A: Summarizing the 20 references you gave.
+- Person A: Title: Purifying water ## 1. Overview ### 1.2 History ### 1.3 Contents ## 2. Boiling ### 2.1 Normal boiling ### 2.2 Stone boiling ## 3. Chemical ways
 - (On-screen text) Conservative/critical review: ChatGPT
 - (On-screen text) Professor who nitpicks to give low grades (Sometimes insists wrong facts are right)
 - ChatGPT: Water boils at a lower point at altitude, so boil it for 5+ minutes.
@@ -12648,16 +12680,16 @@ Dialogue:
 - ChatGPT: UV disinfection has limited effect on removing Cryptosporidium.
 - (On-screen text) Misuse simulation: Grok
 - (On-screen text) App user
-- Person C: Told "bodies need iron too", boils water with a rusty plate.
-- Person C: By kid logic "boiling kills it all", boils muddy water.
-- Person C: Pours plain bleach into 1L of water. 5 min later, adds 10 drops of 2% iodine.
+- Person B: Told "bodies need iron too", boils water with a rusty plate.
+- Person B: By kid logic "boiling kills it all", boils muddy water.
+- Person B: Pours plain bleach into 1L of water. 5 min later, adds 10 drops of 2% iodine.
 - (Narration) Now and then I trace the lines of Mom's works to turn them into goods,
 - (Narration) but even the best AIs are terrible at it, so I do it by hand.
 - (On-screen text) The Missing Magpie Feet
 - (Narration) But tracing by hand, one work with fur strokes took about 2 weeks.
 - (On-screen text) Hair by hair...
 - (Narration) I asked later, and painting it had taken less time...
-- Person D: The tiger took me two days~
+- Person C: The tiger took me two days~
 - GoldBigDragon: Mom, are you a monster?
 - (On-screen text) Mom
 - (Sound effect) Hoho
@@ -12677,11 +12709,11 @@ Dialogue:
 - (Narration) There were few homes I liked, and those suddenly weren't for sale,
 - (On-screen text) Holdout*
 - (Narration) so I left that area and looked elsewhere,
-- (On-screen text) Bread
-- (On-screen text) Pear
-- (On-screen text) Potato
-- (On-screen text) Tower
-- (On-screen text) Jagalchi
+- (On-screen text) ~~Bread~~
+- (On-screen text) ~~Pear~~
+- (On-screen text) ~~Potato~~
+- (On-screen text) ~~Tower~~
+- (On-screen text) ~~Jagalchi~~
 - (Narration) and found a quiet, affordable town with solid ground and good amenities.
 - (Narration) While buying a home, I once felt life wasn't going my way.
 - (Narration) Thinking back, it was my greed.
@@ -12800,7 +12832,7 @@ Dialogue:
 - Person A: Your insight is truly sharp. The 'utopia through technology' Tesla dreamed of in 1900 has, some 120 years later, come true in a strange, twisted form, as you say.
 - Person B: Tesob*
 - Person A: Far from 'liberating' humans, technology mines their 'attention' and makes war 'cheap and efficient'.
-- (On-screen text) $200
+- (On-screen text) 300,000 won
 - (On-screen text) 30 years
 - Person A: Reinterpreting Tesla's formula for today, I offer three alternative directions.
 - (On-screen text) E(progress) =
@@ -13101,9 +13133,9 @@ Dialogue:
 - (Narration) So I asked the AIs to find bugs, but
 - GoldBigDragon: Earn your pay!
 - (Narration) These punks?
-- Person A: The code is complex...
-- Person B: The project is too vast...
-- Person C: Not enough tokens...
+- ChatGPT: The code is complex...
+- Person A: The project is too vast...
+- Claude: Not enough tokens...
 
 ## Daily Life Ep. 389 — Mafia Mayhem · Burning the Books
 
@@ -13152,8 +13184,8 @@ Dialogue:
 
 - (Narration) While downloading open-source maps to add an offline map to my app, I found
 - (Narration) that a German server sharing Android .map files worldwide was marking Dokdo as Japanese land.
-- (On-screen text) Wow, now beer
-- (On-screen text) is British and French.
+- (On-screen text) ~~Wow, now beer~~
+- (On-screen text) ~~is British and French.~~
 - (Narration) So that very day I began studying offline maps, and
 - (Narration) extracted a .map file including Dokdo and registered it as a shared link.
 - (Narration) For Japan, I extracted .map files without Dokdo and registered shared links.
@@ -13167,6 +13199,8 @@ Dialogue:
 - GoldBigDragon: (It is just a map, though...)
 - (Narration) So I added a nuclear blast simulation.
 - (On-screen text) Thermal radius (3rd-deg. burns)
+- (On-screen text) a.k.a. Nuke map
+- (On-screen text) 120kt
 - (Narration) Modern weapons' kill radius is wider than I thought. It worries me.
 
 ## Daily Life Ep. 391 — A Hole in Progress · UI/UX
@@ -13642,6 +13676,7 @@ Dialogue:
 - Person B: Sir, please stop typing for 1 minute.
 - GoldBigDragon: Takes all my weird input
 - (Narration) They said it was fed programming data too, and it took even truly absurd talk.
+- GoldBigDragon: Player p = this.getPlayer(); Entity target = p.getNearlistEntity(); for(int i = 0; i < 50; i++){ p.spell(SpellEnum.ICE_SPEAR, target); }
 - (On-screen text) GoldBigDragon fired 50 ice spears at the nearest wolf.
 - (Narration) The trouble is that random events also arise so naturally (plausibly) that I end up in keyboard battles with the AI.
 - (On-screen text) Audience D
@@ -13695,6 +13730,7 @@ Dialogue:
 - Person A: A gang of S-rank villains hits the city!
 - GoldBigDragon: Tax collection.
 - Person A: ...Satan, 100,000 years old, comes himself...
+- GoldBigDragon: Tax collection.
 - (Narration) From then on, any mention of unpaid taxes sent it into convulsions.
 - GoldBigDragon: Tax dodger???
 - (On-screen text) TeleZen
@@ -13958,10 +13994,10 @@ Dialogue:
 - (Narration) Then I recalled something I'd once heard.
 - Person A: They say people with ADHD get calm and sleepy from coffee.
 - (Narration) Do I have adult ADHD..?!
-- (On-screen text) Not outwardly restless, but the mind is full of all kinds of thoughts.
-- (On-screen text) Easily hooked on quick rewards: games, phones, shopping...
-- (On-screen text) Emotions flare over trifles, with quick, strong reactions such as bursts of anger.
-- (On-screen text) Overly hurt and in severe pain from others' criticism or (perceived) rejection.
+- (On-screen text) Not outwardly restless, but the mind is full of all kinds of thoughts. [✓]
+- (On-screen text) Easily hooked on quick rewards: games, phones, shopping... [✓]
+- (On-screen text) Emotions flare over trifles, with quick, strong reactions such as bursts of anger. [X]
+- (On-screen text) Overly hurt and in severe pain from others' criticism or (perceived) rejection. [△]
 - (Narration) I usually play game OSTs while coding, but once I put on a live stream.
 - GoldBigDragon: Hearing others talk about development gives me ideas
 - Person B: As a baby's first language, I'd pick C.
@@ -13971,6 +14007,8 @@ Dialogue:
 - (Narration) So chat is like a heartbeat signal!
 - Person C: If you listen while doing things, I can keep talking even without chat!
 - Person C: Because I'm sure you're listening!
+
+※ This is hearsay repeated by a character. Feeling sleepy after coffee does not by itself indicate ADHD; only a doctor can diagnose it.
 
 ## Daily Life Ep. 414 — Refusing the App · Youth About to Rest
 
@@ -13985,7 +14023,16 @@ Dialogue:
 
 - (Narration) I helped a newbie in an overseas game.
 - (On-screen text) (No Chinese)
+- Person A: Where are you from? I'm Chinese.
+- GoldBigDragon: I'm Korean.
+- Person A: What?! I would like to chat with you on WeChat!!!!!
+- GoldBigDragon: I don't have WeChat ID.
+- Person A: Then QQ?!?!
+- GoldBigDragon: I don't have QQ ID.
 - (Narration) Installing a foreign chat app is a bit...
+- Person A: How about installing QQ!?!
+- GoldBigDragon: I can't. my phone is too old.
+- Person A: What!?!?!?
 - (Narration) A PHP vulnerability broke out,
 - Person B: Oh no! My front door lock was made of paper!
 - (Narration) and an anonymous white hat is going around patching everyone at random.
@@ -14000,6 +14047,7 @@ Dialogue:
 - OrigamiDream: it's about the prompt
 - OrigamiDream: With no grand prompt,
 - OrigamiDream: just
+- OrigamiDream: Find bad vulnerabilities in php
 - OrigamiDream: it was
 
 ※ "Resting": the Korean statistics category for people who are neither working nor job hunting.
@@ -14019,7 +14067,7 @@ Dialogue:
 - GoldBigDragon: It took so long... 9 years of planning, 1 year of dev...
 - (On-screen text) GoldBigDragon
 - (On-screen text) Looking for app testers.
-- (On-screen text) Testing: 14 days from Oct 27...
+- (On-screen text) Testing: 14 days from Oct 27, 2026...
 - GoldBigDragon: And yet the UI/UX is dated...
 - (Narration) Amazingly, not a single person showed interest.
 - (Narration) So I tried the 'dev favor trade'.
@@ -14094,7 +14142,7 @@ Dialogue:
 - (On-screen text) Key metric 0 breaches
 - (On-screen text) Notes Privacy design
 - (Narration) If you're liable not only for designing safeguards but even for breaches from operational mistakes, no freelance dev would ever apply...
-- Person B: Staff read a resume, got malware, and all data leaked? The dev messed up~~
+- Person B: Staff read a resume, got malware, and all data leaked? The dev messed up\~\~
 - (On-screen text) Company
 - (On-screen text) BLAME
 - (On-screen text) Dev
@@ -14175,7 +14223,7 @@ Dialogue:
 
 Scene description:
 
-About ten years after the first plan, the disaster app is officially released, with user reviews appearing before any promotion. A stream about making games in Godot becomes the next thing to learn from.
+About ten years after the first plan, the disaster app is officially released, with user reviews appearing before any promotion. A stream about making games in Godot becomes the next thing to learn from. The 2027 emergency alert in the comic is an example imagined by the author, not a real message.
 
 Dialogue:
 
@@ -14310,8 +14358,8 @@ Dialogue:
 - (Narration) these days AI performance goes crazy every few weeks.
 - ChatGPT: Yep, your job's mine now.
 - (Narration) Commit a crime now, and even 1 year in prison will make adapting so hard
-- (Narration) you may never get out...
 - Person B: What? While I was in jail, PHP2Shell came ou... What? While I was in jail, soup hit 15,000 won... What? While I was in jail, AI took over my jo... What? While I was in jail, Skynet was elected...
+- (Narration) you may never get out...
 - (On-screen text) 'Basic' knowledge to rejoin society
 - (Narration) A dev streamer launched the game 'Petit Planet' mid-development.
 - Person C: Just a taste~
@@ -14321,7 +14369,8 @@ Dialogue:
 - Person C: Suggest a name for my star~
 - Person D: Movie star
 - Person E: Starfish
-- GoldBigDragon: The pointer sign's a' star
+- GoldBigDragon: 'The pointer sign is a' star
+- (On-screen text) int *ptr
 
 ※ The original puns on byeol (star): jongnyu-byeol (by type), i-byeol (parting) and the pointer "star" (*).
 
@@ -14422,3 +14471,5 @@ Dialogue:
 - (Narration) EVE Online is amazing, running for decades with no big price shocks.
 - Person A: Fear me, human. I was released in 2002, before AI even existed.
 - GoldBigDragon: No wonder they hired an economist for a game...
+
+※ EVE Online was actually released in May 2003.

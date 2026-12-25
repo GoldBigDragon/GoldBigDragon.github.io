@@ -53,7 +53,8 @@
         <li><i>(화면 글자)</i> 그래프 해석</li>
         <li><i>(화면 글자)</i> 제약 해결 과정 필요</li>
         <li><i>(해설)</i> 2의 제곱 수는 비트연산으로 처리하는것이 훨씬 빠르다.</li>
-        <li><i>(화면 글자)</i> 보다는</li>
+        <li><i>(화면 글자)</i> x / 2 보다는 x &gt;&gt; 1</li>
+        <li><i>(화면 글자)</i> x * 8 보다는 x &lt;&lt; 3</li>
         <li><i>(해설)</i> 시스템 시간 정보를 불러오는 행위는 리소스를 많이 잡아먹는다.</li>
         <li><i>(화면 글자)</i> 1. 실시간일 필요가 없다면, 100ms 단위로 가져와 캐싱 후 재사용한다.</li>
         <li><i>(화면 글자)</i> 2. 별도 스레드가 주기적으로 시간 값을 갱신하여, 다른 스레드는 시스템 콜 없이 메모리에서 읽기만 하도록 한다.</li>
@@ -61,6 +62,7 @@
         <li><i>(해설)</i> 조건문에서 가장 자주 발생하는 경우를 앞쪽에 배치하여 CPU 예측 성능을 높인다.</li>
         <li><i>(화면 글자)</i> if (frequentCase)  ...  else if(rareCase)  ...</li>
       </ul>
+      <p class="ce-note">※ 요즘 컴파일러는 상수 곱셈과 나눗셈을 스스로 최적화하며, 음수에서는 x / 2와 x &gt;&gt; 1의 결과가 다를 수 있다.</p>
       <nav class="ce-nav">
         <a class="btn" href="./0358.html">이전화</a>
         <a class="btn primary" href="/cartoon.html?series=daily&amp;ep=359">뷰어로 보기</a>
@@ -92,7 +94,8 @@
         <li><i>(On-screen text)</i> Graph solving</li>
         <li><i>(On-screen text)</i> Constraint solving</li>
         <li><i>(Narration)</i> For powers of 2, bit operations are much faster.</li>
-        <li><i>(On-screen text)</i> &lt;</li>
+        <li><i>(On-screen text)</i> x &gt;&gt; 1 rather than x / 2</li>
+        <li><i>(On-screen text)</i> x &lt;&lt; 3 rather than x * 8</li>
         <li><i>(Narration)</i> Reading the system time eats a lot of resources.</li>
         <li><i>(On-screen text)</i> 1. If real time isn't needed, fetch every 100ms, cache and reuse.</li>
         <li><i>(On-screen text)</i> 2. Let one thread refresh the time periodically, so others only read it from memory without system calls.</li>
@@ -100,6 +103,7 @@
         <li><i>(Narration)</i> Put the most frequent case first in conditionals to help CPU prediction.</li>
         <li><i>(On-screen text)</i> if (frequentCase)  ...  else if(rareCase)  ...</li>
       </ul>
+      <p class="ce-note">※ Modern compilers optimize constant multiplication and division on their own, and for negative numbers x / 2 and x &gt;&gt; 1 can give different results.</p>
       <nav class="ce-nav">
         <a class="btn" href="./0358.html">Previous</a>
         <a class="btn primary" href="/cartoon.html?series=daily&amp;ep=359">Open in viewer</a>
@@ -131,7 +135,8 @@
         <li><i>(画面の文字)</i> グラフ解析</li>
         <li><i>(画面の文字)</i> 制約解決が必要</li>
         <li><i>(ナレーション)</i> 2の累乗はビット演算で 処理する方がずっと速い。</li>
-        <li><i>(画面の文字)</i> よりは</li>
+        <li><i>(画面の文字)</i> x / 2 よりは x &gt;&gt; 1</li>
+        <li><i>(画面の文字)</i> x * 8 よりは x &lt;&lt; 3</li>
         <li><i>(ナレーション)</i> システム時刻の取得は リソースを多く消費する。</li>
         <li><i>(画面の文字)</i> 1. リアルタイム不要なら100ms単位で取得しキャッシュして再利用する。</li>
         <li><i>(画面の文字)</i> 2. 別スレッドが定期的に時刻を更新し、他のスレッドは システムコールなしでメモリから読むだけにする。</li>
@@ -139,6 +144,7 @@
         <li><i>(ナレーション)</i> 条件文では最も頻繁なケースを 先に置き、CPUの予測性能を高める。</li>
         <li><i>(画面の文字)</i> if (frequentCase)  ...  else if(rareCase)  ...</li>
       </ul>
+      <p class="ce-note">※ 最近のコンパイラは定数の乗除算を自動で最適化し、負の数では x / 2 と x &gt;&gt; 1 の結果が異なることがある。</p>
       <nav class="ce-nav">
         <a class="btn" href="./0358.html">前の話</a>
         <a class="btn primary" href="/cartoon.html?series=daily&amp;ep=359">ビューアで見る</a>
@@ -170,7 +176,8 @@
         <li><i>(画面文字)</i> 图分析</li>
         <li><i>(画面文字)</i> 需要求解约束</li>
         <li><i>(旁白)</i> 2的幂用位运算处理 要快得多。</li>
-        <li><i>(画面文字)</i> 不如</li>
+        <li><i>(画面文字)</i> x / 2 不如 x &gt;&gt; 1</li>
+        <li><i>(画面文字)</i> x * 8 不如 x &lt;&lt; 3</li>
         <li><i>(旁白)</i> 读取系统时间 很消耗资源。</li>
         <li><i>(画面文字)</i> 1. 若无需实时，每100ms获取一次并缓存复用。</li>
         <li><i>(画面文字)</i> 2. 由单独线程定期更新时间，其他线程 只从内存读取，无需系统调用。</li>
@@ -178,6 +185,7 @@
         <li><i>(旁白)</i> 把最常发生的情况放在条件语句前面， 提高CPU预测性能。</li>
         <li><i>(画面文字)</i> if (frequentCase)  ...  else if(rareCase)  ...</li>
       </ul>
+      <p class="ce-note">※ 如今的编译器会自动优化常数乘除法，而且对负数来说 x / 2 与 x &gt;&gt; 1 的结果可能不同。</p>
       <nav class="ce-nav">
         <a class="btn" href="./0358.html">上一话</a>
         <a class="btn primary" href="/cartoon.html?series=daily&amp;ep=359">在阅读器中查看</a>
@@ -209,7 +217,8 @@
         <li><i>(Текст на экране)</i> Анализ графа</li>
         <li><i>(Текст на экране)</i> Решение ограничений</li>
         <li><i>(Рассказчик)</i> Степени двойки гораздо быстрее считать битовыми операциями.</li>
-        <li><i>(Текст на экране)</i> &lt;</li>
+        <li><i>(Текст на экране)</i> x &gt;&gt; 1 вместо x / 2</li>
+        <li><i>(Текст на экране)</i> x &lt;&lt; 3 вместо x * 8</li>
         <li><i>(Рассказчик)</i> Запрос системного времени съедает много ресурсов.</li>
         <li><i>(Текст на экране)</i> 1. Если не нужно реальное время, берите раз в 100 мс и кэшируйте.</li>
         <li><i>(Текст на экране)</i> 2. Пусть отдельный поток обновляет время, а остальные читают его из памяти без системных вызовов.</li>
@@ -217,6 +226,7 @@
         <li><i>(Рассказчик)</i> Ставьте самый частый случай первым в условии — это поможет предсказанию CPU.</li>
         <li><i>(Текст на экране)</i> if (frequentCase)  ...  else if(rareCase)  ...</li>
       </ul>
+      <p class="ce-note">※ Современные компиляторы сами оптимизируют умножение и деление на константу, а для отрицательных чисел x / 2 и x &gt;&gt; 1 могут дать разный результат.</p>
       <nav class="ce-nav">
         <a class="btn" href="./0358.html">Предыдущий</a>
         <a class="btn primary" href="/cartoon.html?series=daily&amp;ep=359">Открыть в просмотрщике</a>

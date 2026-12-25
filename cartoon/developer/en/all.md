@@ -9,7 +9,7 @@
 
 Scene description:
 
-A potato character balancing a tray of takoyaki, a robot-headed character (GoldBigDragon) and a wolf girl chat on Discord. In the last panel the wolf girl collapses as if slashed, holding a sign marked with an X.
+A potato character balancing a tray of takoyaki, a robot-headed character (GoldBigDragon) and a wolf girl (SkyWolf) chat on Discord. In the last panel the angry wolf girl has knocked the robot-headed character flat, and his eyes have turned into X marks.
 
 Dialogue:
 
@@ -25,7 +25,7 @@ Dialogue:
 
 Scene description:
 
-A bunny-eared girl cries while chatting from the bathroom, and a potato character replies with a bored face. When she stamps her feet and begs, the potato, sweating, answers with a garbage-collection metaphor.
+A bunny-eared girl (OrigamiDream) cries while chatting from the bathroom, and a potato character replies with a bored face. When she stamps her feet and begs, the potato, sweating, answers with a garbage-collection metaphor.
 
 Dialogue:
 
@@ -41,7 +41,7 @@ Dialogue:
 
 Scene description:
 
-A diagram compares the brains of a 'normal teen' and a 'gamer teen'. The normal brain holds study, a big-company job and being good to parents; the gamer brain holds words like shooting spree, violence and looting. Below, a bunny-eared girl gives a thumbs-up.
+A diagram compares the brains of a 'normal teen' and a 'gamer teen'. The normal brain holds study, a big-company job and being good to parents; the gamer brain holds words like shooting spree, violence and looting. Below, a bunny-eared girl (OrigamiDream) gives a thumbs-up. The comic mocks TV claims that games make teens violent; the bunny-eared girl jokes that gamer teens are actually devoted children who want to protect their parents.
 
 Dialogue:
 
@@ -61,7 +61,7 @@ Dialogue:
 - (On-screen text) Car theft
 - (On-screen text) On air! Family Rescue Squad
 - OrigamiDream: At the center of a gamer teen's brain lies the urge to protect their parents..
-- OrigamiDream: Know why Korea dominates esports? It all comes from filial devotion~~ my friend
+- OrigamiDream: Know why Korea dominates esports? It all comes from filial devotion\~\~ my friend
 
 ※ In Korean online games, insulting the other player's parents is the most common taunt, so gamers are constantly “defending” their parents.
 
@@ -72,7 +72,7 @@ Dialogue:
 
 Scene description:
 
-A bunny-eared girl raises a finger and recites a 'project liberated' notice. Next to a wolf girl holding a STOP sign lie scattered papers labeled 'Project'. In the last panel the bunny girl hesitates, searching for words.
+A bunny-eared girl (OrigamiDream) raises a finger and recites a 'project liberated' notice. Next to a wolf girl (SkyWolf) holding a STOP sign lie scattered papers labeled 'Project'. In the last panel the bunny girl hesitates, searching for words.
 
 Dialogue:
 
@@ -91,7 +91,7 @@ Dialogue:
 
 Scene description:
 
-The robot-headed character (GoldBigDragon), holding a keyboard, comments on getting home from work, and a girl in a suit raises her hand and answers solemnly, as if at a press conference.
+The robot-headed character (GoldBigDragon), holding a keyboard, comments on getting home from work, and a girl in a suit (OrigamiDream) raises her hand and answers solemnly, as if at a press conference.
 
 Dialogue:
 
@@ -105,7 +105,7 @@ Dialogue:
 
 Scene description:
 
-A colleague posts code with an endless chain of this.Value; a wolf girl chews on a paper of that code while a penguin points a gun at it. In the end the robot-headed character (GoldBigDragon) reveals his own code, an endless chain of childNodes.
+Developer A, drawn with animal ears, posts code with an endless chain of this.Value and painfully hangs a sheet of that code from the mouth as if throwing it up, while a penguin character (Developer B) points a gun. In the end the robot-headed character (GoldBigDragon) reveals his own code, an endless chain of childNodes.
 
 Dialogue:
 
@@ -125,7 +125,7 @@ Dialogue:
 
 Scene description:
 
-A character dressed as Hu Tao from Genshin Impact proudly posts a photo of a computer running a very old version of Windows while hugging the monitor. Beside it is handwritten 'vaporized grad student', and another person laughs in shock.
+A character dressed as Klee from Genshin Impact proudly posts a photo of a computer running a very old version of Windows while hugging the monitor. Beside it is handwritten 'vaporized grad student', and Developer C laughs in shock.
 
 Dialogue:
 
@@ -141,7 +141,7 @@ Dialogue:
 
 Scene description:
 
-A developer with a carrot avatar recommends Kotlin, while a Java-coffee character holding a 'JAR' glass insists it can't leave Java. Finally a wolf girl tempts it by holding out a 50,000-won bill and a KOTLIN book.
+A wolf girl with a carrot avatar (SkyWolf) recommends Kotlin, saying it makes you not want to use Java. A crow with a Java bag (Developer A), holding a "JAR" glass, says no language has ever pulled it away from Java. Finally the long-haired Developer B holds out a 50,000-won bill and a KOTLIN book, suggesting that money might change that.
 
 Dialogue:
 
@@ -156,7 +156,7 @@ Dialogue:
 
 Scene description:
 
-A penguin holding a 'spaghetti sauce' jar asks a question, and a girl holding a 2KG sauce bottle and a 2MB document grins. Files of many languages fly around a crying developer, and in the last panel a bunny-eared girl points at an 8MB box of papers.
+A penguin holding a 'spaghetti sauce' jar asks a question, and a girl holding a 2KG sauce bottle and a 2MB document grins. Files of many languages fly around a crying developer, and in the last panel a bunny-eared girl (OrigamiDream) points at an 8MB box of papers.
 
 Dialogue:
 
@@ -176,12 +176,13 @@ Dialogue:
 
 Scene description:
 
-A penguin character asks, "Why does C++ call them virtual functions?? Why virtual??" A bunny-eared character shrugs and answers, "Because trying to do OOP in C++ is a 'virtual' (commendable) effort," and the penguin reacts in shock: "!!!!!"
+A pigeon character asks, "Why does C++ call them virtual functions?? Why virtual??" A bunny-eared character (OrigamiDream) shrugs and answers, "Because trying to do OOP in C++ is a 'virtual' (commendable) effort," and the pigeon reacts in shock: "!!!!!"
 
 Dialogue:
 
 - Developer A: In C++, why is it called a "virtual function"?? Why virtual??
 - OrigamiDream: Trying to do OOP in C++? Such a “virtual” effort, that's why
+- Developer A: !!!!!
 
 ※ In Korean, “virtual” (가상, ga-sang) is pronounced the same as “commendable” (가상하다, ga-sang-ha-da).
 
@@ -192,7 +193,7 @@ Dialogue:
 
 Scene description:
 
-A student holding a spoon and fork brags about falling behind on lectures, and the robot-headed character (GoldBigDragon) drops a pun with a straight face. The wolf girl looks exasperated and the robot sweats.
+A student holding a spoon and fork brags about falling behind on lectures, and the robot-headed character (GoldBigDragon) drops a pun with a straight face. The wolf girl (SkyWolf) looks exasperated and the robot sweats.
 
 Dialogue:
 
@@ -247,7 +248,7 @@ Dialogue:
 
 Scene description:
 
-The robot-headed character (GoldBigDragon) posts a KakaoTalk screenshot with a client in which the development period gets generously extended. The wolf girl brandishes a pistol and talks about 'negotiation tools'; in the end the client sits on piles of cash while the wolf freezes with a tiny gun.
+The robot-headed character (GoldBigDragon) posts a KakaoTalk screenshot with a client in which the development period gets generously extended. The wolf girl (SkyWolf) brandishes a pistol and talks about 'negotiation tools'; in the end the client sits on piles of cash while the wolf freezes with a tiny gun.
 
 Dialogue:
 
@@ -266,7 +267,7 @@ Dialogue:
 
 Scene description:
 
-A penguin posts a link to Apple's Polishing Cloth, which wears a 25,000-won price tag. A potato and a bunny-eared girl proudly show screenshots of their actual orders, everyone laughs, and finally a wolf girl and a suited character stare in disgust.
+A penguin posts a link to Apple's Polishing Cloth, which wears a 25,000-won price tag. A potato and a bunny-eared girl (OrigamiDream) proudly show screenshots of their actual orders, everyone laughs, and finally a wolf girl (SkyWolf) and a suited character stare in disgust.
 
 Dialogue:
 
@@ -287,7 +288,7 @@ Dialogue:
 
 Scene description:
 
-A dragon-like professor lures a bunny-eared girl into his lab with an Apple Mac and coins as bait. A friend shouts at her to run, but she is entranced, takes the 'grad school application' and finds the signature line reads 'Slave'. In the end she sits crying in front of the paper.
+A dragon-like grad student lures a bunny-eared girl (OrigamiDream) into his lab with an Apple Mac and coins as bait. A friend shouts at her to run, but she is entranced, takes the 'grad school application' and finds the signature line reads 'Slave'. In the end she sits crying in front of the paper.
 
 Dialogue:
 
@@ -320,7 +321,7 @@ Dialogue:
 
 Scene description:
 
-A developer character holds a toy gun and proposes Russian roulette. The message includes a shell command that wipes the whole system with a 1-in-6 chance. Someone else answers with an instant-shutdown command, and everyone laughs.
+A developer character holds a toy gun and proposes Russian roulette. The message includes a shell command that wipes the whole system with a 1-in-6 chance. The wolf girl (SkyWolf) answers with an instant-shutdown command (shutdown -t 0), joking that whoever loses has to quit being a developer, and another developer laughs.
 
 Dialogue:
 
@@ -338,7 +339,7 @@ Dialogue:
 
 Scene description:
 
-GoldBigDragon asks how to draw Wolf in the comic once he becomes a grad student so that it looks horrible enough. Someone replies that the word "grad student" is horrifying on its own, so there is no need to worry.
+GoldBigDragon asks how to draw Wolf in the comic once he becomes a grad student so that it looks horrible enough. Developer A replies that the word "grad student" is horrifying on its own, so there is no need to worry.
 
 Dialogue:
 
@@ -352,7 +353,7 @@ Dialogue:
 
 Scene description:
 
-GoldBigDragon contacts Apple Support chat about a hardware problem on a Mac running a beta version of macOS. When the agent asks for the software version, he answers that it is a beta and worries he will be turned away because of it. Someone explains that Apple always passes you from chat to phone support, then from phone support to the Genius Bar. A drawing shows the call bouncing between customer, agent and store. To "a modern-day three visits to the cottage" he replies with a pun: he would like to consider murder for three seconds.
+Developer A contacts Apple Support chat about a hardware problem on a Mac running a beta version of macOS. When the agent asks for the software version, Developer A answers that it is a beta and worries they will be turned away because of it. Developer B explains that Apple always passes you from chat to phone support, then from phone support to the Genius Bar. A drawing shows the call bouncing between customer, agent and store. When GoldBigDragon asks if this is the start of "a modern-day three visits to the cottage", Developer A answers with a pun: they would like to consider murder for three seconds.
 
 Dialogue:
 
@@ -371,7 +372,7 @@ Dialogue:
 
 Scene description:
 
-Title: "Secure Coding". GoldBigDragon posts several bank account numbers saying "Thanks for the deposit." The wolf character asks whether sending a negative amount would drain money from his account. GoldBigDragon blocks the -1,000 and replies that input validation is in place.
+Title: "Secure Coding". Developer A posts bank account numbers (censored) saying "Thanks for the deposit." The wolf girl (SkyWolf) asks whether sending a negative amount would drain money out of that account. Developer A blocks the -1,000 and replies that input validation is in place.
 
 Dialogue:
 
@@ -387,7 +388,7 @@ Dialogue:
 
 Scene description:
 
-The "Blue Repository" is all the rage in the developer chat room. The robot character first thinks it is a file-sharing site, but it turns out to be a new mobile game. When the wolf character says he might try it since it is so popular, GoldBigDragon scolds him that a future grad student should be writing papers. The robot resolves to install it at the end of the year to find out why it is so popular.
+The "Blue Repository" is all the rage in the developer chat room. The robot character first thinks it is a file-sharing site, but it turns out to be a new mobile game. When the wolf character (SkyWolf) says he might try it since it is so popular, GoldBigDragon scolds him that a future grad student should be writing papers. The robot resolves to install it at the end of the year to find out why it is so popular.
 
 Dialogue:
 
@@ -409,7 +410,7 @@ Dialogue:
 
 Scene description:
 
-Title: "Transaction". GoldBigDragon posts a graph shaped like a spaceship, captioned "Title: Myrmidon", next to a picture of a spaceship. The wolf character is impressed, but GoldBigDragon reveals it is actually the transaction graph he has to analyze today and shows a tangled flow chart, leaving the wolf speechless.
+Title: "Transaction". GoldBigDragon posts a graph shaped like a spaceship, captioned "Title: Myrmidon", next to a picture of a spaceship. The wolf character (SkyWolf) is impressed, but GoldBigDragon reveals it is actually the transaction graph he has to analyze today and shows a tangled flow chart, leaving the wolf speechless.
 
 Dialogue:
 
@@ -426,7 +427,7 @@ Dialogue:
 
 Scene description:
 
-The title, "Master Potato's Skull-Dust Soup", parodies the Korean tale of Master Wonhyo and the skull water. The wolf character, wearing a gas mask, says the fine dust outside is terrible. The potato character says he went for a walk earlier, the fog was thick, and asks whether fog doesn't mean there is no fine dust. The wolf replies that the fog IS the fine dust. Someone living in Uijeongbu posts a fine-dust map covered in skull icons and begs for help. The potato laments that he took off his mask and breathed deeply, enjoying the "fresh dawn air", and it was skull water all along.
+The title, "Master Potato's Skull-Dust Soup", parodies the Korean tale of Master Wonhyo and the skull water. The bunny-eared girl (OrigamiDream), wearing a gas mask, says the fine dust outside is terrible. The potato character says he went for a walk earlier, the fog was thick, and asks whether fog doesn't mean there is no fine dust. The wolf girl (SkyWolf) replies that the fog IS the fine dust. The bunny-eared girl, who lives in Uijeongbu, posts a fine-dust map covered in skull icons and begs for help. The potato laments that he took off his mask and breathed deeply, enjoying the "fresh dawn air", and it was skull water all along.
 
 Dialogue:
 
@@ -451,7 +452,7 @@ Dialogue:
 
 Scene description:
 
-Title: "Apple Killed a Man". The wolf character asks whether Apple sells a braided USB-C to Lightning cable on its own. The potato character says all their cables seem to be moving to braided, so why not sell them, and the wolf confirms only the ones bundled with new products are braided. The potato says he will hold his breath until it launches, and ends up as an angel with a sprout growing from his grave. The wolf says that is how Apple killed a man, and the potato's ghost says it will still come out before Apple Pay (at the time, Apple Pay had not launched in Korea).
+Title: "Apple Killed a Man". The bunny-eared girl (OrigamiDream) asks whether Apple sells a braided USB-C to Lightning cable on its own. The potato character says all their cables seem to be moving to braided, so why not sell them, and the girl confirms only the ones bundled with new products are braided. The potato says he will hold his breath until it launches, and ends up as an angel with a sprout growing from his grave. The girl says that is how Apple killed a man, and the potato's ghost says it will still come out before Apple Pay (at the time, Apple Pay had not launched in Korea).
 
 Dialogue:
 
@@ -471,7 +472,7 @@ Dialogue:
 
 Scene description:
 
-Title: "Otaku Mean Money". The wolf character asks why anyone would spend hundreds of dollars to pull a scrap of a picture in a game, when you could just grab the image from Namuwiki and admire it. Someone guesses it is the feeling of interacting with the character and making it work for you in the game. Later, the wolf has spent a million won on a mobile game, and someone points out that he is the one who once said "why pull?". He admits he regrets it and asks whether they really had to put it that way, while cards rain down around him.
+Title: "Otaku Mean Money". Developer A, wearing a cap, asks why anyone would spend hundreds of thousands of won to pull a scrap of a picture in a game, when you could just grab the image from Namuwiki and admire it. Developer B, drawn as a cat, guesses it is the feeling of interacting with the character and making it work for you in the game. But Developer A is the very person who spent a million won on a mobile game, so the wolf girl (SkyWolf) teases, "said someone who used to play Arknights." Developer A snaps that they regret it and asks whether it really had to be put that way, while cards rain down.
 
 Dialogue:
 
@@ -492,7 +493,7 @@ Dialogue:
 
 Scene description:
 
-Title: "Waiting". The potato character says Korean input on his Mac has been lagging so badly lately that he restarts it almost every day. When the wolf character asks when the new Mac is coming, the potato says he canceled his order on the official store and ordered from the student discount store instead, so there is no delivery date and it has probably slipped to next year. The wolf laughs and says even Apple's polishing cloth ships in February next year. The potato is glad he bought the polishing cloth early and says he will stroke the cloth for comfort until the MacBook arrives.
+Title: "Waiting". The potato character says Korean input on his Mac has been lagging so badly lately that he restarts it almost every day. When the bunny-eared girl (OrigamiDream) asks when the new Mac is coming, the potato says he canceled his order on the official store and ordered from the student discount store instead, so there is no delivery date and it has probably slipped to next year. The girl laughs and says even Apple's polishing cloth ships in February next year. The potato is glad he bought the polishing cloth early and says he will stroke the cloth for comfort until the MacBook arrives.
 
 Dialogue:
 
@@ -510,7 +511,7 @@ Dialogue:
 
 Scene description:
 
-Title: "Splitting Your Health in Two". The dragon character, now a master's student, says "Master's" and sighs. The wolf character asks whether that "seok" is the one that means "to split" (析), and GoldBigDragon laughs that he can hear a health stat being cut in half. The robot holds a lump split into "health" halves in each hand. Then someone says developers' health is being put to the test, mentions caffeine addiction, and the wolf sits with a halo on a pedestal labeled "Caffeine addiction".
+Title: "Splitting Your Health in Two". The dragon character, now a master's student, says "Master's" and sighs. The wolf character (SkyWolf) asks whether that "seok" is the one that means "to split" (析), and GoldBigDragon laughs that he can hear a health stat being cut in half. The robot holds a lump split into "health" halves in each hand. Then SkyWolf says developers' health is being put to the test, mentions caffeine addiction, and the wolf sits with a halo on a pedestal labeled "Caffeine addiction".
 
 Dialogue:
 
@@ -534,13 +535,15 @@ Dialogue:
 
 Scene description:
 
-The title, "Hearthstone", parodies the game's match intro. GoldBigDragon announces: "Wolf! And his opponent? The Professor!" The left card shows the wolf holding a thesis, the right card shows the professor holding a document, with the lines "Your thesis shall summon graduation!" and "Your thesis shall burn you!" The robot panics, "I'm dead", the wolf cries, and the dragon grins. Others tease that he is doomed and it is a self-destruct.
+The title, "Hearthstone", parodies the game's match intro. GoldBigDragon announces: "Wolf! And the opponent? The Professor!" The left card shows the wolf holding a thesis, the right card shows the professor holding a paper that says "gomguk" (beef-bone soup), with the lines "Your thesis shall summon graduation!" and "Your thesis shall burn you!" The robot panics, "I'm dead", the wolf cries, and the dragon grins. Finally the wolf girl (SkyWolf) says "Doomed. Self-destruct!" and Developer A agrees. "Gomguk" jokes that professors keep simmering their students for years, like bones in a soup.
 
 Dialogue:
 
 - (On-screen text) - Hearthstone -
 - GoldBigDragon: Wolf! Aaand his opponent? The Professor!
 - (On-screen text) Prof
+- (On-screen text) Thesis
+- (On-screen text) Gomguk (beef-bone soup)
 - GoldBigDragon: Your thesis shall summon graduation!
 - GoldBigDragon: Your thesis shall burn you!
 - GoldBigDragon: I'm ded
@@ -554,13 +557,15 @@ Dialogue:
 
 Scene description:
 
-The wolf character tells GoldBigDragon that his project now takes two minutes per compile. GoldBigDragon answers "RIP" and the robot puts up a gravestone. When he adds that Gradle is now broken too, another "RIP x2" follows and the gravestones double. Finally the wolf replies with the Hearthstone meme "I choose death!".
+The wolf character (SkyWolf) tells GoldBigDragon that his project now takes two minutes per compile. GoldBigDragon answers "RIP" and the robot puts up a gravestone. When he adds that Gradle is now broken too, another "RIP x2" follows and the gravestones double. Finally the wolf replies with the Hearthstone meme "I choose death!".
 
 Dialogue:
 
 - SkyWolf: GoldBigDragon, you know what?
 - SkyWolf: My project is starting to take 2 minutes per compile
+- GoldBigDragon: RIP
 - SkyWolf: And now Gradle has a problem
+- GoldBigDragon: RIP x2
 - Developer A: lol
 - SkyWolf: I choose death!
 
@@ -571,7 +576,7 @@ Dialogue:
 
 Scene description:
 
-Someone asks why, when Minecraft building YouTubers are all blowing up, nobody becomes a YouTuber filming development. The potato character answers that with building you see things rise and go "wow", but with code people will just say the guy has been typing for an hour.
+Developer A asks why, when Minecraft building YouTubers are all blowing up, nobody becomes a YouTuber filming development. The potato character answers that with building you see things rise and go "wow", but with code people will just say the guy has been typing for an hour.
 
 Dialogue:
 
@@ -609,7 +614,7 @@ Dialogue:
 
 Scene description:
 
-Next to a drawing of a charger, the potato character posts a photo showing that the charger he was looking for at the cafe was plugged into the wall outlet at home all along.
+Next to a drawing of a charger, the chestnut character posts a photo showing that the charger he was looking for at the cafe was plugged into the wall outlet at home all along.
 
 Dialogue:
 
@@ -637,7 +642,7 @@ Dialogue:
 
 Scene description:
 
-Parodying the Lord's Prayer, the wolf character prays: "Lead me not into assignments, but deliver me from undergrad." On either side of the crying wolf, devils tempt him with papers reading "Integrated MS-PhD" and "Master's contract".
+Parodying the Lord's Prayer, the wolf character (SkyWolf) prays: "Lead me not into assignments, but deliver me from undergrad." On either side of the crying wolf, devils tempt him with papers reading "Integrated MS-PhD" and "Master's contract".
 
 Dialogue:
 
@@ -671,13 +676,14 @@ Dialogue:
 
 Scene description:
 
-The wolf character teases the potato that in two more years he will be a quarter-century old, so he should start writing his reflections. The potato asks why anyone counts that, since 25 is the most brilliant time of life, but when the wolf asks whether he will have a girlfriend by then, the potato answers with "ㅗ", a Korean character shaped like a raised middle finger. Someone adds that 25 without military service done is basically 27 (Korean men serve about two years in the military).
+Developer A, with twin tails, teases the potato character (Developer B) that in two more years he will be a quarter-century old, so he should start writing his reflections. The potato asks why anyone counts that, since 25 is the most brilliant time of life, but when Developer A asks whether he will have a girlfriend by then, the potato answers with "ㅗ", a Korean character shaped like a raised middle finger. Developer C adds that 25 without military service done is basically 27 (Korean men serve about two years in the military).
 
 Dialogue:
 
 - Developer A: Two more years, Potato, and you're a quarter-century old better start writing your speech~
 - Developer B: Why even count that? 25 is the most brilliant time of your life
 - Developer A: Will you have a girlfriend by then?
+- Developer B: ㅗ
 - Developer C: 25 (service pending) basically 27
 - Developer D: lol
 
@@ -688,7 +694,7 @@ Dialogue:
 
 Scene description:
 
-The dragon character says his professor won't pick up the phone and asks what to do. GoldBigDragon advises texting that he wants to do a PhD, so the professor will call right back. The dragon recoils, saying a PhD is absolutely dangerous, and the potato character laughs, suggesting he send "I'll do the integrated bachelor's-master's-PhD program".
+The dragon character says his professor won't pick up the phone and asks what to do. GoldBigDragon advises texting that he wants to do a PhD, so the professor will call right back. The dragon recoils, saying a PhD is absolutely dangerous, and the chestnut character laughs, suggesting he send "I'll do the integrated bachelor's-master's-PhD program".
 
 Dialogue:
 
@@ -707,7 +713,7 @@ Dialogue:
 
 Scene description:
 
-Someone urgently asks how to make money with AR, VR, blockchain and the metaverse. GoldBigDragon wonders whether there is anything actually useful in real life, and another person suggests pitching "having no idea" as the idea and gathering investors. The wolf character advertises with a megaphone in front of a sign reading "WE HAVE NO IDEA", and the robot laughs until he cries.
+Developer A urgently asks how to make money with AR, VR, blockchain and the metaverse. GoldBigDragon wonders whether there is anything actually useful in real life, and the bunny-eared girl (OrigamiDream) suggests pitching "having no idea" as the idea and gathering investors. She then advertises with a megaphone in front of a sign reading "WE HAVE NO IDEA", and the robot laughs until he cries.
 
 Dialogue:
 
@@ -724,7 +730,7 @@ Dialogue:
 
 Scene description:
 
-The wolf character sings a line from the viral song "Octopus's Dream": "I'm an octopus, an octopus who dreams." Seeing that the wolf's profile picture is an octopus, the robot puns that this is why the profile is flawless, or rather hairless, and the wolf is left speechless.
+The bunny-eared girl (OrigamiDream) sings a line from the viral song "Octopus's Dream": "I'm an octopus, an octopus who dreams." Seeing that her profile picture (a white character) looks like an octopus, the robot puns that this is why the profile is flawless, or rather hairless, and the girl is left speechless.
 
 Dialogue:
 
@@ -741,7 +747,7 @@ Dialogue:
 
 Scene description:
 
-Title: "Gender Anonymity on the Internet". Someone posts a link to GoldBigDragon's comic about cooking borscht and asks whether he can cook too. Another person says "that person" is in the comments and asks why it won't work out when the two look so good together. GoldBigDragon answers that they are both men. The other asks whether he is sure the other one is a man, and when GoldBigDragon admits you can't really know without checking, the other insists that never mind, the two just suit each other.
+Title: "Gender Anonymity on the Internet". Developer A posts a link to GoldBigDragon's comic about cooking borscht and asks whether he can cook too. Developer B says "that person" is in the comments and asks why it won't work out when the two look so good together. GoldBigDragon answers that they are both men. Developer B asks whether he is sure the other one is a man, and when GoldBigDragon admits you can't really know without checking, Developer B insists that never mind, the two just suit each other.
 
 Dialogue:
 
@@ -761,7 +767,7 @@ Dialogue:
 
 Scene description:
 
-Someone asks GoldBigDragon to draw a Christmas picture, or a pic of himself suffering while coding. GoldBigDragon bristles that this crosses the line, and the other replies with a "whatever" meme. Told that a good drawing earns a chicken gift card and a bad one a mayonnaise gift card, GoldBigDragon draws a character holding chicken with a friend, and actually receives a chicken gift card. Declaring that chicken has been duplicated, he thanks them with a colored drawing, and the other teases that he only colors for specials.
+Developer A asks GoldBigDragon to draw a Christmas picture, or a pic of himself suffering while coding. GoldBigDragon bristles that this crosses the line, and Developer A replies with a "whatever" meme. Told that a good drawing earns a chicken gift card and a bad one a mayonnaise gift card, GoldBigDragon draws a character holding chicken with a friend, and actually receives a chicken gift card. Declaring that chicken has been duplicated, he thanks them with a colored drawing, and Developer A teases that he only colors for specials.
 
 Dialogue:
 
@@ -802,7 +808,7 @@ Dialogue:
 
 Scene description:
 
-During the presidential election, someone laments that his girlfriend never calls him, but the presidential candidates have called him several times. Next to a drawing of him receiving a campaign call, another person starts to say he never had a girlfriend in the first place and gets gagged, and a third replies "NullPointerException" alongside the code "girlfriend = null;".
+During the presidential election, Developer A laments that his girlfriend never calls him, but the presidential candidates have called him several times. Next to a drawing of him receiving a campaign call, Developer B starts to say he never had a girlfriend in the first place and gets gagged, and Developer C replies "NullPointerException" alongside the code "girlfriend = null;".
 
 Dialogue:
 
@@ -810,6 +816,8 @@ Dialogue:
 - Developer A: For real
 - Developer A: My girlfriend never calls me but presidential candidates called me several times
 - Developer B: You never had a.. mmph
+- Developer C: girlfriend = null;
+- Developer C: NullPointerException
 
 ## Developer Chat Room Ep. 44 — Merch for Developers
 
@@ -818,7 +826,7 @@ Dialogue:
 
 Scene description:
 
-Title: "Merch Aimed at Developers". Someone shows off a three-piece set from JetBrains, including a T-shirt and stickers, and everyone is jealous. The potato says a JetBrains logo across the chest is something you wear until it falls apart. When the dragon asks whether there is one with Eclipse printed on the chest, the potato gags. Then a photo of JetBrains product logo stickers is posted, and everyone covets them, saying the Toolbox is so cute.
+Title: "Merch Aimed at Developers". Developer A shows off a three-piece set from JetBrains, including a T-shirt and stickers, and everyone is jealous. The potato says a JetBrains logo across the chest is something you wear until it falls apart. When the dragon asks whether there is one with Eclipse printed on the chest, the potato gags. Then a photo of JetBrains product logo stickers is posted, and everyone covets them, saying the Toolbox is so cute.
 
 Dialogue:
 
@@ -839,7 +847,7 @@ Dialogue:
 
 Scene description:
 
-The title, "Responsibility Without Pleasure", flips the phrase "pleasure without responsibility". Someone mocks a job posting that asks for "someone confident they can persuade the team and customers with only data and a heart-pounding vision, without authority over salary or HR", asking who would want that. Others are disgusted that it gives no authority, only responsibility, and the bird rips the posting apart. When someone sums it up as "responsibility without pleasure", the wolf character demands his pleasure back.
+The title, "Responsibility Without Pleasure", flips the phrase "pleasure without responsibility". The bird character (Developer A) mocks a job posting that asks for "someone confident they can persuade the team and customers with only data and a heart-pounding vision, without authority over salary or HR", asking who would want that. Disgusted that it gives no authority, only responsibility, Developer A rips the posting apart. When Developer B sums it up as "responsibility without pleasure", the wolf girl (SkyWolf) demands her pleasure back.
 
 Dialogue:
 
@@ -862,7 +870,7 @@ Dialogue:
 
 Scene description:
 
-Someone asks whether there are any side project ideas, since there are tons of people who would do the backend. The wolf character replies that everyone here is backend. Arrows labeled "backend" point at the characters' backs, and an arrow on the robot says "fake developer".
+Developer A asks whether there are any side project ideas, since there are tons of people who would do the backend. The wolf character (SkyWolf) replies that everyone here is backend. Arrows labeled "backend" point at the characters' backs, and an arrow on the robot says "fake developer".
 
 Dialogue:
 
@@ -882,7 +890,7 @@ Dialogue:
 
 Scene description:
 
-Someone asks whether a dead creature still counts as a living thing. The wolf character answers that developers count as living things, don't they, while holding energy drinks with hollow eyes.
+Developer A asks whether a dead creature still counts as a living thing. The wolf character (SkyWolf) answers that developers count as living things, don't they, while holding energy drinks with hollow eyes.
 
 Dialogue:
 
@@ -896,12 +904,14 @@ Dialogue:
 
 Scene description:
 
-The wolf character complains that it was definitely -3°C five minutes ago but is now -7°C, says they will all die at this rate and calls "unfreeze();". Someone replies with the error "You cannot modify the immutable object." and puts a thawing container on him. When the wolf says it must have been dipped in liquid nitrogen and that he was a fresh fish until a moment ago, the other accuses him of being a spy, since developer eyes are all dead, frozen-fish eyes from exhaustion and none of them can be fresh.
+The wolf character (SkyWolf) complains that it was definitely -3°C five minutes ago but is now -7°C, says they will all die at this rate and calls "unfreeze();". Developer A replies with the error "You cannot modify the immutable object." and puts a thawing container on him. SkyWolf asks if it was dipped in liquid nitrogen, and Developer A says it was a fresh fish until a moment ago but not anymore. SkyWolf then accuses Developer A of being a spy, since developer eyes are all dead, frozen-fish eyes from exhaustion and none of them can be fresh.
 
 Dialogue:
 
 - SkyWolf: Weird it was definitely -3°C five minutes ago
 - SkyWolf: At this rate... we're all gonna die..
+- SkyWolf: unfreeze();
+- Developer A: You cannot modify the immutable object.
 - (On-screen text) Thaw
 - SkyWolf: It really was -3°C five minutes ago did someone dunk us in liquid nitrogen
 - Developer A: We were fresh fish just a moment ago not anymore
@@ -916,7 +926,7 @@ Dialogue:
 
 Scene description:
 
-GoldBigDragon looks for beta testers for a malware analysis program. Someone asks what counts as malicious code, and whether it means code like the code they write. Another replies: "code that makes you scream and lose your temper."
+GoldBigDragon looks for beta testers for a malware analysis program. Developer A asks what counts as malicious code, and whether it means code like the code they write. Developer B replies: "code that makes you scream and lose your temper."
 
 Dialogue:
 
@@ -936,7 +946,7 @@ Dialogue:
 
 Scene description:
 
-Someone says they are rooting for the future master's-student dragon (GoldBigDragon) to leave the lab as soon as possible. GoldBigDragon asks why that sounds like a curse, and where he would even go. The answer: "Lab No. 2". Everyone laughs and cheers "On to the PhD!" while GoldBigDragon is left speechless.
+Developer A says they are rooting for the dragon who is about to start a master's degree (Developer B) to leave the lab as soon as possible. The dragon asks why that sounds like a curse, and where he would even go. Developer A answers: "Lab No. 2". Developer C laughs, Developer A cheers "On to the PhD!", and the dragon is left speechless.
 
 Dialogue:
 
@@ -958,10 +968,11 @@ Dialogue:
 
 Scene description:
 
-Someone shares an easy diabetes self-check: look at whether there is a soft drink instead of water on your desk right now. Another person, holding a Coke Zero, asks whether Zero counts as a pass.
+Developer A shares an easy diabetes self-check: look at whether there is a soft drink instead of water on your desk right now. Developer B, holding a Coke Zero, asks whether Zero counts as a pass. This is not a medically valid test but a joke about developers who drink soft drinks instead of water.
 
 Dialogue:
 
+- Developer A: Che?ck
 - Developer A: Diabetes self-check tri
 - Developer A: I mean
 - Developer A: an easy way to self-check
@@ -969,7 +980,6 @@ Dialogue:
 - Developer A: a soda instead of water on your desk
 - Developer A: right now, humans
 - Developer B: Does Zero count as a pass?
-- Developer A: Zero? lol
 - (On-screen text) Coke Zero
 
 ## Developer Chat Room Ep. 52 — Double Major, Double Revenge
@@ -979,7 +989,7 @@ Dialogue:
 
 Scene description:
 
-The dragon, holding knives, says: "Take a double major and you get double-crossed." He swings at someone shouting "You double-major punk!", asks if they are really going to do it, then stabs and says "I did try to stop you, okay?"
+The dragon, holding knives, says: "Take a double major and you get double-crossed." The dragon (Developer A) swings them at the other person, shouting "You double-major punk!", asks if they are really going to do it, then stabs and says "I did try to stop you, okay?"
 
 Dialogue:
 
@@ -998,12 +1008,13 @@ Dialogue:
 
 Scene description:
 
-Someone mentions that Hasshaku-sama (the "eight-foot woman" ghost) can only say "po". Another person replies with a long string of "po po po...". GoldBigDragon asks whether they communicate in Morse code, and gets "Po-o po po-o po po po po po" back.
+Developer A mentions that Hasshaku-sama (the "eight-foot woman" ghost) can only say "po". Developer B replies with a long string of "po po po...". GoldBigDragon asks whether they communicate in Morse code, and imitates it himself: "Po-o po po-o po po po po po".
 
 Dialogue:
 
 - Developer A: Hasshaku-sama
 - Developer A: can only say "po"
+- Developer B: Po Po Po Po Po Po Po Po Po Po Po Po Po Po Po Po Po Po Po Po Po Po po
 - GoldBigDragon: So do they communicate in Morse code?
 - GoldBigDragon: Po-o po po-o po po po po po
 - (On-screen text) Work like me
@@ -1015,7 +1026,7 @@ Dialogue:
 
 Scene description:
 
-GoldBigDragon's company is called "Core" (Core Security), so he asks for things that come to mind with "Core". One person says "Core", another says "Gym rat", and finally a muscular "Core chief who put every point into core strength" appears holding a core-muscle protein jar. The robot wishes it could unsee and unthink it.
+GoldBigDragon's company is called "Core" (Core Security), so he asks for things that come to mind with "Core". The bunny-eared character (OrigamiDream) answers "Core", then "Gym rat", and finally appears as a muscular "Core chief who put every point into core strength", holding a core-muscle protein jar. The robot wishes it could unsee and unthink it.
 
 Dialogue:
 
@@ -1054,7 +1065,7 @@ Dialogue:
 
 Scene description:
 
-Someone buying snacks at a countryside mart wondered why they were so expensive, but on picking them up found they had real heft, a weight never felt in the city. The drawing notes the bag is 80% snack and only 20% nitrogen.
+OrigamiDream buying snacks at a countryside mart wondered why they were so expensive, but on picking them up found they had real heft, a weight never felt in the city. The drawing notes the bag is 80% snack and only 20% nitrogen.
 
 Dialogue:
 
@@ -1076,7 +1087,7 @@ Dialogue:
 
 Scene description:
 
-The Discord character posts an SSD screenshot: only 40.7GB free out of 465GB, and the bar has turned red, which bugs him. Another person shows a drive list with more red bars and cries. The last person posts a list where nearly every drive is red and sings "Red Flavor, I'm curious". The weights in the drawings show how full the drives are.
+The Discord character posts an SSD screenshot: only 40.7GB free out of 465GB, and the bar has turned red, which bugs him. Developer B shows a drive list with more red bars and cries. The last person (SkyWolf) posts a list where nearly every drive is red and sings "Red Flavor, I'm curious". The weights in the drawings show how full the drives are.
 
 Dialogue:
 
@@ -1115,7 +1126,7 @@ Dialogue:
 
 Scene description:
 
-The Discord character is amazed that Node.js can run inside a game development engine. Someone says mixing Node.js into C# is so bad that even a stray mutt would not eat it, and another says feeding it to a dog would be animal abuse.
+The Discord character is amazed that Node.js can run inside a game development engine. The potato character (Developer B) says mixing Node.js into C# is so bad that even a stray mutt would not eat it, and adds that feeding it to a dog would be animal abuse. In the last panel the potato is behind bars.
 
 Dialogue:
 
@@ -1133,7 +1144,7 @@ Dialogue:
 
 Scene description:
 
-GoldBigDragon says he thought he was 28 but turned out to be 27 (after Korea switched to international age). Someone teases that in base 9 he is in his 30s, since 27 is written 30 in base 9. GoldBigDragon calls that penguin "a harmful bird".
+GoldBigDragon says he thought he was 28 but turned out to be 27 (he was born in 1995). The pigeon character (Developer A) teases that in base 9 he is in his 30s, since 27 is written 30 in base 9. GoldBigDragon calls that pigeon "a harmful bird".
 
 Dialogue:
 
@@ -1153,7 +1164,7 @@ Dialogue:
 
 Scene description:
 
-Someone asks why so few developers are normal, and another replies that if you were normal you would not be a developer. The wolf character goes "I-is that so", and everyone breaks into a weird developer dance together.
+SkyWolf asks why so few developers are normal, and Developer A replies that if you were normal you would not be a developer. The wolf character (SkyWolf) goes "I-is that so", and everyone breaks into a weird developer dance together.
 
 Dialogue:
 
@@ -1169,11 +1180,13 @@ Dialogue:
 
 Scene description:
 
-Someone posts "val girlfriendCount = lifeCycleCount / 0". Another says girlfriend is reserved as "unreserved", and a third replies "Keyword 'girlfriend' cannot be used with type developer". The wolf character sheds tears.
+The wolf girl (SkyWolf) posts "val girlfriendCount = lifeCycleCount / 0". Developer A replies that girlfriend is reserved as "unreserved". The wolf girl writes the error message "Keyword 'girlfriend' cannot used with type developer" and sheds tears.
 
 Dialogue:
 
+- SkyWolf: val girlfriendCount = lifeCycleCount / 0
 - Developer A: girlfriend is reserved as "unreserved".
+- SkyWolf: Keyword 'girlfriend' cannot used with type developer
 - (Sound effect) drip
 
 ## Developer Chat Room Ep. 63 — It's Gone Bad
@@ -1183,7 +1196,7 @@ Dialogue:
 
 Scene description:
 
-Someone says it would be fun if, instead of just "New folder", a folder left unused in a corner turned into an "Old folder". The drawing shows a new folder turning into a dusty old folder over time, and everyone laughs.
+SkyWolf says it would be fun if, instead of just "New folder", a folder left unused in a corner turned into an "Old folder". The drawing shows a new folder turning into a dusty old folder over time, and everyone laughs.
 
 Dialogue:
 
@@ -1202,7 +1215,7 @@ Dialogue:
 
 Scene description:
 
-The rabbit character is training an AI model and sighs that after 50 epochs it has finally produced one dot, so the next dot might take 100 epochs. When a result appears she goes "Oh", and when the 17-epoch result improves she screams with joy. GoldBigDragon says AI research will give you mood swings since results come and go, and the rabbit agrees.
+The rabbit character (OrigamiDream) is training an AI model and sighs that after 50 epochs it has finally produced one dot, so the next dot might take 100 epochs. When a result appears she goes "Oh", and when the 17-epoch result improves she screams with joy. GoldBigDragon says AI research will give you mood swings since results come and go, and the rabbit agrees.
 
 Dialogue:
 
@@ -1225,7 +1238,7 @@ Dialogue:
 
 Scene description:
 
-Someone laughs that his first girlfriend cheated on him and they broke up. Another advises that we should keep romance at a distance and stay close to development. In the drawing, the wolf character proudly hangs framed pictures of an "AI Girlfriend", an "AI Kid" and a "Family trip photo".
+Developer A laughs that his first girlfriend cheated on him and they broke up. SkyWolf advises that we should keep romance at a distance and stay close to development. In the drawing, the wolf character (SkyWolf) proudly hangs framed pictures of an "AI Girlfriend", an "AI Kid" and a "Family trip photo".
 
 Dialogue:
 
@@ -1244,7 +1257,7 @@ Dialogue:
 
 Scene description:
 
-The penguin says Laftel (a Korean anime streaming service) suddenly cut out while he was watching. Someone says "Dude… behind you…", the penguin says there is only a wall behind him; then "Now in front of you", and he says Laftel is in front of him. All that head-turning turned into a neck workout, ending with a sign: "Developers, exercise your necks often!"
+The penguin says Laftel (a Korean anime streaming service) suddenly cut out while he was watching. Developer B says "Dude… behind you…", the penguin says there is only a wall behind him; then "Now in front of you", and he says Laftel is in front of him. All that head-turning turned into a neck workout, ending with a sign: "Developers, exercise your necks often!"
 
 Dialogue:
 
@@ -1265,17 +1278,17 @@ Dialogue:
 
 Scene description:
 
-Someone posts a photo of a burger meal, and another calls it "a snack". The cat character munches away and is called "You, pig!". Someone says he should block the cat because he has never seen a productive conversation from him, and another retorts "but you overproduce physically". GoldBigDragon makes a note to describe a "pooping machine" that way from now on.
+A penguin character posts a photo of a burger meal, and a character with a USB-plug head (Developer A) calls it "a snack". The cat character (Developer B) mocks them with munching noises and "You, pig!" The USB head grabs the cat, saying they should block it because they have never seen a productive conversation from it, and the cat retorts "but you overproduce physically." GoldBigDragon makes a note to describe a "pooping machine" that way from now on.
 
 Dialogue:
 
 - Developer A: That's a snack
 - Developer B: Nom... chomp.....
+- Developer B: You, pig!
 - Developer A: I should hard-block you
 - Developer A: Never seen you say anything productive
 - Developer B: But you overproduce physically
 - GoldBigDragon: From now on I'll describe a "pooping machine" like that too...
-- Developer B: You, pig!
 - GoldBigDragon: Noted!
 
 ## Developer Chat Room Ep. 68 — Blessing in Disguise
@@ -1285,7 +1298,7 @@ Dialogue:
 
 Scene description:
 
-Title: "A Blessing in Disguise". The rabbit character fails to extract Sourcecode.zip and says she was so shocked she almost cried. Then she sees the file is 203.94GB and is relieved: if the extraction had succeeded, it would have been a disaster. Someone else laughs hard.
+Title: "A Blessing in Disguise". The rabbit character (OrigamiDream) fails to extract Sourcecode.zip and says she was so shocked she almost cried. Then she sees the file is 203.94GB and is relieved: if the extraction had succeeded, it would have been a disaster. Someone else laughs hard.
 
 Dialogue:
 
@@ -1305,7 +1318,7 @@ Dialogue:
 
 Scene description:
 
-Someone suggests a dev room meetup. Another says people have been saying "let's meet up" for 3 years without ever meeting once. The character in the officer hat, buried in papers labelled talks, plans and resolutions, fumes: they can write their thoughts on paper for hundreds of days, but can't plan a single day to meet?
+Developer A suggests a dev room meetup. Developer B says people have been saying "let's meet up" for 3 years without ever meeting once. The character in the officer hat, buried in papers labelled talks, plans and resolutions, fumes: they can write their thoughts on paper for hundreds of days, but can't plan a single day to meet?
 
 Dialogue:
 
@@ -1328,7 +1341,7 @@ Dialogue:
 
 Scene description:
 
-The rabbit character says she is not a fun-seeking person at all. When someone asks why she does AI then, she instantly answers with a big smile: "Because it's fun." The officer-hat character holds a sign reading "What is fun?" in confusion, and someone laughs that the answer came out instantly.
+The rabbit character (OrigamiDream) says she is not a fun-seeking person at all. When Developer A asks why she does AI then, she instantly answers with a big smile: "Because it's fun." The officer-hat character holds a sign reading "What is fun?" in confusion, and Developer A laughs that the answer came out instantly.
 
 Dialogue:
 
@@ -1347,7 +1360,7 @@ Dialogue:
 
 Scene description:
 
-Title: "IQ Tracking" (a pun on IP tracking). The rabbit character says her IQ is untraceable so nobody can report her. GoldBigDragon asks whether her IQ is 192, and she is shocked he guessed it. When he adds it is probably around 192.168.2.5, she begs him not to report her.
+Title: "IQ Tracking" (a pun on IP tracking). The rabbit character (OrigamiDream) says her IQ is untraceable so nobody can report her. GoldBigDragon asks whether her IQ is 192, and she is shocked he guessed it. When he adds it is probably around 192.168.2.5, she begs him not to report her.
 
 Dialogue:
 
@@ -1370,7 +1383,7 @@ Dialogue:
 
 Scene description:
 
-A bear character gliding like a flying squirrel swoops in saying "Hug me", but the other replies "Nooo". The bear says "I'm mad", turns into a giant bear and crushes the other in a hug, shouting "I'll hug you!"
+A bear character gliding like a flying squirrel swoops in saying "Hug me", but Developer B replies "Nooo". The bear says "I'm mad", turns into a giant bear and crushes the other in a hug, shouting "I'll hug you!"
 
 Dialogue:
 
@@ -1387,11 +1400,13 @@ Dialogue:
 
 Scene description:
 
-GoldBigDragon shares a news article saying Korea will unify age counting to international age, asks if that makes him 27 this year, and shows an age calculator result: "26 years old (international age), Year of the Pig". The wolf character replies "age--;" and another replies "age -= 2;". The robot cries that everyone is steeped in code.
+GoldBigDragon shares a news article saying Korea will unify age counting to international age, asks if that makes him 27 this year, and shows an age calculator result: "26 years old (international age), Year of the Pig". The wolf character (SkyWolf) replies "age--;" and Developer A replies "age -= 2;". The robot cries that everyone is steeped in code.
 
 Dialogue:
 
 - GoldBigDragon: So am I 27 starting this year?
+- SkyWolf: age--;
+- Developer A: age -= 2;
 - GoldBigDragon: Everyone's steeped in code!
 
 ## Developer Chat Room Ep. 74 — undo
@@ -1401,7 +1416,7 @@ Dialogue:
 
 Scene description:
 
-The wolf character says it was actually "--(age--)", meaning the age went down twice, then covers her face in embarrassment going "Aaargh".
+The wolf character (SkyWolf) says it was actually "--(age--)", meaning the age went down twice, then covers her face in embarrassment going "Aaargh".
 
 Dialogue:
 
@@ -1434,7 +1449,7 @@ Dialogue:
 
 Scene description:
 
-The rabbit character posts a photo of a textbook: "Rubber-Hose Cryptanalysis: a method in which the cryptanalyst obtains the key by blackmailing, threatening or torturing the key holder until they give it up. It is the most powerful attack." The rabbit panics: "Wh-what is this", next to a drawing of someone grabbing a key with a rubber hose.
+The rabbit character (OrigamiDream) posts a photo of a textbook: "Rubber-Hose Cryptanalysis: a method in which the cryptanalyst obtains the key by blackmailing, threatening or torturing the key holder until they give it up. It is the most powerful attack." The rabbit panics: "Wh-what is this", next to a drawing of someone grabbing a key with a rubber hose.
 
 Dialogue:
 
@@ -1463,7 +1478,7 @@ Dialogue:
 
 Scene description:
 
-The penguin character (a server admin) blurts out "I'll throw a your-mom insult and send ... off to the army too". The angry wolf character, holding a BAN sign, asks "Mind if I just kick you first?" The penguin blocks her with the BAN sign, saying "The room rule says we settle things with code," and shouts "You! Fight me with code. Duel!" Facing the penguin holding C, Java and Kotlin cards, the wolf replies "I'll fight you with abuse of power."
+The penguin character (Developer A) blurts out "I'll throw a your-mom insult and send ... off to the army too". The angry wolf character (SkyWolf), holding a BAN sign, asks "Mind if I just kick you first?" The penguin blocks her with the BAN sign, saying "The room rule says we settle things with code," and shouts "You! Fight me with code. Duel!" Facing the penguin holding C, Java and Kotlin cards, the wolf replies "I'll fight you with abuse of power."
 
 Dialogue:
 
@@ -1488,7 +1503,7 @@ Dialogue:
 
 Scene description:
 
-The horned character opens a math book and says "Linear algebra midterm, going full one-week warrior," with D-7 drawn beside her. smartsteeve, a KAIST student who looks like Minecraft's Steve, asks "You study for a whole week?" The character, crying while hugging a penguin, says "Smart people really are on another level," and he replies "lol fr".
+The horned character opens a math book and says "Linear algebra midterm, going full one-week warrior," with D-7 drawn beside her. smartsteeve, a KAIST student who looks like Minecraft's Steve, asks "You study for a whole week?" The character, crying while hugging a penguin, says "Smart people really are on another level," and someone else chimes in "lol fr".
 
 Dialogue:
 
@@ -1523,7 +1538,7 @@ Dialogue:
 
 Scene description:
 
-The wolf character, dressed as a medic, holds up an X-ray and says "My computer was dying, so I somehow brought it back to life, only to find out the part that blew was somewhere else." Beside her, a monitor-headed robot lies collapsed, with organs sitting in bowls.
+The wolf character (SkyWolf), dressed as a medic, holds up an X-ray and says "My computer was dying, so I somehow brought it back to life, only to find out the part that blew was somewhere else." Beside her, a monitor-headed robot lies collapsed, with organs sitting in bowls.
 
 Dialogue:
 
@@ -1538,7 +1553,7 @@ Dialogue:
 
 Scene description:
 
-The bunny-eared character is startled by the AI on her monitor. A code block shows "Question: It's a semi-yandere version / Answer: You must be really hurt.. I'm watching you....", and she panics: "? There was nothing yandere-related in the dataset though." Someone asks "Whoa... so you got yourself a digital girlfriend?", she answers "Figured I'd never get a girlfriend, so I made one..", and they reply "As expected, amazing!" An orange character holds up the monitor, and the character wired to it looks glum.
+The bunny-eared character (OrigamiDream) is startled by the AI on her monitor. A code block shows "Question: It's a semi-yandere version / Answer: You must be really hurt.. I'm watching you....", and she panics: "? There was nothing yandere-related in the dataset though." Developer A asks "Whoa... so you got yourself a digital girlfriend?", she answers "Figured I'd never get a girlfriend, so I made one..", and they reply "As expected, amazing!" An orange character holds up the monitor, and the character wired to it looks glum.
 
 Dialogue:
 
@@ -1562,7 +1577,7 @@ Dialogue:
 
 Scene description:
 
-A Steve-looking person covers his eyes in front of a stock chart and says "Sure~ go ahead and drop, I'll just buy more~". He says "I just buy without checking the price. Apple goes up anyway," and the horned character, sweating, calls him "one who buys Apple on faith." The bunny-eared character, satisfied to the point of tears, says "An Apple fanboy I raised myself. The student has surpassed the master.."
+A Steve-looking person covers his eyes in front of a stock chart and says "Sure~ go ahead and drop, I'll just buy more~". He says "I just buy without checking the price. Apple goes up anyway," and the horned character, sweating, calls him "one who buys Apple on faith." The bunny-eared character (OrigamiDream), satisfied to the point of tears, says "An Apple fanboy I raised myself. The student has surpassed the master.."
 
 Dialogue:
 
@@ -1580,7 +1595,7 @@ Dialogue:
 
 Scene description:
 
-When an announcement plays from a speaker, the wolf character says "What's this, an announcement I've never heard. It says if someone on the train asks you for money, get off. Seriously, what?" Next, a white-haired person controls the wolf character like a puppet, with the dialogue "???: Wolfie, give me some money / Wolfie: I'll get off now".
+When an announcement plays from a speaker, the wolf character (SkyWolf) says "What's this, an announcement I've never heard. It says if someone on the train asks you for money, get off. Seriously, what?" Next, a white-haired person controls the wolf character like a puppet, with the dialogue "???: Wolfie, give me some money / Wolfie: I'll get off now".
 
 Dialogue:
 
@@ -1598,7 +1613,7 @@ Dialogue:
 
 Scene description:
 
-The dog character, flustered, holds a pack labeled "Cigarettes". He posts a photo of a cigarette pack with the warning "Smoking risks birth defects!" and asks "I bought cigarettes and the pack is all swollen, what's up with that?" Someone replies "It's personally demonstrating the birth defect risk...." and the dog, cigarette in mouth, falls over backward in shock.
+The dog character, flustered, holds a pack labeled "Cigarettes". He posts a photo of a cigarette pack with the warning "Smoking risks birth defects!" and asks "I bought cigarettes and the pack is all swollen, what's up with that?" Developer B replies "It's personally demonstrating the birth defect risk...." and the dog, cigarette in mouth, falls over backward in shock.
 
 Dialogue:
 
@@ -1615,7 +1630,7 @@ Dialogue:
 
 Scene description:
 
-The dog character crosses his arms and says "How to tell outsiders from insiders: people who sort others into outsiders and insiders are the outsiders." The robot (GoldBigDragon) points out "Sir, you just sorted people...", someone else says "lol fr, it's a recursive function", and the dog, getting smacked by a crow and crying, says "A recursive function, dammit lol".
+The dog character crosses his arms and says "How to tell outsiders from insiders: people who sort others into outsiders and insiders are the outsiders." The robot (GoldBigDragon) points out "Sir, you just sorted people...", a pigeon (Developer B) says "lol fr, it's a recursive function", and the dog, getting smacked by the pigeon and crying, says "A recursive function, dammit lol".
 
 Dialogue:
 
@@ -1633,7 +1648,7 @@ Dialogue:
 
 Scene description:
 
-The dog character asks "I need to email my professor to request a meeting. I want it to sound cool, any ideas?" The bunny-eared character suggests "You. Meeting. With me.", and someone else suggests "Meeting ahead" in the style of a Dark Souls message. In front of the dog dressed as a knight, the message "O, but unworthy, O" appears, and the screen shows YOU DIED.
+The dog character asks "I need to email my professor to request a meeting. I want it to sound cool, any ideas?" The bunny-eared character (OrigamiDream) suggests "You. Meeting. With me.", and Developer B suggests "Meeting ahead" in the style of a Dark Souls message. The wolf character (SkyWolf) answers the dog, now dressed as a knight, "O, but unworthy, O", and the screen shows YOU DIED.
 
 Dialogue:
 
@@ -1660,6 +1675,7 @@ Dialogue:
 
 - GoldBigDragon: Why is my art style different every time?
 - Developer A: Just slap final on it
+- GoldBigDragon: private static final Image GOZA_HAND = new Draft();
 - Developer A: Hard-code it as an Image and you only get one drawing
 - Developer A: You need to draw more
 - Developer A: No slacking off
@@ -1671,7 +1687,7 @@ Dialogue:
 
 Scene description:
 
-A Steve-looking person is chased by a Ghast labeled "Yes Nether Nor Ender" and says "Some lunatic keeps following me chanting 'Jesus heaven, unbelievers hell' and gibberish. Scary as hell. Is he trying to send me to God?" Others reply "You'll be going to hell then," "That hell is one where you do nothing but development," and "Developer hell is way too scary. Even committing all seven deadly sins wouldn't land me somewhere that scary," while people stack up in fear. Finally someone says "Then just turn around and fire back chanting the Heart Sutra, 'Avalokiteshvara Bodhisattva, practicing deep prajna'," and "Straight up, Second Crusade: ON," as a grinning wolf king holds a crusader shield.
+A Steve-looking person is chased by a Ghast labeled "Yes Nether Nor Ender" and says "Some lunatic keeps following me chanting 'Jesus heaven, unbelievers hell' and gibberish. Scary as hell. Is he trying to send me to God?" Others reply "You'll be going to hell then," "That hell is one where you do nothing but development," and "Developer hell is way too scary. Even committing all seven deadly sins wouldn't land me somewhere that scary," while people stack up in fear. Finally Developer E says "Then just turn around and fire back chanting the Heart Sutra, 'Avalokiteshvara Bodhisattva, practicing deep prajna'," and "Straight up, Second Crusade: ON," as a shaggy dog wearing a crown (Developer E) grins, holding a crusader shield.
 
 Dialogue:
 
@@ -1701,7 +1717,7 @@ Dialogue:
 
 Scene description:
 
-Several scenes follow. A penguin and a cat read a "Bird Encyclopedia" and say "Whoa, I just learned most birds don't have a cock. Good lord." Someone animating a 3D animal model says "dhk, seriously f*ck, animating animals is brutally hard." A dog reads a book titled "Spy Family", surrounded by the words "By the grace of the Great Leader", "Dad is a spy", "Mom is an assassin" (holding humidifier disinfectant and saying "Do try this, folks"), and "I'm a mind reader", with the comment "Spy Family, so heartwarming." Finally, the dialogue "Everyone just talking about themselves is like a group chat, lol, it's a diary", "Collective monologue", "lol fr" accompanies characters each talking to themselves.
+Several scenes follow. A penguin and a cat read a "Bird Encyclopedia" and say "Whoa, I just learned most birds don't have a cock. Good lord." Developer B animating a 3D animal model says "dhk, seriously f*ck, animating animals is brutally hard." A dog (Developer C) reads a book titled "Spy Family", saying "Spy Family, so heartwarming", surrounded by the words "By the grace of the Great Leader", "Dad is a spy", "Mom is an assassin" (holding humidifier disinfectant and saying "Do try this, folks"), and "I'm a mind reader". Finally, the dialogue "Everyone just talking about themselves is like a group chat, lol, it's a diary", "Collective monologue", "lol fr" accompanies characters each talking to themselves.
 
 Dialogue:
 
@@ -1770,7 +1786,7 @@ Dialogue:
 
 Scene description:
 
-The title is "-Please Sleep-". The bunny-eared character (developer) can't sleep and says "I'm going crazy, I can't sleep." A muscular dog (non-developer) kicks away its pillow: "I slept like a baby~ Rise and shine!" The wolf character (developer) says "Can't sleep either lol", and a person typing on a keyboard (planner) says "I got 3 hours."
+The title is "-Please Sleep-". The bunny-eared character (OrigamiDream, developer) can't sleep and says "I'm going crazy, I can't sleep." A muscular dog (non-developer) kicks away its pillow: "I slept like a baby~ Rise and shine!" The wolf character (SkyWolf, developer) says "Can't sleep either lol", and a person typing on a keyboard (planner) says "I got 3 hours."
 
 Dialogue:
 
@@ -1793,7 +1809,7 @@ Dialogue:
 
 Scene description:
 
-The wolf character posts a test results screen (2 passed, 3 failed) and a facepalm image, saying "Fixed one, and now there are two more." Below, a slime she cut with a sword has split into two.
+The wolf character (SkyWolf) posts a test results screen (2 passed, 3 failed) and a facepalm image, saying "Fixed one, and now there are two more." Below, a slime she cut with a sword has split into two.
 
 Dialogue:
 
@@ -1822,13 +1838,14 @@ Dialogue:
 
 Scene description:
 
-A pigeon posts a hexagonal cube pattern and asks "What do you call this kind of pattern?" The bunny-eared character holds a cube and says "Cube pattern", and the wolf character holds a Minecraft grass block and says "minecraft:grass".
+A pigeon posts a hexagonal cube pattern and asks "What do you call this kind of pattern?" The bunny-eared character (OrigamiDream) holds a cube and says "Cube pattern", and the wolf character (SkyWolf) holds a Minecraft grass block and says "minecraft:grass".
 
 Dialogue:
 
 - Developer A: What do you call
 - Developer A: this kind of pattern?
 - OrigamiDream: Cube pattern
+- SkyWolf: minecraft:grass
 
 ## Developer Chat Room Ep. 97 — Legal Drugs
 
@@ -1853,7 +1870,7 @@ Dialogue:
 
 Scene description:
 
-The potato character says "Guys, what do you think java.lang.Boolean.getBoolean(String) does? I obviously thought it parses the String and returns true if it's true, false otherwise, but apparently it returns true if the system property named by the String is true, false otherwise." Others reply "lol", "zzzz", and "Typical god-tier language", and the potato says "Does that even make sense?" The bunny-eared character asks "Is there no Integer.getInteger?", and the potato shows getInteger code that uses System.getProperty. Then the potato posts Double.getDouble() underlined in red, saying "Why isn't this one there? What's stopping it from referencing objectmapper?" The glasses character flashes a V sign: "It should 'bury it and go Double', but it can't bury (ask) anything, that's why."
+The potato character says "Guys, what do you think java.lang.Boolean.getBoolean(String) does? I obviously thought it parses the String and returns true if it's true, false otherwise, but apparently it returns true if the system property named by the String is true, false otherwise." Others reply "lol", "zzzz", and "Typical god-tier language", and the potato says "Does that even make sense?" The bunny-eared character (OrigamiDream) asks "Is there no Integer.getInteger?", and the potato shows getInteger code that uses System.getProperty. Then the potato posts Double.getDouble() underlined in red, saying "Why isn't this one there? What's stopping it from referencing objectmapper?" The glasses character flashes a V sign: "It should 'bury it and go Double', but it can't bury (ask) anything, that's why."
 
 Dialogue:
 
@@ -1879,7 +1896,7 @@ Dialogue:
 
 Scene description:
 
-The bunny-eared character blocks a door against zombie hands holding papers: "Ugh, I unsubscribed from the Epic Games mention emails, but they keep flooding in." The wolf character replies "lololol, they say it can't stop until everything left in the queue is sent," and gleefully stands surrounded by zombies under a WAVE 37 gauge.
+The bunny-eared character (OrigamiDream) blocks a door against zombie hands holding papers: "Ugh, I unsubscribed from the Epic Games mention emails, but they keep flooding in." The wolf character (SkyWolf) replies "lololol, they say it can't stop until everything left in the queue is sent," and gleefully stands surrounded by zombies under a WAVE 37 gauge.
 
 Dialogue:
 
@@ -1896,7 +1913,7 @@ Dialogue:
 
 Scene description:
 
-The dog says "Coding really is a piece of cake," and someone retorts "Sure, next: your C grade, 52 points." The dog says "Nuh-uh," and the reply is "Praying for a 42 in Java." The dog says "Java is a sure 100, no way around it," and gets "Yep, Dunning-Kruger" along with a Dunning-Kruger chart (axes: confidence and wisdom; Peak of Mount Stupid, Valley of Despair, Slope of Enlightenment, Plateau of Sustainability). Told "You're on the way up right now," the dog says "Yes, I went way up, came down, and am climbing again," but the pigeon posts a chart marking the dog just before the Peak of Mount Stupid. The dog replies "?", followed by "When do you reach the top? Hey, run faster" and "lolololol".
+The dog says "Coding really is a piece of cake," and Developer B retorts "Sure, next: your C grade, 52 points." The dog says "Nuh-uh," and the reply is "Praying for a 42 in Java." The dog says "Java is a sure 100, no way around it," and gets "Yep, Dunning-Kruger" along with a Dunning-Kruger chart (axes: confidence and wisdom; Peak of Mount Stupid, Valley of Despair, Slope of Enlightenment, Plateau of Sustainability). Told "You're on the way up right now," the dog says "Yes, I went way up, came down, and am climbing again," but the pigeon posts a chart marking the dog just before the Peak of Mount Stupid. The dog replies "?", followed by "When do you reach the top? Hey, run faster" and "lolololol".
 
 Dialogue:
 
@@ -1920,10 +1937,11 @@ Dialogue:
 
 Scene description:
 
-The penguin character holds Java, C#, Kotlin and C cards and shouts "Noot Noot". Someone posts a meme: "What would you do if you had 4 arms? Me: (Machamp petting four cats at once)", and the white-haired person replies "Right, what good are 4 arms when your brain is single-core?" The penguin cries in front of a laptop: "Noo....t..."
+The penguin character holds Java, C#, Kotlin and C cards and shouts "Noot Noot". The penguin then posts a meme: "What would you do if you had 4 arms? Me: (Machamp petting four cats at once)", and the white-haired person teases the penguin: "Right, what good are 4 arms when your brain is single-core?" The penguin cries in front of a laptop: "Noo....t..."
 
 Dialogue:
 
+- (On-screen text) What would you do if you had 4 arms? / Me:
 - Developer A: What good are 4 arms with a single-core brain?
 
 ## Developer Chat Room Ep. 102 — This Action Cannot Be Undone
@@ -1933,7 +1951,7 @@ Dialogue:
 
 Scene description:
 
-GoldBigDragon (the robot) posts a Project Zomboid character screen (name: TaeRyong Kim) and says "Are you insane, Zomboid?" The haircut menu has options like "Trim hair to partial baldness" and "Trim hair to receding hairline" underlined. The wolf character replies "This action cannot be undone," and is left speechless, tearing up.
+GoldBigDragon (the robot) posts a Project Zomboid character screen (name: TaeRyong Kim) and says "Are you insane, Zomboid?" The haircut menu has options like "Trim hair to partial baldness" and "Trim hair to receding hairline" underlined. The wolf character (SkyWolf) replies "This action cannot be undone," and is left speechless, tearing up.
 
 Dialogue:
 
@@ -1947,7 +1965,7 @@ Dialogue:
 
 Scene description:
 
-Someone posts a link to a Korea Economic Daily article ("Public funds 'halved' on Bitcoin... El Salvador president: 'Enjoy life'") and says "lol, no backing down." A cat yells while the pink-haired character holds a "News" paper. The pink-haired character says "If I could trade crypto with public money, I'd dump every tax dollar straight into it," and makes a deal with a robot, holding a HyperNet coin.
+Developer A posts a link to a Korea Economic Daily article ("Public funds 'halved' on Bitcoin... El Salvador president: 'Enjoy life'") and says "lol, no backing down." A cat yells while the pink-haired character holds a "News" paper. The pink-haired character says "If I could trade crypto with public money, I'd dump every tax dollar straight into it," and holding a HyperNet coin, makes a deal with another person wearing a mechanical helmet.
 
 Dialogue:
 
@@ -1955,6 +1973,8 @@ Dialogue:
 - (On-screen text) News
 - Developer B: If I could trade crypto with public money,
 - Developer B: I'd dump every tax dollar straight in
+
+※ HyperNet is the raffle-style item selling feature in the game EVE Online.
 
 ## Developer Chat Room Ep. 104 — Apple Zealot
 
@@ -1984,7 +2004,7 @@ Dialogue:
 
 Scene description:
 
-The dragon character sparkles, going "Tra-la-la~", and boasts "Made my GitHub profile all hip." Someone replies "A hip profile and bio, and grass that's anything but," and next to a sparse GitHub contribution graph (the "grass"), the bunny-eared character plucks a blade of grass and asks "Is it going bald?"
+The dragon character sparkles, going "Tra-la-la~", and boasts "Made my GitHub profile all hip." OrigamiDream replies "A hip profile and bio, and grass that's anything but," and next to a sparse GitHub contribution graph (the "grass"), the bunny-eared character (OrigamiDream) plucks a blade of grass and asks "Is it going bald?"
 
 Dialogue:
 
@@ -2003,7 +2023,7 @@ Dialogue:
 
 Scene description:
 
-The pigeon posts a Teams final exam notice ("Final exam, 2022.06.23 14:00-16:00") and says "Gen-ed final. I'm f*cked! Didn't study at all." Someone replies "It's fine, just showing up should get you a C, right?" while crying and holding a paper with a C. Then they add "I overslept and couldn't even attend, so I got an F instead of a B," and get whacked on the head by a giant F.
+The pigeon posts a Teams final exam notice ("Final exam, 2022.06.23 14:00-16:00") and says "Gen-ed final. I'm f*cked! Didn't study at all." Developer B replies "It's fine, just showing up should get you a C, right?" while crying and holding a paper with a C. Then they add "I overslept and couldn't even attend, so I got an F instead of a B," and get whacked on the head by a giant F.
 
 Dialogue:
 
@@ -2023,7 +2043,7 @@ Dialogue:
 
 Scene description:
 
-The glasses character dumps lots of salt into a pot and says "If the soup is salty, it's cryptographically secure, since you added plenty of salt lol." The wolf character smiles and replies "Would you like to be encrypted with an asymmetric key?", holding a cube labeled "a person (formerly)" with a key stuck in it.
+The glasses character dumps lots of salt into a pot and says "If the soup is salty, it's cryptographically secure, since you added plenty of salt lol." The wolf character (SkyWolf) smiles and replies "Would you like to be encrypted with an asymmetric key?", holding a cube labeled "a person (formerly)" with a key stuck in it.
 
 Dialogue:
 
@@ -2040,12 +2060,13 @@ Dialogue:
 
 Scene description:
 
-The bunny-eared character posts a weather screen for Thursday, June 23, 2022 showing 100% humidity (dew point 21°) and says "What the hell." Someone says "We're basically living inside a cloud," while a potato walks through the fog holding an umbrella. Then, with the caption "<Forced shutdown for emergency patch> 05:48", the character glitches apart, asking "Did Earth get bugged?"
+The bunny-eared character (OrigamiDream) posts a weather screen for Thursday, June 23, 2022 showing 100% humidity (dew point 21°) and says "What the hell." A potato character (Developer A), holding an umbrella in the fog, says "We're basically living inside a cloud". Then, with the caption "<Forced shutdown for emergency patch> 05:48", the character glitches apart, asking "Did Earth get bugged?"
 
 Dialogue:
 
 - OrigamiDream: What the hell
 - Developer A: We basically live in a cloud
+- (On-screen text) <Forced shutdown for emergency patch> 05:48
 - OrigamiDream: Did Earth get bugged?
 
 ## Developer Chat Room Ep. 109 — A Disciple Without a Master
@@ -2075,7 +2096,7 @@ Dialogue:
 
 Scene description:
 
-GoldBigDragon (the robot) asks "It's my turn to draw the dev room comic again, got any more material?" The bunny-eared character shows off "Chat level 100 reached" and says "Let's fake a scene of everyone going 'she's nuts.. she's nuts..' at my level 100 and put that in!" while people around whisper "Insane...". When the robot holds up a NO sign and says "No forging allowed," she counters "If you forge a forgery, isn't it the original?"
+GoldBigDragon (the robot) asks "It's my turn to draw the dev room comic again, got any more material?" The bunny-eared character (OrigamiDream) shows off "Chat level 100 reached" and says "Let's fake a scene of everyone going 'she's nuts.. she's nuts..' at my level 100 and put that in!" while people around whisper "Insane...". When the robot holds up a NO sign and says "No forging allowed," she counters "If you forge a forgery, isn't it the original?"
 
 Dialogue:
 
@@ -2122,7 +2143,7 @@ Dialogue:
 
 Scene description:
 
-The wolf character, holding a bat next to a zombie, posts a Project Zomboid tutorial screen (telling you to zoom out) and says "I tried it after watching you, GoldBigDragon, but this game is something else." GoldBigDragon (the robot) asks "Dear Zomboid player, a world ruined by zombies VS a lab ruined by papers, which do you prefer?" and the wolf replies "I hate..both of those.." Below, she is drawn as a "Bitten zombie" and as a "Homework zombie" at her laptop.
+The wolf character (SkyWolf), holding a bat next to a zombie, posts a Project Zomboid tutorial screen (telling you to zoom out) and says "I tried it after watching you, GoldBigDragon, but this game is something else." GoldBigDragon (the robot) asks "Dear Zomboid player, a world ruined by zombies VS a lab ruined by papers, which do you prefer?" and the wolf replies "I hate..both of those.." Below, she is drawn as a "Bitten zombie" and as a "Homework zombie" at her laptop.
 
 Dialogue:
 
@@ -2143,7 +2164,7 @@ Dialogue:
 
 Scene description:
 
-The wolf character recoils from C#: "I don't want to do C#." The bunny-eared character holds out C++ and coaxes "Hey kiddo, wanna do some fun C++ with mister?", and the wolf gives in: "That might be okay." When the bunny-eared character then offers a spoonful of C++++, saying "Then shall we play with some fun C++++?", the wolf says "No. Go away."
+The wolf character (SkyWolf) recoils from C#: "I don't want to do C#." The bunny-eared character (OrigamiDream) holds out C++ and coaxes "Hey kiddo, wanna do some fun C++ with mister?", and the wolf gives in: "That might be okay." When the bunny-eared character then offers a spoonful of C++++, saying "Then shall we play with some fun C++++?", the wolf says "No. Go away."
 
 Dialogue:
 
@@ -2162,7 +2183,7 @@ Dialogue:
 
 Scene description:
 
-A penguin holds a "2022 Research Presentation Contest" paper and asks "Topic recs, please." Someone suggests "A study on why, when a man and a woman sleep in one room, they become three," and the pigeon adds "Could become one, too, you know," with a drawing captioned "After mating, the female mantis eats the male." The horned character, scared by a police car in front of a hotel, says "Yikes, what a scawy story, brr."
+A penguin holds a "2022 Research Presentation Contest" paper and asks "Topic recs, please." A horned character (Developer B) suggests "A study on why, when a man and a woman sleep in one room, they become three," and the pigeon adds "Could become one, too, you know," with a drawing captioned "After mating, the female mantis eats the male." Then Developer B, scared by a police car in front of a hotel, says "Yikes, what a scawy story, brr."
 
 Dialogue:
 
@@ -2204,17 +2225,20 @@ Dialogue:
 
 Scene description:
 
-A penguin pecks squeakily at the robot's (GoldBigDragon's) face and asks "Golbig, who was your first love?" "line 348 Variable 'love' is undefined" pops up above the robot, which asks back "What is this emotion called love?" The penguin says "Got amnesia or something?", and the robot asks "Is love what you call liking something a lot? Or is love being willing to lay down your life?" (const love = (like.size() > 500 || self.die() == true)). When the penguin answers "The former," the robot settles on const love = like.size() >= 9999 and says "The first thing I did that for, then." The wolf character remarks "That's a very AI-like question," and the robot cries "Lmaooo, so that's why they call me a robot at work."
+A penguin pecks squeakily at the robot's (GoldBigDragon's) face and asks "Golbig, who was your first love?" "line 348 Variable 'love' is undefined" pops up above the robot, which asks back "What is this emotion called love?" The penguin says "Got amnesia or something?", and the robot asks "Is love what you call liking something a lot? Or is love being willing to lay down your life?" (const love = (like.size() > 500 || self.die() == true)). The penguin answers "The former. And I mean the first time you felt that way," next to the code const love = like.size() >= 9999. The wolf character (SkyWolf) remarks "That's a very AI-like question," and the robot cries "Lmaooo, so that's why they call me a robot at work."
 
 Dialogue:
 
 - Developer A: Golbig, who was your first love?
+- (On-screen text) line 348 Variable 'love' is undefined
 - GoldBigDragon: What is this emotion called love?
 - Developer A: Got amnesia or something?
 - GoldBigDragon: Is love when you like something a lot?
 - GoldBigDragon: Or is it being willing to lay down your life?
+- (On-screen text) const love = ( like.size() > 500 || self.die() == true )
 - Developer A: The former
-- Developer A: The first thing I did that for
+- Developer A: And I mean the first time you felt that way
+- (On-screen text) const love = like.size() >= 9999
 - SkyWolf: That's a very AI-like question
 - GoldBigDragon: So that's why they call me a robot at work
 
@@ -2225,7 +2249,7 @@ Dialogue:
 
 Scene description:
 
-Title: "Commuting to the Metaverse". The horned character holds a tablet, saying "Where's that interview video~", wanting to "see GoldBigDragon's face again after so long." GoldBigDragon (the robot) says "If you play Project Zomboid, the default face is my face, so you can see it anytime," showing the game's character creation screen (name: TaeRyong Kim), and adds "This is exactly how I look going to work. Dress shirt and black pants." Someone says "Exactly like in the interview," and another asks "Lmao, do you commute to the metaverse or something?"
+Title: "Commuting to the Metaverse". The horned character holds a tablet, saying "Where's that interview video~", wanting to "see GoldBigDragon's face again after so long." GoldBigDragon (the robot) says "If you play Project Zomboid, the default face is my face, so you can see it anytime," showing the game's character creation screen (name: TaeRyong Kim), and adds "This is exactly how I look going to work. Dress shirt and black pants." Developer A says "Exactly like in the interview," and Developer B asks "Lmao, do you commute to the metaverse or something?"
 
 Dialogue:
 
@@ -2269,7 +2293,7 @@ Dialogue:
 
 Scene description:
 
-Title: "Landing a Big-Tech Job Is Hard...". The dragon holds its pearls and says "Skip the small firms, go to a big company~", then lists: "Salary is proportional to work-life balance. Salary is proportional to benefits. Salary is proportional to coworkers' character, too. Salary is inversely proportional to workload. If the parents do well, the kids do well too. Polarization keeps getting worse. Because the world is unfair." Someone says "The answer is crypto. Everyone, to the Han River," another laughs "Lmao," and the penguin and the fox character dive into the river.
+Title: "Landing a Big-Tech Job Is Hard...". The dragon holds its pearls and says "Skip the small firms, go to a big company~", then lists: "Salary is proportional to work-life balance. Salary is proportional to benefits. Salary is proportional to coworkers' character, too. Salary is inversely proportional to workload. If the parents do well, the kids do well too. Polarization keeps getting worse. Because the world is unfair." The orange-haired character (Developer B) says "The answer is crypto. Everyone, to the Han River," the penguin laughs "Lmao," and the two dive into the river.
 
 Dialogue:
 
@@ -2293,7 +2317,7 @@ Dialogue:
 
 Scene description:
 
-Title: "Apple Warrior". A star character in a tinfoil hat holds up a MacBook: "Anyone want to buy a fully loaded 16-inch MacBook Pro, minus the SSD? I've given up. Big Bro Gates is controlling my mind, so I can't use a Mac." Someone says "Lmao, you bought it on recommendations from here and now you're trying to sell it back here?" and a cat laughs: "Items resold to the shop fetch only 50% of the purchase price." The bunny-eared character cries clutching cash: "Wow, so tempting. But I have no money." The wolf character says "Break free from Apple, O hero," and drags the bunny-eared character off by a rope around the neck, who lows "Moo~".
+Title: "Apple Warrior". A star character in a tinfoil hat holds up a MacBook: "Anyone want to buy a fully loaded 16-inch MacBook Pro, minus the SSD? I've given up. Big Bro Gates is controlling my mind, so I can't use a Mac." The cat (Developer B) says "Lmao, you bought it on recommendations from here and now you're trying to sell it back here?" and laughs: "Items resold to the shop fetch only 50% of the purchase price." The bunny-eared character (OrigamiDream) cries clutching cash: "Wow, so tempting. But I have no money." The wolf character (SkyWolf) says "Break free from Apple, O hero," and drags the bunny-eared character off by a rope around the neck, who lows "Moo~".
 
 Dialogue:
 
@@ -2316,7 +2340,7 @@ Dialogue:
 
 Scene description:
 
-Someone asks and solves it all alone: "Guys, I was working on the master branch and want to roll back, but I'd hate to lose the work so far, so I want to keep it as a branch. Do I just make a branch off master's HEAD and push master with the commits undone? Then would the commits on the new branch survive? This is why you should work on separate branches.. Oh, it works." The wolf character says "The Enlightened Developer Chat: ask, then find the answer with no reply," and the cat says "The true value of this room."
+Developer A asks and solves it all alone: "Guys, I was working on the master branch and want to roll back, but I'd hate to lose the work so far, so I want to keep it as a branch. Do I just make a branch off master's HEAD and push master with the commits undone? Then would the commits on the new branch survive? This is why you should work on separate branches.. Oh, it works." The wolf character (SkyWolf) says "The Enlightened Developer Chat: ask, then find the answer with no reply," and the cat says "The true value of this room."
 
 Dialogue:
 
@@ -2339,7 +2363,7 @@ Dialogue:
 
 Scene description:
 
-Next to a drawing of a penguin with a needle, someone says "I'm screwed. I dropped a needle and can't find it." GoldBigDragon (the robot) says "Use a magnet, go go," gets the reply "Recommend something that could work as a magnet," and holds a magnet to its head, displaying "404 Not Found." The robot then says "First take off your shoes, take off your socks and walk around. You'll find it even if you don't want to," and the wolf character, having stepped on the needle, says "Red liquid is coming out of the magnet." Then: "In the bed. No, under the bed. Looks like it became a nightmare," with eyes glowing under the bed, and someone says "Lmao, in the bed." Next to a penguin on a blood-soaked bed, the words "TARGET ELIMINATED +20" and a hitman, someone says "If it's in the bed... holy crap lol, isn't that an assassination?"
+A penguin with a human face (Developer A), sweating and holding a comb, says "I'm screwed. I dropped a needle and can't find it." GoldBigDragon (the robot) says "Use a magnet, go go," gets the reply "Recommend something that could work as a magnet," and holds a magnet to its head, displaying "404 Not Found." The robot then says "First take off your shoes, take off your socks and walk around. You'll find it even if you don't want to," and the wolf character (SkyWolf), having stepped on the needle, says "Red liquid is coming out of the magnet." Then: "In the bed. No, under the bed. Looks like it became a nightmare," with eyes glowing under the bed, with the line "Lmao, in the bed." Next to a penguin on a blood-soaked bed, the words "TARGET ELIMINATED +20" and a hitman, Developer A says "If it's in the bed... holy crap lol, isn't that an assassination?"
 
 Dialogue:
 
@@ -2388,7 +2412,7 @@ Dialogue:
 
 Scene description:
 
-A character marking X's on a map says "If we put nuclear plants all over South Korea, wouldn't North Korea be unable to fire nukes? If one hits a plant by mistake, it's a chain reaction and we're all screwed together." Someone says "Nice idea," and the penguin says "Let's all go kaboom together," while a character with popcorn watches in front of a mushroom cloud. Then: "No but for real, if we used Han River water as coolant and built a nuclear plant in Seoul, wouldn't it become the Republic of Seoul? It could go independent," and Seoul lifts off like a spaceship: "Seoul's flying off~"
+A character marking X's on a map says "If we put nuclear plants all over South Korea, wouldn't North Korea be unable to fire nukes? If one hits a plant by mistake, it's a chain reaction and we're all screwed together." Developer B says "Nice idea," and the penguin says "Let's all go kaboom together," while a character with popcorn watches in front of a mushroom cloud. Then: "No but for real, if we used Han River water as coolant and built a nuclear plant in Seoul, wouldn't it become the Republic of Seoul? It could go independent," and Seoul lifts off like a spaceship: "Seoul's flying off~"
 
 Dialogue:
 
@@ -2414,7 +2438,7 @@ Dialogue:
 
 Scene description:
 
-Warning signs float around the penguin: gale advisory, heat wave warning, heat advisory, heavy rain advisory. The penguin posts a weather alert map: "Real four seasons, huh. Heavy rain, gale, heat wave warning, heat advisory." Someone says "Lol, just add snow and it's perfect," the wolf character says "Pick-your-own four seasons lol," and the cat says "Lol, if it snows it turns into Frozen lol." The pigeon, dressed like the Avatar, says "The Avatar has come to our country. Fire, air, water, earth: all four elements are here lol."
+Warning signs float around the penguin: gale advisory, heat wave warning, heat advisory, heavy rain advisory. The penguin posts a weather alert map: "Real four seasons, huh. Heavy rain, gale, heat wave warning, heat advisory." The bunny-eared character with an umbrella (OrigamiDream) says "Lol, just add snow and it's perfect," the wolf character (SkyWolf) says "Pick-your-own four seasons lol," and the cat says "Lol, if it snows it turns into Frozen lol." The pigeon, dressed like the Avatar, says "The Avatar has come to our country. Fire, air, water, earth: all four elements are here lol."
 
 Dialogue:
 
@@ -2435,7 +2459,7 @@ Dialogue:
 
 Scene description:
 
-Someone asks "I heard it rained a ton. Everyone okay?" A character with a gummy bear on her head answers with a sheepish emoji, "All fine in Gumi," and someone else, next to a cat with an eel, says "All fine in Goyang." GoldBigDragon (the robot), swept by floodwater, says "Not fine in Seoul."
+Developer A asks "I heard it rained a ton. Everyone okay?" A character with a gummy bear on her head answers with a sheepish emoji, "All fine in Gumi," and Developer C else, next to a cat with a snake, says "All fine in Goyang." GoldBigDragon (the robot), swept by floodwater, says "Not fine in Seoul."
 
 Dialogue:
 
@@ -2456,13 +2480,14 @@ Dialogue:
 
 Scene description:
 
-The blonde character holds up a photo: "I color-corrected it, now I need a title. Taking title suggestions." Someone says "Rendered on Blender with Cycle. After watching so many good graphics demos, it honestly looks like CG," and next to the words "Rainy day neon signs," another says "Looks like you've reached the stage of looking at reality and thinking 'nice graphics.' Me too, when I see neon signs reflecting on a rainy day, I think 'RTX is insane.'" Someone adds "Fr lol, when I go somewhere pretty with my girlfriend I say 'nice graphics here, huh?'", and the wolf character in VR goggles says "Lmao graphics lmao. Dude, these shaders are sick!"
+The blonde character holds up a photo: "I color-corrected it, now I need a title. Taking title suggestions." Developer B says "Rendered on Blender with Cycle. After watching so many good graphics demos, it honestly looks like CG," and next to the words "Rainy day neon signs," Developer C says "Looks like you've reached the stage of looking at reality and thinking 'nice graphics.' Me too, when I see neon signs reflecting on a rainy day, I think 'RTX is insane.'" Developer B adds "Fr lol, when I go somewhere pretty with my girlfriend I say 'nice graphics here, huh?'", and the wolf character (SkyWolf) in VR goggles says "Lmao graphics lmao. Dude, these shaders are sick!"
 
 Dialogue:
 
 - Developer A: I color-corrected it,
 - Developer A: now I need a title
 - Developer A: Taking title suggestions
+- Developer B: Rendered on Blender with Cycle
 - Developer B: After seeing so many good graphics demos,
 - Developer B: it honestly looks like CG
 - Developer C: So you've reached the stage of seeing reality and thinking "nice graphics"
@@ -2500,7 +2525,7 @@ Dialogue:
 
 Scene description:
 
-Next to the JetBrains logo, the potato character says "We surveyed who'd use JetBrains, and the monthly cost came out a bit over 10 million won. So the CTO shot it down." Someone asks "How does it hit ten million a month?", and the wolf character laughs "What would you even do to hit ten million lol." The potato says "If the ML team just went 'Training, STOP!' for a week, we could afford it," shown with a drawing of someone shouting "Training, STOP!", and everyone laughs. The potato adds "A week? Big models burn tens of millions in a day or two."
+Next to the JetBrains logo, the potato character says "We surveyed who'd use JetBrains, and the monthly cost came out a bit over 10 million won. So the CTO shot it down." Developer B asks "How does it hit ten million a month?", and the wolf character (SkyWolf) laughs "What would you even do to hit ten million lol." The potato says "If the ML team just went 'Training, STOP!' for a week, we could afford it," shown with a drawing of someone shouting "Training, STOP!", and everyone laughs. The potato adds "A week? Big models burn tens of millions in a day or two."
 
 Dialogue:
 
@@ -2525,7 +2550,7 @@ Dialogue:
 
 Scene description:
 
-The potato character holds a stake and a hammer: "You seem really proud of the Air Force. Maybe you should stake down there for life." The other answers "Aha, then you should stake down at your lab for life too, go go. Not me," pointing both fingers. The potato drives a stake into a paper reading "Big Corp": "An unblockable move, huh. I.. would love that.." The other cries in front of money bags: "Lol, two months of your salary is my annual salary," and adds "I don't want to spend 20 years in the military like our commander, living in bachelor quarters into my 40s."
+The potato character holds a stake and a hammer: "You seem really proud of the Air Force. Maybe you should stake down there for life." Developer B answers "Aha, then you should stake down at your lab for life too, go go. Not me," pointing both fingers. The potato drives a stake into a paper reading "Big Corp": "An unblockable move, huh. I.. would love that.." The other cries in front of money bags: "Lol, two months of your salary is my annual salary," and adds "I don't want to spend 20 years in the military like our commander, living in bachelor quarters into my 40s."
 
 Dialogue:
 
@@ -2548,7 +2573,7 @@ Dialogue:
 
 Scene description:
 
-The bunny-eared character, looking at her phone, is shocked: "Wow, insane. There's a YouTube channel that reviews porn and posts the product codes? And it doesn't get banned." Someone replies "?" with a link to a channel described as "I'm ___, a content creator sharing wholesome media culture," asking "This one?" The bunny-eared character says "Wait, how did you know? You went and looked it up, (name)-kun?", and the other covers their face: "It showed up on my home screen. Maybe I'm secretly a pervert. Oh my, oh my."
+The bunny-eared character (OrigamiDream), looking at her phone, is shocked: "Wow, insane. There's a YouTube channel that reviews porn and posts the product codes? And it doesn't get banned." Developer A replies "?" with a link to a channel described as "I'm ___, a content creator sharing wholesome media culture," asking "This one?" The bunny-eared character says "Wait, how did you know? You went and looked it up, (name)-kun?", and the other covers their face: "It showed up on my home screen. Maybe I'm secretly a pervert. Oh my, oh my."
 
 Dialogue:
 
@@ -2570,7 +2595,7 @@ Dialogue:
 
 Scene description:
 
-The potato character, in a chef's hat sprinkling seasoning, says "I bought MSG for the first time recently, and it's godly. I could rub shoulders with Michelin one-star chefs." The wolf character, whisking the potato, says "If chefs heard that, they'd rub you out with their left hand."
+The potato character, in a chef's hat sprinkling seasoning, says "I bought MSG for the first time recently, and it's godly. I could rub shoulders with Michelin one-star chefs." The wolf character (SkyWolf), whisking the potato, says "If chefs heard that, they'd rub you out with their left hand."
 
 Dialogue:
 
@@ -2588,7 +2613,7 @@ Dialogue:
 
 Scene description:
 
-GoldBigDragon (the robot) says "I ran the install, and since nothing happened, I guess it was all installed already," while the dragon holds a "Microsoft default font pack" box. The blonde character says "You know that when you get hit by ransomware, nothing visibly happens either, right?", and the treasure chest next to her has turned into a mimic.
+GoldBigDragon (the yellow dragon), holding a blue object labeled "Microsoft default font pack," says "I ran the install, and since nothing happened, I guess it was all installed already." The blonde character says "You know that when you get hit by ransomware, nothing visibly happens either, right?", and the treasure chest next to her has turned into a mimic.
 
 Dialogue:
 
@@ -2605,7 +2630,7 @@ Dialogue:
 
 Scene description:
 
-The penguin says "If a drained grad student went swimming, wouldn't they end up found as a corpse without anyone noticing?" The wolf character floats limply in a pool marked "Depth 1m," with flies buzzing around. Someone says "They'd be alive, but people would take them for a corpse and report it."
+The penguin says "If a drained grad student went swimming, wouldn't they end up found as a corpse without anyone noticing?" The wolf character (SkyWolf) floats limply in a pool marked "Depth 1m," with flies buzzing around, and says "They'd be alive, but people would take them for a corpse and report it."
 
 Dialogue:
 
@@ -2621,7 +2646,7 @@ Dialogue:
 
 Scene description:
 
-Someone asks "Guys, seriously, I'm about to order food. What's something ruinously delicious?" Next to the words "Taste of Ruin," a gray character holds a plate. The penguin, against a rainbow background with a cannabis leaf, answers "Weed. It'll lead you to ruin."
+Developer A asks "Guys, seriously, I'm about to order food. What's something ruinously delicious?" Next to the words "Taste of Ruin," a gray character holds a plate. The penguin, against a rainbow background with a cannabis leaf, answers "Weed. It'll lead you to ruin."
 
 Dialogue:
 
@@ -2643,7 +2668,7 @@ Dialogue:
 
 Scene description:
 
-With the caption "CLOVA AI RUSH 2022: beat all the (grad) students and professionals, 4th in the final round, solo," the bunny-eared character cries "Hey, I'm so sad. Comfort me. I lost a fight with 3rd place and it hurts so much," and the potato character claps: "Congrats." The bunny-eared character says "Comfort me, you bastard," and the potato replies "Rise above this sorrow and you'll become a better person. If you'd gotten 3rd, you'd have gone 'I'm 3rd, who the f*** can stop me?' and slacked off. Because you got 4th, you can study even harder." The bunny-eared character says "Hey, I told you to comfort me, who told you to tell me what's right? Want me to set YOU right?", swears a storm and pounds the potato: bam, bam.
+With the caption "CLOVA AI RUSH 2022: beat all the (grad) students and professionals, 4th in the final round, solo," the bunny-eared character (OrigamiDream) cries "Hey, I'm so sad. Comfort me. I lost a fight with 3rd place and it hurts so much," and the potato character claps: "Congrats." The bunny-eared character says "Comfort me, you bastard," and the potato replies "Rise above this sorrow and you'll become a better person. If you'd gotten 3rd, you'd have gone 'I'm 3rd, who the f*** can stop me?' and slacked off. Because you got 4th, you can study even harder." The bunny-eared character says "Hey, I told you to comfort me, who told you to tell me what's right? Want me to set YOU right?", swears a storm and pounds the potato: bam, bam.
 
 Dialogue:
 
@@ -2673,7 +2698,7 @@ Dialogue:
 
 Scene description:
 
-The character with glasses posts a weather app's weekly forecast: "How on earth did they make the image so the sun looks like that in dark mode?" and the penguin says "It's a rotten egg." The bunny-eared character posts "?" and a forecast where the sun is properly yellow, crying "Why don't you use mine T_T" — it's a Naver dark theme she made herself with "Darken Pages." The character with glasses says "This is the 'officially supported by Whale browser' dark mode. You told me to use the official one, so I did, and it's worse than a hobbyist's," and the bunny-eared character beams: "Good job, right?"
+The character with glasses posts a weather app's weekly forecast: "How on earth did they make the image so the sun looks like that in dark mode?" and the penguin says "It's a rotten egg." The bunny-eared character (OrigamiDream) posts "?" and a forecast where the sun is properly yellow, crying "Why don't you use mine T_T" — it's a Naver dark theme she made herself with "Darken Pages." The character with glasses says "This is the 'officially supported by Whale browser' dark mode. You told me to use the official one, so I did, and it's worse than a hobbyist's," and the bunny-eared character beams: "Good job, right?"
 
 Dialogue:
 
@@ -2693,7 +2718,7 @@ Dialogue:
 
 Scene description:
 
-The character with glasses posts a YouTube recommendation titled "When you have nothing to say to a woman": "What is this? Even YouTube knows I have no social skills and recommends videos like this?" The potato looks scared, and someone says "If it's going to recommend something, it should start with how to sit next to a woman. It skipped way too many steps."
+The potato character (Developer A) posts a YouTube recommendation titled "When you have nothing to say to a woman": "What is this? Even YouTube knows I have no social skills and recommends videos like this?" The potato looks scared, and the character with glasses (Developer B) says "If it's going to recommend something, it should start with how to sit next to a woman. It skipped way too many steps."
 
 Dialogue:
 
@@ -2711,7 +2736,7 @@ Dialogue:
 
 Scene description:
 
-GoldBigDragon (the robot) posts "..?" with a YouTube thumbnail titled "Why an Electrical Industrial Engineer beats an Electrical Engineer," puzzled: "Isn't Engineer the higher one?" The dragon holds "Engineer" and "Industrial Engineer" certificates, confused. The potato says "Why a bachelor's beats a master's," shown as a drawing of a lively bachelor, a skeleton master and a ghost PhD, and the dragon says "Ahh, I got it instantly." Someone laughs "Lol."
+GoldBigDragon (the yellow dragon) posts "..?" with a YouTube thumbnail titled "Why an Electrical Industrial Engineer beats an Electrical Engineer," puzzled: "Isn't Engineer the higher one?" He holds "Engineer" and "Industrial Engineer" certificates, confused. The potato says "Why a bachelor's beats a master's," shown as a drawing of a lively bachelor, a skeleton master and a ghost PhD, and GoldBigDragon says "Ahh, I got it instantly." Someone laughs "Lol."
 
 Dialogue:
 
@@ -2729,7 +2754,7 @@ Dialogue:
 
 Scene description:
 
-Someone posts "Chakhani.." with an excerpt from an article: "North Korean underage male students call having sex before entering the military 'stamping the seal.' Whenever male students gather, sex becomes a major topic. Students who have never had sex are commonly called 'chakhani' (good kid), which implies 'stupid.' Since sex is the shared interest of male students, they develop fantasies about it. This trend is showing up as an increase in juvenile sex crimes." GoldBigDragon (the dragon) asks "Is that me?", and someone else says "Same here." The dragon says "I can't give the person I love an STD after we get married..!" and adds "You're doing great."
+Developer A posts "Chakhani.." with an excerpt from an article: "North Korean underage male students call having sex before entering the military 'stamping the seal.' Whenever male students gather, sex becomes a major topic. Students who have never had sex are commonly called 'chakhani' (good kid), which implies 'stupid.' Since sex is the shared interest of male students, they develop fantasies about it. This trend is showing up as an increase in juvenile sex crimes." GoldBigDragon (the dragon) asks "Is that me?", and Developer A says "Same here." GoldBigDragon says "I can't give the person I love an STD after we get married..!" and adds "You're doing great."
 
 Dialogue:
 
@@ -2748,7 +2773,7 @@ Dialogue:
 
 Scene description:
 
-The white-haired character, legs crossed, writes: "Urgent. Tips for holding in pee? I'm on the subway with 2 stops left." The potato says: "First of all, being born male is your good luck. Apparently men's urethras are longer than women's, so they can hold it longer." The bunny-eared character posts a Namuwiki link to the article "Stations with restrooms inside the fare gates," calling it "the most practical article on Namuwiki," and the potato laughs: "LMAO hilarious, who even compiles all this?" The black-haired character spreads out pink panties: "Just let it rip in your pants," and the potato asks "Refreshing or warm?" When the black-haired character holds up a waterfall GIF, the white-haired character groans "Argh," and someone says "That's crossing the line."
+The white-haired character, legs crossed, writes: "Urgent. Tips for holding in pee? I'm on the subway with 2 stops left." The potato says: "First of all, being born male is your good luck. Apparently men's urethras are longer than women's, so they can hold it longer." The girl with white cat ears (Developer C) posts a Namuwiki link to the article "Stations with restrooms inside the fare gates," calling it "the most practical article on Namuwiki," and the potato laughs: "LMAO hilarious, who even compiles all this?" The black-haired character spreads out pink panties: "Just let it rip in your pants," and the potato asks "Refreshing or warm?" When the black-haired character holds up a waterfall GIF, the white-haired character groans "Argh," and Developer C says "That's crossing the line."
 
 Dialogue:
 
@@ -2775,7 +2800,7 @@ Dialogue:
 
 Scene description:
 
-Someone is looking for "anyone to analyze a file format." The bunny-eared character holds a "FILE" with a padlock: "Not hard, you say?" and the dragon tilts its head. Someone says: "They say it's Dreamhack basic level. But self-proclaimed hackers have been stuck on it for 2 hours," and the bunny-eared character asks "? Still no progress there?" The grey-haired character fades away in tears, captioned: "There was a timeline where many people took on that file, but the timeline was erased and it never happened." The dragon, arms crossed, says "I couldn't solve it even if you gave it to me lol," and someone says "Timeline merge failed."
+A girl with white cat ears (Developer A) is looking for "anyone to analyze a file format." Developer A holds a "FILE" with a padlock: "Not hard, you say?" and GoldBigDragon tilts his head. Developer B says: "They say it's Dreamhack basic level. But self-proclaimed hackers have been stuck on it for 2 hours," and Developer A asks "? Still no progress there?" The wolf-eared character (SkyWolf) fades away in tears, captioned: "There was a timeline where many people took on that file, but the timeline was erased and it never happened." GoldBigDragon, arms crossed, says "I couldn't solve it even if you gave it to me lol," and SkyWolf says "Timeline merge failed."
 
 Dialogue:
 
@@ -2812,7 +2837,7 @@ Dialogue:
 
 Scene description:
 
-Someone asks: "That ghostly person always going on about dragon meat, what do they do?" GoldBigDragon replies "Hmm, good question?" The dragon says "Wouldn't knowing that make me a stalker..!" and the other says "If you don't know, mister, who would..." GoldBigDragon: "I really don't know. We've gamed and hung out for almost 10 years and I still don't," and the reply comes: "What, are you a chicken raised for 10 years and then slaughtered?.." The dragon asks "Uh... am I the one getting eaten?" and the answer is "Looks that way to me *shudder*." A long tribute to that person is written over the dragon, and GoldBigDragon says "Anyway, even if they seemed scary, they're actually a really good person," leaving the other puzzled: "So why don't you know what they do..?"
+Developer A asks: "That ghostly person always going on about dragon meat, what do they do?" GoldBigDragon replies "Hmm, good question?" He adds "Wouldn't knowing that make me a stalker..!" and Developer A says "If you don't know, mister, who would..." GoldBigDragon: "I really don't know. We've gamed and hung out for almost 10 years and I still don't," and the reply comes: "What, are you a chicken raised for 10 years and then slaughtered?.." GoldBigDragon asks "Uh... am I the one getting eaten?" and the answer is "Looks that way to me *shudder*." A long tribute to that person is written over the drawing of GoldBigDragon as a dragon, and GoldBigDragon says "Anyway, even if they seemed scary, they're actually a really good person," leaving the other puzzled: "So why don't you know what they do..?"
 
 Dialogue:
 
@@ -2820,6 +2845,7 @@ Dialogue:
 - Developer A: what do they do for a living?
 - GoldBigDragon: Hmm
 - GoldBigDragon: Good question?
+- GoldBigDragon: Wouldn't knowing that make me a stalker..!
 - Developer A: If you don't know, who would…
 - GoldBigDragon: I really don't know
 - GoldBigDragon: Almost 10 years of gaming together and I still don't
@@ -2843,6 +2869,7 @@ Dialogue:
 - GoldBigDragon: expresses feelings just as they are,
 - GoldBigDragon: etc. etc. etc.
 - GoldBigDragon: someone I really like and want as a lifelong friend.
+- Developer A: So why don't you know what they do..?
 
 ## Developer Chat Room Ep. 145 — The Glass Wallet
 
@@ -2885,7 +2912,7 @@ Dialogue:
 
 Scene description:
 
-Holding a "Donations" box, the white-haired character says "If you know the pain, share the giving. Donate just 1 million won to me," and the black bunny-eared character looks puzzled. The black bunny-eared character replies "If we share the giving, I get to give less, right? Thanks so much! The 1 million won I was going to give, I'll split among all 50 million South Koreans to pay," calculating 1000000 ÷ 50000000 = 0.2. The white-haired character cries behind a photo of a T-shirt reading "Pauper": "Sob sob, can't you see my profile pic?" The black bunny-eared character says "FYI, I'll cast the transfer to int before sending! No math.ceil for you!" showing (int) 0.2 = 0.
+Holding a "Donations" box, the white-haired character says "If you know the pain, share the giving. Donate just 1 million won to me," and the black bunny-eared character (OrigamiDream) looks puzzled. The black bunny-eared character replies "If we share the giving, I get to give less, right? Thanks so much! The 1 million won I was going to give, I'll split among all 50 million South Koreans to pay," calculating 1000000 ÷ 50000000 = 0.2. The white-haired character cries behind a photo of a T-shirt reading "Pauper": "Sob sob, can't you see my profile pic?" The black bunny-eared character says "FYI, I'll cast the transfer to int before sending! No math.ceil for you!" showing (int) 0.2 = 0.
 
 Dialogue:
 
@@ -2909,7 +2936,7 @@ Dialogue:
 
 Scene description:
 
-Someone writes "A statistician who drowned in a lake with an average depth of 3 cm lmaooo, reading a book and this is hilarious," and the penguin squawks with laughter next to a drawing of a lake marked "DEAD." The pigeon, arms crossed, goes "Coo..." and says "Truly the pitfall of averages..," while the others laugh "Lmaooo."
+Developer A writes "A statistician who drowned in a lake with an average depth of 3 cm lmaooo, reading a book and this is hilarious," and the penguin squawks with laughter next to a drawing of a lake marked "DEAD." The pigeon, arms crossed, goes "Coo..." and says "Truly the pitfall of averages..," while the others laugh "Lmaooo."
 
 Dialogue:
 
@@ -2925,7 +2952,7 @@ Dialogue:
 
 Scene description:
 
-Someone says "The other day at Sandbox I heard about GoldBigDragon's achievements from the team members, it was amazing." GoldBigDragon (the dragon) is puzzled, and a drawing shows the dragon trapping people in a "swamp of dirty code," captioned "GoldBigDragon's achievement: trapping people in a swamp of spaghetti." Under the caption "Writes code so badly it's hard to analyze," the dragon cries while someone with a sword charges: "Nemesis of my coding style!" GoldBigDragon says "... I don't have anything worth calling an achievement..? Unless you mean notoriety," and an achievement notice pops up: "Achieved anyway / Why was it achieved?" The grey-haired character holds up a trophy and laughs: "[Achieved Anyway] Achievement unlocked! (Why was it achieved?)"
+Developer A says "The other day at Sandbox I heard about GoldBigDragon's achievements from the team members, it was amazing." GoldBigDragon (the yellow dragon) jokes at his own expense, "GoldBigDragon's achievement: trapping people in a swamp of spaghetti," and a drawing shows him trapping people in a "swamp of dirty code." Under the caption "Writes code so badly it's hard to analyze," he cries while someone with a sword charges: "Nemesis of my coding style!" GoldBigDragon says "... I don't have anything worth calling an achievement..? Unless you mean notoriety," and the wolf-eared character (SkyWolf) says "Achieved anyway," holds up a trophy and laughs: "[Achieved Anyway] Achievement unlocked! (Why was it achieved?)"
 
 Dialogue:
 
@@ -2936,6 +2963,7 @@ Dialogue:
 - GoldBigDragon: trapped people in spaghetti swamp
 - GoldBigDragon: ... I don't really have achievements..?
 - GoldBigDragon: Unless you mean notoriety
+- SkyWolf: Achieved anyway
 - SkyWolf: Why was it achieved?
 
 ## Developer Chat Room Ep. 149 — Ninja code
@@ -2945,7 +2973,7 @@ Dialogue:
 
 Scene description:
 
-GoldBigDragon asks: "I register AuthenticationManager in SecurityConfig, change the user's password in the DB in UserService, and update the user session in the Controller. The password changes in the DB just fine, but the session stays the same. What could be the problem?" and cries "Help." Later: "Solved it..! I mixed up getNewPassword and getNowPassword, so the old password kept getting registered as the new one." A pigeon holds throwing stars labeled "Now" and "New," and someone says "Lol, a new ninja code... Mix Now and New," while another says "Never seen 'Now' before. I mostly used Current." The bunny-eared character holds up a "Current" sign: "Lol, not getPassword, not getCurrentPassword, but Now of all things.. no wonder you got confused.."
+GoldBigDragon asks: "I register AuthenticationManager in SecurityConfig, change the user's password in the DB in UserService, and update the user session in the Controller. The password changes in the DB just fine, but the session stays the same. What could be the problem?" and cries "Help." Later: "Solved it..! I mixed up getNewPassword and getNowPassword, so the old password kept getting registered as the new one." A pigeon (Developer A) holding throwing stars labeled "Now" and "New" says "Lol, a new ninja code... Mix Now and New," while a penguin (Developer B) says "Never seen 'Now' before. I mostly used Current." The girl with white cat ears (Developer C) holds up a "Current" sign: "Lol, not getPassword, not getCurrentPassword, but Now of all things.. no wonder you got confused.."
 
 Dialogue:
 
@@ -2971,7 +2999,7 @@ Dialogue:
 
 Scene description:
 
-Someone posts a YTN news link, "[Subtitled News] US issues unprecedented warning over Putin's 'nuclear remarks'... 'catastrophic consequences'" (thumbnail: "Will the US retaliate with nukes too? Fear of 'World War III'"), saying "Nuclear war, let's gooo. The most useless job if we go back to the Stone Age: developer," and someone replies "Ah lol." The white-haired character in a "Jobless" T-shirt cries holding a "Pauper" sign, and the penguin cries holding a "NEED JOB" sign. GoldBigDragon says "Nope, very much needed. Because we're the ones who get 'ground down.' We're material for ground stone tools," and the dragon scrapes a rock on a whetstone. The white-haired character crumbles away covered in blood, and someone says "@GoldBigDragon Sensei's trade secret has been uncovered."
+Developer A posts a YTN news link, "[Subtitled News] US issues unprecedented warning over Putin's 'nuclear remarks'... 'catastrophic consequences'" (thumbnail: "Will the US retaliate with nukes too? Fear of 'World War III'"), saying "Nuclear war, let's gooo. The most useless job if we go back to the Stone Age: developer," and someone replies "Ah lol." The white-haired character in a "Jobless" T-shirt cries holding a "Pauper" sign, and the penguin cries holding a "NEED JOB" sign. GoldBigDragon says "Nope, very much needed. Because we're the ones who get 'ground down.' We're material for ground stone tools," and GoldBigDragon scrapes a rock on a whetstone. The white-haired character crumbles away covered in blood, and Developer A says "@GoldBigDragon Sensei's trade secret has been uncovered."
 
 Dialogue:
 
@@ -2993,7 +3021,7 @@ Dialogue:
 
 Scene description:
 
-Someone says "My calves were sore from working out, so my sister offered a massage and I took it, and my pillow ended up covered in blood. I must have bitten my lip from the pain without even noticing," and another says "Wow.... a massage that's torture..?!" The white-haired character says "Your sis even gives you massages?" and GoldBigDragon shakes his head: "Your sister gives you a massage when you're sore..? Fake siblings." The first person says "She saw it as a great chance to kill me. Because I literally almost coughed up blood and died..," and GoldBigDragon says "If she really wanted to kill you, wouldn't she have gone at you with an acupressure stick? Your sister must really treasure you." The reply: "Oh, that's exactly it. She rolled an acupressure stick right over my calf bones," with a drawing of a calf (or what used to be one). GoldBigDragon: "..? Your sister must cherish you horrifically. Is this one of those one-panel Tallulah things?"
+The black bunny-eared character (OrigamiDream) says "My calves were sore from working out, so my sister offered a massage and I took it, and my pillow ended up covered in blood. I must have bitten my lip from the pain without even noticing," and Developer A says "Wow.... a massage that's torture..?!" The white-haired character says "Your sis even gives you massages?" and GoldBigDragon shakes his head: "Your sister gives you a massage when you're sore..? Fake siblings." OrigamiDream says "She saw it as a great chance to kill me. Because I literally almost coughed up blood and died..," and GoldBigDragon says "If she really wanted to kill you, wouldn't she have gone at you with an acupressure stick? Your sister must really treasure you." The reply: "Oh, that's exactly it. She rolled an acupressure stick right over my calf bones," with a drawing of a calf (or what used to be one). GoldBigDragon: "..? Your sister must cherish you horrifically. Is this one of those one-panel Tallulah things?"
 
 Dialogue:
 
@@ -3028,7 +3056,7 @@ Dialogue:
 
 Scene description:
 
-Someone says "Should I write clean, plain code in Java, or go absolutely nuts in Kotlin?" and another replies "Wouldn't both make you squint?" The first says "But for someone like me, isn't that pretty good coding?", drawing reactions like "Explain," and everyone answers with question marks. Several characters stare with "???????" faces, someone says "You're just a hook collector," and another says "zz." The penguin shakes its head.
+Developer A says "Should I write clean, plain code in Java, or go absolutely nuts in Kotlin?" and Developer B replies "Wouldn't both make you squint?" The first says "But for someone like me, isn't that pretty good coding?", drawing reactions like "Explain," and everyone answers with question marks. Several characters stare with "???????" faces, Developer B says "You're just a hook collector," and another says "zz." The penguin shakes its head.
 
 Dialogue:
 
@@ -3048,11 +3076,12 @@ Dialogue:
 
 Scene description:
 
-Someone posts an ad image, "Jjimdak? Now mix it! Bibap Jjimdak," saying "'Bibap jjimdak' was on the school lunch menu... I wondered what on earth that was. Who names a dish like this?" and the penguin is baffled. Someone asks "What does 'bibap' even mean?" and the reply is "bibim/bap + jjimdak." The grey-haired character says "Jjimdak rice bowl is fine, and I can even get jjimdak bibim(bap), but 'bibap jjimdak'.. no matter how many times I look, I don't get it," while the words "rice bowl" and "mix" float around the witch-hatted character. The dragon speaks in scrambled letters, GoldBigDragon writes "찌답빔밝" (a jumble of the syllables), and the witch-hatted character says "Letters aren't something you mix;"
+Developer A posts an ad image, "Jjimdak? Now mix it! Bibap Jjimdak," saying "'Bibap jjimdak' was on the school lunch menu... I wondered what on earth that was. Who names a dish like this?" and the penguin is baffled. The wolf-eared character (SkyWolf) asks "What does 'bibap' even mean?" and the reply is "bibim/bap + jjimdak." The witch-hatted character (Developer B) says "Jjimdak rice bowl is fine, and I can even get jjimdak bibim(bap), but 'bibap jjimdak'.. no matter how many times I look, I don't get it," while the words "rice bowl" and "mix" float nearby. GoldBigDragon (the yellow dragon) scrambles the letters into "찌답빔밝" (a jumble of the syllables), and the witch-hatted character says "Letters aren't something you mix;"
 
 Dialogue:
 
 - Developer A: On the lunch menu:
+- Developer A: Bibap jjimdak
 - Developer A: I wondered what that was
 - Developer A: Who names a dish like this
 - SkyWolf: What does 'bibap' even mean
@@ -3061,6 +3090,7 @@ Dialogue:
 - Developer B: I even get jjimdak bibim(bap),
 - Developer B: but 'bibap jjimdak'..
 - Developer B: no matter how I look, I don't get it
+- GoldBigDragon: 찌답빔밝
 - Developer B: Letters aren't something you mix;
 
 ※ 비빔밥 (bibimbap) = 비빔 'mixed' + 밥 'rice'; 찜닭 (jjimdak) = braised chicken; 덮밥 = rice bowl. '비밥' drops the 빔 from 비빔밥, so the name makes no sense. '찌답빔밝' is the syllables of 찜닭·덮밥·비빔밥 mixed together.
@@ -3072,7 +3102,7 @@ Dialogue:
 
 Scene description:
 
-Someone posts a comparison image, "A bot recently made by a company" vs. "A bot (I) made in 2019": "Guys, an LoL stats site made a Discord bot, but honestly, isn't it way too much of a copy?" and fumes "So unfair." The grey-haired character says "They really did copy a lot, but to deal with it, the only way is to go to their forum and make it public. There's no other way," and the first person adds "It's not just that. Even the black blank space I left at the end to align things — if they copied that too, are they even human?" Someone else says "If you want to do something about it at least, you post on their forum. Having a third party speak up wouldn't be bad either," and GoldBigDragon says "And write a Namuwiki page too." A notice pops up — "Trolling skill increased - now 15" — and the dragon, now "Trolling Lv.15," opens a book.
+Developer A posts a comparison image, "A bot recently made by a company" vs. "A bot (I) made in 2019": "Guys, an LoL stats site made a Discord bot, but honestly, isn't it way too much of a copy?" and fumes "So unfair." The wolf-eared character (SkyWolf) says "They really did copy a lot, but to deal with it, the only way is to go to their forum and make it public. There's no other way," and Developer A adds "It's not just that. Even the black blank space I left at the end to align things — if they copied that too, are they even human?" SkyWolf starts "If you want to do something about it at least, post on their forum," and a penguin (Developer B) finishes the thought: "that's how you do it. Having a third party speak up wouldn't be bad either," and GoldBigDragon says "And write a Namuwiki page too." SkyWolf teases "Trolling skill increased - now 15," and GoldBigDragon, now "Trolling Lv.15," opens a book.
 
 Dialogue:
 
@@ -3092,6 +3122,7 @@ Dialogue:
 - SkyWolf: post on their forum
 - Developer B: and a third party speaking up wouldn't hurt
 - GoldBigDragon: And write a Namuwiki page too
+- SkyWolf: Trolling skill increased - now 15
 
 ## Developer Chat Room Ep. 155 — Such a Place Really Exists
 
@@ -3100,7 +3131,7 @@ Dialogue:
 
 Scene description:
 
-Someone says "Hmm, a Starbucks coupon arrived. Anyone want it?" and the penguin snatches it. The grey-haired character cries in front of an "Apple Box": "I have a Mac but no iPad, so I can't get in," and someone else says "No AirPods or iPhone either. i-Pass." GoldBigDragon asks "Is there a place you can only enter with Windows products? Where you must set Internet Explorer as the default browser, send all mail through Outlook, collaborate only in Teams, with Skype replacing Discord and Bing replacing Google?" The witch-hatted character says "Sir, that one's dead," and the dragon laughs holding a bleeding IE logo. Then someone says "Oh, I know one such place. Government offices," men in suits and sunglasses appear, and everyone laughs "Lmaooo."
+Developer A says "Hmm, a Starbucks coupon arrived. Anyone want it?" and the penguin snatches it. The wolf-eared character (SkyWolf) cries in front of "Applebucks" (a pun merging a Starbucks sign with the Apple logo): "I have a Mac but no iPad, so I can't get in," a cat (Developer B) says "No AirPods or iPhone either," and SkyWolf calls it an "i-Pass." GoldBigDragon asks "Is there a place you can only enter with Windows products? Where you must set Internet Explorer as the default browser, send all mail through Outlook, collaborate only in Teams, with Skype replacing Discord and Bing replacing Google?" The witch-hatted character says "Sir, that one's dead," and GoldBigDragon laughs holding a bleeding IE logo. Then SkyWolf says "Oh, I know one such place. Government offices," men in suits and sunglasses appear, and everyone laughs "Lmaooo."
 
 Dialogue:
 
@@ -3131,10 +3162,11 @@ Dialogue:
 
 Scene description:
 
-GoldBigDragon posts the AI art prompt "masterpiece, best quality, highres, 2350091_d9d566a4c0," and the dragon shoves the paper into an envelope. The grey-haired character says "??????????? Why..?", and the dragon holds a sheet labeled "Tag translation." Someone asks "Huh? What's that at the end?" and GoldBigDragon says "Uh... random numbers?" The dragon cheers "It works!" and GoldBigDragon posts the resulting images: "I wondered what would come out if I fed random numbers to an AI. Surprisingly, it came out normal...ish..?" The grey-haired character's eyes quake.
+GoldBigDragon (the yellow dragon) posts the AI art prompt "masterpiece, best quality, highres, 2350091_d9d566a4c0." In the drawing, GoldBigDragon in sunglasses pours liquid from a container labeled "Tag solution," meaning melted-down tags (the prompt), into a mold. The wolf-eared character (SkyWolf) asks "Huh? What's that at the end?" and GoldBigDragon says "Uh... random numbers?" While SkyWolf goes "??????????? Why..?", GoldBigDragon watches the liquid and cheers "It's setting!" then posts the resulting images: "I wondered what would come out if I fed random numbers to an AI. Surprisingly, it came out normal...ish..?" SkyWolf's eyes quake.
 
 Dialogue:
 
+- GoldBigDragon: masterpiece, best quality, highres, 2350091_d9d566a4c0
 - SkyWolf: Huh?
 - SkyWolf: What's that?
 - GoldBigDragon: Uh... random numbers?
@@ -3149,17 +3181,19 @@ Dialogue:
 
 Scene description:
 
-Someone posts Discord's Terms of Service page, where the "year" in the last-updated date is typo'd with an extra sound, and people react "Cute" and "Nya!" The witch-hatted character grins "NYA," and someone says "It's a bit much that typos keep nyappening, but doesn't it at least prove you're not using machine translation? lol" The butter asks "Did you remap your keyboard's 'na' to 'nya', nyow?" The witch-hatted character says "No, it's just a habit," and the butter is suspicious: "A persona..?" The butter says "So it's not 'nyo' this time," and the witch-hatted character, sobbing, gets "Busted."
+Someone posts Discord's Terms of Service page, where the "year" in the last-updated date is typo'd with an extra sound, and Developer A reacts "Cute" and a cat (Developer B) "Nya!" The witch-hatted character (Developer C) grins "NYA" and says "It's a bit much that typos keep nyappening, but doesn't it at least prove you're not using machine translation? lol" The butter (Developer D) asks "Did you remap your keyboard's 'na' to 'nya', nyow?" The witch-hatted character says "No, it's just a habit," and the butter is suspicious: "A persona..?" The butter says "So it's not 'nyo' this time," and the witch-hatted character, sobbing, gets "Busted."
 
 Dialogue:
 
 - Developer A: Cute
-- Developer B: Typos keep nyappening, a bit much,
-- Developer B: but proves no machine translation? lol
-- Developer C: Did you map 'na' to 'nya', nyow?
-- Developer B: No
-- Developer B: It's a habit now
-- Developer C: So not 'nyo' this time
+- Developer B: Nya!
+- Developer C: Typos keep nyappening, a bit much,
+- Developer C: but proves no machine translation? lol
+- Developer D: Did you map 'na' to 'nya', nyow?
+- Developer C: No
+- Developer C: It's a habit now
+- Developer D: So not 'nyo' this time
+- Developer C: *sob*
 
 ※ In the Korean ToS screenshot, '년' (year) is misspelled '녕', which sounds cute like a cat's 'nya'. The witch-hatted character habitually types 'ㅑ (ya)' instead of 'ㅏ (a)', so '나' (na) becomes '냐' (nya).
 
@@ -3170,7 +3204,7 @@ Dialogue:
 
 Scene description:
 
-Someone says "They say there was an earthquake just now. It shook for a moment. 4.3?" and the grey-haired character watches things on the desk wobble. Another says "The pendulum on my clock was swinging though nobody touched it lol," and someone else says "Why didn't I feel a thing, refu? Was it because I was asleep?" When the "Disaster alert" goes off, the white-haired character covers her ears, and someone says "No idea about the quake, but there was damage. I have like 5 phones, so they all went off in surround." Another says "A siren orchestra lol," and someone posts a Siren Head picture: "fr, I thought Siren Head had descended into my room."
+The wolf-eared character (SkyWolf) says "They say there was an earthquake just now. It shook for a moment. 4.3?" and watches things on the desk wobble. The black bunny-eared character (OrigamiDream) says "The pendulum on my clock was swinging though nobody touched it lol," and a pigeon (Developer A) says "Why didn't I feel a thing, refu? Was it because I was asleep?" When the "Disaster alert" goes off, the white-haired character (Developer B) covers their ears and says "No idea about the quake, but there was damage. I have like 5 phones, so they all went off in surround." SkyWolf says "A siren orchestra lol," and OrigamiDream posts a Siren Head picture: "fr, I thought Siren Head had descended into my room."
 
 Dialogue:
 
@@ -3225,7 +3259,7 @@ Dialogue:
 
 Scene description:
 
-The butter says "Looks like we're about to break up," and someone asks "Wait, why are you breaking up? Did you fight about politics?" The butter says "She says she doesn't have feelings for me anymore," and the white-haired character asks "So who's usually to blame?" Someone says "Does the cause matter in a lovers' fight? Even if your girlfriend's wrong, you beg for forgiveness," and the white-haired character says "I wouldn't go that far. I'd just cuss her out." The reply comes: "You've never had a girlfriend, so what's the point of shadowboxing?" and the white-haired character is stabbed by "Words that pierce the heart."
+The butter says "Looks like we're about to break up," and OrigamiDream asks "Wait, why are you breaking up? Did you fight about politics?" The butter says "She says she doesn't have feelings for me anymore," and the white-haired character asks "So who's usually to blame?" OrigamiDream says "Does the cause matter in a lovers' fight? Even if your girlfriend's wrong, you beg for forgiveness," and the white-haired character says "I wouldn't go that far. I'd just cuss her out." The reply comes: "You've never had a girlfriend, so what's the point of shadowboxing?" and the white-haired character is stabbed by "Words that pierce the heart."
 
 Dialogue:
 
@@ -3250,7 +3284,7 @@ Dialogue:
 
 Scene description:
 
-Someone asks "What do programmers and woodcutters have in common?" The black bunny-eared character answers "They handle logs," and everyone laughs "Lol!" The drawing shows a "Log (timber)" next to a "log (file)," and the black bunny-eared character giggles. Someone else says "They stack logs and cut logs," with a drawing of a person piling up log files on a laptop and another chopping logs with an axe.
+The black bunny-eared character (OrigamiDream) asks "What do programmers and woodcutters have in common?" and answers it herself: "They handle logs," and everyone laughs "Lol!" The drawing shows a "Log (timber)" next to a "log (file)," and the black bunny-eared character giggles. A penguin (Developer A) says "They stack logs and cut logs," with a drawing of a person piling up log files on a laptop and another chopping logs with an axe.
 
 Dialogue:
 
@@ -3267,7 +3301,7 @@ Dialogue:
 
 Scene description:
 
-Someone suggests: "If your girlfriend asks 'Is it me or Kotlin?', how about saying 'If I listed what I love as an Array, you'd definitely be #1!'?" The black bunny-eared character points at slot 1 in an array from 0 to 4, labeled "You," and beams. The butter gets angry: "#1? Then who's #0, babe? Is there another woman besides me?" and the others laugh: "Upvoted," "Lol, 'who's #0' lmao." GoldBigDragon says "In C, index 1 would be the address of the house where your girlfriend is stored...," with a drawing of the array at address 0x000A53.
+OrigamiDream suggests: "If your girlfriend asks 'Is it me or Kotlin?', how about saying 'If I listed what I love as an Array, you'd definitely be #1!'?" The black bunny-eared character (OrigamiDream) points at slot 1 in an array from 0 to 4, labeled "You," and beams. The butter gets angry: "#1? Then who's #0, babe? Is there another woman besides me?" and the others laugh: "Upvoted," "Lol, 'who's #0' lmao." GoldBigDragon says "In C, index 1 would be the address of the house where your girlfriend is stored...," with a drawing of the array at address 0x000A53.
 
 Dialogue:
 
@@ -3292,7 +3326,7 @@ Dialogue:
 
 Scene description:
 
-The potato goes "Hmm..." at a notice: "Notice: TS fan art banned — way too much disgusting (art) is being posted. Is this an abyss site or what? Banned from now on." The potato says "Only JS fan art allowed... that's horrible," with a drawing of TypeScript crossed out and JavaScript circled. Someone else facepalms, "Wow, taking it that way," next to TransSexual circled.
+The potato goes "Hmm..." at a notice: "Notice: TS fan art banned — way too much disgusting (art) is being posted. Is this an abyss site or what? Banned from now on." The potato says "Only JS fan art allowed... that's horrible," with a drawing of TypeScript crossed out and JavaScript circled. Developer B facepalms, "Wow, taking it that way," next to TransSexual circled.
 
 Dialogue:
 
@@ -3311,7 +3345,7 @@ Dialogue:
 
 Scene description:
 
-The white-haired character, holding a 3TB brain, says "Let's just focus on my own life..." and "My brain capacity isn't big enough to keep track of what some idiot is up to." GoldBigDragon says "A collection of quotes from the dev room looks good too. (Everyone, share a meaningful line)," and the dragon picks up a pen. The bear says "A developer stays single for a time proportional to their career," a leaf blows past, and everyone falls solemn, captioned "No more quotes were posted after that."
+The white-haired character, holding a 3TB brain, says "Let's just focus on my own life..." and "My brain capacity isn't big enough to keep track of what some idiot is up to." GoldBigDragon says "A collection of quotes from the dev room looks good too. (Everyone, share a meaningful line)," and GoldBigDragon picks up a pen. The bear says "A developer stays single for a time proportional to their career," a leaf blows past, and everyone falls solemn, captioned "No more quotes were posted after that."
 
 Dialogue:
 
@@ -3331,7 +3365,7 @@ Dialogue:
 
 Scene description:
 
-The butter says "Wait, what? In American English the t in 'often' is silent? First time I've heard," and the others ask "fd?" and "fr?" The butter sticks out its tongue, alternating between "of-TEN" and "OFF-en." Someone says "They say it's pronounced 'off-en,' not 'of-ten,'" and another says "Pronouncing the t is just how (British) English does it, isn't it?" While the butter agonizes over t… f… t… θ, someone says "Like how in American English 'water' isn't 'wa-ter'," the butter repeats "Wah-der," and gets a "Yep." When the butter rolls its R and says "bottle of water" as "boowowoowoowowow," everyone laughs.
+The butter says "Wait, what? In American English the t in 'often' is silent? First time I've heard," and the others ask "fd?" and "fr?" The butter sticks out its tongue, alternating between "of-TEN" and "OFF-en." The butter says "They say it's pronounced 'off-en,' not 'of-ten,'" and the orange Discord character (Developer C) says "Pronouncing the t is just how (British) English does it, isn't it?" While the butter agonizes over t… f… t… θ, Developer C says "Like how in American English 'water' isn't 'wa-ter'," the butter repeats "Wah-der," and gets a "Yep." When the butter rolls its R and says "bottle of water" as "boowowoowoowowow," everyone laughs.
 
 Dialogue:
 
@@ -3346,6 +3380,7 @@ Dialogue:
 - Developer C: Like 'water' isn't 'wa-ter' in American English
 - Developer A: Wah-der
 - Developer C: Yep
+- Developer A: bottle of water / boowowoowoowowow
 
 ## Developer Chat Room Ep. 166 — Fine-Tuning
 
@@ -3354,20 +3389,20 @@ Dialogue:
 
 Scene description:
 
-Someone says "The most amazing thing about ChatGPT (an AI chatbot) is that the moment something seems a bit iffy, it cuts it off right away." Another says "Actually, isn't GoldBigDragon ChatGPT too? Seems like OpenAI made him," and the dragon panics: "I'm not an AI?" GoldBigDragon says "What..!" and someone adds "He seems fine-tuned to show a bit more emotion," while the dragon is being controlled by a keyboard.
+The wolf-eared character (SkyWolf) says "The most amazing thing about ChatGPT (an AI chatbot) is that the moment something seems a bit iffy, it cuts it off right away." A potato (Developer A) says "Actually, isn't GoldBigDragon ChatGPT too? Seems like OpenAI made him," and GoldBigDragon (the yellow dragon) panics: "I'm not an AI?" GoldBigDragon says "What..!" and Developer A adds "He seems fine-tuned to show a bit more emotion," while GoldBigDragon is being controlled by a keyboard.
 
 Dialogue:
 
-- Developer A: With ChatGPT,
-- Developer A: the most amazing thing is
-- Developer A: the moment something seems iffy,
-- Developer A: it cuts it off right away
-- Developer B: Actually,
-- Developer B: isn't GoldBigDragon
-- Developer B: ChatGPT too?
-- Developer B: Seems OpenAI made him
+- SkyWolf: With ChatGPT,
+- SkyWolf: the most amazing thing is
+- SkyWolf: the moment something seems iffy,
+- SkyWolf: it cuts it off right away
+- Developer A: Actually,
+- Developer A: isn't GoldBigDragon
+- Developer A: ChatGPT too?
+- Developer A: Seems OpenAI made him
 - GoldBigDragon: What..!
-- Developer B: Seems fine-tuned to show more emotion
+- Developer A: Seems fine-tuned to show more emotion
 
 ## Developer Chat Room Ep. 167 — Two as One
 
@@ -3376,7 +3411,7 @@ Dialogue:
 
 Scene description:
 
-Someone asks "But isn't it time to hang out with your girlfriend? Why are you looking at Naver Map here?" and the butter says "I was playing Minecraft?" The black bunny-eared character asks "What about your girlfriend?" and the butter, hugging a chicken drumstick, says "With my girlfriend." The black bunny-eared character tears up: "? Oh f***."
+OrigamiDream asks "But isn't it time to hang out with your girlfriend? Why are you looking at Naver Map here?" and the butter says "I was playing Minecraft?" The black bunny-eared character (OrigamiDream) asks "What about your girlfriend?" and the butter, hugging a chicken drumstick, says "With my girlfriend." The black bunny-eared character tears up: "? Oh f***."
 
 Dialogue:
 
@@ -3394,7 +3429,7 @@ Dialogue:
 
 Scene description:
 
-Someone says "Wait, people seem to talk less now that it's the end of the year. You don't even have girlfriends, so what's keeping you all so busy that everyone's gone quiet?" The black bunny-eared character laughs and cries at once: "Hahaha *sob sob*."
+OrigamiDream says "Wait, people seem to talk less now that it's the end of the year. You don't even have girlfriends, so what's keeping you all so busy that everyone's gone quiet?" The black bunny-eared character (OrigamiDream) laughs and cries at once: "Hahaha *sob sob*."
 
 Dialogue:
 
@@ -3408,7 +3443,7 @@ Dialogue:
 
 Scene description:
 
-GoldBigDragon asks "Are you at the lab?" and the grey-haired character, hugging a pillow, says "I caught a cold and am sufferinng." Holding a virus, the grey-haired character says "GoldBigDragon, how about an online infection too? Just be within 5 of my IP," and GoldBigDragon says "Hey!" GoldBigDragon says "I'll be doing online quarantine," clicks "Block," and the dragon in a hazmat suit shuts a door marked "No entry."
+GoldBigDragon asks "Are you at the lab?" and the wolf-eared character (SkyWolf), hugging a pillow, says "I caught a cold and am sufferinng." Holding a virus, the wolf-eared character says "GoldBigDragon, how about an online infection too? Just be within 5 of my IP," and GoldBigDragon says "Hey!" GoldBigDragon says "I'll be doing online quarantine," clicks "Block," and GoldBigDragon in a hazmat suit shuts a door marked "No entry."
 
 Dialogue:
 
@@ -3429,7 +3464,7 @@ Dialogue:
 
 Scene description:
 
-The potato says "If there were someone who told moderately boring stories, I'd be their friend. But there's no one like that!!" and the black bunny-eared character says "Would such nice people ever want to be friends with (the potato)..." The potato cheers "Code-along!" and says "So that's why people do code-alongs," and the black bunny-eared character asks "What's that?" The potato explains "Gather up and each code on your own," and the black bunny-eared character says "Ahh lol. A developer's best white noise is the typing of the dev next to you," as a sweet potato, a carrot and the potato type side by side on laptops.
+The potato says "If there were someone who told moderately boring stories, I'd be their friend. But there's no one like that!!" and the black bunny-eared character (OrigamiDream) says "Would such nice people ever want to be friends with (the potato)..." The potato cheers "Code-along!" and says "So that's why people do code-alongs," and the black bunny-eared character asks "What's that?" The potato explains "Gather up and each code on your own," and the black bunny-eared character says "Ahh lol. A developer's best white noise is the typing of the dev next to you," as a sweet potato, a carrot and the potato type side by side on laptops.
 
 Dialogue:
 
@@ -3455,7 +3490,7 @@ Dialogue:
 
 Scene description:
 
-The potato says "Should I start studying AI too?" and the black bunny-eared character says "Thought you hated it." The potato says "It's not my thing. I'll just pay OpenAI," and the black bunny-eared character says "So you want to eat your work raw." The potato slurps up "work sashimi," and the black bunny-eared character says "Good way of thinking."
+The potato says "Should I start studying AI too?" and the black bunny-eared character (OrigamiDream) says "Thought you hated it." The potato says "It's not my thing. I'll just pay OpenAI," and the black bunny-eared character says "So you want to eat your work raw." The potato slurps up "work sashimi," and the black bunny-eared character says "Good way of thinking."
 
 Dialogue:
 
@@ -3477,10 +3512,11 @@ Dialogue:
 
 Scene description:
 
-The black bunny-eared character posts a photo of a woman sitting in a café — "It's AI" — and traces it in a sketch. She says "Already thinking of our grandkids' names," and someone says "Whoa, attracted to an inanimate object." The grey-haired character says "Um, the fingers on her right hand look pretty weird," and the black bunny-eared character says "Ahem, that's not important." Others ask "Is she joining a company to build a robot girlfriend?" and "Is the space between her right hand and chin a newly created spacetime?"
+The black bunny-eared character (OrigamiDream) posts an AI-generated image of a woman sitting in a café — "It's AI" — and traces it in a sketch. She says "Already thinking of our grandkids' names," and Developer A says "Whoa, attracted to an inanimate object." The wolf-eared character (SkyWolf) says "Um, the fingers on her right hand look pretty weird," and the black bunny-eared character says "Ahem, that's not important." Others ask "Is she joining a company to build a robot girlfriend?" and "Is the space between her right hand and chin a newly created spacetime?"
 
 Dialogue:
 
+- OrigamiDream: It's AI
 - OrigamiDream: Already naming our grandkids
 - Developer A: Whoa
 - Developer A: attracted to an object
@@ -3501,7 +3537,7 @@ Dialogue:
 
 Scene description:
 
-The grey-haired character says "Oh guys, ChatGPT now names your projects too." The potato says "We had ChatGPT name our classes too, and the class for words to be filtered from chat almost became ChatNoNo," and the others laugh "zzzzzz ChatNoNo," "Lmaooo." Someone says "That's NoNo," another says "Right, so intuitive," and two characters hold up "Yes" and "No" signs.
+The wolf-eared character (SkyWolf) says "Oh guys, ChatGPT now names your projects too." The potato says "We had ChatGPT name our classes too, and the class for words to be filtered from chat almost became ChatNoNo," and the others laugh "zzzzzz ChatNoNo," "Lmaooo." Developer C says "That's NoNo," Developer D says "Right, so intuitive," and two characters hold up "Yes" and "No" signs.
 
 Dialogue:
 
@@ -3523,7 +3559,7 @@ Dialogue:
 
 Scene description:
 
-Someone asks "Is there any senior who takes freshman classes?" and the pigeon says "Lol, no way there is. Did someone threaten you with a knife not to take them?" The potato, shocked, says "Wanna die? I got F's in all my freshman classes and skipped them, so now I have a ton to retake." The pigeon sweats: "...is what I almost said," and the first person says "So there is one."
+Developer A asks "Is there any senior who takes freshman classes?" and the pigeon says "Lol, no way there is. Did someone threaten you with a knife not to take them?" The potato, shocked, says "Wanna die? I got F's in all my freshman classes and skipped them, so now I have a ton to retake." The pigeon sweats: "...is what I almost said," and Developer A says "So there is one."
 
 Dialogue:
 
@@ -3543,7 +3579,7 @@ Dialogue:
 
 Scene description:
 
-The grey-haired character says "I got an idea while TA-ing and went ahead and sent a proposal. Honestly, submitting one like this is the dream, right?" showing a "Research Project Proposal." GoldBigDragon says "It's a dream, but it'll come with pain too." The grey-haired character points at a star marked "Dreams & hope": "Look at that star far away. Isn't it great?" and GoldBigDragon posts a photo of a meteor falling to Earth: "Imagine it falling straight down. Then you can catch the star." A meteor labeled "Dreams, hope and responsibility" crashes into both characters, and GoldBigDragon laughs "Lmaooo."
+The wolf-eared character (SkyWolf) says "I got an idea while TA-ing and went ahead and sent a proposal. Honestly, submitting one like this is the dream, right?" showing a "Research Project Proposal." GoldBigDragon says "It's a dream, but it'll come with pain too." The wolf-eared character points at a star marked "Dreams & hope": "Look at that star far away. Isn't it great?" and then posts a photo of a meteor falling to Earth: "Imagine it falling straight down. Then you can catch the star." A meteor labeled "Dreams, hope and responsibility" crashes into both characters, and GoldBigDragon laughs "Lmaooo."
 
 Dialogue:
 
@@ -3566,7 +3602,7 @@ Dialogue:
 
 Scene description:
 
-Looking at a "Black company" building labeled "XX Corp," the grey-haired character says "The company keeps looking gray to me." GoldBigDragon (the dragon) scratches his head and asks back "You can see it?" The black bunny-eared character exclaims "Whoa, nailed it," and the dragon cheers in sunglasses and a gold chain. A note reads: "※ Meaning: it's so dark you can't even see it."
+Looking at a "Black company" building labeled "XX Corp," the wolf-eared character (SkyWolf) says "The company keeps looking gray to me." GoldBigDragon (the dragon) scratches his head and asks back "You can see it?" The black bunny-eared character (OrigamiDream) exclaims "Whoa, nailed it," and GoldBigDragon cheers in sunglasses and a gold chain. A note reads: "※ Meaning: it's so dark you can't even see it."
 
 Dialogue:
 
@@ -3610,7 +3646,7 @@ Dialogue:
 
 Scene description:
 
-On the subway, the black bunny-eared character covers her nose: "Ugh, who farted. It's practically shart level. Ah, it keeps coming. Is it the person in front?" GoldBigDragon says "Get off and get back on. Or move to the next car." Dazed in the green gas, she mumbles "This stop is... Uijeongbu, Uijeongb—" She says "Luckily I get off at the next stop," and GoldBigDragon says "Aha." GoldBigDragon then says "So the culprit was (her)," and she protests: "Huh? I mean, sure, I'm great at souring this room with foul talk and ruining the mood, but—" while the dragon points: "Didn't you let one rip because it's your stop..?" Releasing green gas, she admits "This time, it really was me," and GoldBigDragon replies "?".
+On the subway, the black bunny-eared character (OrigamiDream) covers her nose: "Ugh, who farted. It's practically shart level. Ah, it keeps coming. Is it the person in front?" GoldBigDragon says "Get off and get back on. Or move to the next car." Dazed in the green gas, she mumbles "This stop is... Uijeongbu, Uijeongb—" She says "Luckily I get off at the next stop," and GoldBigDragon says "Aha." GoldBigDragon then says "So the culprit was (her)," and she protests: "Huh? I mean, sure, I'm great at souring this room with foul talk and ruining the mood, but—" while GoldBigDragon points: "Didn't you let one rip because it's your stop..?" Releasing green gas, she admits "This time, it really was me," and GoldBigDragon replies "?".
 
 Dialogue:
 
@@ -3639,7 +3675,7 @@ Dialogue:
 
 Scene description:
 
-The black bunny-eared character, excited, says "Ask me about AI. I'll answer super fast, right away," adding "It's a knowledge donation!" The hooded character, holding a robot, asks "Explain briefly how AlphaGo works, so that even someone who knows nothing can understand." The bunny-eared character proudly answers "It's good at Go," and the hooded character grinds her teeth in rage while the wolf-eared character holds her back.
+The black bunny-eared character (OrigamiDream), excited, says "Ask me about AI. I'll answer super fast, right away," adding "It's a knowledge donation!" The hooded character, holding a robot, asks "Explain briefly how AlphaGo works, so that even someone who knows nothing can understand." The bunny-eared character proudly answers "It's good at Go," and the hooded character grinds her teeth in rage while the wolf-eared character holds her back.
 
 Dialogue:
 
@@ -3659,7 +3695,7 @@ Dialogue:
 
 Scene description:
 
-Next to a horned character, a man eating dragon-shaped chicken says "Yonggari chicken is tasty," and someone else says "Skip Yonggari, let's have karaage.." The blue-haired character muses "A dragon.. would it taste like grilled lizard, or closer to chicken.. which would it be.." and the horned character sweats: "Ew..." The wolf-eared character points at GoldBigDragon (the dragon): "@GoldBigDragon, they want to know." GoldBigDragon shows a message listing dozens of desserts such as éclair, Mont Blanc and mille-feuille, ending with "Golbig, tastier than red velvet cake." The other replies "Um.... That's a bit much..?" and the wolf-eared character sums up: "In short, it tastes like diabetes. Better not eat it." A picture shows meat = sugar as the dragon sweats.
+Next to a white dragon (Kimjang), a man (Developer A) eating dragon-shaped chicken says "Yonggari chicken is tasty," and Kimjang says "Skip Yonggari, let's have karaage.." The blue-haired character (Developer B) muses "A dragon.. would it taste like grilled lizard, or closer to chicken.. which would it be.." and Kimjang sweats: "Ew..." The wolf-eared character (SkyWolf) points at GoldBigDragon (the dragon): "@GoldBigDragon, they want to know." GoldBigDragon shows a screenshot of a KakaoTalk chat in which someone else (Developer C) lists dozens of desserts such as éclair, Mont Blanc and mille-feuille, ending with "Golbig, tastier than red velvet cake," and GoldBigDragon replies "Um.... That's a bit much..?" Seeing this, the wolf-eared character sums up: "In short, it tastes like diabetes. Better not eat it." A picture shows meat = sugar as GoldBigDragon sweats.
 
 Dialogue:
 
@@ -3687,7 +3723,7 @@ Dialogue:
 
 Scene description:
 
-The person with the pink-flower avatar says "Not sure why.. but quite a few people here overlap with my other servers..," and someone answers "About 50% of the people who used to develop for Minecraft got gathered here. Overlap is unavoidable." The white-haired character goes "Oh?" and gets sucked toward the Heroes of the Storm logo, next to the words "Nexus is great." The orange-haired character asks "So this is where all the rotten water got concentrated?" and the reply is "Not rotten water, more like uranium?" The orange-haired character says "Enriched uranium is so precious even the US would try to take it, so let's call it vitrified waste," and the reply is "Oh." A character in a hazmat suit holds a lump of vitrified waste.
+A white dragon with a pink-flower avatar (Kimjang) says "Not sure why.. but quite a few people here overlap with my other servers..," and the wolf-eared character (SkyWolf) answers "About 50% of the people who used to develop for Minecraft got gathered here. Overlap is unavoidable." Kimjang goes "Oh?" and gets sucked toward the Heroes of the Storm logo, next to the words "Nexus is great." The orange-haired character (Developer A) asks "So this is where all the rotten water got concentrated?" and the reply is "Not rotten water, more like uranium?" The orange-haired character says "Enriched uranium is so precious even the US would try to take it, so let's call it vitrified waste," and the reply is "Oh." SkyWolf, in a white lab coat, holds a lump of vitrified waste with tongs.
 
 Dialogue:
 
@@ -3718,7 +3754,7 @@ Dialogue:
 
 Scene description:
 
-Rolling around hugging a pillow, the black bunny-eared character says "Sleepy~ Don't wanna go to work," and the pigeon, holding 5,000-won bills, asks "Don't want your salary either?" She happily bites the bills: "Wuv it." The cat laughs "Lmao," and the pigeon says "She's lost it ww."
+Rolling around hugging a pillow, the black bunny-eared character (OrigamiDream) says "Sleepy~ Don't wanna go to work," and the pigeon, holding 5,000-won bills, asks "Don't want your salary either?" She happily bites the bills: "Wuv it." The cat laughs "Lmao," and the pigeon says "She's lost it ww."
 
 Dialogue:
 
@@ -3735,7 +3771,7 @@ Dialogue:
 
 Scene description:
 
-Someone asks "Guys, in Korean grammar, is it right to put two commas in 'It's OO, so OO, and OO.'?" and the person with the white-rabbit avatar answers "Commas, like this, anywhere, you put them, it's not, grammatically, wrong." Amid flying comma signs, the asker says "I, see," and someone else says "The fewer, commas, you use, the cleaner, the text, looks,," Replying to that, the wolf-eared character brings over a gimbap: "White,,,I'll,,,leave,,,a gimbap,,,roll,,,,,(@)))))," and another person replies "Lmaooo and they're a native speaker."
+Developer A asks "Guys, in Korean grammar, is it right to put two commas in 'It's OO, so OO, and OO.'?" and the person with the white-rabbit avatar answers "Commas, like this, anywhere, you put them, it's not, grammatically, wrong." Amid flying comma signs, the asker says "I, see," and Developer C says "The fewer, commas, you use, the cleaner, the text, looks,," Replying to that, the wolf-eared character (SkyWolf) brings over a gimbap: "White,,,I'll,,,leave,,,a gimbap,,,roll,,,,,(@)))))," and OrigamiDream replies "Lmaooo and they're a native speaker."
 
 Dialogue:
 
@@ -3760,7 +3796,7 @@ Dialogue:
 
 Scene description:
 
-Holding a box of poop, the orange-haired character asks "Mishter, mishter, is there any way to recycle a botched dataset?" The black bunny-eared character says "Have humans weed it out by hand lol," and the orange-haired character cries "Gyaaah" in front of a conveyor belt. Then, with the line "Unsorted trash you can't automate, you sort by hand, fr lol," the two pick out poop at the conveyor belt.
+Holding a box of poop, the orange-haired character asks "Mishter, mishter, is there any way to recycle a botched dataset?" The black bunny-eared character (OrigamiDream) says "Have humans weed it out by hand lol," and the orange-haired character cries "Gyaaah" in front of a conveyor belt. Then, with the line "Unsorted trash you can't automate, you sort by hand, fr lol," the two pick out poop at the conveyor belt.
 
 Dialogue:
 
@@ -3806,7 +3842,7 @@ Dialogue:
 
 Scene description:
 
-Someone asks "GoldBigDragon, are you feeling any better?" and GoldBigDragon (the dragon) says "Ugh, dying. My heart hurts." Putting a chicken in a pot, the wolf-eared character asks "GoldBigDragon, seriously, should I at least send you some samgyetang?" GoldBigDragon says "Oof lol, I'm fine. I eat well enough, it's just too much work." The wolf-eared character says "Sir, if you don't escape soon, it won't be The Great Escape, it'll be The Grave Escape," and the dragon, now a ghost, says "Oof lol."
+SkyWolf asks "GoldBigDragon, are you feeling any better?" and GoldBigDragon (the dragon) says "Ugh, dying. My heart hurts." Putting a chicken in a pot, the wolf-eared character (SkyWolf) asks "GoldBigDragon, seriously, should I at least send you some samgyetang?" GoldBigDragon says "Oof lol, I'm fine. I eat well enough, it's just too much work." The wolf-eared character says "Sir, if you don't escape soon, it won't be The Great Escape, it'll be The Grave Escape," and GoldBigDragon, now a ghost, says "Oof lol."
 
 Dialogue:
 
@@ -3835,7 +3871,7 @@ Dialogue:
 
 Scene description:
 
-Someone says "GoldBigDragon, you must be busy lately. You show up less and less. Keep this up and you'll kick the bucket," and GoldBigDragon replies "Already been to the doctor, who says I could drop dead any time." The other says "Uh, well, at that point you should rest a bit," and GoldBigDragon says "I got approved for remote work, so I'm working from home." Holding a framed photo of the dragon, the wolf-eared character says "Showing up as a photo at the dev-room senior-center meetup would be awkward, right?" GoldBigDragon laughs "Lmaooo," and the roasted sweet potato says "Yikes." Then, showing code that grayscales the dragon's photo and draws black circles on two corners (setFilter(GrayScaleFilter()), setColor(Color.BLACK), drawCircle...), she says "Rest before this code runs," GoldBigDragon laughs, and the sweet potato cries.
+SkyWolf says "GoldBigDragon, you must be busy lately. You show up less and less. Keep this up and you'll kick the bucket," and GoldBigDragon replies "Already been to the doctor, who says I could drop dead any time." SkyWolf says "Uh, well, at that point you should rest a bit," and GoldBigDragon says "I got approved for remote work, so I'm working from home." Holding a framed photo of GoldBigDragon, the wolf-eared character (SkyWolf) says "Showing up as a photo at the dev-room senior-center meetup would be awkward, right?" GoldBigDragon laughs "Lmaooo," and the roasted sweet potato says "Yikes." Then, showing code that grayscales the dragon's photo and draws black circles on two corners (setFilter(GrayScaleFilter()), setColor(Color.BLACK), drawCircle...), she says "Rest before this code runs," GoldBigDragon laughs, and the sweet potato cries.
 
 Dialogue:
 
@@ -3852,6 +3888,10 @@ Dialogue:
 - SkyWolf: At the dev-room old folks' meetup,
 - SkyWolf: showing up as a photo isn't great
 - Developer A: Yikes
+- SkyWolf: setFilter(GrayScaleFilter())
+- SkyWolf: setColor(Color.BLACK)
+- SkyWolf: drawCircle(x = 0, y = 0, border = 6, size = 40)
+- SkyWolf: drawCircle(x = width, y = 0, border = 6, size = 40)
 - SkyWolf: Before this code runs,
 - SkyWolf: go rest
 - GoldBigDragon: Oof lol
@@ -3917,6 +3957,8 @@ Dialogue:
 - Developer D: Golbig, um
 - Developer C: seriously..
 - Developer B: if you really only saw a cat
+- GoldBigDragon: When I got there, they showed me a glass jar holding the cat's two balls left over from neutering…
+- GoldBigDragon: Is this... the cat..???
 - GoldBigDragon: Told to come see the cat,
 - GoldBigDragon: I only saw the cat
 - Developer B: Told to come in for ramen,
@@ -3999,12 +4041,13 @@ A brown puppy character yells "BAKA," hits GoldBigDragon (the dragon), and leave
 
 Dialogue:
 
+- Developer A: GoldBigDragon is dumb
 - GoldBigDragon: Did I by any chance post
 - GoldBigDragon: something wrong on the forum?
-- Developer A: GoldBigDragon is dumb
+- Developer B: GoldBigDragon is dumb
 - GoldBigDragon: Ah
 - GoldBigDragon: did I wrong them somehow?
-- Developer B: GoldBigDragon is a genius
+- Developer C: GoldBigDragon is a genius
 - GoldBigDragon: A remixed past-exam question?
 
 ※ "Remixed past-exam question" (기출 변형): a Korean exam term for a new question built by tweaking an old one; here, praise built by flipping the earlier insult.
@@ -4016,15 +4059,15 @@ Dialogue:
 
 Scene description:
 
-The white-haired person says "She's doing 20 to 40 million won worth of work. A true 10-million-a-month (her)," and GoldBigDragon says "We kept chanting '10 million a month' so (she) became 10-million-a-month; how about 100-million-a-month (her) next?" The black bunny-eared character is working a chat AI, and in front of a "mountain range of work" she asks "If it's 100 million a month, do I have to handle 100-million-won projects all by myself?" Then she snaps "F***, no wayyy," and GoldBigDragon says "She dodged that one."
+The white-haired person says "She's doing 20 to 40 million won worth of work. A true 10-million-a-month (her)," and GoldBigDragon says "We kept chanting '10 million a month' so (she) became 10-million-a-month; how about 100-million-a-month (her) next?" The black bunny-eared character (OrigamiDream) is working a chat AI, and in front of a "mountain range of work" she asks "If it's 100 million a month, do I have to handle 100-million-won projects all by myself?" Then she snaps "F***, no wayyy," and GoldBigDragon says "She dodged that one."
 
 Dialogue:
 
 - Developer A: Doing 20–40 million won worth of work
 - Developer A: A true 10M/mo
 - GoldBigDragon: We kept chanting "10M a month,"
-- GoldBigDragon: 10M
-- GoldBigDragon: 100M
+- GoldBigDragon: so she became a 10M-a-month OrigamiDream,
+- GoldBigDragon: how about a 100M-a-month OrigamiDream?
 - OrigamiDream: If it's 100M a month,
 - OrigamiDream: do I handle 100M-won projects
 - OrigamiDream: all by myself?
@@ -4041,7 +4084,7 @@ Dialogue:
 
 Scene description:
 
-GoldBigDragon says "(Black bunny-eared character), tell me a funny story," while writing "Comic material" on a sheet of paper. She grins and literally sends "a funny story." GoldBigDragon replies "Thank you," and writes "Comic material - quirky person" on the paper.
+GoldBigDragon says "(OrigamiDream), tell me a funny story," while writing "Comic material" on a sheet of paper. She grins and literally sends "a funny story." GoldBigDragon replies "Thank you," and writes "Comic material - quirky person" on the paper.
 
 Dialogue:
 
@@ -4056,7 +4099,7 @@ Dialogue:
 
 Scene description:
 
-The long-haired character says "If someone said 'I have a PS5 at home, wanna come play?' I'd totally fall for it, yikes," and someone else says "Whoa, me too. If someone said 'Wanna come over.. and play PlayStation?' I'd go even if they harvested my organs," with the reply "fr lol." The schoolgirl character, about to have her organs taken, hugs the PS5 and the organs: "Even so, if I fight and win, the organs are mine and the PlayStation is mine too, right? Total win," and GoldBigDragon laughs "Lmaooo."
+The long-haired character says "If someone said 'I have a PS5 at home, wanna come play?' I'd totally fall for it, yikes," and Developer B says "Whoa, me too. If someone said 'Wanna come over.. and play PlayStation?' I'd go even if they harvested my organs," with the reply "fr lol." The schoolgirl character, about to have her organs taken, hugs the PS5 and the organs: "Even so, if I fight and win, the organs are mine and the PlayStation is mine too, right? Total win," and GoldBigDragon laughs "Lmaooo."
 
 Dialogue:
 
@@ -4080,7 +4123,7 @@ Dialogue:
 
 Scene description:
 
-The black bunny-eared character wonders: "In the data I'm processing, there's surgical data on making artificial bladders from the small intestine, and apparently robotic surgery can do it without opening you up. How on earth? Through where.. do they get in there..?" Someone posts a notice: "※ Habitually badmouthing AI increases your surgical risk. ※ This hospital does not compensate for risks the patient brought on themselves." GoldBigDragon (the dragon) muses "No other way but filling it from inside..?" and suggests "How about the robot grinds up all the organs, then stacks them in through the anus like prefab containers," getting a "?" in reply. She explains "Ah, open surgery means slicing the whole belly wide open, but with the da Vinci you only open about 2.5cm and finish everything through that hole. Insane tech," and the person holding scissors posts "body.open(2.5).connect()".
+The black bunny-eared character (OrigamiDream) wonders: "In the data I'm processing, there's surgical data on making artificial bladders from the small intestine, and apparently robotic surgery can do it without opening you up. How on earth? Through where.. do they get in there..?" A person holding scissors (Developer A) posts a made-up joke notice, not a real one: "※ Habitually badmouthing AI increases your surgical risk. ※ This hospital does not compensate for risks the patient brought on themselves." GoldBigDragon (the dragon) muses "No other way but filling it from inside..?" and suggests "How about the robot grinds up all the organs, then stacks them in through the anus like prefab containers," getting a "?" in reply. She explains "Ah, open surgery means slicing the whole belly wide open, but with the da Vinci you only open about 2.5cm and finish everything through that hole. Insane tech," and Developer A posts "body.open(2.5).connect()".
 
 Dialogue:
 
@@ -4106,6 +4149,7 @@ Dialogue:
 - OrigamiDream: they open just ~2.5cm
 - OrigamiDream: and do everything through that hole
 - OrigamiDream: Insane tech
+- Developer A: body.open(2.5).connect()
 
 ※ da Vinci: a robotic surgical system used for minimally invasive surgery.
 
@@ -4116,7 +4160,7 @@ Dialogue:
 
 Scene description:
 
-Testing a text-generation AI (Hosted inference API), the black bunny-eared character says "I just had polyglot 1.3b spit out tokens mindlessly, thinking it might work." The AI's output reads: "Records of humans using fire date back about 10,000 years. The first humans to use fire were the upright-walking Homo erectus (". The white rabbit asks "So that's when the concept of true/false was born?" She goes "?" and then bursts out laughing: "Ah, f*** lmao, so that's what you meant, f*** lol." With a picture rewriting fire as bool, "Records of humans using Bool date back about 10,000 years. The first humans to use Bool were the upright-walking Homo erectus (", the replies continue: "Humans started using bool 10,000 years ago..", "bool f*** lmaooo," and "wtf."
+Testing a text-generation AI (Hosted inference API), the black bunny-eared character (OrigamiDream) says "I just had polyglot 1.3b spit out tokens mindlessly, thinking it might work." The AI's output reads: "Records of humans using fire date back about 10,000 years. The first humans to use fire were the upright-walking Homo erectus (". This is text the AI made up and is not true (traces of human fire use go back hundreds of thousands of years or more). The white rabbit (Developer A) asks "So that's when the concept of true/false was born?" She goes "?" and then bursts out laughing: "Ah, f*** lmao, so that's what you meant, f*** lol." With a picture rewriting fire as bool, "Records of humans using Bool date back about 10,000 years. The first humans to use Bool were the upright-walking Homo erectus (", the replies continue: "Humans started using bool 10,000 years ago..", "bool f*** lmaooo," and "wtf."
 
 Dialogue:
 
@@ -4124,12 +4168,14 @@ Dialogue:
 - OrigamiDream: polyglot 1.3b
 - OrigamiDream: spit out tokens mindlessly,
 - OrigamiDream: think it might work
+- (On-screen text) Records of humans using fire date back about 10,000 years. The first humans to use fire were the upright-walking Homo erectus (
 - Developer A: So that's when true/false was born?
 - OrigamiDream: Ah,
 - OrigamiDream: so THAT's it, f*** lol
+- (On-screen text) Records of humans using Bool date back about 10,000 years. The first humans to use Bool were the upright-walking Homo erectus (
 - OrigamiDream: Humans started using bool 10,000 years ago..
-- Developer A: bool f*** lmaooo
-- Developer B: wtf
+- Developer B: bool f*** lmaooo
+- Developer C: wtf
 
 ※ "Fire" in Korean is 불 (bul), which sounds like "bool."
 
@@ -4140,7 +4186,7 @@ Dialogue:
 
 Scene description:
 
-Someone comments "Long ago, an artist got caught drawing a two-person composition and ended up on the kill list," and the horned character angrily holds up a "drawing bullying the profile character." With Death Notes floating around, she smiles: "Might... use... quite a lot..?" GoldBigDragon asks "How many Death Note pages do you write a day?" and the reply is "Hahahah hahaha ;_;" GoldBigDragon says "Oh... looks like quite a few people draw fan art for me," with the caption "So popular," and the horned character, chomping on the dragon, rages: "F..fan a...rt..?! Nooo *crunch*.... Get lost, all of you!!!"
+The horned white dragon (Kimjang) comments "Long ago, an artist got caught drawing a two-person composition and ended up on the kill list," and angrily holds up a "drawing bullying the profile character." With Death Notes floating around, Kimjang smiles: "Might... use... quite a lot..?" GoldBigDragon asks "How many Death Note pages do you write a day?" and the reply is "Hahahah hahaha ;_;" GoldBigDragon says "Oh... looks like quite a few people draw fan art for me," with the caption "So popular," and Kimjang, chomping on GoldBigDragon, rages: "F..fan a...rt..?! Nooo *crunch*.... Get lost, all of you!!!"
 
 Dialogue:
 
@@ -4160,7 +4206,7 @@ Dialogue:
 
 Scene description:
 
-Under the caption "[Scary conversation in progress]," muscular yellow and red characters face off. The wolf-eared character wearing an admin badge says "(Black bunny-eared character), every time this happens I really don't want to moderate. Could you do it?" She pushes the admin badge away: "Go away. I can't handle it either." The wolf-eared character asks "Then why are you in it?" and, among the muscular characters, she laughs: "Since I can't handle it and can't avoid it anyway, might as well enjoy it together," as the wolf-eared character collapses.
+Under the caption "[Scary conversation in progress]," muscular yellow and red characters face off. The wolf-eared character (SkyWolf) wearing an admin badge says "(OrigamiDream), every time this happens I really don't want to moderate. Could you do it?" She pushes the admin badge away: "Go away. I can't handle it either." The wolf-eared character asks "Then why are you in it?" and, among the muscular characters, she laughs: "Since I can't handle it and can't avoid it anyway, might as well enjoy it together," as the wolf-eared character collapses.
 
 Dialogue:
 
@@ -4181,14 +4227,14 @@ Dialogue:
 
 Scene description:
 
-Someone asks "Is there anything fun to do with news + generative AI?" and the reply is "Make fake news." Beside a character eating papers labeled "News," "Politics," and "Sports," another person says "AI-generated fake news would probably be more nutritious than (something censored)," and someone replies "It's not exactly wrong, so I agreed," laughing "Lmaooo." The brown-haired character holds papers labeled "Fake news" and "Politics."
+Developer A asks "Is there anything fun to do with news + generative AI?" and the reply is "Make fake news." Beside a character eating papers labeled "News," "Politics," and "Sports," Developer C says "AI-generated fake news would probably be more nutritious than (something censored)," and Developer D replies "It's not exactly wrong, so I agreed," laughing "Lmaooo." The brown-haired character holds papers labeled "Fake news" and "Politics."
 
 Dialogue:
 
 - Developer A: Anything fun to do with news + gen AI?
 - Developer B: Make fake news
 - Developer C: Compared to
-- Developer C: , AI fake news
+- Developer C: (redacted), AI fake news
 - Developer C: is more nutritious
 - Developer D: Can't really argue with that,
 - Developer D: so I agreed
@@ -4200,7 +4246,7 @@ Dialogue:
 
 Scene description:
 
-The wolf-eared character asks "(Black bunny-eared character), don't you cook?" and she says "I want to live a long life..." The wolf-eared character says "I have a history of sending my friends off with food poisoning," and the reply is "Huh? What did you do?" With a "tar-sauce rare pork chop" in front of her, she says "I (put in some other black stuff since there was no soy sauce, and the pork looked a bit red, but everyone likes medium so I figured grilling it this much was fine) made it normally," and the other says "Um.. sir." Alongside a picture of blocks labeled "Heat," "3 min," "Sauce," and "Tar No. 3," someone says "A recipe is an architecture; if you pick the parts at random, of course it'll break," and the wolf-eared character says "Now I know. There's no such thing as medium pork.."
+The wolf-eared character (SkyWolf) asks "(OrigamiDream), don't you cook?" and she says "I want to live a long life..." OrigamiDream says "I have a history of sending my friends off with food poisoning," and SkyWolf asks "Huh? What did you do?" With a "tar-sauce rare pork chop" in front of her, she says "I (put in some other black stuff since there was no soy sauce, and the pork looked a bit red, but everyone likes medium so I figured grilling it this much was fine) made it normally," and SkyWolf says "Um.. sir." Alongside a picture of blocks labeled "Heat," "3 min," "Sauce," and "Tar No. 3," SkyWolf says "A recipe is an architecture; if you pick the parts at random, of course it'll break," and OrigamiDream says "Now I know. There's no such thing as medium pork.."
 
 Dialogue:
 
@@ -4232,7 +4278,7 @@ Dialogue:
 
 Scene description:
 
-The Discord-logo character says "What's wrong with me. I have 20L of fabric softener, anyone need some?" and the wolf-eared character says "Why would you even use 20 liters of that lol." Amid a mountain of fabric-softener jugs, someone else says "Did you buy it to drink? Why so much," followed by a game item table (fabric softener: Thirst -60 / Unhappiness +99 / Poisoning +120, shelf life permanent, no cooking needed) and a picture of a collapsed person. Holding a jug, the brown-haired character says "Then just drink it," and the Discord character lies collapsed.
+The Discord-logo character says "What's wrong with me. I have 20L of fabric softener, anyone need some?" and the wolf-eared character (SkyWolf) says "Why would you even use 20 liters of that lol." Amid a mountain of fabric-softener jugs, Developer B says "Did you buy it to drink? Why so much," followed by a game item table (fabric softener: Thirst -60 / Unhappiness +99 / Poisoning +120, shelf life permanent, no cooking needed) and a picture of a collapsed person. Holding a jug, the brown-haired character says "Then just drink it," and the Discord character lies collapsed. Drinking fabric softener is dangerous; the comic is a joke that dresses it up as a game item.
 
 Dialogue:
 
@@ -4255,7 +4301,7 @@ Dialogue:
 
 Scene description:
 
-The wolf-eared character says "GoldBigDragon, I found a fun game, wanna try?" recommending "The Exit 8," and GoldBigDragon replies "Oh? If Wolf recommends it, I'm kinda scared I'll just take a taste and end up drowning in the bowl." The wolf-eared character explains "You just try to escape through Exit 8." As GoldBigDragon (the dragon), who can't handle horror games, runs away screaming "Aaagh," the wolf-eared character panics: "Oh, 5 on the first try? Whoa, no way, clearing it on the first try? What? Wait, uh, uh?" She says "Wait, you cleared this in 10 minutes??? I've never seen anyone clear it this fast. I gave it to about 3 people and they all suffered. GoldBigDragon, your observation skills are really something," and the dragon, sweating, thinks "I observed desperately so I wouldn't have to see any ghosts..."
+The wolf-eared character (SkyWolf) says "GoldBigDragon, I found a fun game, wanna try?" recommending "The Exit 8," and GoldBigDragon replies "Oh? If Wolf recommends it, I'm kinda scared I'll just take a taste and end up drowning in the bowl." The wolf-eared character explains "You just try to escape through Exit 8." As GoldBigDragon (the dragon), who can't handle horror games, runs away screaming "Aaagh," the wolf-eared character panics: "Oh, 5 on the first try? Whoa, no way, clearing it on the first try? What? Wait, uh, uh?" She says "Wait, you cleared this in 10 minutes??? I've never seen anyone clear it this fast. I gave it to about 3 people and they all suffered. GoldBigDragon, your observation skills are really something," and GoldBigDragon, sweating, thinks "I observed desperately so I wouldn't have to see any ghosts..."
 
 Dialogue:
 
@@ -4297,13 +4343,13 @@ Dialogue:
 
 Scene description:
 
-Seeing the messages "Asked for dinner ideas" and "Dragon tail," the horned character gets angry, and the grey-haired character asks "Goltaeng Dragon, do you get stuff like this too?" GoldBigDragon (the dragon), holding a drawing, says "Lol, if it's meant as drawing material, I'll take it," and the reply is "Lmaooo." GoldBigDragon says "But if you're asking about dragon tail, no comment," and gets "Aren't we in the same boat? Lmaooo," while the dragon sweats with its tail wrapped in bandages.
+The horned white dragon (Kimjang) says "Taking dinner suggestions," and the grey-haired character (Developer A) answers "Dragon tail." Angry, Kimjang asks "Goldie Dragon, do you get stuff like this too?" GoldBigDragon (the dragon), holding a drawing, says "Lol, if it's meant as drawing material, I'll take it," and the reply is "Lmaooo." GoldBigDragon says "But if you're asking about dragon tail, no comment," and Kimjang replies "Aren't we in the same boat? Lmaooo," while GoldBigDragon sweats with its tail wrapped in bandages.
 
 Dialogue:
 
-- Kimjang: Asked for dinner ideas
-- SkyWolf: Dragon tail
-- Kimjang: Goltaeng Dragon,
+- Kimjang: Dinner ideas?
+- Developer A: Dragon tail
+- Kimjang: Goldie Dragon,
 - Kimjang: you get these too?
 - GoldBigDragon: If it's drawing material,
 - GoldBigDragon: I'll take it
@@ -4318,7 +4364,7 @@ Dialogue:
 
 Scene description:
 
-With a photo of a formula-filled problem, the character with a white streak in her hair says "Today's too precious to waste on solving this, so I'm subcontracting it to GPT-4," feeding the problem into a GPT-4 box. The penguin asks "Has anyone besides the professor solved it?" and she says "I never said the professor solved it," as the wolf-eared character laughs. The Godot mascot says "Saw this and became a professor," the penguin says "Lol, isn't it actually an unsolved problem?" and the black bunny-eared character says "How do you even solve that. That's brutal."
+With a photo of a formula-filled problem, the character with a white streak in her hair says "Today's too precious to waste on solving this, so I'm subcontracting it to GPT-4," feeding the problem into a GPT-4 box. The penguin asks "Has anyone besides the professor solved it?" and she says "I never said the professor solved it," as the wolf-eared character laughs. The Godot mascot says "Saw this and became a professor," the penguin says "Lol, isn't it actually an unsolved problem?" and the black bunny-eared character (OrigamiDream) says "How do you even solve that. That's brutal."
 
 Dialogue:
 
@@ -4340,7 +4386,7 @@ Dialogue:
 
 Scene description:
 
-The white-haired character starts the story "So basically, yesterday on Christmas Eve I was heading home from work, and a self-proclaimed shaman blocked my way saying 'Let's have a word,'" GoldBigDragon says "Oh, do tell," and the black bunny-eared character asks "Was she pretty?" A red 'MooDang Framework' character says "Are you a high schooler? A college student? An office worker? Oh my, I could tell at a glance (Show 48 more lines...)," shown with code like if (age < 20) { call.your.mama(); } else if (age < 30) { call.my.phone(); } else { call.your.ancestor.spirit(); }. The white-haired character says "Their spiel seems templated. Like a function."
+The white-haired character (Kimjang) starts the story "So basically, yesterday on Christmas Eve I was heading home from work, and a self-proclaimed shaman blocked my way saying 'Let's have a word,'" GoldBigDragon says "Oh, do tell," and the black bunny-eared character (OrigamiDream) asks "Was she pretty?" A red 'MooDang Framework' character says "Are you a high schooler? A college student? An office worker? Oh my, I could tell at a glance (Show 48 more lines...)," shown with code like if (age < 20) { call.your.mama(); } else if (age < 30) { call.my.phone(); } else { call.your.ancestor.spirit(); }. The white-haired character says "Their spiel seems templated. Like a function."
 
 Dialogue:
 
@@ -4364,7 +4410,7 @@ Dialogue:
 
 Scene description:
 
-The blue wolf-eared character messages "Happy birthday" and GoldBigDragon (the dragon) hands over a present. The wolf-eared character replies "Got it, thanks!" and hums while hugging the gift. Then they send "Just wait for my birthday" with a thumbs-up-in-molten-steel meme and "I'll be back," and the dragon answers "Oh..". Next to a chat where someone asks "How are you going to handle GoldBigDragon's birthday?" and gets "Yep," the wolf-eared character throws bricks shouting "I'll pay it back eightfold!", with the caption "Has a history of paying back 8x."
+GoldBigDragon (the yellow dragon) messages "Happy birthday" on KakaoTalk and hands a present to the wolf-eared character (SkyWolf). SkyWolf replies "Got it, thanks!" and hums while hugging the gift. Then SkyWolf sends "Just wait for my birthday" with a thumbs-up-in-molten-steel meme and "I'll be back," and GoldBigDragon answers "Oh..". Next to a chat where SkyWolf goes on with "Huh?" and "How are you going to handle it when it's your birthday, GoldBigDragon?", SkyWolf throws bricks shouting "I'll pay it back eightfold!", with the caption "Has a history of paying back 8x."
 
 Dialogue:
 
@@ -4384,7 +4430,7 @@ Dialogue:
 
 Scene description:
 
-The white-haired character says "Uh... um, take responsibility~" and GoldBigDragon asks "Huh..?". The dragon holds out a phone showing a KakaoTalk chat: after a comic was sent, the other person wrote "Surprisingly, did you know I started drawing after seeing that guy's art?", answered with "? For real?". The white-haired character shouts "That's my real-life friend who drew my profile character. If they hadn't seen GoldDragon, this art wouldn't exist!!!!"
+The white-haired character (Kimjang) says "Uh... um, take responsibility~" and GoldBigDragon asks "Huh..?". The white-haired character holds out a phone to GoldBigDragon, showing a KakaoTalk chat with a friend: after a comic was sent, the friend wrote "Surprisingly, did you know I started drawing after seeing that guy's art?", answered with "? For real?". The white-haired character shouts "That's my real-life friend who drew my profile character. If they hadn't seen GoldDragon, this art wouldn't exist!!!!"
 
 Dialogue:
 
@@ -4409,7 +4455,7 @@ Dialogue:
 
 Scene description:
 
-The wolf-eared character messages "Wow, the meat is amazing" while happily eating the birthday-gift meat. Then they send "By the way, GoldBigDragon, it's my payday. Yep." and the dragon sweats in front of the wolf-eared character turned into a dark shadow. The dragon answers "Lol, I still haven't used the Norang Tongdak chicken coupon, so I'll get a stack overflow," and the other asks "Huh?". The dragon shows the chicken coupon saying "The one you gave me last time!", and the wolf-eared character says "Then I'll switch to refilling whenever you use one.." as the dragon laughs. At the end, the wolf-eared character holds a bundle of coupons next to the laughing dragon.
+The wolf-eared character (SkyWolf) messages "Wow, the meat is amazing" while happily eating the birthday-gift meat. Then they send "By the way, GoldBigDragon, it's my payday. Yep." and GoldBigDragon sweats in front of the wolf-eared character turned into a dark shadow. GoldBigDragon answers "Lol, I still haven't used the Norang Tongdak chicken coupon, so I'll get a stack overflow," and SkyWolf asks "Huh?". GoldBigDragon shows the chicken coupon saying "The one you gave me last time!", and the wolf-eared character says "Then I'll switch to refilling whenever you use one.." as GoldBigDragon laughs. At the end, the wolf-eared character holds a bundle of coupons next to the laughing dragon.
 
 Dialogue:
 
@@ -4435,7 +4481,7 @@ Dialogue:
 
 Scene description:
 
-A striped cat smiles hugging a pillow with two pigeons on it. A video of two pigeons cuddling gets the comment "Why are you dating?", answered with a Hatoful Boyfriend image and "All I have is 2D." A pigeon hugs a body pillow printed with a pigeon, and a penguin stares wide-eyed and posts a "?????" image.
+A striped cat smiles hugging a pillow with two pigeons on it. The cat (Developer A) posts a video of two pigeons cuddling and teases a pigeon (Developer B), "Why are you dating?", and the pigeon answers with an image from the pigeon-dating game Hatoful Boyfriend and "All I have is 2D." A pigeon hugs a body pillow printed with a pigeon, and a penguin stares wide-eyed and posts a "?????" image.
 
 Dialogue:
 
@@ -4466,7 +4512,7 @@ Dialogue:
 
 Scene description:
 
-The black rabbit-eared character slumps in front of a smoking computer: "flash attention 1 compiled, but flash attention 2 blew up." The wolf-eared character asks "Are you sure it's the compile that blew up?", and looking at the rabbit-eared character with smoke coming from their head next to a FATAL screen, adds "Isn't it your sanity?", to which the reply is "Ah."
+The black rabbit-eared character (OrigamiDream) slumps in front of a smoking computer: "flash attention 1 compiled, but flash attention 2 blew up." The wolf-eared character (SkyWolf) asks "Are you sure it's the compile that blew up?", and looking at the rabbit-eared character with smoke coming from their head next to a FATAL screen, adds "Isn't it your sanity?", to which the reply is "Ah."
 
 Dialogue:
 
@@ -4483,7 +4529,7 @@ Dialogue:
 
 Scene description:
 
-GoldBigDragon (the dragon) raises a hand: "Anyone who had comic material this week, please stand up." The wolf-eared character flops to the floor saying "Can I sit down instead?", and another person points: "So you've been standing all along. You can take that one, Golbig." The white-haired character says "How extreme do you have to live for material to keep pouring out?", and as the dragon hangs an "Idea King" medal on them, saying "To him goes the necklace of extreme life...", the white-haired character cries "I don't need it..", while others shout "Take it!"
+GoldBigDragon (the dragon) raises a hand: "Anyone who had comic material this week, please stand up." The wolf-eared character (SkyWolf) flops to the floor saying "Can I sit down instead?", and OrigamiDream points: "So you've been standing all along. You can take that one, Golbig." The white-haired character (Kimjang) says "How extreme do you have to live for material to keep pouring out?", and as GoldBigDragon hangs an "Idea King" medal on them, saying "To him goes the necklace of extreme life...", the white-haired character cries "I don't need it..", while others shout "Take it!"
 
 Dialogue:
 
@@ -4495,7 +4541,6 @@ Dialogue:
 - OrigamiDream: Take that one, Golbig
 - Kimjang: How extreme must you live
 - Kimjang: for material to pour out
-- Kimjang: How extreme must you live
 - GoldBigDragon: To him goes the necklace of extreme life...
 - Kimjang: Don't need it..
 
@@ -4506,13 +4551,13 @@ Dialogue:
 
 Scene description:
 
-The white-haired character shows a social media screen: "Two weird people are stuck on me;;;", next to a drawing of "Artist 1" and "Artist 2" tied together. GoldBigDragon suggests "Why not change your profile?", and the reply is "Hmm.. I've used it for ages..". Then the dragon says "Come to think of it, if you change it, you'll get fan art of the new one? In a way that's a win..?", gets "?????", and adds "You'd be getting it for free", only to be smacked by the white-haired character's tail with a "THWACK" and a "You rascal" image.
+The white-haired character (Kimjang) shows a social media screen: "Two weird people are stuck on me;;;", next to a drawing of "Artist 1" and "Artist 2" tied together. GoldBigDragon suggests "Why not change your profile?", and the reply is "Ugh.. I've used it for ages..". Then GoldBigDragon says "Come to think of it, if you change it, you'll get fan art of the new one? In a way that's a win..?", gets "?????", and adds "You'd be getting it for free", only to be smacked by the white-haired character's tail with a "THWACK" and a "You rascal" image.
 
 Dialogue:
 
 - Kimjang: 2 weirdos are on me;;;
 - GoldBigDragon: Try changing your avatar
-- Kimjang: Hmm..
+- Kimjang: Ugh..
 - Kimjang: I've used it forever..
 - GoldBigDragon: Come to think, new avatar
 - GoldBigDragon: means new fan art?
@@ -4526,7 +4571,7 @@ Dialogue:
 
 Scene description:
 
-The white-haired character says "Seriously, I was just sitting there minding my own business, and vicious artists came at me, I was just sitting there," and another person says "If you want to join role-play communities, you have to design your OC well, fr." Next to a dark figure holding a "Fan art" sign and a fire-breathing character, the white-haired character insists "Like I keep saying, I really did nothing," and gets back "'The victim is responsible too' — the perfect situation to say that" and "It's your fault for being that cute!!". In front of a bald character holding a knife, the white-haired character yells "I said NO!!" and screams "Dragyaaaah," and the other laughs.
+The white-haired character (Kimjang) says "Seriously, I was just sitting there minding my own business, and vicious artists came at me, I was just sitting there," and Developer A says "If you want to join role-play communities, you have to design your OC well, fr." Next to a dark figure holding a "Fan art" sign and a fire-breathing character, the white-haired character insists "Like I keep saying, I really did nothing," and gets back "'The victim is responsible too' — the perfect situation to say that" and "It's your fault for being that cute!!". In front of a bald character holding a knife, the white-haired character yells "I said NO!!" and screams "Dragyaaaah," and Developer A laughs.
 
 Dialogue:
 
@@ -4555,7 +4600,7 @@ Dialogue:
 
 Scene description:
 
-A chat capture from the white-haired character: after "It's my first time buying a train ticket.. sorry..", it continues with "Oh fr?", "This customer center does 1:1 chat, so why bother contacting Korail lol", "Sh*t lol", and "Like, if you contact the customer center they go blah blah, it's not consultation hours, and bounce you, and they understand your situation like sh*t, but here there's an actual f*cking human, not a macro! Pay the usage fee ^^". The white-haired character, exhausted, says "Phew.. I became Korail's 24-hour 1:1 VIP agent on a holiday," while the Korail mascot says "Get to work, White Dragon!". The cat says "Well, it IS a living customer center," and the wolf-eared character holding a voucher says "The friend lifeline is insane," as the white dragon wearing a VIP agent badge cries "Oh my goooood."
+A chat capture from the white-haired character (Kimjang): after "It's my first time buying a train ticket.. sorry..", it continues with "Oh fr?", "This customer center does 1:1 chat, so why bother contacting Korail lol", "Sh*t lol", and "Like, if you contact the customer center they go blah blah, it's not consultation hours, and bounce you, and they understand your situation like sh*t, but here there's an actual f*cking human, not a macro! Pay the usage fee ^^". The white-haired character, exhausted, says "Phew.. I became Korail's 24-hour 1:1 VIP agent on a holiday," while the Korail mascot says "Get to work, White Dragon!". The cat says "Well, it IS a living customer center," and the wolf-eared character (SkyWolf) holding a voucher says "The friend lifeline is insane," as the white dragon wearing a VIP agent badge cries "Oh my goooood."
 
 Dialogue:
 
@@ -4586,7 +4631,7 @@ Dialogue:
 
 Scene description:
 
-Someone says "Live update: my nephew just bowed to me twice," with a red note "that's for the dead." Kids bow in front of the black rabbit-eared character holding a selfie stick, and the other person laughs. The wolf-eared character holding a honey jar asks "Wow, so what happened? Gonna be hilarious?", and the reply is "Lol, they did it twice to my cousin too." Then comes the confession "Actually, I'm the one who told them to bow twice," GoldBigDragon replies "?", and the black rabbit-eared character radiates a menacing aura.
+OrigamiDream says "Live update: my nephew just bowed to me twice," with a red note "that's for the dead." Kids bow in front of the black rabbit-eared character (OrigamiDream) holding a selfie stick, and Developer A laughs. The wolf-eared character (SkyWolf) holding a honey jar asks "Wow, so what happened? Gonna be hilarious?", and the reply is "Lol, they did it twice to my cousin too." Then comes the confession "Actually, I'm the one who told them to bow twice," GoldBigDragon replies "?", and the black rabbit-eared character radiates a menacing aura.
 
 Dialogue:
 
@@ -4612,7 +4657,7 @@ Dialogue:
 
 Scene description:
 
-The wolf-eared character holds up tape and asks "Are duct tape and green tape the same thing? Their roles kind of seem to overlap." The fan-holding character answers with a tape diagram: "duct tape = tape, green tape = tape, duct tape = green tape, tape = tape. Rate it?", and the replies are "Miracle logic" and "Bottom tier." Two people with COMPILE ERROR on their heads give a thumbs down, and the fan-holding character says "T_T Now I get it — the harsh rating is because I didn't use ==."
+The wolf-eared character (SkyWolf) holds up tape and asks "Are duct tape and green tape the same thing? Their roles kind of seem to overlap." The fan-holding character answers with a tape diagram: "duct tape = tape, green tape = tape, duct tape = green tape, tape = tape. Rate it?", and the replies are "Miracle logic" and "Bottom tier." Two people with COMPILE ERROR on their heads give a thumbs down, and the fan-holding character says "T_T Now I get it — the harsh rating is because I didn't use ==."
 
 Dialogue:
 
@@ -4642,7 +4687,7 @@ Dialogue:
 
 Scene description:
 
-The black rabbit-eared character says "I'm starting a diet today," then sends "hungry" over and over until it fills the screen. Seeing the rabbit-eared character all skin and bones, the cat asks "Why a diet all of a sudden?", and the answer is "Because I gained 20 kg in a year." The cat says "WTF," and the E character, holding a fork and knife, says "Lmao, we could make foie gras out of you lol."
+The black rabbit-eared character (OrigamiDream) says "I'm starting a diet today," then sends "hungry" over and over until it fills the screen. Seeing the rabbit-eared character all skin and bones, the cat asks "Why a diet all of a sudden?", and the answer is "Because I gained 20 kg in a year." The cat says "WTF," and the E character, holding a fork and knife, says "Lmao, we could make foie gras out of you lol."
 
 Dialogue:
 
@@ -4665,7 +4710,7 @@ Dialogue:
 
 Scene description:
 
-The white-haired dragon character grumbles "I just said I'm cold, and people tell me to use my breath;; making 'can't you breathe fire?' jokes," while another person goes "huff, huff," blowing on a brazier. The white dragon breathes fire and burns them, with "-9999999" and "EXP + 10" popping up, and the chat goes "Burn it all" / "Truly a dragon." Someone says "Since you're a fire dragon, you must be a Snapdragon," and the white dragon replies "Whoa, my process node went up and I became a GoldDragon," with "Level UP!" and "Breath (S) → Ice Breath (SS)."
+The white-haired dragon character (Kimjang) grumbles "I just said I'm cold, and people tell me to use my breath;; making 'can't you breathe fire?' jokes," while Developer A goes "huff, huff," blowing on a brazier. The white dragon breathes fire and burns them, with "-9999999" and "EXP + 10" popping up, and the chat goes "Burn it all" / "Truly a dragon." Developer B says "Since you're a fire dragon, you must be a Snapdragon," and the white dragon replies "Whoa, my process node went up and I became a Cold Dragon," with "Level UP!" and "Breath (S) → Ice Breath (SS)." "Snapdragon" is a smartphone chip; the pun is that a better process node runs cooler, so the fire dragon turned into a cold one.
 
 Dialogue:
 
@@ -4677,7 +4722,7 @@ Dialogue:
 - Developer A: What a dragon
 - Developer B: A fire dragon, huh?
 - Developer B: So you must be Snapdragon
-- Kimjang: New node → GoldDragon
+- Kimjang: New node → Cold Dragon
 
 ※ 화룡 ("fire dragon") is a Korean nickname for Qualcomm Snapdragon chips known for running hot.
 
@@ -4688,7 +4733,7 @@ Dialogue:
 
 Scene description:
 
-The black rabbit-eared character (Owner) holds an Apple Vision Pro and says "Hello," and the cat urges "Put it on, go go go." Next to the headset showing "Updating...", they say "It's updating right now, so I took it off for a bit." Then: "I used it for an hour and my brain already adapted — I'm looking at my Mac wondering why pinching with my fingers doesn't select anything," and the cat laughs "Lmaooo wtf."
+The black rabbit-eared character (OrigamiDream, Owner) holds an Apple Vision Pro and says "Hello," and the cat urges "Put it on, go go go." Next to the headset showing "Updating...", they say "It's updating right now, so I took it off for a bit." Then: "I used it for an hour and my brain already adapted — I'm looking at my Mac wondering why pinching with my fingers doesn't select anything," and the cat laughs "Lmaooo wtf."
 
 Dialogue:
 
@@ -4710,7 +4755,7 @@ Dialogue:
 
 Scene description:
 
-GoldBigDragon (the dragon) holds a White Day 1+1 coupon and says "Candy gets cheap right on candy day..! 1+1, wow," and the cat says "Oh, true, I should send it to someone I know." Another person replies to that message: "Or rather, what if you've been paying double price the rest of the time?", and the dragon gasps "Ah..!", sweating with a "Sucker" name tag.
+GoldBigDragon (the dragon) holds a White Day 1+1 coupon and says "Candy gets cheap right on candy day..! 1+1, wow," and the cat says "Oh, true, I should send it to someone I know." Developer B replies to that message: "Or rather, what if you've been paying double price the rest of the time?", and GoldBigDragon gasps "Ah..!", sweating with a "Sucker" name tag.
 
 Dialogue:
 
@@ -4732,7 +4777,7 @@ Dialogue:
 
 Scene description:
 
-The white-haired dragon character posts a photo of grilled meat: "I went out for meat and piled on that much garlic, and..." and says a friend, with a drawing of garlic and mugwort, told them "Not quite human yet, huh" — "they finally joked about whether I'm going to become human?". GoldBigDragon laughs "Lol, species downgrade," and the white dragon fumes "Ugh, seriously, I can't even."
+The white-haired dragon character (Kimjang) posts a photo of grilled meat: "I went out for meat and piled on that much garlic, and..." and says a friend, with a drawing of garlic and mugwort, told them "Not quite human yet, huh" — "they finally joked about whether I'm going to become human?". GoldBigDragon laughs "Lol, species downgrade," and the white dragon fumes "Ugh, seriously, I can't even."
 
 Dialogue:
 
@@ -4755,7 +4800,7 @@ Dialogue:
 
 Scene description:
 
-The black rabbit-eared character looks at a clock showing 15:37 and grumbles "How can there still be 2 hours until I clock out?" The dragon, shocked — "An IT worker... with no overtime..?" — replies "So you leave on time? How is that possible?" The rabbit-eared character asks "What kind of life are you living?", and the dragon points back: "What kind of life are YOU living?"
+The black rabbit-eared character (OrigamiDream) looks at a clock showing 15:37 and grumbles "How can there still be 2 hours until I clock out?" GoldBigDragon, shocked — "An IT worker... with no overtime..?" — replies "So you leave on time? How is that possible?" The rabbit-eared character asks "What kind of life are you living?", and GoldBigDragon points back: "What kind of life are YOU living?"
 
 Dialogue:
 
@@ -4765,6 +4810,7 @@ Dialogue:
 - GoldBigDragon: How is that possible?
 - OrigamiDream: What kind of life
 - OrigamiDream: are you living?
+- GoldBigDragon: What kind of life
 - GoldBigDragon: are YOU living
 
 ## Developer Chat Room Ep. 227 — The Virtue of an AI Tamer
@@ -4774,7 +4820,7 @@ Dialogue:
 
 Scene description:
 
-GoldBigDragon (the dragon) asks "What is the virtue of an AI trainer?". The character holding a clock answers "Patience," and the cat holding a wallet answers "Wallet." Another person sums it up: "With a big wallet, you don't need patience. Therefore, the virtue is indeed the wallet," as a rabbit-eared character dumps GPUs onto a pile and an AI robot cheers.
+GoldBigDragon (the dragon) asks "What is the virtue of an AI trainer?". The character holding a clock answers "Patience," and the cat holding a wallet answers "Wallet." OrigamiDream sums it up: "With a big wallet, you don't need patience. Therefore, the virtue is indeed the wallet," as a rabbit-eared character (OrigamiDream) dumps GPUs onto a pile and an AI robot cheers.
 
 Dialogue:
 
@@ -4794,7 +4840,7 @@ Dialogue:
 
 Scene description:
 
-The white-haired dragon character says "The Surface Book 2... was great... but it's gotten too old," and the wolf-eared character, holding a cup of ramen, asks "So it's retired into a ramen stand now?". The white dragon replies "Huh, how'd you know? Whoa, were you spying on me?", and the flustered wolf-eared character says "Uh, that's not it," ending up handcuffed and led away by a police officer.
+The white-haired dragon character (Kimjang) says "The Surface Book 2... was great... but it's gotten too old," and the wolf-eared character (SkyWolf), holding a cup of ramen, asks "So it's retired into a ramen stand now?". The white dragon replies "Huh, how'd you know? Whoa, were you spying on me?", and the flustered wolf-eared character says "Uh, that's not it," ending up handcuffed and led away by a police officer.
 
 Dialogue:
 
@@ -4814,7 +4860,7 @@ Dialogue:
 
 Scene description:
 
-The wolf-eared character says "I want to hang one of those huge-ass chalkboards from lecture halls in our lab," and someone asks "What on earth is your lab like that it has no board?". The answer is "It's just packed with desks," and GoldBigDragon says "A lab built out of grad students," showing a drawing labeled "Papers per hour: 388" and "Grad student satisfaction: 5%". Then someone replies "@GoldBigDragon Correct answer: Docker," with the command "docker pull student" and a drawing of "a Docker container including screaming grad students and desks," and GoldBigDragon laughs.
+A grey-haired horned character (Developer A) says "I want to hang one of those huge-ass chalkboards from lecture halls in our lab," and the wolf-eared character (SkyWolf) asks "What on earth is your lab like that it has no board?". The answer is "It's just packed with desks," and GoldBigDragon says "A lab built out of grad students," showing a drawing labeled "Papers per hour: 388" and "Grad student satisfaction: 5%". Then SkyWolf replies "@GoldBigDragon Correct answer: Docker," with the command "docker pull student" and a drawing of "a Docker container including screaming grad students and desks," and GoldBigDragon laughs.
 
 Dialogue:
 
@@ -4829,6 +4875,7 @@ Dialogue:
 - Developer A: packed tight
 - GoldBigDragon: A lab built from grad students
 - SkyWolf: Answer: Docker
+- SkyWolf: docker pull student
 - GoldBigDragon: Lmaoooo
 
 ※ "docker pull student": a joke on the Docker command that downloads an image — here, a container of grad students.
@@ -4840,7 +4887,7 @@ Dialogue:
 
 Scene description:
 
-GoldBigDragon wonders "Where would someone even get stuff like this..." and shows a secondhand-market seller page: 64 listings in total, 16 for sale, 48 sold, with old secret manuals like "Geography Book", "Zhuge's Divine Hexagram Manual", and "Yang Gong's Geomancy Secrets", each sold for ₩20,000. Next to the rabbit selling old books, its rabbit ancestors are drawn linked by "Inherit" arrows; someone comments "super(super(self))" and GoldBigDragon bursts out laughing.
+GoldBigDragon wonders "Where would someone even get stuff like this..." and shows a secondhand-market seller page: 64 listings in total, 16 for sale, 48 sold, with old secret manuals like "Geography Book", "Zhuge's Divine Hexagram Manual", and "Yang Gong's Geomancy Secrets", each sold for ₩20,000. Next to the rabbit selling old books, its rabbit ancestors are drawn linked by "Inherit" arrows; Developer A comments "super(super(self))" and GoldBigDragon bursts out laughing.
 
 Dialogue:
 
@@ -4855,6 +4902,7 @@ Dialogue:
 - (On-screen text) ₩20,000
 - (On-screen text) Zhuge's Divine Hexagram Manual
 - (On-screen text) Yang Gong's Geomancy Secrets
+- Developer A: super(super(self))
 - GoldBigDragon: Pfft lmao
 
 ※ super(super(self)): a programming joke — calling the parent of the parent class, i.e. the books were "inherited" from grandparents.
@@ -4866,7 +4914,7 @@ Dialogue:
 
 Scene description:
 
-GoldBigDragon asks "Is there any comic material from the developer room this week?", and the replies are "Hmm," "# abyss-chat — how about this," "There's only that one thing," and "Hmm." GoldBigDragon says "If there's no material, I guess I don't have to draw this week," reaching for a game controller, and gets "Huh?" — then someone says "Making material right now. (cat), let's fight," and the two turn muscular and brawl. Another sums it up: "'No material, so I won't draw' vs 'Then we'll make some by force so he has to draw' — people full of malice.."
+GoldBigDragon asks "Is there any comic material from the developer room this week?", and the replies are "Hmm," "# abyss-chat — how about this," "There's only that one thing," and "Hmm." GoldBigDragon says "If there's no material, I guess I don't have to draw this week," reaching for a game controller, and gets "Huh?" — then Developer A says "Making material right now. (cat), let's fight," and the two turn muscular and brawl. Developer D sums it up: "'No material, so I won't draw' vs 'Then we'll make some by force so he has to draw' — people full of malice.."
 
 Dialogue:
 
@@ -4875,7 +4923,7 @@ Dialogue:
 - Developer B: # abyss-chat
 - Developer B: How about this
 - Developer C: There's only that one
-- Developer A: Hmm
+- Developer B: Hmm
 - GoldBigDragon: No material, then
 - GoldBigDragon: no drawing this week
 - Developer A: Huh?
@@ -4892,7 +4940,7 @@ Dialogue:
 
 Scene description:
 
-GoldBigDragon (the dragon), holding an HDD, says "Isn't some groundbreaking compression tech coming out?", and the white-haired character says "I've seen tech that uses glass as storage." Another person says "In theory, if you throw it into a black hole, the compression ratio becomes 100%," and the white-haired character objects: "It stays stored until the universe ends, but you can't get it back out. That's not storage, the data's just lost." The other person throws the HDD away, smiling: "That's a minor issue, but about 90% of data is stuff you'll never open anyway, so it's fine, right?"
+GoldBigDragon (the dragon), holding an HDD, says "Isn't some groundbreaking compression tech coming out?", and the white-haired character (Kimjang) says "I've seen tech that uses glass as storage." Developer A says "In theory, if you throw it into a black hole, the compression ratio becomes 100%," and the white-haired character objects: "It stays stored until the universe ends, but you can't get it back out. That's not storage, the data's just lost." Developer A throws the HDD away, smiling: "That's a minor issue, but about 90% of data is stuff you'll never open anyway, so it's fine, right?"
 
 Dialogue:
 
@@ -4919,7 +4967,7 @@ Dialogue:
 
 Scene description:
 
-Someone says "Normal people get horny over influencers, but devs get horny over sapiosexual hotties," and the black rabbit-eared character excitedly points at a developer with glasses. The wolf-eared character, holding a stick, says "Let's keep 10 more blocks apart, IPv4-wise," while the rabbit-eared character holds out a paper reading "Evidence: YouTube," saying "I have evidence, this is pretty credible." The replies continue: "Not 10 blocks, please separate by a whole class," and "Let's just isolate you 5 minutes away on the time axis."
+The black rabbit-eared character (OrigamiDream) says "Normal people get horny over influencers, but devs get horny over sapiosexual hotties," excitedly pointing at a developer with glasses. The wolf-eared character (SkyWolf), holding a stick, says "Let's keep 10 more blocks apart, IPv4-wise," while the rabbit-eared character holds out a paper reading "Evidence: YouTube," saying "I have evidence, this is pretty credible." The replies continue: "Not 10 blocks, please separate by a whole class," and "Let's just isolate you 5 minutes away on the time axis."
 
 Dialogue:
 
@@ -4947,7 +4995,7 @@ Dialogue:
 
 Scene description:
 
-The white-haired dragon character (Sheep Dragon) replies to a message listing "Drawings, comics, pro illustrations, modeling, virtual character, + 5-second animation" with "Wtf? So I just have to stream?", with "Stop bullying my OC..." written in the background. Someone says "Go go, how much should I help with? Should we set a debut date first?", and Sheep Dragon yells "You're the worst of them all, you son of a—!!". That person pours out without breathing: "I purely, wanting you to succeed, with all my strength and devotion, lay out the means to help you, so you become happy, and if ultimately everyone has fun, I can, through that much investment and effort...", and gets "Breathe, breathe." Finally: "I can make you into a Bratty Sheep Dragon," answered with "?", along with a drawing of Sheep Dragon teasing "Your code is so weak~" and "VTuber, go go."
+The white-haired dragon character (Kimjang, Sheep Dragon) replies to a message listing "Drawings, comics, pro illustrations, modeling, virtual character, + 5-second animation" with "Wtf? So I just have to stream?", with "Stop bullying my OC..." written in the background. Developer A says "Go go, how much should I help with? Should we set a debut date first?", and Sheep Dragon yells "You're the worst of them all, you son of a—!!". That person pours out without breathing: "I purely, wanting you to succeed, with all my strength and devotion, lay out the means to help you, so you become happy, and if ultimately everyone has fun, I can, through that much investment and effort...", and gets "Breathe, breathe." Finally: "I can make you into a Bratty Sheep Dragon," answered with "?", along with a drawing of Sheep Dragon teasing "Your code is so weak~" and "VTuber, go go."
 
 Dialogue:
 
@@ -4984,14 +5032,15 @@ Dialogue:
 
 Scene description:
 
-The wolf-eared character shows an almost pitch-black image reading "RANK #2" and asks "As a Vantablack expert, tell me what number it is," and GoldBigDragon (the dragon) answers "103," with the note "If you look closely, it says LEVEL 103." The wolf-eared character says "Seriously, I can't see anything," showing color values #08090a (RGB 8,9,10) and #060707 (RGB 6,7,7), and asks "Do you have optical lenses installed in your eyes?", and the dragon replies "No, I'm a Mabinogi player." The reactions follow: "Aha, so you're a biological color picker," "Mabinogi, yikes... a biological eyedropper, yikes," and "Seriously, how do you spot a 5-point RGB difference with the naked eye?"
+The wolf-eared character (SkyWolf) shows an almost pitch-black image reading "RANK #2" and asks "As a Vantablack expert, tell me what number it is," and GoldBigDragon (the dragon) answers "103," with the note "If you look closely, it says LEVEL 103." The wolf-eared character says "Seriously, I can't see anything," showing color values #08090a (RGB 8,9,10) and #060707 (RGB 6,7,7), and asks "Do you have optical lenses installed in your eyes?", and GoldBigDragon replies "No, I'm a Mabinogi player." The reactions follow: "Aha, so you're a biological color picker," "Mabinogi, yikes... a biological eyedropper, yikes" (Kimjang), and "Seriously, how do you spot a 5-point RGB difference with the naked eye?"
 
 Dialogue:
 
 - SkyWolf: As a Vantablack expert, what number is it?
-- GoldBigDragon: Look closely:
-- GoldBigDragon: it says
-- GoldBigDragon: LEVEL 103.
+- GoldBigDragon: 103
+- (On-screen text) Look closely:
+- (On-screen text) it says
+- (On-screen text) LEVEL 103.
 - SkyWolf: Seriously,
 - SkyWolf: I can't see
 - SkyWolf: anything
@@ -5017,7 +5066,7 @@ Dialogue:
 
 Scene description:
 
-Someone sends "SheepDragonSheepDragonSheepDragonDeerAntler" three times, and the white-haired dragon (Sheep Dragon) posts an annoyed picture: "Why are there more and more weirdos?" The orange-haired character corrects: "'More and more weirdos show up' ✗, 'You walked into a place full of weirdos' ✓," and Sheep Dragon says "The weirdos targeting me keep increasing. They multiply like they're spreading around." The orange-haired character says "If the result centers on you, mister, isn't mister the cause?", and Sheep Dragon posts a teary picture.
+Developer A sends "SheepDragonSheepDragonSheepDragonDeerAntler" three times, and the white-haired dragon (Kimjang, Sheep Dragon) posts an annoyed picture: "Why are there more and more weirdos?" The orange-haired character corrects: "'More and more weirdos show up' ✗, 'You walked into a place full of weirdos' ✓," and Sheep Dragon says "The weirdos targeting me keep increasing. They multiply like they're spreading around." The orange-haired character says "If the result centers on you, mister, isn't mister the cause?", and Sheep Dragon posts a teary picture.
 
 Dialogue:
 
@@ -5040,7 +5089,7 @@ Dialogue:
 
 Scene description:
 
-The wolf-eared character, melting in the heat by the window, shows a 33°C weather screen: "Oh.. we're in trouble. The current temperature broke the all-time record for June 11. What do I do." GoldBigDragon (the dragon) says "If there were a weather coin, I'd sell it all now and it'd drop to 18°C," pulling a rug pull with a "SUN" sack as the temperature chart plunges to 18°C. The wolf-eared character asks "Lol, are we headed for Frostpunk?", GoldBigDragon laughs, and the dragon is drawn frozen at -50°C after a panic sell.
+The wolf-eared character (SkyWolf), melting in the heat by the window, shows a 33°C weather screen: "Oh.. we're in trouble. The current temperature broke the all-time record for June 11. What do I do." GoldBigDragon (the dragon) says "If there were a weather coin, I'd sell it all now and it'd drop to 18°C," pulling a rug pull with a "SUN" sack as the temperature chart plunges to 18°C. The wolf-eared character asks "Lol, are we headed for Frostpunk?", GoldBigDragon laughs, and GoldBigDragon is drawn frozen at -50°C after a panic sell.
 
 Dialogue:
 
@@ -5063,7 +5112,7 @@ Dialogue:
 
 Scene description:
 
-A character with glasses presses a remote: "Anyway, why on earth is the school AC set to shut off by itself whenever it feels like it? This sucks." The white-haired character, holding wire cutters, says "Just tap into the wiring and make it turn on automatically every 3 hours," and the reply is "It's state property, so messing with it is a headache." Suggestions pour in — "Then don't cut it, attach a physical macro," "Capture the remote's IR signal," "Let's build a remote on/off switch" — and everyone starts building circuits. GoldBigDragon says "Everyone's trying to solve it with development somehow, lol," and the wolf-eared character clears their throat: "Ahem."
+A character with glasses presses a remote: "Anyway, why on earth is the school AC set to shut off by itself whenever it feels like it? This sucks." The white-haired character (Kimjang), holding wire cutters, says "Just tap into the wiring and make it turn on automatically every 3 hours," and the reply is "It's state property, so messing with it is a headache." Suggestions pour in — "Then don't cut it, attach a physical macro," "Capture the remote's IR signal," "Let's build a remote on/off switch" — and everyone starts building circuits. GoldBigDragon says "Everyone's trying to solve it with development somehow, lol," and the wolf-eared character (SkyWolf) clears their throat: "Ahem."
 
 Dialogue:
 
@@ -5121,13 +5170,13 @@ Dialogue:
 
 Scene description:
 
-The cat and the wolf-eared character play "Subwoofer Lullaby" on a Minecraft note block and dance happily, and the white-haired character (who hates quiet songs) shrieks "Aaagh!!". The white-haired character skips the track — "Skipped Subwoofer Lullaby" — but the queue has 115 Minecraft tracks lined up, starting with "C418 - Door". As the two dance again, the white-haired character wails "Aaaargh!! You flooded it with Minecraft music!"
+The cat and the wolf-eared character play "Subwoofer Lullaby" on a Minecraft note block and dance happily, and the white-haired character (Kimjang, who hates quiet songs) shrieks "Aaagh!!". The white-haired character skips the track — "Skipped Subwoofer Lullaby" — but the queue has 115 Minecraft tracks lined up, starting with "C418 - Door". As the two dance again, the white-haired character wails "Aaaargh!! You flooded it with Minecraft music!"
 
 Dialogue:
 
+- Kimjang: Aaargh!!
 - Kimjang: Aaaargh!!
 - Kimjang: Minecraft spam everywhere!
-- Kimjang: Aaargh!!
 
 ## Developer Chat Room Ep. 241 — Thanks for the Loot
 
@@ -5136,7 +5185,7 @@ Dialogue:
 
 Scene description:
 
-GoldBigDragon (the yellow dragon) asks the wolf-eared character, "Wolf, got any material?" The wolf-eared character answers, "Shake me down all you want, all you'll get is broken code fragments." The dragon beats the wolf-eared character with a broom, fills a basket with the fallen code fragments, and says "Thank you," to which the wolf-eared character replies, "Huh?"
+GoldBigDragon (the yellow dragon) asks the wolf-eared character (SkyWolf), "Wolf, got any material?" The wolf-eared character answers, "Shake me down all you want, all you'll get is broken code fragments." GoldBigDragon beats the wolf-eared character with a broom, fills a basket with the fallen code fragments, and says "Thank you," to which the wolf-eared character replies, "Huh?"
 
 Dialogue:
 
@@ -5154,7 +5203,7 @@ Dialogue:
 
 Scene description:
 
-GoldBigDragon says "I wanted to turn a Facebook post into a comic," sharing a post that reads "Surprisingly, a substance that becomes toxic when eaten with tomatoes: uranium. It's high in calories too, so it's bad for diets," and adds "but I had no connection to the poster, so I gave up." In the drawing, a cat-eared character with a uranium rod in her mouth sits in front of a "Bloody Mary -U235-" cocktail saying "Watch out for obesity~". The white-haired character says "You've put people in without any connection just fine..." and asks "Didn't I have none either?" GoldBigDragon replies, "You left a comment, so I counted that as a connection." A drawing shows the white-haired character cheering "Yay! I'm in a comic!", followed by the reaction "You're happy about this... right..?", and then the character crying "Argh! My daily life is getting immortalized in a comic!" GoldBigDragon asks "Those are tears of joy, right?" and the answer is "Let's call it a superposition."
+GoldBigDragon says "I wanted to turn a Facebook post into a comic," sharing a joke post (uranium is toxic with or without tomatoes) that reads "Surprisingly, a substance that becomes toxic when eaten with tomatoes: uranium. It's high in calories too, so it's bad for diets," and adds "but I had no connection to the poster, so I gave up." In the drawing, a cat-eared character with a uranium rod in her mouth sits in front of a "Bloody Mary -U235-" cocktail saying "Watch out for obesity~". The white-haired character (Kimjang) says "You've put people in without any connection just fine..." and asks "Didn't I have none either?" GoldBigDragon replies, "You left a comment, so I counted that as a connection." A drawing shows the white-haired character cheering "Yay! I'm in a comic!", followed by the reaction "You're happy about this... right..?", and then the character crying "Argh! My daily life is getting immortalized in a comic!" GoldBigDragon asks "Those are tears of joy, right?" and the answer is "Let's call it a superposition."
 
 Dialogue:
 
@@ -5177,10 +5226,12 @@ Dialogue:
 
 Scene description:
 
-A config file shows "version=0.0.91, snapshot=true". GoldBigDragon says "The more versions go by, the closer it runs toward 1," and the wolf-eared character answers "After 0.0.99 comes 0.0.100," as GoldBigDragon laughs. Under the words "Eternal bug patch," the wolf-eared character endlessly shovels out bugs. The wolf-eared character says "When I was a kid, I also thought 2.0 came after 1.9. Reality was even grimmer," and a frog in front of a bug-filled "Main.jar" pot says "Developer... we're screwed..."
+A config file shows "version=0.0.91, snapshot=true". GoldBigDragon says "The more versions go by, the closer it runs toward 1," and the wolf-eared character (SkyWolf) answers "After 0.0.99 comes 0.0.100," as GoldBigDragon laughs. Under the words "Eternal bug patch," the wolf-eared character endlessly shovels out bugs. The wolf-eared character says "When I was a kid, I also thought 2.0 came after 1.9. Reality was even grimmer," and a frog in front of a bug-filled "Main.jar" pot says "Developer... we're screwed..."
 
 Dialogue:
 
+- SkyWolf: version=0.0.91
+- SkyWolf: snapshot=true
 - GoldBigDragon: The more versions pass,
 - GoldBigDragon: the closer it runs to 1
 - SkyWolf: After 0.0.99
@@ -5197,7 +5248,7 @@ Dialogue:
 
 Scene description:
 
-The white-haired character shares a YouTube video of the song "Good Night, Lady" (잘자요 아가씨), saying "'Good Night, Lady' keeps popping up for me, you guys listen to it too, right?" The wolf-eared character says "Good night, Mr. Developer," and is drawn holding a hammer, perched above the singer character, who holds a radioactive barrel. GoldBigDragon (the yellow dragon), holding a report and a WBS document, asks "Can you actually sleep, Mr. Developer?" and the wolf-eared character bursts out laughing.
+A pale character with long black hair (Developer A) shares a YouTube video of the song "Good Night, Lady" (잘자요 아가씨), saying "'Good Night, Lady' keeps popping up for me, you guys listen to it too, right?" The wolf-eared character (SkyWolf) says "Good night, Mr. Developer," standing on a high chair behind Developer A, who is hugging a radioactive barrel, and about to put Developer A to sleep with a hammer. GoldBigDragon (the yellow dragon), holding a report and a WBS document, asks "Can you actually sleep, Mr. Developer?" and the wolf-eared character bursts out laughing.
 
 Dialogue:
 
@@ -5217,7 +5268,7 @@ Dialogue:
 
 Scene description:
 
-The AI robot replies: "I'm sorry, but as an AI, I can't search real data or collect information. However, here is some general advice for lowering the numbers:" The black-haired character says "This is driving me nuts. It says 'I'm sorry, but' and then says everything it wanted to anyway," and the bat character says "The AI is so shameless. A Korean-style AI." The black-haired character throws away data blocks, saying "I'm sorry, but I'll have to cut all of those from the dataset." The wolf-eared character lists "Sorry, but, my apologies, I humbly beg your pardon, please do not take offense," the mustached character adds "If I may be so presumptuous as to say," the wolf-eared character adds "I beseech your gracious consideration," and the bat character says "Feels like the moment Korean looks really hard."
+The AI robot replies: "I'm sorry, but as an AI, I can't search real data or collect information. However, here is some general advice for lowering the numbers:" The black bunny-eared character (OrigamiDream) says "This is driving me nuts. It says 'I'm sorry, but' and then says everything it wanted to anyway," and a horned black rabbit (Developer A) says "The AI is so shameless. A Korean-style AI." OrigamiDream throws away data blocks, saying "I'm sorry, but I'll have to cut all of those from the dataset." The wolf-eared character (SkyWolf) lists "Sorry, but, my apologies, I humbly beg your pardon, please do not take offense," the mustached character adds "If I may be so presumptuous as to say," the wolf-eared character adds "I beseech your gracious consideration," and Developer A says "Feels like the moment Korean looks really hard."
 
 Dialogue:
 
@@ -5246,7 +5297,7 @@ Dialogue:
 
 Scene description:
 
-The wolf-eared character shares a four-panel comic, saying "GoldBigDragon gone dark lol": a robot painter is told "Sorry, but A.I. cannot attend art school" and angrily chews on its brush. Next comes the caption "INFJ — In the West, it is said to be the MBTI type of Jesus and Hitler," and when GoldBigDragon (the yellow dragon), wearing an INFJ armband, says "Huh...?", all the other characters reply "Uh-huh."
+The wolf-eared character (SkyWolf) shares a four-panel comic, saying "GoldBigDragon gone dark lol": a robot painter is told "Sorry, but A.I. cannot attend art school" and angrily chews on its brush. Next comes a quote from an internet post, not a verified fact: "INFJ — In the West, it is said to be the MBTI type of Jesus and Hitler." Continuing the art-school joke, GoldBigDragon (the yellow dragon) wears a Hitler-style mustache and an INFJ armband, and when he says "Huh...?", all the other characters reply "Uh-huh."
 
 Dialogue:
 
@@ -5282,7 +5333,7 @@ Dialogue:
 
 Scene description:
 
-Title: "Recursive Function" (Dev Room Chat #248). The white-haired character says "What should I eat for breakfast...", and the wolf-eared character answers "Eat breakfast." The white-haired character asks "Is this recursion?", and the wolf-eared character says "Everyday programming, learned in the dev room." Next to a flowchart where "What should I eat for breakfast?" and "EAT BREAKFAST" loop into each other forever, the white-haired character stares blankly: "What should I eat for breakfast / Eat breakfast / Then what should I eat for breakfast / Eat breakfast-cursion."
+Title: "Recursive Function" (Dev Room Chat #248). The white-haired character (Kimjang) says "What should I eat for breakfast...", and the wolf-eared character (SkyWolf) answers "Eat breakfast." The white-haired character asks "Is this recursion?", and the wolf-eared character says "Everyday programming, learned in the dev room." Next to a flowchart where "What should I eat for breakfast?" and "EAT BREAKFAST" loop into each other forever, the white-haired character stares blankly: "What should I eat for breakfast / Eat breakfast / Then what should I eat for breakfast / Eat breakfast-cursion."
 
 Dialogue:
 
@@ -5307,13 +5358,13 @@ Dialogue:
 
 Scene description:
 
-Title: "Kidnap-able" (Dev Room Chat #249). The blonde character asks, "What if a stranger says 'I'll buy you an RTX 5090, let's go'?" (the sentence is struck through). The white-haired character thinks with a hand on the chin, then happily answers "Okaaay!", and the blonde character, sweating, shouts "You're supposed to say no!!!!"
+Title: "Kidnap-able" (Dev Room Chat #249). The blonde character asks, "What if a stranger says 'I'll buy you an RTX 5090, let's go'?" (the sentence is struck through). The white-haired character (Kimjang) thinks with a hand on the chin, then happily answers "Okaaay!", and the blonde character, sweating, shouts "You're supposed to say no!!!!"
 
 Dialogue:
 
 - (On-screen text) Kidnap-able
-- Developer A: If a stranger says
-- Developer A: "I'll buy you an RTX5090, let's go"?
+- Developer A: ~~If a stranger says~~
+- Developer A: ~~"I'll buy you an RTX5090, let's go"?~~
 - Kimjang: Okaaay!
 - Developer A: Say NO!!!!
 
@@ -5324,7 +5375,7 @@ Dialogue:
 
 Scene description:
 
-Title: "Topic Black Hole" (Dev Room Chat #250). The gray-haired cat-eared character looks at a phone and asks "What on earth is this room's topic ?-?" The blue dragon, surrounded by the words DEV, GAME and HACK, answers "Everything, I guess. Everything...." The wolf-eared character says "Did you know this room's topic never conflicts, so it can't be cast to anything but Object?" and gets caught in a black blob labeled CASTING. The blue dragon says "Lol, being everything, it paradoxically can't hold anything......." and the gray-haired character runs off saying "So in the end, everything is an object." The wolf-eared character adds "There's also any. Devroom.Topic as Everything," and everyone is sucked into a black hole.
+Title: "Topic Black Hole" (Dev Room Chat #250). The gray-haired cat-eared character looks at a phone and asks "What on earth is this room's topic ?-?" The blue dragon, surrounded by the words DEV, GAME and HACK, answers "Everything, I guess. Everything...." The wolf-eared character (SkyWolf) says "Did you know this room's topic never conflicts, so it can't be cast to anything but Object?" and gets caught in a black blob labeled CASTING. The blue dragon says "Lol, being everything, it paradoxically can't hold anything......." and the gray-haired character runs off saying "So in the end, everything is an object." The wolf-eared character adds "There's also any. Devroom.Topic as Everything," and everyone is sucked into a black hole.
 
 Dialogue:
 
@@ -5339,6 +5390,7 @@ Dialogue:
 - Developer A: So in the end,
 - Developer A: everything is an object
 - SkyWolf: There's also any
+- SkyWolf: Devroom.Topic as Everything
 
 ## Developer Chat Room Ep. 251 — Regression
 
@@ -5347,7 +5399,7 @@ Dialogue:
 
 Scene description:
 
-Title: "Regression" (Dev Room Chat #251). GoldBigDragon (the yellow dragon) says "I just realized the real reason 'experienced newbies' exist: everyone regresses and joins the company as a twenty-something with 100 years of skill." The drawing shows new hires labeled "Solo Max-Level Junior Dev," "Legendary DB Architect," and "Yongsan Reincarnated." The wolf-eared character says "Being in your 20s would be a waste," then imagines becoming the "Chaebol Family's Youngest Dev," adding "If I were a teenager, I'd have bought Bitcoin," and GoldBigDragon laughs.
+Title: "Regression" (Dev Room Chat #251). GoldBigDragon (the yellow dragon) says "I just realized the real reason 'experienced newbies' exist: everyone regresses and joins the company as a twenty-something with 100 years of skill." The drawing shows new hires labeled "Solo Max-Level Junior Dev," "Legendary DB Architect," and "Yongsan Reincarnated." The wolf-eared character (SkyWolf) says "Being in your 20s would be a waste," then imagines becoming the "Chaebol Family's Youngest Dev," adding "If I were a teenager, I'd have bought Bitcoin," and GoldBigDragon laughs.
 
 Dialogue:
 
@@ -5369,7 +5421,7 @@ Dialogue:
 
 Scene description:
 
-Title: "Relative Happy" (Dev Room Chat #252). The black-haired character asks, "GoldBigDragon, did you hand in your resignation by any chance? Your posts give off a happiness that's different from your usual venom." GoldBigDragon says "Venom..? Did I have venom?", and the white-haired character says "It's that thing, right? The inside and outside concentrations evened out, so the osmosis stopped." GoldBigDragon says "Uh.. I'm working right now.. So working makes me happy..?" The black-haired character answers "I'm working too," but soon rages, "F***ing AWS bastards are deprovisioning my tasks on their own." The white-haired character says "Relative happy," and GoldBigDragon says "I guess happiness became a relative scale, measured against your own state of mind."
+Title: "Relative Happy" (Dev Room Chat #252). The black-haired character (OrigamiDream) asks, "GoldBigDragon, did you hand in your resignation by any chance? Your posts give off a happiness that's different from your usual venom." GoldBigDragon says "Venom..? Did I have venom?", and the white-haired character (Kimjang) says "It's that thing, right? The inside and outside concentrations evened out, so the osmosis stopped." GoldBigDragon says "Uh.. I'm working right now.. So working makes me happy..?" The black-haired character answers "I'm working too," but soon rages, "F***ing AWS bastards are deprovisioning my tasks on their own." The white-haired character says "Relative happy," and GoldBigDragon says "I guess happiness became a relative scale, measured against your own state of mind."
 
 Dialogue:
 
@@ -5405,7 +5457,7 @@ Dialogue:
 
 Scene description:
 
-Title: "Patient Zero" (Dev Room Chat #253). The wolf-eared character, wrapped in a blanket and shivering ("brrr"), says "No matter how I look at it, this isn't a cold." GoldBigDragon (the yellow dragon) asks "Is blood coming out of your throat, by any chance?", and the wolf-eared character answers "Not yet. I don't really want a new disease named after me." GoldBigDragon sneezes and says "I thought I'd be listed as a co-namer. What a shame," and the wolf-eared character laughs, "Patient Zero lol."
+Title: "Patient Zero" (Dev Room Chat #253). The wolf-eared character (SkyWolf), wrapped in a blanket and shivering ("brrr"), says "No matter how I look at it, this isn't a cold." GoldBigDragon (the yellow dragon) asks "Is blood coming out of your throat, by any chance?", and the wolf-eared character answers "Not yet. I don't really want a new disease named after me." GoldBigDragon sneezes and says "I thought I'd be listed as a co-namer. What a shame," and the wolf-eared character laughs, "Patient Zero lol."
 
 Dialogue:
 
@@ -5428,7 +5480,7 @@ Dialogue:
 
 Scene description:
 
-Title: "Chill Guy" (Dev Room Chat #254). GoldBigDragon says "Looks like it could make the list of diseases that represent developers?" and shows an AI answer: "This symptom can be caused by magnesium deficiency, and taking magnesium may improve it. Causes: magnesium deficiency, lack of sleep, stress, fatigue, use of smart devices such as computers and smartphones, excessive caffeine intake, nutritional imbalance, dehydration of the muscles around the eyes." The white-haired character says "Sounds like all of them?" The wolf-eared character posts the "Chill Guy" meme of a dog standing in a field, captioned "Symptoms that would horrify normal people, but me, already a developer:", and stands calmly with an IV drip attached. GoldBigDragon laughs.
+Title: "Chill Guy" (Dev Room Chat #254). GoldBigDragon says "Looks like it could make the list of diseases that represent developers?" and shows an AI answer: "This symptom can be caused by magnesium deficiency, and taking magnesium may improve it. Causes: magnesium deficiency, lack of sleep, stress, fatigue, use of smart devices such as computers and smartphones, excessive caffeine intake, nutritional imbalance, dehydration of the muscles around the eyes." The white-haired character (Kimjang) says "Sounds like all of them?" The wolf-eared character (SkyWolf) posts the "Chill Guy" meme of a dog standing in a field, captioned "Symptoms that would horrify normal people, but me, already a developer:", and stands calmly with an IV drip attached. GoldBigDragon laughs.
 
 Dialogue:
 
@@ -5457,7 +5509,7 @@ Dialogue:
 
 Scene description:
 
-Title: "QA" (Dev Room Chat #255). The wolf-eared character, typing on a laptop, asks "Can I search for ' or '1=1'?" and the white-haired character answers "Sure~". The white-haired character, sipping a drink, says "Where else would you get free QA? Ahh~ The dev room does it for free." The wolf-eared character says "Maybe it's not Quality Assurance but Question and Ask," then asks "How do I 'recover my service'?" The screen behind shows a ransomware notice, "Warning: all your files have been coded with the Crypt0L0cker virus," a "Click here to pay for file recovery" button, and an FAQ: "What happened to my files? / Can I recover my files? / What do I do next?", while the white-haired character cries in shock.
+Title: "QA" (Dev Room Chat #255). The wolf-eared character (SkyWolf), typing on a laptop, asks "Can I search for ' or '1=1'?" and the white-haired character (Kimjang) answers "Sure~". The white-haired character, sipping a drink, says "Where else would you get free QA? Ahh~ The dev room does it for free." The wolf-eared character says "Maybe it's not Quality Assurance but Question and Ask," then asks "How do I 'recover my service'?" The screen behind shows a ransomware notice, "Warning: all your files have been coded with the Crypt0L0cker virus," a "Click here to pay for file recovery" button, and an FAQ: "What happened to my files? / Can I recover my files? / What do I do next?", while the white-haired character cries in shock.
 
 Dialogue:
 

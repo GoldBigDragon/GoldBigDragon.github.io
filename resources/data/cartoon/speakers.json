@@ -7,6 +7,7 @@
   "Ruu": {"kind": "speech", "name": {"kr": "루우", "en": "Ruu", "jp": "ルウ", "cn": "露乌", "ru": "Руу"}},
   "LulicaOmega": {"kind": "speech", "name": {"kr": "Lulica Ω", "en": "Lulica Ω", "jp": "Lulica Ω", "cn": "Lulica Ω", "ru": "Lulica Ω"}},
   "ChatGPT": {"kind": "speech", "name": {"kr": "ChatGPT", "en": "ChatGPT", "jp": "ChatGPT", "cn": "ChatGPT", "ru": "ChatGPT"}},
+  "Claude": {"kind": "speech", "name": {"kr": "Claude", "en": "Claude", "jp": "Claude", "cn": "Claude", "ru": "Claude"}},
   "DeveloperA": {"kind": "speech", "name": {"kr": "개발자A", "en": "Developer A", "jp": "開発者A", "cn": "开发者A", "ru": "Разработчик A"}},
   "DeveloperB": {"kind": "speech", "name": {"kr": "개발자B", "en": "Developer B", "jp": "開発者B", "cn": "开发者B", "ru": "Разработчик B"}},
   "DeveloperC": {"kind": "speech", "name": {"kr": "개발자C", "en": "Developer C", "jp": "開発者C", "cn": "开发者C", "ru": "Разработчик C"}},

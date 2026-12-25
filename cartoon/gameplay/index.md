@@ -4,7 +4,7 @@
 - Episodes: 27 (2022-03-15 to 2024-10-06)
 - Translation status: kr 번역 완료, en Translated, jp 翻訳完了, cn 翻译完成, ru Перевод завершён
 - Translation note: The original is Korean (kr). The en, jp, cn and ru versions were translated with AI, so some meaning may not come across fully.
-- Dialogue format: Each line starts with its speaker. (On-screen text), (Narration) and (Sound effect) mark lines nobody speaks. Developer A, B... and Person A, B... are characters without a fixed name, lettered in order of appearance within one episode.
+- Dialogue format: Each line starts with its speaker. (On-screen text), (Narration) and (Sound effect) mark lines nobody speaks. Developer A, B... and Person A, B... are characters without a fixed name, lettered in order of appearance within one episode. ~~Text~~ is struck through in the drawing: the author crossed it out, usually as a joke or a dropped item, so do not read it as a statement of fact.
 - Web: https://goldbigdragon.github.io/cartoon.html?series=gameplay
 - Cover: https://goldbigdragon.github.io/resources/img/cartoon/gameplay/kr/cover.png
 - Whole series in one file, one language: [한국어](./kr/all.md) · [English](./en/all.md) · [日本語](./jp/all.md) · [中文](./cn/all.md) · [Русский](./ru/all.md)

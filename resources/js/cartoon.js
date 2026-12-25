@@ -67,6 +67,21 @@
     return speakers;
   }
 
+  /** 원본 그림에서 취소선이 그어진 글자(~~글자~~)를 <s>로 바꾼 노드 목록. */
+  function strike(t) {
+    const p = t.split(/(~+)/);
+    const out = [];
+    for (let i = 0; i < p.length; i++) {
+      if (p[i] === "~~" && p[i + 2] === "~~") {
+        const s = document.createElement("s");
+        s.textContent = p[i + 1];
+        out.push(s);
+        i += 2;
+      } else out.push(p[i]);
+    }
+    return out;
+  }
+
   /** 음성으로 읽을 대사. 화면 글자·효과음은 빼고, 화자가 바뀔 때만 이름을 붙이며 두 번째부터는 줄인 이름을 쓴다. */
   function spokenLines(lines, names, lang) {
     const seen = new Set();
@@ -99,7 +114,7 @@
     const parts = texts.flatMap((t) => t.match(/[^.!?。！？]+[.!?。！？]*["”」』»]?\s*/g) || [t]);
     const id = speech = {};
     parts.forEach((t, k) => {
-      const u = new SpeechSynthesisUtterance(t.trim());
+      const u = new SpeechSynthesisUtterance(t.replace(/~~/g, "").trim());
       u.lang = code;
       if (voice) u.voice = voice;
       if (k === parts.length - 1) u.onend = u.onerror = () => { if (speech === id) stopSpeech(); };
@@ -134,7 +149,7 @@
           who.textContent = s.kind === "speech" ? `${s.name[lang]}:` : `(${s.name[lang]})`;
           li.append(who, " ");
         }
-        li.append(x[lang]);
+        li.append(...strike(x[lang]));
         ol.appendChild(li);
       });
       body.appendChild(ol);

@@ -7033,11 +7033,11 @@ const CARTOON_LIST = [
 			},
 			{
 				"title":{
-					"en": "What I'm Good At",
-					"kr": "잘 하는거",
-					"jp": "得意なこと",
-					"cn": "擅长的事",
-					"ru": "В чём я хорош"
+					"en": "Thankyou for your service · What I'm Good At",
+					"kr": "Thankyou for your service · 잘 하는거",
+					"jp": "Thankyou for your service · 得意なこと",
+					"cn": "Thankyou for your service · 擅长的事",
+					"ru": "Thankyou for your service · В чём я хорош"
 				},
 				"background-color": "rgb(255, 255, 255)",
 				"img": "일상 155-01.png",

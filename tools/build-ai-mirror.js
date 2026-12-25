@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * 포트폴리오·음악·프로그램·서비스 데이터로 .md 미러, llms-full.txt, 페이지별 AI용 head·noscript 블록,
+ * 포트폴리오·음악·프로그램·서비스 데이터로 .md 미러, llms-full.txt, ai/llms-core.txt, ai/music 곡별 .md, 페이지별 AI용 head·noscript 블록,
  * sitemap.xml AI 구간, llms.txt 개수 줄을 생성한다. 만화 미러를 먼저 만든 뒤 실행한다.
  * 사용법: 저장소 루트에서 `node tools/build-cartoon-md.js && node tools/build-ai-mirror.js`
  */
@@ -15,6 +15,8 @@ const SITE = "https://goldbigdragon.github.io";
 const AUTHOR = "TaeRyong Kim (김태룡, GoldBigDragon)";
 const EMAIL = "goldbigdragon@gmail.com";
 const SAME_AS = ["https://github.com/GoldBigDragon", "https://www.youtube.com/@GoldBigDragon", "https://cafe.naver.com/goldbigdragon"];
+/** 사이트 언어 키에 대응하는 BCP 47 태그 */
+const BCP = { kr: "ko", en: "en", jp: "ja", cn: "zh", ru: "ru" };
 const LANGS = [["kr", "한국어"], ["en", "English"], ["jp", "日本語"], ["cn", "中文"], ["ru", "Русский"]];
 
 /** 데이터 JS 파일에서 const 배열 하나를 꺼낸다. */
@@ -25,9 +27,18 @@ function load(file, name) {
 }
 
 const read = (f) => fs.readFileSync(path.join(ROOT, f), "utf8");
-const write = (f, s) => fs.writeFileSync(path.join(ROOT, f), s);
+/** 이번 실행에서 내용이 달라진 파일. 갱신 날짜를 실제 변경이 있을 때만 바꾸는 데 쓴다. */
+const changed = new Set();
+/** 내용이 같으면 쓰지 않고, 다르면 changed에 기록한다. */
+function write(f, s) {
+  const p = path.join(ROOT, f);
+  if (fs.existsSync(p) && fs.readFileSync(p, "utf8") === s) return;
+  changed.add(f);
+  fs.writeFileSync(p, s);
+}
+const TODAY = new Date().toISOString().slice(0, 10);
 const pick = (o, l) => (o == null ? "" : typeof o === "string" ? o : o[l] || o.en || "");
-const abs = (u) => (!u ? "" : /^https?:/.test(u) ? u : SITE + encodeURI(u));
+const abs = (u) => (!u ? "" : /^https?:/.test(u) ? u : SITE + encodeURI(u).replace(/\(/g, "%28").replace(/\)/g, "%29"));
 const ENT = { amp: "&", lt: "<", gt: ">", quot: '"', "#39": "'", nbsp: " " };
 
 /** 데이터 속 HTML 조각을 줄 단위 평문으로 바꾼다. */
@@ -58,6 +69,19 @@ function both(o) {
   return kr && kr !== en ? (en ? `${en} (${kr})` : kr) : en;
 }
 const esc = (s) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+/** 미러용 Markdown(제목·목록·표·문단)을 noscript에 넣을 HTML로 바꾼다. */
+function mdHtml(md) {
+  const inline = (s) => esc(s).replace(/https?:\/\/[^\s,|]+/g, (u) => `<a href="${u}">${u}</a>`);
+  const cells = (s, tag) => `<tr>${s.slice(1, -1).split("|").map((c) => `<${tag}>${inline(c.trim())}</${tag}>`).join("")}</tr>`;
+  return md.trim().split(/\n{2,}/).map((b) => {
+    const h = b.match(/^(#{1,6}) (.+)$/);
+    if (h) return `<h${h[1].length}>${inline(h[2])}</h${h[1].length}>`;
+    const rows = b.split("\n");
+    if (rows[0].startsWith("- ")) return `<ul>${rows.map((s) => `<li>${inline(s.slice(2))}</li>`).join("")}</ul>`;
+    if (rows[0].startsWith("|")) return `<table>${cells(rows[0], "th")}${rows.slice(2).map((s) => cells(s, "td")).join("")}</table>`;
+    return `<p>${inline(rows.join(" "))}</p>`;
+  });
+}
 const mmss = (s) => `${Math.floor(s / 60)}:${String(s % 60).padStart(2, "0")}`;
 
 const career = load("index/career.js", "DATA_CAREER");
@@ -72,7 +96,7 @@ const cartoons = load("cartoon/cartoon_list.js", "CARTOON_LIST");
 const tracks = playlists.reduce((n, p) => n + p.music.length, 0);
 const svcPath = (s) => s.url.split("?")[0];
 
-const NOTE = "This page is rendered by JavaScript. Plain-text versions: /llms.txt (site guide), /llms-full.txt (all content in one file)";
+const NOTE = "This page is rendered by JavaScript. Plain-text versions: /llms.txt (site guide), /ai/index.json (search indexes), /ai/llms-core.txt (site text without comics and lyrics)";
 
 function portfolioMd() {
   const o = [
@@ -116,33 +140,51 @@ function portfolioMd() {
   return o.join("\n") + "\n";
 }
 
-function musicMd() {
+/** 곡 하나의 정보와 가사. 색인이 곡별 파일을 가리키도록 목록과 같은 형식을 쓴다. */
+function trackMd(m, lyrics) {
+  const o = [
+    `- Composed: ${m["composed-at"]} with ${m["composed-with"]}`,
+    `- Length: ${mmss(m.duration)}`
+  ];
+  const meta = [["Key", m.key], ["Tempo", m.tempo && `${m.tempo} BPM`], ["Meter", m.meter], ["Instrumentation", m.instrumentation]]
+    .filter((x) => x[1]).map((x) => `${x[0]} ${x[1]}`);
+  if (meta.length) o.push(`- Music: ${meta.join(", ")}`);
+  if (m.tag && m.tag.length) o.push(`- Tags: ${m.tag.join(", ")}`);
+  o.push(`- Files: ${[["mp3", m.mp3], ["wav", m.wav], ["midi", m.midi], ["stem", m.stem]].filter((x) => x[1]).map((x) => `[${x[0]}](${abs(x[1])})`).join(" · ")}`);
+  if (lyrics && m.lyrics) {
+    const groups = new Map();
+    LANGS.forEach(([l, name]) => {
+      const t = text(m.lyrics[l], true);
+      if (t) groups.set(t, [...(groups.get(t) || []), name]);
+    });
+    groups.forEach((names, t) => {
+      const label = names.length === LANGS.length ? "the same in all five languages" : names.join(", ");
+      o.push("", `Lyrics (${label}):`, "", t.split("\n").map((s) => (s ? `> ${s}` : ">")).join("\n"));
+    });
+  }
+  return o;
+}
+
+/** 곡별 .md를 ai/music/{플레이리스트}-{곡}.md로 쓴다. 번호는 색인 id와 같다. */
+function writeTracks() {
+  fs.mkdirSync(path.join(ROOT, "ai/music"), { recursive: true });
+  playlists.forEach((p, i) => p.music.forEach((m, j) => write(`ai/music/${i + 1}-${j + 1}.md`,
+    [`# ${both(m.title)}`, "", `- Playlist: ${both(p.title)}`, ...trackMd(m, true), "", `All tracks: ${SITE}/music.md`].join("\n") + "\n")));
+}
+
+function musicMd(lyrics = true) {
   const o = [
     "# Music — GoldBigDragon",
     "",
     `${tracks} AI-composed tracks in ${playlists.length} playlists. Web player: ${SITE}/music.html`,
-    "Audio files can be downloaded from the mp3/wav URLs below. Lyrics are given in five languages where the track has them.",
+    `Audio files can be downloaded from the mp3/wav URLs below. ${lyrics ? "Lyrics are given in five languages where the track has them." : `Lyrics: ${SITE}/music.md`}`,
     ""
   ];
   playlists.forEach((p) => {
     o.push(`## ${both(p.title)}`, "", one(pick(p.description, "en")), one(pick(p.description, "kr")), "",
       `- Tracks: ${p.music.length}`, `- Tags: ${(p.tag || []).join(", ")}`, `- Cover: ${abs(p.image)}`, "");
     p.music.forEach((m, i) => {
-      o.push(`### ${i + 1}. ${both(m.title)}`, "",
-        `- Composed: ${m["composed-at"]} with ${m["composed-with"]}`,
-        `- Length: ${mmss(m.duration)}`);
-      const meta = [["Key", m.key], ["Tempo", m.tempo && `${m.tempo} BPM`], ["Meter", m.meter], ["Instrumentation", m.instrumentation]]
-        .filter((x) => x[1]).map((x) => `${x[0]} ${x[1]}`);
-      if (meta.length) o.push(`- Music: ${meta.join(", ")}`);
-      if (m.tag && m.tag.length) o.push(`- Tags: ${m.tag.join(", ")}`);
-      o.push(`- Files: ${[["mp3", m.mp3], ["wav", m.wav], ["midi", m.midi], ["stem", m.stem]].filter((x) => x[1]).map((x) => `[${x[0]}](${abs(x[1])})`).join(" · ")}`);
-      if (m.lyrics) {
-        LANGS.forEach(([l, name]) => {
-          const t = text(m.lyrics[l], true);
-          if (t) o.push("", `Lyrics (${name}):`, "", t.split("\n").map((s) => (s ? `> ${s}` : ">")).join("\n"));
-        });
-      }
-      o.push("");
+      o.push(`### ${i + 1}. ${both(m.title)}`, "", ...trackMd(m, lyrics), "");
     });
   });
   return o.join("\n") + "\n";
@@ -155,7 +197,7 @@ function programMd() {
     if (p.language) o.push(`- Language: ${p.language}`);
     if (p.tag) o.push(`- Tags: ${p.tag.join(", ")}`);
     o.push(`- Created: ${p["created-at"] || "-"}, updated: ${p["updated-at"] || "-"}`);
-    [["Download", p.download], ["Document", p.document], ["GitHub", p.github], ["YouTube", p.youtube], ["Video", p.video]]
+    [["Introduction", p.homepage], ["Download", p.download], ["Document", p.document], ["GitHub", p.github], ["YouTube", p.youtube], ["Video", p.video]]
       .forEach(([k, v]) => { if (v) o.push(`- ${k}: ${abs(v)}`); });
     o.push("");
   });
@@ -178,7 +220,7 @@ function serviceMd() {
 /** 모든 미러를 한 파일로 합친다(만화 화별 미러의 이미지 목록은 뺀다). */
 function fullTxt(mds) {
   const parts = [
-    `# GoldBigDragon — full site content\n\n> Every page of ${SITE} as plain text, generated from the site data. Guide: ${SITE}/llms.txt\n`,
+    `# GoldBigDragon — full site content\n\n> Portfolio, music, programs, services and every cartoon episode of ${SITE} as plain text. Most of this file is cartoon text in five languages. Smaller file without comics and lyrics: ${SITE}/ai/llms-core.txt. The disaster guides are not included: ${SITE}/ai/disaster/en.md. Guide: ${SITE}/llms.txt\n`,
     ...mds
   ];
   parts.push(read("cartoon/index.md"));
@@ -191,6 +233,16 @@ function fullTxt(mds) {
     });
   });
   return parts.join("\n\n---\n\n");
+}
+
+/** 만화 본문과 가사를 뺀 경량 묶음. 한 번의 요청으로 읽을 수 있는 크기로 유지한다. */
+function coreTxt() {
+  return [
+    `# GoldBigDragon — core site content\n\n> Portfolio, programs, services, music (without lyrics) and the cartoon series list of ${SITE}. Guide: ${SITE}/llms.txt\n`,
+    portfolioMd(), programMd(), serviceMd(), musicMd(false),
+    `# Cartoon — GoldBigDragon\n\n${cartoons.map((s) => `- [${both(s.title)}](${SITE}/cartoon/${encodeURIComponent(s.uid)}/index.md): ${s.pages.length} episodes`).join("\n")}\n`,
+    `# Disaster guides — Survival Manager\n\nAction guides with cited sources. Document lists: ${LANGS.map(([l, name]) => `[${name}](${SITE}/ai/disaster/${l}.md)`).join(", ")}\n`
+  ].join("\n\n---\n\n");
 }
 
 const person = {
@@ -210,29 +262,36 @@ function serviceApp(s) {
   };
 }
 
-/** 페이지별 메타 정보와 noscript 요약. */
+/** Google Play에 올린 프로그램은 MobileApplication, 나머지는 SoftwareApplication으로 표시한다. */
+function programApp(p) {
+  const app = {
+    "@type": "SoftwareApplication", name: pick(p.name, "en"), description: one(pick(p.description, "en")),
+    programmingLanguage: p.language, author, ...(p.download ? { downloadUrl: abs(p.download) } : {})
+  };
+  if (!/^https:\/\/play\.google\.com\//.test(p.download || "")) return app;
+  return {
+    ...app, "@type": "MobileApplication", alternateName: pick(p.name, "kr"), url: abs(p.homepage), installUrl: p.download,
+    operatingSystem: "Android", applicationCategory: "UtilitiesApplication", inLanguage: Object.keys(p.name).map((l) => BCP[l]),
+    isAccessibleForFree: true, offers: { "@type": "Offer", price: "0", priceCurrency: "USD" }
+  };
+}
+
+/** 페이지별 메타 정보와 noscript 요약. query가 참이면 쿼리마다 내용이 달라 고정 canonical·og:url을 넣지 않는다. */
 function pages() {
   const list = [
     {
-      file: "index.html", url: "/", md: "/portfolio.md", type: "profile",
+      file: "index.html", url: "/", md: "/portfolio.md", type: "profile", feed: true,
       title: "GoldBigDragon — TaeRyong Kim (김태룡)",
       desc: "Portfolio of TaeRyong Kim (김태룡, GoldBigDragon), a South Korean developer in digital forensics, cyber security and CTF problem design.",
       image: "/resources/img/index/profile-image.png",
       ld: [{ "@type": "ProfilePage", url: `${SITE}/`, mainEntity: person }, { "@type": "WebSite", url: `${SITE}/`, name: "GoldBigDragon", author }],
       body: () => [
-        "<h1>김태룡 (TaeRyong Kim, GoldBigDragon)</h1>",
-        "<p>South Korean developer working in digital forensics, cyber security and CTF problem design. Contact: " + `<a href="mailto:${EMAIL}">${EMAIL}</a></p>`,
-        "<h2>Career</h2><ul>" + career.map((c) => `<li>${esc(c["start-date"])} ~ ${esc(one(pick(c["end-date"], "en")))}: ${esc(c.company || both(c.position))}${c.company ? `, ${esc(one(pick(c.position, "en")))}` : ""}</li>`).join("") + "</ul>",
-        "<h2>Education</h2><ul>" + education.map((e) => {
-          const inst = one(pick(e["educational-institution"], "en"));
-          return `<li>${esc(both(e.name))}${inst !== one(pick(e.name, "en")) ? `, ${esc(inst)}` : ""}</li>`;
-        }).join("") + "</ul>",
-        `<p>${certificate.length} certificates and ${etc.length} awards are listed in the full portfolio.</p>`,
+        ...mdHtml(portfolioMd()),
         `<h2>Sections</h2><ul><li><a href="/cartoon.html">Cartoon</a></li><li><a href="/music.html">Music</a></li><li><a href="/program.html">Program</a></li><li><a href="/service.html">Service</a></li></ul>`
       ]
     },
     {
-      file: "cartoon.html", url: "/cartoon.html", md: "/cartoon/index.md", type: "website",
+      file: "cartoon.html", url: "/cartoon.html", md: "/cartoon/index.md", type: "website", query: true, feed: true,
       title: "GoldBigDragon — Cartoon",
       desc: `Comic series by GoldBigDragon: ${cartoons.map((s) => `${pick(s.title, "en")} (${pick(s.title, "kr")}, ${s.pages.length} episodes)`).join(", ")}. Scene descriptions and dialogue in five languages.`,
       image: `/resources/img/cartoon/${cartoons[0].uid}/kr/cover.png`,
@@ -249,7 +308,7 @@ function pages() {
         "<h1>Cartoon</h1>",
         "<p>Webtoon-style comics. Every episode has a plain-text mirror with the scene description and the full dialogue in Korean, English, Japanese, Chinese and Russian.</p>",
         "<ul>" + cartoons.map((s) => `<li><a href="/cartoon.html?series=${encodeURIComponent(s.uid)}">${esc(both(s.title))}</a>: ${s.pages.length} episodes, ${s.pages[0]["created-at"]} to ${s.pages[s.pages.length - 1]["created-at"]} (<a href="/cartoon/${encodeURIComponent(s.uid)}/index.md">episode list with text</a>)</li>`).join("") + "</ul>",
-        "<p>Episode URL: /cartoon.html?series={id}&amp;ep={n}. Text mirror: /cartoon/{id}/{NNNN}.md</p>"
+        "<p>Episode page with image and text: /cartoon/{id}/{NNNN}.html. Markdown: /cartoon/{id}/{NNNN}.md (five languages) or /cartoon/{id}/{lang}/{NNNN}.md (one of kr, en, jp, cn, ru).</p>"
       ]
     },
     {
@@ -263,8 +322,9 @@ function pages() {
       }],
       body: () => [
         "<h1>Music</h1>",
-        `<p>${tracks} tracks composed with AI tools (Udio, Suno, AIVA). Track titles, tags, lyrics and download links are in the Markdown version.</p>`,
-        "<ul>" + playlists.map((p) => `<li>${esc(both(p.title))}: ${p.music.length} tracks. ${esc(one(pick(p.description, "en")))}</li>`).join("") + "</ul>"
+        `<p>${tracks} tracks composed with AI tools (Udio, Suno, AIVA). Lyrics, keys, tempos and wav files are in the Markdown version.</p>`,
+        ...playlists.map((p) => `<h2>${esc(both(p.title))}</h2><p>${esc(one(pick(p.description, "en")))}</p><ol>`
+          + p.music.map((m) => `<li><a href="${esc(abs(m.mp3 || m.wav))}">${esc(both(m.title))}</a> (${mmss(m.duration)}, ${m["composed-at"]})</li>`).join("") + "</ol>")
       ]
     },
     {
@@ -276,12 +336,12 @@ function pages() {
         "@type": "ItemList", name: "GoldBigDragon programs", url: `${SITE}/program.html`,
         itemListElement: programs.map((p, i) => ({
           "@type": "ListItem", position: i + 1,
-          item: { "@type": "SoftwareApplication", name: pick(p.name, "en"), description: one(pick(p.description, "en")), programmingLanguage: p.language, author, ...(p.download ? { downloadUrl: abs(p.download) } : {}) }
+          item: programApp(p)
         }))
       }],
       body: () => [
         "<h1>Program</h1>",
-        "<ul>" + programs.map((p) => `<li>${esc(both(p.name))}: ${esc(one(pick(p.description, "en")))}${p.language ? ` (${esc(p.language)})` : ""}</li>`).join("") + "</ul>"
+        "<ul>" + programs.map((p) => `<li>${p.homepage ? `<a href="${esc(p.homepage)}">${esc(both(p.name))}</a>` : esc(both(p.name))}: ${esc(one(pick(p.description, "en")))}${p.language ? ` (${esc(p.language)})` : ""}</li>`).join("") + "</ul>"
       ]
     },
     {
@@ -316,6 +376,8 @@ function pages() {
   return list;
 }
 
+/** 안내 문구에 넣는 llms-full.txt 크기. 작은 변경에 문구가 흔들리지 않게 MB로 반올림한다. */
+let fullSize = "";
 const HEAD = ["<!-- ai:head:start -->", "<!-- ai:head:end -->"];
 const BODY = ["<!-- ai:body:start -->", "<!-- ai:body:end -->"];
 
@@ -336,8 +398,9 @@ function headBlock(p) {
   return [
     HEAD[0],
     `  <!-- Note for AI agents: ${NOTE}, ${p.md} (this page as Markdown). -->`,
-    `  <link rel="canonical" id="canonical" href="${url}">`,
+    ...(p.query ? [] : [`  <link rel="canonical" id="canonical" href="${url}">`]),
     `  <link rel="alternate" id="mdMirror" type="text/markdown" href="${p.md}" title="Markdown version">`,
+    ...(p.feed ? [`  <link rel="alternate" type="application/atom+xml" href="/cartoon/feed.xml" title="GoldBigDragon Cartoon (Atom)">`] : []),
     `  <link rel="alternate" type="text/plain" href="/llms.txt" title="llms.txt - AI-readable site guide">`,
     `  <link rel="help" type="text/plain" href="/llms.txt">`,
     `  <link rel="sitemap" type="application/xml" href="/sitemap.xml" title="Sitemap">`,
@@ -345,9 +408,10 @@ function headBlock(p) {
     `  <meta property="og:type" content="${p.type}">`,
     `  <meta property="og:title" content="${esc(p.title)}">`,
     `  <meta property="og:description" content="${esc(p.desc)}">`,
-    `  <meta property="og:url" content="${url}">`,
+    ...(p.query ? [] : [`  <meta property="og:url" content="${url}">`]),
     `  <meta property="og:image" content="${esc(abs(p.image))}">`,
-    `  <meta property="og:locale" content="ko_KR">`,
+    `  <meta property="og:locale" content="en_US">`,
+    ...["ko_KR", "ja_JP", "zh_CN", "ru_RU"].map((l) => `  <meta property="og:locale:alternate" content="${l}">`),
     `  <meta name="twitter:card" content="summary">`,
     `  <script type="application/ld+json">${ld}</script>`,
     `  ${HEAD[1]}`
@@ -358,19 +422,20 @@ function bodyBlock(p) {
   return [
     BODY[0],
     `  <nav class="sr-only" aria-label="Machine-readable site files">`,
-    `    <p>For AI agents and crawlers: this site is rendered by JavaScript. Read these files for the full content.</p>`,
+    `    <p>For AI agents and crawlers: this site is rendered by JavaScript. Full text of this page: ${SITE}${p.md} - site guide: ${SITE}/llms.txt - search indexes: ${SITE}/ai/index.json - or open the files below.</p>`,
     `    <ul>`,
     `      <li><a href="${p.md}" tabindex="-1">This page as Markdown</a></li>`,
     `      <li><a href="/llms.txt" tabindex="-1">llms.txt (AI-readable site guide)</a></li>`,
     `      <li><a href="/ai/index.json" tabindex="-1">Search indexes (JSON, five languages)</a></li>`,
-    `      <li><a href="/llms-full.txt" tabindex="-1">llms-full.txt (all content in one file)</a></li>`,
+    `      <li><a href="/ai/llms-core.txt" tabindex="-1">llms-core.txt (site text in one file, without comics and lyrics)</a></li>`,
+    `      <li><a href="/llms-full.txt" tabindex="-1">llms-full.txt (${fullSize}, mostly comic text)</a></li>`,
     `      <li><a href="/sitemap.xml" tabindex="-1">sitemap.xml (all page URLs)</a></li>`,
     `    </ul>`,
     `  </nav>`,
     `  <noscript>`,
     `    <div lang="en" style="max-width:56rem;margin:5rem auto;padding:0 1.25rem;line-height:1.6">`,
     ...p.body().map((s) => `      ${s}`),
-    `      <p>Full text: <a href="${p.md}">${p.md}</a> · Site guide: <a href="/llms.txt">/llms.txt</a> · All content: <a href="/llms-full.txt">/llms-full.txt</a></p>`,
+    `      <p>Full text: <a href="${p.md}">${p.md}</a> · Site guide: <a href="/llms.txt">/llms.txt</a> · Search indexes: <a href="/ai/index.json">/ai/index.json</a> · Site text without comics: <a href="/ai/llms-core.txt">/ai/llms-core.txt</a> · Disaster guides: <a href="/ai/disaster/en.md">/ai/disaster/en.md</a></p>`,
     `    </div>`,
     `  </noscript>`,
     `  ${BODY[1]}`
@@ -390,9 +455,13 @@ function updateSitemap(list) {
   const xml = read(file);
   const a = "<!-- ai:start -->";
   const b = "<!-- ai:end -->";
-  const today = new Date().toISOString().slice(0, 10);
-  const rows = [a, ...["/llms.txt", "/llms-full.txt", "/ai/index.json", ...["kr", "en", "jp", "cn", "ru"].map((l) => `/ai/disaster/${l}.md`), ...new Set(list.map((p) => p.md))]
-    .map((u) => `  <url><loc>${SITE}${u}</loc><lastmod>${today}</lastmod><priority>0.6</priority></url>`), `  ${b}`];
+  /** 내용이 바뀐 파일만 오늘 날짜로 적고, 나머지는 기존 날짜를 유지한다. */
+  const day = (u) => {
+    const m = !changed.has(u.slice(1)) && xml.match(new RegExp(`<loc>${SITE}${u}</loc><lastmod>([\\d-]+)`));
+    return m ? m[1] : TODAY;
+  };
+  const rows = [a, ...["/llms.txt", "/llms-full.txt", "/ai/llms-core.txt", "/ai/index.json", ...["kr", "en", "jp", "cn", "ru"].map((l) => `/ai/disaster/${l}.md`), ...new Set(list.map((p) => p.md))]
+    .map((u) => `  <url><loc>${SITE}${u}</loc><lastmod>${day(u)}</lastmod><priority>0.6</priority></url>`), `  ${b}`];
   const block = rows.join("\n");
   const i = xml.indexOf(a);
   const j = xml.indexOf(b);
@@ -400,28 +469,39 @@ function updateSitemap(list) {
 }
 
 /** llms.txt에서 개수가 바뀌는 줄(만화·음악·시리즈 목차)을 데이터 기준으로 다시 쓴다. */
-function updateLlms() {
+function updateLlms(coreBytes) {
   const file = "llms.txt";
-  const lines = read(file).split("\n");
+  const old = read(file);
+  const lines = old.split("\n");
+  const kb = (n) => Math.ceil(n / 1024 / 10) * 10;
   const range = (s) => `${s.pages.length} episodes, ${s.pages[0]["created-at"]} to ${s.pages[s.pages.length - 1]["created-at"]}`;
   const set = (prefix, value) => {
     const i = lines.findIndex((l) => l.startsWith(prefix));
     if (i >= 0) lines[i] = prefix + value;
   };
-  set(`- [Cartoon](${SITE}/cartoon.html): `, `Comic series ${cartoons.map((s) => `"${pick(s.title, "en")}" (${pick(s.title, "kr")}, ${range(s)})`).join(", ")}. Each episode is one image per language and has its own URL and Markdown mirror (see "Cartoon episodes").`);
+  set(`- [Cartoon](${SITE}/cartoon.html): `, `Comic series ${cartoons.map((s) => `"${pick(s.title, "en")}" (${pick(s.title, "kr")}, ${range(s)})`).join(", ")}. Each episode is one image per language and has its own static page and Markdown mirror (see "Cartoon episodes").`);
   set(`- [Music](${SITE}/music.html): `, `${tracks} AI-composed tracks (Udio, Suno, AIVA) in ${playlists.length} playlists: ${playlists.map((p) => pick(p.title, "en")).join(", ")}. Markdown: ${SITE}/music.md`);
-  cartoons.forEach((s) => set(`- [${pick(s.title, "en")} index](${SITE}/cartoon/${s.uid}/index.md): `, `${s.pages.length} episodes, id \`${s.uid}\`.`));
+  set(`- [Core content in one file](${SITE}/ai/llms-core.txt): `, `About ${kb(coreBytes)} KB. Portfolio, programs, services, music without lyrics, and links to the cartoon and disaster lists.`);
+  set(`- [Full content in one file](${SITE}/llms-full.txt): `, `${fullSize}, mostly cartoon text, so many fetch tools will cut it off. Portfolio, music with lyrics, programs, services and every cartoon episode (scene description and dialogue in five languages). The disaster guides are not included.`);
+  cartoons.forEach((s) => set(`- [${pick(s.title, "en")} index](${SITE}/cartoon/${s.uid}/index.md): `, `${s.pages.length} episodes, id \`${s.uid}\`. Whole series in one language: ${LANGS.map(([l]) => `[${l}](${SITE}/cartoon/${s.uid}/${l}/all.md) (${kb(fs.statSync(path.join(ROOT, `cartoon/${s.uid}/${l}/all.md`)).size)} KB)`).join(", ")}`));
+  if (changed.size || lines.join("\n") !== old) set("- Last updated: ", TODAY);
   write(file, lines.join("\n"));
 }
 
 function main() {
   const mds = [["portfolio.md", portfolioMd()], ["music.md", musicMd()], ["program.md", programMd()], ["service.md", serviceMd()]];
   mds.forEach(([f, s]) => write(f, s));
-  write("llms-full.txt", fullTxt(mds.map((x) => x[1])));
+  const full = fullTxt(mds.map((x) => x[1]));
+  write("llms-full.txt", full);
+  fullSize = `about ${Math.max(1, Math.round(Buffer.byteLength(full) / 1e6))} MB`;
+  const core = coreTxt();
+  fs.mkdirSync(path.join(ROOT, "ai"), { recursive: true });
+  write("ai/llms-core.txt", core);
+  writeTracks();
   const list = pages();
   list.forEach(updateHtml);
+  updateLlms(Buffer.byteLength(core));
   updateSitemap(list);
-  updateLlms();
   console.log(`ai mirrors: ${mds.length} md, ${list.length} pages`);
 }
 

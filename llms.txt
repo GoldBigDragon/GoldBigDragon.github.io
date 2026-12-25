@@ -6,7 +6,8 @@ Notes for AI agents:
 
 - The site is static (GitHub Pages) and every page is rendered client-side by JavaScript. If you cannot run JavaScript, read the Markdown versions listed under "Plain-text versions" below. To find one item, start with the search indexes; to read the site text at once, use https://goldbigdragon.github.io/ai/llms-core.txt
 - Text is available in five languages. Add `?lang=kr`, `en`, `jp`, `cn` or `ru` to a page URL to choose the display language. Data keys: `kr` Korean, `en` English, `jp` Japanese, `cn` Chinese, `ru` Russian (Survival Manager data uses `ko`, `en`, `ja`, `zh`, `ba`).
-- Contact: goldbigdragon@gmail.com. Crawling and reading by AI agents is permitted (see /robots.txt).
+- Last updated: 2026-12-25
+- Contact: goldbigdragon@gmail.com. Crawling, search indexing, use as AI input and AI training are permitted (see /robots.txt).
 
 ## Plain-text versions
 
@@ -17,6 +18,7 @@ Notes for AI agents:
 - [Programs](https://goldbigdragon.github.io/program.md): Every program with description, language, tags and download, document, GitHub and video links.
 - [Services](https://goldbigdragon.github.io/service.md): Every browser tool with its description in five languages.
 - [Cartoon](https://goldbigdragon.github.io/cartoon/index.md): Series list; each series index links to every episode mirror.
+- [New episode feed (Atom)](https://goldbigdragon.github.io/cartoon/feed.xml): The 30 most recent cartoon episodes with date, page URL, image and scene summary in Korean and English.
 
 ## Search indexes
 
@@ -59,7 +61,7 @@ The `goldbigdragon-tools` plugin searches this site and runs the hash, EXIF, ima
 
 Every episode has a static HTML page and Markdown mirrors that need no JavaScript. The mirror lists the episode title in five languages, a scene description and the full dialogue in five languages with a speaker label on every line (and notes explaining Korean wordplay), the publish date, the image URL for each language, and links to the previous and next episodes.
 
-- Script data pattern (JSON, for TTS and AI use): `https://goldbigdragon.github.io/resources/data/cartoon/script/{id}/{image name}.json` with keys `desc` (scene description per language), `lines` (dialogue in reading order, each line in five languages plus `who`, the speaker id) and `notes` (wordplay notes per language). Example: https://goldbigdragon.github.io/resources/data/cartoon/script/developer/0012.json
+- Script data pattern (JSON, for TTS and AI use): `https://goldbigdragon.github.io/resources/data/cartoon/script/{id}/{image name}.json` with keys `desc` (scene description per language), `lines` (dialogue in reading order, each line in five languages plus `who`, the speaker id) and `notes` (wordplay and fact notes per language). `~~text~~` in a line is struck through in the drawing: the author crossed it out, usually as a joke or a dropped item, so do not read it as a statement of fact. Example: https://goldbigdragon.github.io/resources/data/cartoon/script/developer/0012.json
 - [Speaker names](https://goldbigdragon.github.io/resources/data/cartoon/speakers.json): `who` id to `kind` (`speech`, `narration`, `text`, `sfx`), full name and short name in five languages. SkyWolf, OrigamiDream, Kimjang and GoldBigDragon (the author) are recurring characters. Ids such as `DeveloperA` or `PersonA` are unnamed characters, lettered in order of appearance within one episode, so the same letter in another episode is not the same person.
 - Image names in the `daily` series contain Korean letters and a space, and one image is one episode. Percent-encode the name (for example https://goldbigdragon.github.io/resources/data/cartoon/script/daily/%EC%9D%BC%EC%83%81%20048-02.json), or take the exact URLs from the Markdown mirror.
 
@@ -68,9 +70,9 @@ Every episode has a static HTML page and Markdown mirrors that need no JavaScrip
 - Interactive viewer pattern (needs JavaScript): `https://goldbigdragon.github.io/cartoon.html?series={id}&ep={n}`
 - Five-language Markdown pattern: `https://goldbigdragon.github.io/cartoon/{id}/{NNNN}.md` (for example https://goldbigdragon.github.io/cartoon/developer/0012.md or https://goldbigdragon.github.io/cartoon/daily/0111.md)
 - [All series](https://goldbigdragon.github.io/cartoon/index.md)
-- [Developer Chat Room index](https://goldbigdragon.github.io/cartoon/developer/index.md): 255 episodes, id `developer`. Whole series in one language: [kr](https://goldbigdragon.github.io/cartoon/developer/kr/all.md), [en](https://goldbigdragon.github.io/cartoon/developer/en/all.md), [jp](https://goldbigdragon.github.io/cartoon/developer/jp/all.md), [cn](https://goldbigdragon.github.io/cartoon/developer/cn/all.md), [ru](https://goldbigdragon.github.io/cartoon/developer/ru/all.md)
-- [Gameplay index](https://goldbigdragon.github.io/cartoon/gameplay/index.md): 27 episodes, id `gameplay`. Whole series in one language: [kr](https://goldbigdragon.github.io/cartoon/gameplay/kr/all.md), [en](https://goldbigdragon.github.io/cartoon/gameplay/en/all.md), [jp](https://goldbigdragon.github.io/cartoon/gameplay/jp/all.md), [cn](https://goldbigdragon.github.io/cartoon/gameplay/cn/all.md), [ru](https://goldbigdragon.github.io/cartoon/gameplay/ru/all.md)
-- [Daily Life index](https://goldbigdragon.github.io/cartoon/daily/index.md): 426 episodes, id `daily`. Whole series in one language: [kr](https://goldbigdragon.github.io/cartoon/daily/kr/all.md), [en](https://goldbigdragon.github.io/cartoon/daily/en/all.md), [jp](https://goldbigdragon.github.io/cartoon/daily/jp/all.md), [cn](https://goldbigdragon.github.io/cartoon/daily/cn/all.md), [ru](https://goldbigdragon.github.io/cartoon/daily/ru/all.md)
+- [Developer Chat Room index](https://goldbigdragon.github.io/cartoon/developer/index.md): 255 episodes, id `developer`. Whole series in one language: [kr](https://goldbigdragon.github.io/cartoon/developer/kr/all.md) (290 KB), [en](https://goldbigdragon.github.io/cartoon/developer/en/all.md) (270 KB), [jp](https://goldbigdragon.github.io/cartoon/developer/jp/all.md) (330 KB), [cn](https://goldbigdragon.github.io/cartoon/developer/cn/all.md) (250 KB), [ru](https://goldbigdragon.github.io/cartoon/developer/ru/all.md) (410 KB)
+- [Gameplay index](https://goldbigdragon.github.io/cartoon/gameplay/index.md): 27 episodes, id `gameplay`. Whole series in one language: [kr](https://goldbigdragon.github.io/cartoon/gameplay/kr/all.md) (50 KB), [en](https://goldbigdragon.github.io/cartoon/gameplay/en/all.md) (50 KB), [jp](https://goldbigdragon.github.io/cartoon/gameplay/jp/all.md) (60 KB), [cn](https://goldbigdragon.github.io/cartoon/gameplay/cn/all.md) (50 KB), [ru](https://goldbigdragon.github.io/cartoon/gameplay/ru/all.md) (80 KB)
+- [Daily Life index](https://goldbigdragon.github.io/cartoon/daily/index.md): 426 episodes, id `daily`. Whole series in one language: [kr](https://goldbigdragon.github.io/cartoon/daily/kr/all.md) (710 KB), [en](https://goldbigdragon.github.io/cartoon/daily/en/all.md) (620 KB), [jp](https://goldbigdragon.github.io/cartoon/daily/jp/all.md) (750 KB), [cn](https://goldbigdragon.github.io/cartoon/daily/cn/all.md) (580 KB), [ru](https://goldbigdragon.github.io/cartoon/daily/ru/all.md) (970 KB)
 
 ## Services
 
