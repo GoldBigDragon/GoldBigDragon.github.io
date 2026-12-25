@@ -13,7 +13,7 @@
   {
    "kind": "cartoon",
    "lang": "kr",
-   "count": 282,
+   "count": 708,
    "description": "Comic episodes with scene summaries",
    "url": "https://goldbigdragon.github.io/ai/index/kr/cartoon.json"
   },
@@ -48,7 +48,7 @@
   {
    "kind": "cartoon",
    "lang": "en",
-   "count": 282,
+   "count": 708,
    "description": "Comic episodes with scene summaries",
    "url": "https://goldbigdragon.github.io/ai/index/en/cartoon.json"
   },
@@ -83,7 +83,7 @@
   {
    "kind": "cartoon",
    "lang": "jp",
-   "count": 282,
+   "count": 708,
    "description": "Comic episodes with scene summaries",
    "url": "https://goldbigdragon.github.io/ai/index/jp/cartoon.json"
   },
@@ -118,7 +118,7 @@
   {
    "kind": "cartoon",
    "lang": "cn",
-   "count": 282,
+   "count": 708,
    "description": "Comic episodes with scene summaries",
    "url": "https://goldbigdragon.github.io/ai/index/cn/cartoon.json"
   },
@@ -153,7 +153,7 @@
   {
    "kind": "cartoon",
    "lang": "ru",
-   "count": 282,
+   "count": 708,
    "description": "Comic episodes with scene summaries",
    "url": "https://goldbigdragon.github.io/ai/index/ru/cartoon.json"
   },

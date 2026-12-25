@@ -505,5 +505,125 @@
 		"is_beep_speech": true,
 		"voice_speed": 0.9,
 		"priority": 0
+	},
+	{
+		"script": {
+			"en": "Comms down? Airplane mode. Fix the times you switch it back on, and stick to them. ...Battery is rationed too.",
+			"ko": "통신이 끊기면 비행기 모드로. 켜는 시각은 정해 놓고 지켜라. …배터리도 배급이다.",
+			"ja": "通信が切れたら機内モードだ。つなぐ時刻は決めて、守れ。…バッテリーも配給だ。",
+			"zh": "通讯断了就开飞行模式。联网的时间定好, 就要守住。……电量也是配给。",
+			"ba": "Связь пропала — включай авиарежим. Назначь время выхода на связь и соблюдай его. …Заряд — это тоже паёк."
+		},
+		"image_id": 1,
+		"voice_id": {
+			"en": 1,
+			"ko": 1,
+			"ja": 1,
+			"zh": 1,
+			"ba": 1
+		},
+		"is_beep_speech": true,
+		"voice_speed": 0.9,
+		"priority": 0
+	},
+	{
+		"script": {
+			"en": "Power's out? Close the fridge and write down the time. Spoiled meat can fool your nose. It can't fool the clock.",
+			"ko": "정전되면 냉장고 문을 닫고 시각을 적어라. 상한 고기가 코를 속여도 시계는 못 속인다.",
+			"ja": "停電したら冷蔵庫を閉めて時刻を書き留めろ。腐った肉は鼻を騙せても、時計は騙せない。",
+			"zh": "停电了就关上冰箱门, 记下时间。变质的肉骗得过鼻子, 骗不过时钟。",
+			"ba": "Отключили свет — закрой холодильник и запиши время. Испорченное мясо обманет нос, но не часы."
+		},
+		"image_id": 1,
+		"voice_id": {
+			"en": 1,
+			"ko": 1,
+			"ja": 1,
+			"zh": 1,
+			"ba": 1
+		},
+		"is_beep_speech": true,
+		"voice_speed": 0.9,
+		"priority": 0
+	},
+	{
+		"script": {
+			"en": "Don't let your fuel drop below half. When the power's out, the pumps stop too. A car without gas is scrap metal with windows.",
+			"ko": "연료는 절반 아래로 떨어뜨리지 마라. 정전되면 주유기도 멈춘다. 기름 없는 차는 창문 달린 고철이다.",
+			"ja": "燃料を半分より減らすな。停電すれば給油機も止まる。ガソリンのない車は窓付きの鉄くずだ。",
+			"zh": "别让油量降到一半以下。一停电, 加油机也会停。没油的车就是带窗户的废铁。",
+			"ba": "Не давай топливу опускаться ниже половины. Нет света — стоят и колонки. Машина без бензина — металлолом с окнами."
+		},
+		"image_id": 1,
+		"voice_id": {
+			"en": 1,
+			"ko": 1,
+			"ja": 1,
+			"zh": 1,
+			"ba": 1
+		},
+		"is_beep_speech": true,
+		"voice_speed": 0.9,
+		"priority": 0
+	},
+	{
+		"script": {
+			"en": "When it shakes, don't wait for the alert. Get low first. ...Sometimes the ground is faster than the text.",
+			"ko": "흔들리면 경보를 기다리지 마라. 몸부터 낮춰라. …땅이 문자보다 빠를 때가 있다.",
+			"ja": "揺れたら警報を待つな。まず身を低くしろ。…地面の方がメールより速い時がある。",
+			"zh": "晃起来了就别等警报。先把身体压低。……有时候大地比短信还快。",
+			"ba": "Трясёт — не жди сигнала. Сначала пригнись. …Иногда земля быстрее сообщения."
+		},
+		"image_id": 1,
+		"voice_id": {
+			"en": 1,
+			"ko": 1,
+			"ja": 1,
+			"zh": 1,
+			"ba": 1
+		},
+		"is_beep_speech": true,
+		"voice_speed": 0.9,
+		"priority": 0
+	},
+	{
+		"script": {
+			"en": "Power's out? First, unplug anything that makes heat. When the power comes back, fire comes back with it. ...That's how empty houses burn.",
+			"ko": "정전되면 전열기 플러그부터 뽑아라. 전기가 돌아올 때 불도 같이 돌아온다. …빈집은 그렇게 탄다.",
+			"ja": "停電したら、まず電熱器具のプラグを抜け。電気が戻る時、火も一緒に戻ってくる。…留守の家はそうやって燃える。",
+			"zh": "停电了, 先拔掉电热器具的插头。电回来的时候, 火也会一起回来。……没人的屋子就是这么烧起来的。",
+			"ba": "Отключили свет — первым делом выдерни из розеток всё, что греет. Вернётся ток — вернётся и огонь. …Так и горят пустые дома."
+		},
+		"image_id": 1,
+		"voice_id": {
+			"en": 1,
+			"ko": 1,
+			"ja": 1,
+			"zh": 1,
+			"ba": 1
+		},
+		"is_beep_speech": true,
+		"voice_speed": 0.9,
+		"priority": 0
+	},
+	{
+		"script": {
+			"en": "The Civilization Rebuilding knowledge has to be downloaded separately. Do it while the internet is still alive.",
+			"ko": "문명 재건 지식은 따로 받아야 한다. 인터넷이 살아 있을 때 해라.",
+			"ja": "文明再建の知識は別途ダウンロードが必要だ。インターネットが生きているうちにやれ。",
+			"zh": "文明重建的知识得另外下载。趁互联网还活着, 赶紧下。",
+			"ba": "Знания «Восстановление цивилизации» скачиваются отдельно. Сделай это, пока интернет ещё жив."
+		},
+		"image_id": 1,
+		"voice_id": {
+			"en": 1,
+			"ko": 1,
+			"ja": 1,
+			"zh": 1,
+			"ba": 1
+		},
+		"is_beep_speech": true,
+		"voice_speed": 0.9,
+		"priority": 0
 	}
 ]

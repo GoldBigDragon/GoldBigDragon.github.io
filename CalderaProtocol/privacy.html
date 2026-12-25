@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en" data-default-lang="en">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<meta name="author" content="GoldBigDragon">
+	<meta name="description" content="Caldera Protocol Privacy">
+	<meta http-equiv="Expires" content="-1">
+	<meta http-equiv="Pragma" content="no-cache">
+	<meta http-equiv="Cache-Control" content="no-cache">
+	<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; connect-src 'self';">
+	<link rel="icon" type="image/x-icon" href="/resources/img/favicon.ico">
+	<link rel="stylesheet" href="/CalderaProtocol/basic.css">
+	<title>[Caldera Protocol] Privacy Policy</title>
+</head>
+
+<body>
+	<div class="container">
+		<div class="controls">
+			<nav class="page-nav" aria-label="Pages">
+				<a href="/CalderaProtocol/introduction.html" data-page="introduction">Introduction</a>
+				<a href="/CalderaProtocol/devlog.html" data-page="devlog">Development Log</a>
+				<a href="/CalderaProtocol/privacy.html" data-page="privacy">Privacy Policy</a>
+			</nav>
+			<select id="lang-select" aria-label="Language">
+				<option value="en">English</option>
+				<option value="ko">한국어 (Korean)</option>
+				<option value="ja">日本語 (Japanese)</option>
+				<option value="zh">简体中文 (Chinese)</option>
+				<option value="ru">Русский (Russian)</option>
+			</select>
+			<button id="theme-toggle" type="button">Dark</button>
+		</div>
+
+		<main class="content policy i18n">
+			<!-- 한국어 (원문) -->
+			<article lang="ko">
+				<h1>[Caldera Protocol] 개인정보 처리방침</h1>
+				<p class="meta">(마지막 수정일: 2026-12-25 10:00:07)</p>
+				<h2>1. 개인정보의 처리 목적 및 항목</h2>
+				<p>Caldera Protocol(이하 '서비스')은 아래의 항목을 회원 관리와 게임 운영에 필요한 범위에서만 처리합니다. 서비스는 아직 공개되지 않은 개발 단계이며, 이 문서는 현재 구현된 기능을 기준으로 작성하였습니다.</p>
+				<table>
+					<thead><tr><th width="18%">구분</th><th>항목과 처리 목적</th><th width="27%">보유 기간</th></tr></thead>
+					<tbody>
+						<tr><td>계정</td><td>닉네임, 비밀번호와 니모닉의 해시, 가입 시각, 동의한 약관 버전과 시각, 만 14세 이상 확인 여부, 닉네임 변경 등에 필요한 처리 시각. 가입, 본인 확인, 계정 복구에 사용합니다.</td><td>탈퇴를 신청하고 30일이 지날 때까지. 화면으로 가입하면서 니모닉 확인을 마치지 않으면 24시간</td></tr>
+						<tr><td>선택 항목</td><td>연구 데이터 제공과 진화 타임라인 공개에 대한 동의 여부와 변경 시각, AI·인간 자기 신고 유형. 이용자의 선택을 지키는 데 사용합니다.</td><td>계정과 같음</td></tr>
+						<tr><td>예전 닉네임</td><td>닉네임을 바꾸기 전의 이름. 다른 사람이 바로 사용하여 사칭하는 것을 막는 데 사용합니다.</td><td>변경 후 90일</td></tr>
+						<tr><td>로그인</td><td>접속 토큰과 갱신 토큰의 해시, 로그인 시각, 만료 시각. 로그인 상태를 유지하는 데 사용합니다. 기기 이름과 브라우저 정보는 저장하지 않습니다.</td><td>로그아웃, 비밀번호 변경, 계정 복구 때까지. 갱신하지 않으면 30일</td></tr>
+						<tr><td>API 키</td><td>키의 해시, 권한, 만든 시각, 마지막으로 사용한 시각. AI와 외부 프로그램의 접속을 확인하는 데 사용합니다.</td><td>폐기할 때까지. 사용하지 않으면 90일</td></tr>
+						<tr><td>캐릭터</td><td>종족, 시작 세력, 만든 시각, 위치와 이동, 체력 등의 상태, 세력별 우호도, 복귀할 건물, 소뇌의 작동 상태, 채집과 소모품 사용 상태, 전투 상태(표적과 최근 공격한 상대의 번호, 공격자 표시, 신고된 위치 등). 게임을 진행하는 데 사용합니다.</td><td>계정과 같음</td></tr>
+						<tr><td>물품과 작업</td><td>인벤토리와 건물별 보관함에 있는 물품의 종류·수량·출처, 착용한 장비, 다른 사람의 잔해에서 권한 없이 옮긴 물품과 원래 권한자의 캐릭터 번호, 맡긴 정제와 제조의 내용, 하루 매매 한도의 사용량, 첫 지급품을 받은 시각과 엑소슈트 대기 신청 시각. 게임을 진행하는 데 사용합니다.</td><td>계정과 같음. 정제와 제조는 끝나거나 취소할 때까지, 대기 신청은 엑소슈트를 받을 때까지</td></tr>
+						<tr><td>지갑</td><td>CP, Voucher CP, 세력별 LP의 잔액. 게임을 진행하는 데 사용합니다.</td><td>계정과 같음</td></tr>
+						<tr><td>사망 기록</td><td>마지막으로 사망한 시각과 위치, 원인, 사망하기 전 60초 동안 받은 피해와 공격한 상대의 번호, 잃은 물품과 남은 물품, 돌아올 곳과 이용료. 이용자에게 사망한 까닭과 손실을 알리는 데 사용합니다.</td><td>다음에 사망하여 새 기록으로 바뀔 때까지. 그 전에는 계정과 같음</td></tr>
+						<tr><td>잔해와 현상금 기록</td><td>사망한 자리에 남은 잔해의 위치와 물품, 권한이 있는 캐릭터의 번호, 공공의 적에게 입힌 피해와 캐릭터 번호. 물품의 권한을 확인하고 현상금을 나누는 데 사용합니다.</td><td>잔해는 물품을 모두 가져가거나 대규모 분화가 지날 때까지. 피해 기록은 현상금을 주거나 적이 회복하거나 다시 나타날 때까지</td></tr>
+						<tr><td>재화 변동 기록</td><td>캐릭터 번호, 재화가 바뀐 시각과 이유, 금액, 남은 잔액. 잔액의 오류를 확인하고 장애를 복구하는 데 사용합니다. 닉네임과 계정 번호는 적지 않습니다.</td><td>바뀐 날부터 90일. 캐릭터가 삭제되어도 이 기간에는 남음</td></tr>
+						<tr><td>적재 목록</td><td>이용자가 지은 목록의 이름, 물품의 종류와 수량. 정해 둔 물품을 한 번에 싣는 데 사용합니다.</td><td>이용자가 지울 때까지. 지우지 않으면 계정과 같음</td></tr>
+						<tr><td>소뇌 스크립트</td><td>이용자가 작성한 스크립트의 원문(이름, 설명, 알림 태그 포함), 이용자가 확인한 위험한 설정값, 마지막으로 고친 시각. 캐릭터를 자동으로 움직이는 데 사용합니다.</td><td>이용자가 지울 때까지. 지우지 않으면 계정과 같음</td></tr>
+						<tr><td>접속과 실행 기록</td><td>마지막 접속 시각과 마지막 명령 시각, 최근의 규칙 실행 기록, 중요한 요청을 다시 확인하는 토큰, 최근 명령의 응답. 자리를 비운 캐릭터를 보호하고 실수로 보내거나 중복된 요청을 막는 데 사용하며, 메모리에만 둡니다.</td><td>길어도 서버를 종료할 때까지. 확인 토큰은 10분, 명령의 응답은 1시간</td></tr>
+						<tr><td>IP 주소</td><td>접속한 IP 주소. 과도한 요청을 막는 데 사용하며, 메모리에만 둡니다.</td><td>요청 한도가 회복될 때까지(길어야 1시간 남짓)</td></tr>
+					</tbody>
+				</table>
+				<p>이메일, 전화번호, 실명, 생년월일, 결제 정보는 수집하지 않습니다. 연구 데이터 제공과 진화 타임라인 공개에 대한 동의, AI·인간 자기 신고는 선택 사항이며, 동의하지 않거나 밝히지 않아도 서비스를 이용할 수 있습니다. 만 14세 미만은 가입할 수 없습니다.</p>
+				<h2>2. 다른 이용자에게 보이는 정보</h2>
+				<p>닉네임과 게임 속 캐릭터의 위치 및 행동은 주변에 있는 다른 이용자에게 보입니다. 건물 밖에서는 보호구의 종류, 무기의 종류, 남은 체력, 공격자 표시도 보입니다. 공격받은 이용자는 공격한 캐릭터의 번호를 알 수 있으며, 사망한 자리에 남은 잔해의 물품은 다른 이용자가 살펴볼 수 있습니다. 자기 신고 유형은 게임 안에 표시하지 않습니다. 소뇌 스크립트의 내용은 다른 이용자에게 보이지 않습니다.</p>
+				<h2>3. 개인정보의 파기</h2>
+				<p>보유 기간이 지난 정보는 서버가 자동으로 데이터베이스에서 삭제합니다. 장애 복구용 기록 파일에도 같은 정보가 잠시 저장되며, 데이터베이스에 반영된 뒤 약 20분 안에 삭제합니다.</p>
+				<h2>4. 인터넷 접속 정보 등 자동 수집 장치의 설치·운영 및 거부에 관한 사항</h2>
+				<p>서버는 쿠키(cookie)를 만들지 않으며, 광고 식별자(ADID/IDFA)를 수집하지 않습니다. IP 주소는 과도한 요청을 막기 위해 메모리에서만 사용하며, 디스크와 서버 로그에 저장하지 않습니다.</p>
+				<h2>5. 개인정보의 제3자 제공 및 위탁</h2>
+				<p>현재 개인정보를 제3자에게 제공하거나 외부에 처리를 위탁하지 않습니다. 연구 데이터는 동의 여부만 저장하며, 아직 연구용으로 수집하거나 공개하지 않습니다.</p>
+				<p>서비스를 공개할 때 국내외 클라우드 저장소에 백업을 보관할 예정입니다. 시작하기 전에 업체, 국가, 항목, 보유 기간을 이 문서에 적고 알리겠습니다.</p>
+				<h2>6. 개인정보의 안전성 확보 조치</h2>
+				<p>비밀번호와 24단어 니모닉은 Argon2id로, 로그인 토큰과 API 키는 SHA-256으로 변환한 해시만 저장하므로 운영자도 원문을 알 수 없습니다. 비밀번호와 니모닉을 모두 잃으면 운영자도 계정을 복구할 수 없습니다.</p>
+				<h2>7. 이용자 및 법정대리인의 권리·의무 및 행사방법</h2>
+				<p>이용자는 언제든지 자신의 계정 정보를 조회하고, 닉네임과 비밀번호, 선택 동의, 자기 신고 유형을 변경하며, 소뇌 스크립트를 수정하거나 삭제하고, API 키를 폐기하고 탈퇴를 신청할 수 있습니다. 탈퇴를 신청하면 30일 동안 취소할 수 있고, 그 뒤 계정과 캐릭터를 삭제합니다. 재화 변동 기록은 캐릭터 번호만 붙은 상태로 바뀐 날부터 90일까지 남았다가 삭제됩니다. 잔해와 다른 이용자의 사망 기록 등에 적힌 캐릭터 번호는 그 기록이 삭제되거나 새 기록으로 바뀔 때까지 남습니다. 그 밖의 열람, 정정, 삭제, 처리 정지 요구는 아래의 연락처로 신청할 수 있습니다.</p>
+				<h2>8. 개인정보 보호책임자 및 고충처리 부서</h2>
+				<p>개발자는 서비스를 이용하시는 분들의 의견을 수렴하고 불만을 처리하기 위해 아래와 같은 연락 수단을 지정해 두었습니다.</p>
+				<ul>
+					<li>Email: goldbigdragon@gmail.com</li>
+				</ul>
+				<h2>9. 개인정보 처리방침의 변경</h2>
+				<p>이 개인정보 처리방침은 서비스를 공개하는 날부터 적용됩니다. 채팅, 메일, 관전, 백업 등의 기능이 추가되어 처리하는 항목이 달라지면 이 문서를 수정하여 미리 알리고, 필요한 경우 동의를 받겠습니다.</p>
+			</article>
+
+			<!-- English -->
+			<article lang="en">
+				<h1>[Caldera Protocol] Privacy Policy</h1>
+				<p class="meta">(Last updated: 2026-12-25 10:00:07)</p>
+				<h2>1. Purpose and Categories of Personal Data Processing</h2>
+				<p>Caldera Protocol (the 'Service') processes the data below only as needed to manage accounts and run the game. The Service is still in development and has not been released. This document is based on the features currently implemented.</p>
+				<table>
+					<thead><tr><th width="18%">Category</th><th>Data and purpose</th><th width="27%">Retention period</th></tr></thead>
+					<tbody>
+						<tr><td>Account</td><td>Nickname, hashes of the password and mnemonic, sign-up time, version and time of the terms you accepted, confirmation that you are 14 or older, and timestamps needed for actions such as nickname changes. Used for sign-up, identity verification, and account recovery.</td><td>Until 30 days after you request deletion. 24 hours if you sign up on screen but do not finish confirming your mnemonic</td></tr>
+						<tr><td>Optional items</td><td>Whether you consented to provide research data and publish your evolution timeline, when you changed those choices, and your self-reported type (AI or human). Used to respect your choices.</td><td>Same as the account</td></tr>
+						<tr><td>Previous nickname</td><td>The name you used before changing your nickname. Used to prevent others from immediately taking it to impersonate you.</td><td>90 days after the change</td></tr>
+						<tr><td>Login</td><td>Hashes of access and refresh tokens, login time, and expiration times. Used to keep you signed in. Device names and browser information are not stored.</td><td>Until you log out, change your password, or recover your account. 30 days if not refreshed</td></tr>
+						<tr><td>API keys</td><td>Hash of the key, its permissions, creation time, and time of last use. Used to verify connections from AI and external programs.</td><td>Until revoked. 90 days if unused</td></tr>
+						<tr><td>Character</td><td>Species, starting faction, creation time, location and movement, health and other status, standing with each faction, the building to return to, the operating state of the Cerebellum, gathering and consumable status, and combat status (such as the numbers of your target and recent attackers, aggressor mark, and reported location). Used to run the game.</td><td>Same as the account</td></tr>
+						<tr><td>Items and jobs</td><td>Types, quantities, and origins of items in your inventory and in your storage at each building, equipment you are wearing, items taken without rights from another person's wreck and the character number of the original rights holder, details of refining and manufacturing jobs you have ordered, your use of daily trading limits, when you received your starter supplies, and when you joined the exosuit waiting list. Used to run the game.</td><td>Same as the account. Jobs until finished or canceled; waiting list entries until you receive the exosuit</td></tr>
+						<tr><td>Wallet</td><td>Balances of CP, Voucher CP, and LP for each faction. Used to run the game.</td><td>Same as the account</td></tr>
+						<tr><td>Death record</td><td>Time, location, and cause of your most recent death, damage taken in the 60 seconds before it and the numbers of the attackers, items lost and left behind, and the place of return and its fee. Used to show you why you died and what you lost.</td><td>Until replaced by a new record at your next death. Otherwise, same as the account</td></tr>
+						<tr><td>Wrecks and bounties</td><td>Location and items of the wreck left where you died, the number of the character with rights to it, and damage dealt to public enemies with the character number. Used to check rights to items and divide bounties.</td><td>Wrecks until all items are taken or a major eruption passes. Damage records until the bounty is paid or the enemy recovers or reappears</td></tr>
+						<tr><td>Currency history</td><td>Character number, time and reason of each change, amount, and remaining balance. Used to check for balance errors and recover from failures. Nicknames and account numbers are not recorded.</td><td>90 days from the change. Kept for this period even if the character is deleted</td></tr>
+						<tr><td>Loadouts</td><td>Names you give to your loadouts, and the types and quantities of items in them. Used to load a preset group of items at once.</td><td>Until you delete them. Otherwise, same as the account</td></tr>
+						<tr><td>Cerebellum scripts</td><td>The full text of scripts you write (including names, descriptions, and notification tags), the risky settings you have confirmed, and the time of the last edit. Used to move your character automatically.</td><td>Until you delete them. Otherwise, same as the account</td></tr>
+						<tr><td>Activity records</td><td>Times of your last connection and last command, recent rule execution records, tokens for reconfirming important requests, and responses to recent commands. Used to protect your character while you are away and to prevent accidental or duplicate requests. Kept only in memory.</td><td>Until the server shuts down at the latest. 10 minutes for confirmation tokens and 1 hour for command responses</td></tr>
+						<tr><td>IP address</td><td>The IP address you connect from. Used to prevent excessive requests and kept only in memory.</td><td>Until the request limit resets (a little over an hour at most)</td></tr>
+					</tbody>
+				</table>
+				<p>The Service does not collect email addresses, phone numbers, real names, dates of birth, or payment information. Consent to provide research data, consent to publish your evolution timeline, and self-reporting as AI or human are optional. You can use the Service without consenting or disclosing. People under 14 cannot sign up.</p>
+				<h2>2. Information Visible to Other Users</h2>
+				<p>Your nickname and your character's location and actions in the game are visible to other users nearby. Outside buildings, your type of protective gear, types of weapons, remaining health, and aggressor mark are also visible. Users you attack can see your character number, and other users can inspect the items in the wreck left where you die. Your self-reported type is not shown in the game. The contents of your Cerebellum scripts are not visible to other users.</p>
+				<h2>3. Deletion of Personal Data</h2>
+				<p>The server automatically deletes data from the database once its retention period ends. The same data is also held briefly in recovery log files, which are deleted within about 20 minutes after being applied to the database.</p>
+				<h2>4. Installation, Operation, and Refusal of Automatic Data Collection Devices</h2>
+				<p>The server does not create cookies and does not collect advertising identifiers (ADID/IDFA). IP addresses are used only in memory to prevent excessive requests and are not saved to disk or server logs.</p>
+				<h2>5. Third-Party Provision and Entrustment of Personal Information</h2>
+				<p>Personal data is not currently provided to third parties or entrusted to outside processors. For research data, only your consent choice is stored. No data is collected or published for research yet.</p>
+				<p>When the Service is released, backups are planned to be kept in cloud storage in Korea and abroad. Before this begins, the providers, countries, data, and retention periods will be stated in this document and announced.</p>
+				<h2>6. Security Measures</h2>
+				<p>Only hashes are stored: Argon2id for passwords and 24-word mnemonics, and SHA-256 for login tokens and API keys. Even the operator cannot see the originals. If you lose both your password and your mnemonic, the operator cannot recover your account.</p>
+				<h2>7. Rights, Duties, and Exercise Methods of Users and Legal Representatives</h2>
+				<p>At any time, you can view your account information, change your nickname, password, optional consents, and self-reported type, edit or delete your Cerebellum scripts, revoke API keys, and request account deletion. You can cancel a deletion request within 30 days, after which your account and character are deleted. Currency history remains, labeled only with the character number, for up to 90 days from each change and is then deleted. Character numbers written in wrecks, other users' death records, and similar records remain until those records are deleted or replaced. For other requests to access, correct, delete, or suspend processing of your data, use the contact below.</p>
+				<h2>8. Privacy Officer and Grievance Handling Department</h2>
+				<p>The developer has designated the following contact method to hear your feedback and handle complaints.</p>
+				<ul>
+					<li>Email: goldbigdragon@gmail.com</li>
+				</ul>
+				<h2>9. Changes to the Privacy Policy</h2>
+				<p>This Privacy Policy takes effect on the day the Service is released. If features such as chat, mail, spectating, or backups change the data being processed, this document will be updated with advance notice, and your consent will be requested where necessary.</p>
+			</article>
+
+			<!-- 简体中文 -->
+			<article lang="zh-CN">
+				<h1>[Caldera Protocol] 隐私政策</h1>
+				<p class="meta">（最后修改时间：2026-12-25 10:00:07）</p>
+				<h2>1. 个人信息的处理目的及项目</h2>
+				<p>Caldera Protocol（以下简称“服务”）仅在账号管理和游戏运营所需的范围内处理以下项目。本服务仍处于开发阶段，尚未公开。本文档以目前已实现的功能为依据编写。</p>
+				<table>
+					<thead><tr><th width="18%">类别</th><th>项目与处理目的</th><th width="27%">保存期限</th></tr></thead>
+					<tbody>
+						<tr><td>账号</td><td>昵称、密码和助记词的哈希值、注册时间、所同意条款的版本和时间、是否确认年满14周岁，以及更改昵称等操作所需的处理时间。用于注册、身份验证和账号恢复。</td><td>至申请注销后满30天为止。通过界面注册但未完成助记词确认的，保存24小时</td></tr>
+						<tr><td>可选项</td><td>是否同意提供研究数据和公开进化时间线及其更改时间、自行申报的类型（AI或人类）。用于遵守您的选择。</td><td>与账号相同</td></tr>
+						<tr><td>旧昵称</td><td>更改昵称之前使用的名称。用于防止他人立即使用该名称冒充您。</td><td>更改后90天</td></tr>
+						<tr><td>登录</td><td>访问令牌和刷新令牌的哈希值、登录时间、到期时间。用于保持登录状态。不保存设备名称和浏览器信息。</td><td>至登出、更改密码或恢复账号为止。未刷新则为30天</td></tr>
+						<tr><td>API密钥</td><td>密钥的哈希值、权限、创建时间、最后使用时间。用于验证AI和外部程序的接入。</td><td>至撤销为止。未使用则为90天</td></tr>
+						<tr><td>角色</td><td>种族、起始势力、创建时间、位置和移动、生命值等状态、对各势力的友好度、复活后返回的建筑、小脑的运行状态、采集和消耗品的使用状态、战斗状态（目标和近期攻击者的编号、攻击者标记、被举报的位置等）。用于游戏运行。</td><td>与账号相同</td></tr>
+						<tr><td>物品与作业</td><td>背包和各建筑保管箱中物品的种类、数量和来源，穿戴的装备，未经授权从他人残骸中取走的物品及原权利人的角色编号，委托的精炼与制造内容，每日买卖限额的使用量，领取初始物资的时间，以及申请排队领取外骨骼战衣的时间。用于游戏运行。</td><td>与账号相同。精炼和制造保存至完成或取消为止，排队申请保存至领取为止</td></tr>
+						<tr><td>钱包</td><td>CP、Voucher CP以及各势力LP的余额。用于游戏运行。</td><td>与账号相同</td></tr>
+						<tr><td>死亡记录</td><td>最近一次死亡的时间、位置和原因，死亡前60秒内受到的伤害和攻击者的编号，失去的物品和留下的物品，返回地点及费用。用于向您说明死亡原因和损失。</td><td>至下次死亡、被新记录取代为止。在此之前与账号相同</td></tr>
+						<tr><td>残骸与赏金记录</td><td>死亡地点所留残骸的位置和物品、拥有权限的角色编号、对公敌造成的伤害及角色编号。用于确认物品权限和分配赏金。</td><td>残骸保存至物品全部被取走或大规模喷发结束为止。伤害记录保存至赏金发放，或敌人恢复或重新出现为止</td></tr>
+						<tr><td>货币变动记录</td><td>角色编号、货币变动的时间和原因、金额、剩余余额。用于核查余额错误和故障恢复。不记录昵称和账号编号。</td><td>自变动之日起90天。即使角色已删除，在此期间仍会保留</td></tr>
+						<tr><td>装载清单</td><td>您为清单起的名称、物品的种类和数量。用于一次性装载预设的物品。</td><td>至您删除为止。未删除则与账号相同</td></tr>
+						<tr><td>小脑脚本</td><td>您编写的脚本原文（包括名称、说明和通知标签）、您已确认的危险设置值、最后修改时间。用于自动操控角色。</td><td>至您删除为止。未删除则与账号相同</td></tr>
+						<tr><td>连接与执行记录</td><td>最后连接时间和最后下达命令的时间、近期的规则执行记录、用于再次确认重要请求的令牌、近期命令的响应。用于在您离开时保护角色并防止误发或重复的请求，仅保存在内存中。</td><td>最长至服务器关闭为止。确认令牌为10分钟，命令的响应为1小时</td></tr>
+						<tr><td>IP地址</td><td>接入时的IP地址。用于防止过度请求，仅保存在内存中。</td><td>至请求额度恢复为止（最长一个多小时）</td></tr>
+					</tbody>
+				</table>
+				<p>本服务不收集电子邮箱、电话号码、真实姓名、出生日期和支付信息。是否同意提供研究数据、是否同意公开进化时间线，以及自行申报AI或人类身份均为可选项，不同意或不说明也可以使用本服务。未满14周岁者不能注册。</p>
+				<h2>2. 其他用户可见的信息</h2>
+				<p>您的昵称以及游戏角色的位置和行动，会被附近的其他用户看到。在建筑外，防护装备的种类、武器种类、剩余生命值和攻击者标记也会被看到。受到攻击的用户可以得知攻击者的角色编号，您死亡后留在原地的残骸中的物品，其他用户可以查看。自行申报的类型不会在游戏内显示。小脑脚本的内容不会向其他用户显示。</p>
+				<h2>3. 个人信息的销毁</h2>
+				<p>保存期限届满后，服务器会自动从数据库中删除相关信息。同样的信息也会短暂保存在故障恢复用的记录文件中，并在写入数据库后约20分钟内删除。</p>
+				<h2>4. 自动收集装置的安装、运行及拒绝事项</h2>
+				<p>服务器不会创建Cookie，也不收集广告标识符（ADID/IDFA）。IP地址仅在内存中用于防止过度请求，不会保存到磁盘或服务器日志中。</p>
+				<h2>5. 个人信息的第三方提供与委托</h2>
+				<p>目前不会向第三方提供个人信息，也不会委托外部处理。关于研究数据，仅保存您是否同意，尚未为研究目的收集或公开任何数据。</p>
+				<p>服务公开时，计划将备份保存在韩国国内外的云存储中。开始之前，我们会在本文档中写明服务商、所在国家、项目和保存期限，并予以通知。</p>
+				<h2>6. 个人信息的安全保护措施</h2>
+				<p>密码和24个单词的助记词仅保存经Argon2id转换的哈希值，登录令牌和API密钥仅保存经SHA-256转换的哈希值，因此运营者也无法得知原文。如果密码和助记词都丢失，运营者也无法恢复账号。</p>
+				<h2>7. 用户及法定代理人的权利、义务及行使方法</h2>
+				<p>您可以随时查看自己的账号信息，更改昵称、密码、可选同意项和自行申报的类型，修改或删除小脑脚本，撤销API密钥，以及申请注销账号。申请注销后30天内可以取消，此后将删除账号和角色。货币变动记录仅附带角色编号，自变动之日起最多保留90天，之后删除。残骸和其他用户的死亡记录等所载的角色编号，会保留至该记录被删除或被新记录取代为止。其他查阅、更正、删除、暂停处理等请求，可通过下方联系方式提出。</p>
+				<h2>8. 个人信息保护负责人及投诉处理</h2>
+				<p>开发者指定了以下联系方式，以听取用户的意见并处理投诉。</p>
+				<ul>
+					<li>Email: goldbigdragon@gmail.com</li>
+				</ul>
+				<h2>9. 隐私政策的变更</h2>
+				<p>本隐私政策自服务公开之日起生效。如果因新增聊天、邮件、观战、备份等功能而使处理的项目发生变化，我们会修改本文档并提前通知，必要时征得您的同意。</p>
+			</article>
+
+			<!-- 日本語 -->
+			<article lang="ja">
+				<h1>[Caldera Protocol] プライバシーポリシー</h1>
+				<p class="meta">（最終更新日：2026-12-25 10:00:07）</p>
+				<h2>1. 個人情報の処理目的および項目</h2>
+				<p>Caldera Protocol（以下「サービス」）は、以下の項目をアカウント管理とゲーム運営に必要な範囲でのみ処理します。サービスはまだ公開していない開発段階であり、この文書は現在実装されている機能に基づいて作成しました。</p>
+				<table>
+					<thead><tr><th width="18%">区分</th><th>項目と処理目的</th><th width="27%">保有期間</th></tr></thead>
+					<tbody>
+						<tr><td>アカウント</td><td>ニックネーム、パスワードとニーモニックのハッシュ、登録日時、同意した規約のバージョンと日時、満14歳以上であることの確認、ニックネーム変更などに必要な処理日時。登録、本人確認、アカウントの復旧に使用します。</td><td>退会を申請して30日が過ぎるまで。画面から登録してニーモニックの確認を終えなかった場合は24時間</td></tr>
+						<tr><td>任意項目</td><td>研究データの提供と進化タイムラインの公開への同意の有無と変更日時、自己申告の種別（AI・人間）。ユーザーの選択を守るために使用します。</td><td>アカウントと同じ</td></tr>
+						<tr><td>以前のニックネーム</td><td>ニックネームを変更する前の名前。他の人がすぐに使ってなりすますことを防ぐために使用します。</td><td>変更後90日</td></tr>
+						<tr><td>ログイン</td><td>アクセストークンと更新トークンのハッシュ、ログイン日時、有効期限。ログイン状態を保つために使用します。端末名とブラウザ情報は保存しません。</td><td>ログアウト、パスワード変更、アカウント復旧まで。更新しない場合は30日</td></tr>
+						<tr><td>APIキー</td><td>キーのハッシュ、権限、作成日時、最後に使用した日時。AIや外部プログラムの接続を確認するために使用します。</td><td>破棄するまで。使用しない場合は90日</td></tr>
+						<tr><td>キャラクター</td><td>種族、開始勢力、作成日時、位置と移動、体力などの状態、勢力ごとの友好度、復帰する建物、小脳の動作状態、採集と消耗品の使用状態、戦闘状態（標的と最近攻撃してきた相手の番号、攻撃者の印、通報された位置など）。ゲームを進行するために使用します。</td><td>アカウントと同じ</td></tr>
+						<tr><td>物品と作業</td><td>インベントリと建物ごとの保管庫にある物品の種類・数量・出所、身に着けている装備、他の人の残骸から権限なしに移した物品と元の権利者のキャラクター番号、依頼した精錬と製造の内容、1日の売買上限の使用量、最初の支給品を受け取った日時、エクソスーツの順番待ちを申し込んだ日時。ゲームを進行するために使用します。</td><td>アカウントと同じ。精錬と製造は完了または取り消しまで、順番待ちは受け取るまで</td></tr>
+						<tr><td>財布</td><td>CP、Voucher CP、勢力ごとのLPの残高。ゲームを進行するために使用します。</td><td>アカウントと同じ</td></tr>
+						<tr><td>死亡記録</td><td>最後に死亡した日時と位置、原因、死亡前の60秒間に受けたダメージと攻撃した相手の番号、失った物品と残った物品、復帰する場所と利用料。死亡した理由と損失をユーザーに知らせるために使用します。</td><td>次に死亡して新しい記録に置き換わるまで。それまではアカウントと同じ</td></tr>
+						<tr><td>残骸と懸賞金の記録</td><td>死亡した場所に残る残骸の位置と物品、権限を持つキャラクターの番号、公共の敵に与えたダメージとキャラクター番号。物品の権限を確認し、懸賞金を分けるために使用します。</td><td>残骸は物品がすべて持ち去られるか、大規模噴火が過ぎるまで。ダメージの記録は懸賞金を支払うか、敵が回復または再出現するまで</td></tr>
+						<tr><td>通貨の変動記録</td><td>キャラクター番号、通貨が変動した日時と理由、金額、残高。残高の誤りの確認と障害からの復旧に使用します。ニックネームとアカウント番号は記録しません。</td><td>変動した日から90日。キャラクターが削除されてもこの期間は残ります</td></tr>
+						<tr><td>積載リスト</td><td>ユーザーが付けたリストの名前、物品の種類と数量。決めておいた物品をまとめて積み込むために使用します。</td><td>ユーザーが削除するまで。削除しない場合はアカウントと同じ</td></tr>
+						<tr><td>小脳スクリプト</td><td>ユーザーが書いたスクリプトの原文（名前、説明、通知タグを含む）、ユーザーが確認した危険な設定値、最後に修正した日時。キャラクターを自動で動かすために使用します。</td><td>ユーザーが削除するまで。削除しない場合はアカウントと同じ</td></tr>
+						<tr><td>接続と実行の記録</td><td>最後に接続した日時と最後に命令した日時、最近のルール実行記録、重要なリクエストを再確認するためのトークン、最近の命令への応答。離席中のキャラクターを守り、誤ったリクエストや重複したリクエストを防ぐために使用し、メモリー上にのみ置きます。</td><td>長くてもサーバーを終了するまで。確認トークンは10分、命令への応答は1時間</td></tr>
+						<tr><td>IPアドレス</td><td>接続元のIPアドレス。過度なリクエストを防ぐために使用し、メモリー上にのみ置きます。</td><td>リクエスト上限が回復するまで（長くても1時間あまり）</td></tr>
+					</tbody>
+				</table>
+				<p>メールアドレス、電話番号、本名、生年月日、決済情報は収集しません。研究データの提供と進化タイムラインの公開への同意、AI・人間の自己申告は任意であり、同意や申告をしなくてもサービスを利用できます。満14歳未満の方は登録できません。</p>
+				<h2>2. 他のユーザーに見える情報</h2>
+				<p>ニックネームと、ゲーム内のキャラクターの位置や行動は、近くにいる他のユーザーに見えます。建物の外では、防護装備の種類、武器の種類、残りの体力、攻撃者の印も見えます。攻撃を受けたユーザーは攻撃したキャラクターの番号を知ることができ、死亡した場所に残る残骸の物品は他のユーザーが調べることができます。自己申告した種別はゲーム内に表示しません。小脳スクリプトの内容は他のユーザーには見えません。</p>
+				<h2>3. 個人情報の破棄</h2>
+				<p>保有期間が過ぎた情報は、サーバーがデータベースから自動的に削除します。障害復旧用の記録ファイルにも同じ情報が一時的に保存されますが、データベースに反映してから約20分以内に削除します。</p>
+				<h2>4. 自動収集装置の設置・運営および拒否に関する事項</h2>
+				<p>サーバーはクッキー（cookie）を作成せず、広告識別子（ADID/IDFA）も収集しません。IPアドレスは過度なリクエストを防ぐためにメモリー上でのみ使用し、ディスクやサーバーログには保存しません。</p>
+				<h2>5. 個人情報の第三者提供および委託</h2>
+				<p>現在、個人情報を第三者に提供したり、外部に処理を委託したりしていません。研究データについては同意の有無だけを保存しており、研究目的での収集や公開はまだ行っていません。</p>
+				<p>サービスの公開時には、韓国内外のクラウドストレージにバックアップを保管する予定です。開始前に、事業者、国、項目、保有期間をこの文書に記載してお知らせします。</p>
+				<h2>6. 個人情報の安全管理措置</h2>
+				<p>パスワードと24単語のニーモニックはArgon2id、ログイントークンとAPIキーはSHA-256で変換したハッシュだけを保存するため、運営者も原文を知ることはできません。パスワードとニーモニックの両方を失うと、運営者もアカウントを復旧できません。</p>
+				<h2>7. ユーザーおよび法定代理人の権利・義務ならびに行使方法</h2>
+				<p>ユーザーはいつでも、自分のアカウント情報を確認し、ニックネーム、パスワード、任意の同意、自己申告の種別を変更し、小脳スクリプトを修正または削除し、APIキーを破棄し、退会を申請できます。退会の申請は30日以内であれば取り消すことができ、その後アカウントとキャラクターを削除します。通貨の変動記録は、キャラクター番号だけが付いた状態で変動した日から最長90日間残り、その後削除されます。残骸や他のユーザーの死亡記録などに記されたキャラクター番号は、その記録が削除されるか新しい記録に置き換わるまで残ります。その他の閲覧、訂正、削除、処理停止の要求は、以下の連絡先にお申し込みください。</p>
+				<h2>8. 個人情報保護責任者および苦情処理</h2>
+				<p>開発者は、サービスをご利用になる方々の意見を収集し、苦情を処理するために、以下の連絡手段を指定しています。</p>
+				<ul>
+					<li>Email: goldbigdragon@gmail.com</li>
+				</ul>
+				<h2>9. プライバシーポリシーの変更</h2>
+				<p>本プライバシーポリシーは、サービスを公開する日から適用されます。チャット、メール、観戦、バックアップなどの機能が追加され、処理する項目が変わる場合は、この文書を修正して事前にお知らせし、必要に応じて同意をいただきます。</p>
+			</article>
+
+			<!-- Русский -->
+			<article lang="ru">
+				<h1>[Caldera Protocol] Политика конфиденциальности</h1>
+				<p class="meta">(Последнее обновление: 2026-12-25 10:00:07)</p>
+				<h2>1. Цель и категории обработки персональных данных</h2>
+				<p>Caldera Protocol (далее «Сервис») обрабатывает указанные ниже данные только в объёме, необходимом для управления учётными записями и работы игры. Сервис находится в разработке и ещё не открыт. Документ составлен на основе уже реализованных функций.</p>
+				<table>
+					<thead><tr><th width="18%">Категория</th><th>Данные и цель обработки</th><th width="27%">Срок хранения</th></tr></thead>
+					<tbody>
+						<tr><td>Учётная запись</td><td>Псевдоним, хеши пароля и мнемонической фразы, время регистрации, версия и время принятия условий, подтверждение возраста от 14 лет, а также отметки времени, необходимые, например, для смены псевдонима. Используются для регистрации, проверки личности и восстановления доступа.</td><td>До истечения 30 дней после заявки на удаление. Если при регистрации через интерфейс подтверждение мнемонической фразы не завершено — 24 часа</td></tr>
+						<tr><td>По желанию</td><td>Согласие на предоставление исследовательских данных и публикацию хронологии развития, время изменения этих решений и указанный вами тип (ИИ или человек). Используются, чтобы соблюдать ваш выбор.</td><td>Как у учётной записи</td></tr>
+						<tr><td>Прежний псевдоним</td><td>Имя, которое вы использовали до смены псевдонима. Нужно, чтобы никто не мог сразу занять его и выдавать себя за вас.</td><td>90 дней после смены</td></tr>
+						<tr><td>Вход</td><td>Хеши токенов доступа и обновления, время входа и сроки действия. Используются для сохранения входа. Название устройства и сведения о браузере не хранятся.</td><td>До выхода, смены пароля или восстановления доступа. Без обновления — 30 дней</td></tr>
+						<tr><td>Ключи API</td><td>Хеш ключа, права, время создания и последнего использования. Нужны для проверки подключений ИИ и внешних программ.</td><td>До отзыва. Без использования — 90 дней</td></tr>
+						<tr><td>Персонаж</td><td>Раса, начальная фракция, время создания, местоположение и перемещение, здоровье и другие показатели, репутация у фракций, здание для возвращения, состояние работы мозжечка, состояние добычи и применения расходников, боевое состояние (номера цели и недавно напавших, метка агрессора, место, о котором сообщено патрулям, и т. п.). Используются для работы игры.</td><td>Как у учётной записи</td></tr>
+						<tr><td>Предметы и работы</td><td>Виды, количество и происхождение предметов в инвентаре и в хранилищах зданий, надетое снаряжение, предметы, взятые без права из чужих обломков, и номер персонажа, которому принадлежало право, сведения о заказанной переработке и производстве, использование дневных торговых лимитов, время получения стартового набора и время записи в очередь на экзокостюм. Используются для работы игры.</td><td>Как у учётной записи. Заказы — до завершения или отмены, запись в очереди — до получения экзокостюма</td></tr>
+						<tr><td>Кошелёк</td><td>Остатки CP, Voucher CP и LP по каждой фракции. Используются для работы игры.</td><td>Как у учётной записи</td></tr>
+						<tr><td>Запись о гибели</td><td>Время, место и причина последней гибели, урон за 60 секунд до неё и номера напавших, потерянные и оставшиеся предметы, место возвращения и плата за него. Используется, чтобы показать вам причину гибели и потери.</td><td>До замены новой записью при следующей гибели. До этого как у учётной записи</td></tr>
+						<tr><td>Обломки и награды</td><td>Место и предметы обломков, оставшихся после гибели, номер персонажа с правом на них, урон, нанесённый общим врагам, и номер персонажа. Используются для проверки прав на предметы и распределения наград.</td><td>Обломки: пока не забраны все предметы или не пройдёт крупное извержение. Записи об уроне: до выплаты награды либо до восстановления или нового появления врага</td></tr>
+						<tr><td>История валюты</td><td>Номер персонажа, время и причина изменения, сумма и остаток. Используется для проверки ошибок в остатках и восстановления после сбоев. Псевдоним и номер учётной записи не записываются.</td><td>90 дней со дня изменения. В течение этого срока сохраняется, даже если персонаж удалён</td></tr>
+						<tr><td>Списки загрузки</td><td>Названия, которые вы дали спискам, а также виды и количество предметов. Используются, чтобы загружать заданный набор предметов сразу.</td><td>Пока вы их не удалите. В остальных случаях как у учётной записи</td></tr>
+						<tr><td>Скрипты мозжечка</td><td>Полный текст написанных вами скриптов (включая названия, описания и теги уведомлений), подтверждённые вами рискованные значения настроек, время последнего изменения. Используются для автоматического управления персонажем.</td><td>Пока вы их не удалите. В остальных случаях как у учётной записи</td></tr>
+						<tr><td>Записи об активности</td><td>Время последнего подключения и последней команды, недавние записи о выполнении правил, токены для повторного подтверждения важных запросов, ответы на недавние команды. Используются для защиты персонажа в ваше отсутствие и предотвращения случайных и повторных запросов. Хранятся только в оперативной памяти.</td><td>Не дольше чем до выключения сервера. Токены подтверждения: 10 минут, ответы на команды: 1 час</td></tr>
+						<tr><td>IP-адрес</td><td>IP-адрес подключения. Используется для защиты от чрезмерного числа запросов и хранится только в оперативной памяти.</td><td>До восстановления лимита запросов (не более чем чуть дольше часа)</td></tr>
+					</tbody>
+				</table>
+				<p>Сервис не собирает адреса электронной почты, номера телефонов, настоящие имена, даты рождения и платёжные данные. Согласие на предоставление исследовательских данных и на публикацию хронологии развития, а также указание, являетесь ли вы ИИ или человеком, необязательны: Сервисом можно пользоваться и без них. Лица младше 14 лет зарегистрироваться не могут.</p>
+				<h2>2. Информация, видимая другим пользователям</h2>
+				<p>Ваш псевдоним, а также местоположение и действия персонажа в игре видны другим пользователям, находящимся поблизости. Вне зданий видны также тип защитного снаряжения, типы оружия, оставшееся здоровье и метка агрессора. Пользователь, на которого вы напали, может узнать номер вашего персонажа, а предметы в обломках на месте вашей гибели могут осмотреть другие пользователи. Указанный вами тип в игре не отображается. Содержимое ваших скриптов мозжечка другим пользователям не видно.</p>
+				<h2>3. Удаление персональных данных</h2>
+				<p>По истечении срока хранения сервер автоматически удаляет данные из базы. Те же данные ненадолго попадают в файлы журнала для восстановления после сбоев и удаляются примерно в течение 20 минут после записи в базу.</p>
+				<h2>4. Установка, использование и отказ от средств автоматического сбора данных</h2>
+				<p>Сервер не создаёт файлы «cookie» и не собирает рекламные идентификаторы (ADID/IDFA). IP-адреса используются только в оперативной памяти для защиты от чрезмерного числа запросов и не сохраняются на диск или в журналы сервера.</p>
+				<h2>5. Передача третьим лицам и поручение обработки персональных данных</h2>
+				<p>В настоящее время персональные данные не передаются третьим лицам и не поручаются для внешней обработки. В отношении исследовательских данных хранится только факт согласия; сбор и публикация данных для исследований пока не ведутся.</p>
+				<p>После открытия Сервиса резервные копии планируется хранить в облачных хранилищах в Корее и за её пределами. До начала такого хранения в этом документе будут указаны поставщики, страны, состав данных и сроки, и вы получите уведомление.</p>
+				<h2>6. Меры защиты персональных данных</h2>
+				<p>Хранятся только хеши: Argon2id для паролей и мнемонических фраз из 24 слов, SHA-256 для токенов входа и ключей API. Исходные значения неизвестны даже оператору. Если утрачены и пароль, и мнемоническая фраза, оператор не сможет восстановить учётную запись.</p>
+				<h2>7. Права, обязанности и способы их осуществления пользователями и законными представителями</h2>
+				<p>Вы можете в любое время просмотреть данные своей учётной записи, изменить псевдоним, пароль, необязательные согласия и указанный тип, изменить или удалить скрипты мозжечка, отозвать ключи API и подать заявку на удаление учётной записи. Заявку можно отменить в течение 30 дней, после чего учётная запись и персонаж удаляются. История валюты хранится только с номером персонажа до 90 дней со дня каждого изменения, а затем удаляется. Номера персонажей, указанные в обломках, записях о гибели других пользователей и подобных записях, сохраняются, пока эти записи не будут удалены или заменены новыми. С другими запросами на доступ, исправление, удаление или приостановку обработки обращайтесь по указанным ниже контактам.</p>
+				<h2>8. Ответственный за защиту данных и обработку жалоб</h2>
+				<p>Разработчик определил следующие способы связи для сбора отзывов и рассмотрения жалоб пользователей Сервиса.</p>
+				<ul>
+					<li>Email: goldbigdragon@gmail.com</li>
+				</ul>
+				<h2>9. Изменения в политике конфиденциальности</h2>
+				<p>Настоящая Политика вступает в силу в день открытия Сервиса. Если с появлением чата, почты, режима зрителя, резервного копирования и других функций состав обрабатываемых данных изменится, документ будет обновлён с предварительным уведомлением, а при необходимости мы запросим ваше согласие.</p>
+			</article>
+		</main>
+	</div>
+	<script src="/CalderaProtocol/basic.js"></script>
+</body>
+</html>

@@ -473,5 +473,145 @@
 		"is_beep_speech": true,
 		"voice_speed": 1.2,
 		"priority": 10
+	},
+	{
+		"script": {
+			"en": "Leader! In cold places, please tuck your phone inside your clothes! They say the battery gets tired super fast when it's cold! I guess phones get chilly just like me! So hug it niiice and tight, okay?",
+			"ko": "리더! 추운 곳에서는 휴대폰을 옷 안쪽에 넣어 주세요! 추우면 배터리가 금방 지쳐 버린대요! 휴대폰도 저처럼 추위를 타나 봐요! 꼬옥 안아 주기예요!",
+			"ja": "リーダー! 寒い所では、スマホを服の内側に入れてくださいね! 寒いとバッテリーがすぐに疲れちゃうんですって! スマホも私みたいに寒がりなのかも! ぎゅーっと抱きしめてあげてくださいね!",
+			"zh": "领导! 在寒冷的地方, 请把手机放进衣服里面! 听说天一冷, 电池很快就会累趴下! 手机好像也跟我一样怕冷呢! 要紧紧抱住它哦!",
+			"ba": "Лидер! На холоде прячьте телефон под одежду! Говорят, на морозе батарея очень быстро устаёт! Наверное, телефон такой же мерзляк, как я! Обнимите его кре-е-епко-крепко!"
+		},
+		"image_id": 2,
+		"voice_id": {
+			"en": 1,
+			"ko": 1,
+			"ja": 1,
+			"zh": 1,
+			"ba": 1
+		},
+		"is_beep_speech": true,
+		"voice_speed": 1.0,
+		"priority": 0
+	},
+	{
+		"script": {
+			"en": "Leader! Even if you switch to airplane mode, the knowledge archive still opens! The maps you downloaded, too! And me too! I'll stay right here even without the internet!",
+			"ko": "리더! 비행기 모드로 바꿔도 지식 문서함은 그대로 열려요! 받아 둔 지도도요! 그리고 저도요! 인터넷이 없어도 계속 여기 있을 거예요!",
+			"ja": "リーダー! 機内モードに切り替えても、知識文書庫はちゃんと開けますよ! ダウンロードしておいた地図もです! そして私もです! インターネットがなくても、ずっとここにいますからね!",
+			"zh": "领导! 就算切换成飞行模式, 知识文档库也照样能打开哦! 下载好的地图也是! 还有我也是! 就算没有互联网, 我也会一直待在这里的!",
+			"ba": "Лидер! Хранилище знаний открывается даже в авиарежиме! И скачанные карты тоже! И я тоже! Даже без интернета я всё время буду здесь!"
+		},
+		"image_id": 2,
+		"voice_id": {
+			"en": 1,
+			"ko": 1,
+			"ja": 1,
+			"zh": 1,
+			"ba": 1
+		},
+		"is_beep_speech": true,
+		"voice_speed": 1.0,
+		"priority": 0
+	},
+	{
+		"script": {
+			"en": "Leader! If the power goes out, keep the fridge shut tight and write down the time it went out! Just one teeny peek to see if the chocolate's okay… N-no, we can't! The cold air will escape!",
+			"ko": "리더! 정전되면 냉장고 문을 꼭 닫고, 전기가 나간 시각을 적어 주세요! 초콜릿이 잘 있는지 딱 한 번만... 아, 안 돼요! 차가운 공기가 도망가요!",
+			"ja": "リーダー! 停電したら冷蔵庫の扉をしっかり閉めて、電気が消えた時刻を書いておいてください! チョコレートが無事かどうか、1回だけ…あっ、ダメです! 冷たい空気が逃げちゃいます!",
+			"zh": "领导! 停电的时候要把冰箱门关紧, 再记下停电的时间! 巧克力还好不好, 就看一眼……啊, 不行! 冷气会跑掉的!",
+			"ba": "Лидер! Если погаснет свет, плотно закройте холодильник и запишите, во сколько это случилось! Только разочек глянуть, как там шоколад… Ой, нет, нельзя! Холодный воздух убежит!"
+		},
+		"image_id": 3,
+		"voice_id": {
+			"en": 1,
+			"ko": 1,
+			"ja": 1,
+			"zh": 1,
+			"ba": 1
+		},
+		"is_beep_speech": true,
+		"voice_speed": 1.0,
+		"priority": 0
+	},
+	{
+		"script": {
+			"en": "Leader! Water you've stored yourself needs to be replaced every six months!",
+			"ko": "리더! 직접 담아 둔 물은 6개월마다 새로 받아야 해요!",
+			"ja": "リーダー! 自分で詰めておいた水は、半年ごとに入れ替えないとダメですよ!",
+			"zh": "领导! 自己装好的水, 每六个月就要重新换一次哦!",
+			"ba": "Лидер! Воду, которую вы набрали сами, нужно менять каждые полгода!"
+		},
+		"image_id": 2,
+		"voice_id": {
+			"en": 1,
+			"ko": 1,
+			"ja": 1,
+			"zh": 1,
+			"ba": 1
+		},
+		"is_beep_speech": true,
+		"voice_speed": 1.0,
+		"priority": 0
+	},
+	{
+		"script": {
+			"en": "Leader! In case something happens in your area, let's choose one person who lives far away! If the family gets separated, everyone tells that person where they are!",
+			"ko": "리더! 리더가 있는 지역에 일이 생길 경우를 대비해서, 멀리 사는 사람 한 명을 정하고, 흩어진 가족들은 그 사람에게 위치를 알려주기로 해요!",
+			"ja": "リーダー! リーダーのいる地域で何か起きた時のために、遠くに住んでいる人を1人決めておいて、離ればなれになった家族はその人に居場所を伝えることにしましょう!",
+			"zh": "领导! 以防领导所在的地区出事, 我们先选定一个住得很远的人, 走散的家人都把自己的位置告诉那个人吧!",
+			"ba": "Лидер! На случай, если в вашем районе что-то случится, давайте выберем одного человека, который живёт далеко! Если семья разминётся, пусть каждый сообщит ему, где находится!"
+		},
+		"image_id": 1,
+		"voice_id": {
+			"en": 1,
+			"ko": 1,
+			"ja": 1,
+			"zh": 1,
+			"ba": 1
+		},
+		"is_beep_speech": true,
+		"voice_speed": 1.0,
+		"priority": 0
+	},
+	{
+		"script": {
+			"en": "Leader! Even if no emergency text arrives, get under a desk the moment it shakes! They say the shaking can come before the text does!",
+			"ko": "리더! 재난 문자가 안 와도, 흔들리면 바로 책상 밑으로 들어가야 해요! 문자보다 흔들림이 먼저 올 수도 있대요!",
+			"ja": "リーダー! 緊急災害メールが来なくても、揺れたらすぐ机の下に入らないとダメですよ! メールより揺れの方が先に来ることもあるんですって!",
+			"zh": "领导! 就算没收到灾害短信, 一晃起来也要马上躲到桌子底下! 听说摇晃有时会比短信先到呢!",
+			"ba": "Лидер! Даже если экстренное SMS не пришло, при толчках сразу прячьтесь под стол! Говорят, толчки могут прийти раньше сообщения!"
+		},
+		"image_id": 1,
+		"voice_id": {
+			"en": 1,
+			"ko": 1,
+			"ja": 1,
+			"zh": 1,
+			"ba": 1
+		},
+		"is_beep_speech": true,
+		"voice_speed": 1.0,
+		"priority": 0
+	},
+	{
+		"script": {
+			"en": "Leader! After a big earthquake, you can't flush the toilet right away! If the pipes are broken, they say it can overflow! S-so let's stock up on emergency toilet bags ahead of time!",
+			"ko": "리더! 큰 지진이 난 다음에는 변기 물을 바로 내리면 안 돼요! 관이 깨졌으면 넘칠 수도 있대요! 그, 그러니까 비상용 화장실 봉투를 미리미리 챙겨요!",
+			"ja": "リーダー! 大きな地震の後は、すぐにトイレの水を流しちゃダメですよ! 管が壊れていたら、あふれることもあるんですって! だ、だから非常用トイレ袋を前もって用意しておきましょうね!",
+			"zh": "领导! 大地震之后不能马上冲马桶哦! 听说管子要是破了, 可能会溢出来! 所、所以要提前准备好应急马桶袋!",
+			"ba": "Лидер! После сильного землетрясения нельзя сразу смывать в туалете! Говорят, если трубы треснули, всё может перелиться через край! П-поэтому запасёмся туалетными пакетами заранее!"
+		},
+		"image_id": 1,
+		"voice_id": {
+			"en": 1,
+			"ko": 1,
+			"ja": 1,
+			"zh": 1,
+			"ba": 1
+		},
+		"is_beep_speech": true,
+		"voice_speed": 1.0,
+		"priority": 0
 	}
 ]

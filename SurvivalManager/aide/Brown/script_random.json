@@ -264,5 +264,125 @@
 		"is_beep_speech": true,
 		"voice_speed": 1.0,
 		"priority": 10
+	},
+	{
+		"script": {
+			"en": "With a solar panel, please fill up the power bank first~ When a cloud drifts by, even the sunshine takes a little nap~ Your phone can slowly take its share from the well-fed power bank~",
+			"ko": "태양광 패널로는 보조배터리부터 채워 주세요~ 구름이 지나가면 햇볕도 잠깐 낮잠을 자니까요~ 휴대폰은 배부른 보조배터리에게 천천히 나눠 받으면 된답니다~",
+			"ja": "ソーラーパネルでは、まずモバイルバッテリーから充電してあげてくださいね~ 雲が通りかかると、お日さまもちょっとお昼寝しちゃいますから~ スマホは、お腹いっぱいのモバイルバッテリーからゆっくり分けてもらえばいいんですよ~",
+			"zh": "用太阳能板的话, 请先把充电宝喂饱吧~ 云飘过的时候, 阳光也会打个小盹嘛~ 手机就从吃饱的充电宝那里, 慢慢分一点就好啦~",
+			"ba": "От солнечной панели сначала накормите пауэрбанк~ Когда проплывает облако, солнышко ведь тоже ненадолго задрёмывает~ А телефон потихоньку возьмёт свою долю у сытого пауэрбанка~"
+		},
+		"image_id": 1,
+		"voice_id": {
+			"en": 1,
+			"ko": 1,
+			"ja": 1,
+			"zh": 1,
+			"ba": 1
+		},
+		"is_beep_speech": true,
+		"voice_speed": 1.0,
+		"priority": 0
+	},
+	{
+		"script": {
+			"en": "People aren't the only ones who feel the cold~ Phone batteries tire out quickly when it's chilly, too~ When you're outside, please keep your phone in an inner pocket~ And as for warm places being the best… you have my personal guarantee~",
+			"ko": "추위는 사람만 타는 게 아니랍니다~ 휴대폰 배터리도 추우면 금세 지쳐 버려요~ 밖에서는 옷 안쪽 주머니에 넣어 주세요~ 따뜻한 곳이 제일이라는 건... 제가 보증할게요~",
+			"ja": "寒がりなのは人だけじゃないんですよ~ スマホのバッテリーも、寒いとすぐに疲れちゃうんです~ 外では服の内ポケットに入れてあげてくださいね~ 暖かい所がいちばんだってことは…私が保証しますから~",
+			"zh": "怕冷的可不只有人哦~ 手机电池一冷, 也会很快累坏的~ 在外面请放进衣服内侧的口袋里~ 暖和的地方最棒, 这一点嘛……我可以担保~",
+			"ba": "Мёрзнут ведь не только люди~ Батарея телефона на холоде тоже быстро устаёт~ На улице держите его во внутреннем кармане~ А то, что в тепле лучше всего… это я вам гарантирую~"
+		},
+		"image_id": 2,
+		"voice_id": {
+			"en": 1,
+			"ko": 1,
+			"ja": 1,
+			"zh": 1,
+			"ba": 1
+		},
+		"is_beep_speech": true,
+		"voice_speed": 1.0,
+		"priority": 0
+	},
+	{
+		"script": {
+			"en": "Even in airplane mode, the knowledge archive opens just as usual~ No notifications will come in, so it's actually rather nice for reading~",
+			"ko": "비행기 모드로 두어도 지식 문서함은 그대로 열린답니다~ 알림이 오지 않으니 책 읽기에는 오히려 좋지요~",
+			"ja": "機内モードにしていても、知識文書庫はそのまま開けるんですよ~ 通知が来ないので、読書にはかえってぴったりですねぇ~",
+			"zh": "就算开着飞行模式, 知识文档库也照样能打开哦~ 没有通知打扰, 反而更适合看书呢~",
+			"ba": "Даже в авиарежиме хранилище знаний открывается как обычно~ Уведомления не приходят, так что читать даже приятнее~"
+		},
+		"image_id": 2,
+		"voice_id": {
+			"en": 1,
+			"ko": 1,
+			"ja": 1,
+			"zh": 1,
+			"ba": 1
+		},
+		"is_beep_speech": true,
+		"voice_speed": 1.0,
+		"priority": 0
+	},
+	{
+		"script": {
+			"en": "When the fuel gauge dips to about half, go ahead and fill it up~ Gas stations take a break too when the power goes out, don't they~?",
+			"ko": "연료 눈금이 절반쯤 내려오면 그때 채워 두세요~ 정전이 되면 주유소도 함께 쉬어 버린다죠~?",
+			"ja": "燃料計が半分くらいまで下がったら、その時に入れておいてくださいね~ 停電になると、ガソリンスタンドも一緒にお休みしちゃうんですよねぇ~?",
+			"zh": "油表降到一半左右的时候, 就去加满吧~ 一停电, 加油站也会跟着一起休息, 对吧~?",
+			"ba": "Как только стрелка топлива опустится примерно до половины, заправьтесь~ Без света ведь и заправки уходят на отдых, правда~?"
+		},
+		"image_id": 2,
+		"voice_id": {
+			"en": 1,
+			"ko": 1,
+			"ja": 1,
+			"zh": 1,
+			"ba": 1
+		},
+		"is_beep_speech": true,
+		"voice_speed": 1.0,
+		"priority": 0
+	},
+	{
+		"script": {
+			"en": "Please replace the water you stored yourself with fresh water every six months~ Rather than throwing the old water away, how about giving it to your potted plants~?",
+			"ko": "직접 담아 둔 물은 6개월마다 새 물로 바꿔 주세요~ 헌 물은 버리지 말고 화분에게 양보하는 건 어떨까요~?",
+			"ja": "自分で詰めておいた水は、半年ごとに新しい水に替えてくださいね~ 古い水は捨てないで、植木鉢に譲ってあげるのはどうでしょう~?",
+			"zh": "自己装好的水, 请每六个月换成新的~ 旧水别倒掉, 让给花盆里的植物怎么样~?",
+			"ba": "Воду, которую вы набрали сами, меняйте на свежую каждые полгода~ А старую не выливайте: может, уступить её цветам в горшках~?"
+		},
+		"image_id": 2,
+		"voice_id": {
+			"en": 1,
+			"ko": 1,
+			"ja": 1,
+			"zh": 1,
+			"ba": 1
+		},
+		"is_beep_speech": true,
+		"voice_speed": 1.0,
+		"priority": 0
+	},
+	{
+		"script": {
+			"en": "Please don't hold back on water just because the toilet is far away at the shelter~ When you run low on water, your blood gets sticky, and they say the veins in your legs can even clog up~ Drink a little at a time, often, and now and then, give your legs a niiice long stretch~",
+			"ko": "대피소에서 화장실이 멀다고 물을 참으시면 안 돼요~ 물이 모자라면 피가 끈끈해져서 다리 혈관이 막히기도 한다네요~ 조금씩 자주 마시고, 가끔은 다리도 쭈욱~ 펴 주세요~",
+			"ja": "避難所でトイレが遠いからって、お水を我慢しちゃダメですよ~ 水が足りないと血がドロドロになって、足の血管が詰まることもあるんですって~ 少しずつこまめに飲んで、たまには足もぐぅ~っと伸ばしてくださいね~",
+			"zh": "在避难所, 可不能因为厕所远就忍着不喝水哦~ 水分不够, 血液会变得黏稠, 听说腿上的血管有时还会堵住呢~ 要少量多次地喝, 偶尔也把腿伸得直——直的~",
+			"ba": "В укрытии не терпите жажду только из-за того, что туалет далеко~ Без воды кровь густеет, и, говорят, вены на ногах могут закупориться~ Пейте понемногу, но часто, а иногда и ноги вытягивайте — во-о-от так~"
+		},
+		"image_id": 1,
+		"voice_id": {
+			"en": 1,
+			"ko": 1,
+			"ja": 1,
+			"zh": 1,
+			"ba": 1
+		},
+		"is_beep_speech": true,
+		"voice_speed": 1.0,
+		"priority": 0
 	}
 ]

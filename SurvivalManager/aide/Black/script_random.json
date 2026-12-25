@@ -558,5 +558,125 @@
 		"is_beep_speech": true,
 		"voice_speed": 1.0,
 		"priority": 0
+	},
+	{
+		"script": {
+			"en": "When the network goes down, I recommend switching your phone to airplane mode. The battery keeps draining while it wanders in search of a signal. Decide on the times you will check in, and reconnect only then.",
+			"ko": "통신망이 끊기면 휴대폰을 비행기 모드로 두시길 권합니다. 신호를 찾아 헤매는 동안에도 배터리는 줄어드니까요. 확인할 시각을 정해 두고, 그때만 켜시면 됩니다.",
+			"ja": "通信網が途絶えたら、スマートフォンは機内モードにしておくことをお勧めします。電波を探してさまよう間も、バッテリーは減っていきますから。確認する時刻を決めておき、その時だけ解除すれば十分です。",
+			"zh": "通讯网络中断后, 建议将手机调成飞行模式。四处搜寻信号的时候, 电量也在不断减少。定好查看的时间, 只在那时打开网络即可。",
+			"ba": "Если связь пропадёт, рекомендую перевести телефон в авиарежим: пока он блуждает в поисках сигнала, батарея продолжает садиться. Назначьте время для проверки и включайте связь только тогда."
+		},
+		"image_id": 1,
+		"voice_id": {
+			"en": 1,
+			"ko": 1,
+			"ja": 1,
+			"zh": 1,
+			"ba": 1
+		},
+		"is_beep_speech": true,
+		"voice_speed": 1.0,
+		"priority": 0
+	},
+	{
+		"script": {
+			"en": "With a solar panel, I suggest charging a power bank first, then charging your phone from that power bank. The sun is diligent. The clouds—less so, I find.",
+			"ko": "태양광 패널로는 보조배터리를 먼저 충전하고, 휴대폰은 그 보조배터리로 충전하시길 권합니다. 태양은 성실합니다만... 구름은 그렇지 않더군요.",
+			"ja": "ソーラーパネルでは先にモバイルバッテリーを充電し、スマートフォンはそのモバイルバッテリーから充電することをお勧めします。太陽は勤勉ですが…雲はそうでもないようです。",
+			"zh": "使用太阳能板时, 建议先给充电宝充电, 再用充电宝给手机充电。太阳很勤勉……云却不见得如此。",
+			"ba": "От солнечной панели советую сначала заряжать пауэрбанк, а телефон — уже от него. Солнце трудится добросовестно… чего не скажешь об облаках."
+		},
+		"image_id": 1,
+		"voice_id": {
+			"en": 1,
+			"ko": 1,
+			"ja": 1,
+			"zh": 1,
+			"ba": 1
+		},
+		"is_beep_speech": true,
+		"voice_speed": 1.0,
+		"priority": 0
+	},
+	{
+		"script": {
+			"en": "Right after a disaster, calls to nearby places can actually be harder to get through. Choose one person you know who lives far away as your point of contact. I noticed the Evacuation Plan even has a space to write it down.",
+			"ko": "재난 직후에는 가까운 곳끼리의 통화가 오히려 어려울 수 있습니다. 멀리 사는 지인 한 분을 연락 거점으로 정해 두시죠. 피난 계획에 적어 둘 자리도 있더군요.",
+			"ja": "災害の直後は、近い場所同士の通話の方がかえってつながりにくいことがあります。遠方に住む知人をお一人、連絡の中継先に決めておきましょう。避難計画には、書き込む欄もあるようです。",
+			"zh": "灾难刚发生时, 附近地区之间的电话反而可能更难打通。不妨选定一位住在远方的熟人作为联络人。疏散计划里似乎也有填写的地方。",
+			"ba": "Сразу после бедствия звонки внутри одного района порой проходят хуже, чем дальние. Назначьте связным одного знакомого, живущего далеко. В плане эвакуации, кажется, даже есть место, чтобы его записать."
+		},
+		"image_id": 1,
+		"voice_id": {
+			"en": 1,
+			"ko": 1,
+			"ja": 1,
+			"zh": 1,
+			"ba": 1
+		},
+		"is_beep_speech": true,
+		"voice_speed": 1.0,
+		"priority": 0
+	},
+	{
+		"script": {
+			"en": "During a blackout, I recommend unplugging your electric heater and iron. If the power returns to an empty house before you do… you will be greeted by a warmth that is not particularly welcome.",
+			"ko": "정전 중에는 전기난로와 다리미의 플러그를 뽑아 두시길 권합니다. 빈집에 전기가 먼저 돌아오면... 그다지 반갑지 않은 온기를 만나게 되니까요.",
+			"ja": "停電中は、電気ストーブとアイロンのプラグを抜いておくことをお勧めします。留守宅に電気が先に帰ってくると…あまり嬉しくない温もりに迎えられることになりますから。",
+			"zh": "停电期间, 建议把电暖器和熨斗的插头拔掉。如果电比您先回到空无一人的家……迎接您的, 会是一股不太令人高兴的暖意。",
+			"ba": "Во время отключения света рекомендую выдернуть из розеток обогреватель и утюг. Если электричество вернётся домой раньше вас… вас встретит не слишком желанное тепло."
+		},
+		"image_id": 1,
+		"voice_id": {
+			"en": 1,
+			"ko": 1,
+			"ja": 1,
+			"zh": 1,
+			"ba": 1
+		},
+		"is_beep_speech": true,
+		"voice_speed": 1.0,
+		"priority": 0
+	},
+	{
+		"script": {
+			"en": "After a major earthquake, it is best not to flush the toilet right away. If a pipe has snapped, you may meet what you flushed again downstairs—or on the floor of this very room.",
+			"ko": "큰 지진 뒤에는 변기 물을 바로 내리지 않는 것이 좋습니다. 배관이 끊어졌다면, 흘려보낸 것을 아래층에서... 혹은 이 방 바닥에서 다시 만나게 되니까요.",
+			"ja": "大きな地震の後は、すぐにトイレの水を流さない方が良いでしょう。配管が切れていれば、流したものに階下で…あるいはこの部屋の床で、再会することになりますから。",
+			"zh": "大地震过后, 最好不要马上冲马桶。如果管道断了, 冲走的东西会在楼下……或是在这个房间的地板上, 与您重逢。",
+			"ba": "После сильного землетрясения лучше не смывать в туалете сразу. Если трубы порвало, со смытым вы встретитесь снова — этажом ниже… или на полу этой самой комнаты."
+		},
+		"image_id": 1,
+		"voice_id": {
+			"en": 1,
+			"ko": 1,
+			"ja": 1,
+			"zh": 1,
+			"ba": 1
+		},
+		"is_beep_speech": true,
+		"voice_speed": 1.0,
+		"priority": 0
+	},
+	{
+		"script": {
+			"en": "I hear many people drink less water in shelters because the toilets are inconvenient. I would not recommend it. Dehydration and blood clots are far more troublesome opponents than a line for the restroom.",
+			"ko": "대피소에서는 화장실이 불편해 물을 덜 마시는 분이 많다고 하더군요. 권하지 않습니다. 탈수와 혈전은, 화장실 줄보다 훨씬 곤란한 상대니까요.",
+			"ja": "避難所ではトイレが不便なため、水を控える方が多いそうです。お勧めはしません。脱水と血栓は、トイレの行列よりはるかに厄介な相手ですから。",
+			"zh": "听说在避难所里, 不少人因为上厕所不便而少喝水。我不建议这样。脱水和血栓, 是比厕所排队难缠得多的对手。",
+			"ba": "Говорят, в укрытиях многие пьют меньше воды, потому что туалет неудобен. Не советую. Обезвоживание и тромбы — противники куда серьёзнее, чем очередь в туалет."
+		},
+		"image_id": 1,
+		"voice_id": {
+			"en": 1,
+			"ko": 1,
+			"ja": 1,
+			"zh": 1,
+			"ba": 1
+		},
+		"is_beep_speech": true,
+		"voice_speed": 1.0,
+		"priority": 0
 	}
 ]

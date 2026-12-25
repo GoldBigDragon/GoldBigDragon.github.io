@@ -408,7 +408,7 @@ function updateLlms() {
     const i = lines.findIndex((l) => l.startsWith(prefix));
     if (i >= 0) lines[i] = prefix + value;
   };
-  set(`- [Cartoon](${SITE}/cartoon.html): `, `Comic series ${cartoons.map((s) => `"${pick(s.title, "en")}" (${pick(s.title, "kr")}, ${range(s)})`).join(" and ")}. Each episode is one image per language and has its own URL and Markdown mirror (see "Cartoon episodes").`);
+  set(`- [Cartoon](${SITE}/cartoon.html): `, `Comic series ${cartoons.map((s) => `"${pick(s.title, "en")}" (${pick(s.title, "kr")}, ${range(s)})`).join(", ")}. Each episode is one image per language and has its own URL and Markdown mirror (see "Cartoon episodes").`);
   set(`- [Music](${SITE}/music.html): `, `${tracks} AI-composed tracks (Udio, Suno, AIVA) in ${playlists.length} playlists: ${playlists.map((p) => pick(p.title, "en")).join(", ")}. Markdown: ${SITE}/music.md`);
   cartoons.forEach((s) => set(`- [${pick(s.title, "en")} index](${SITE}/cartoon/${s.uid}/index.md): `, `${s.pages.length} episodes, id \`${s.uid}\`.`));
   write(file, lines.join("\n"));

@@ -43,7 +43,7 @@
 		"created_by": "GoldBigDragon",
 		"created_at": 1770160039,
 		"updated_by": "GoldBigDragon",
-		"updated_at": 1796974083,
+		"updated_at": 1798007618,
 		"icon": {
 			"category": "disaster",
 			"name": "alert"
@@ -88,7 +88,7 @@
 		"created_by": "GoldBigDragon",
 		"created_at": 1770160039,
 		"updated_by": "GoldBigDragon",
-		"updated_at": 1796974083,
+		"updated_at": 1798007618,
 		"icon": {
 			"category": "disaster",
 			"name": "shelling"
@@ -143,7 +143,7 @@
 		"created_by": "GoldBigDragon",
 		"created_at": 1770160039,
 		"updated_by": "GoldBigDragon",
-		"updated_at": 1797568462,
+		"updated_at": 1798007618,
 		"icon": {
 			"category": "disaster",
 			"name": "nuclear_weapon"
@@ -193,7 +193,7 @@
 		"created_by": "GoldBigDragon",
 		"created_at": 1770160039,
 		"updated_by": "GoldBigDragon",
-		"updated_at": 1797568462,
+		"updated_at": 1798007618,
 		"icon": {
 			"category": "disaster",
 			"name": "chemical_weapon"
@@ -238,7 +238,7 @@
 		"created_by": "GoldBigDragon",
 		"created_at": 1770160039,
 		"updated_by": "GoldBigDragon",
-		"updated_at": 1796024129,
+		"updated_at": 1798007618,
 		"icon": {
 			"category": "disaster",
 			"name": "biological_weapon"
@@ -288,7 +288,7 @@
 		"created_by": "GoldBigDragon",
 		"created_at": 1770160039,
 		"updated_by": "GoldBigDragon",
-		"updated_at": 1797568462,
+		"updated_at": 1798007618,
 		"icon": {
 			"category": "disaster",
 			"name": "evacuation"
@@ -333,7 +333,7 @@
 		"created_by": "GoldBigDragon",
 		"created_at": 1770160039,
 		"updated_by": "GoldBigDragon",
-		"updated_at": 1796024129,
+		"updated_at": 1798007618,
 		"icon": {
 			"category": "disaster",
 			"name": "uav_strike"
@@ -369,7 +369,7 @@
 		"created_by": "GoldBigDragon",
 		"created_at": 1770160039,
 		"updated_by": "GoldBigDragon",
-		"updated_at": 1796024129,
+		"updated_at": 1798007618,
 		"icon": {
 			"category": "disaster",
 			"name": "volcanic_eruption"
@@ -401,7 +401,7 @@
 		"created_by": "GoldBigDragon",
 		"created_at": 1770160039,
 		"updated_by": "GoldBigDragon",
-		"updated_at": 1796974083,
+		"updated_at": 1798007618,
 		"icon": {
 			"category": "disaster",
 			"name": "heat_wave"
@@ -436,7 +436,7 @@
 		"created_by": "GoldBigDragon",
 		"created_at": 1770160039,
 		"updated_by": "GoldBigDragon",
-		"updated_at": 1770160039,
+		"updated_at": 1798007618,
 		"icon": {
 			"category": "disaster",
 			"name": "drought"
@@ -471,7 +471,7 @@
 		"created_by": "GoldBigDragon",
 		"created_at": 1770160039,
 		"updated_by": "GoldBigDragon",
-		"updated_at": 1770160039,
+		"updated_at": 1798007618,
 		"icon": {
 			"category": "disaster",
 			"name": "tsunami"
@@ -506,7 +506,7 @@
 		"created_by": "GoldBigDragon",
 		"created_at": 1770160039,
 		"updated_by": "GoldBigDragon",
-		"updated_at": 1770160039,
+		"updated_at": 1798007618,
 		"icon": {
 			"category": "disaster",
 			"name": "tide"
@@ -541,7 +541,7 @@
 		"created_by": "GoldBigDragon",
 		"created_at": 1770160039,
 		"updated_by": "GoldBigDragon",
-		"updated_at": 1770160039,
+		"updated_at": 1798007618,
 		"icon": {
 			"category": "disaster",
 			"name": "downpour"
@@ -576,7 +576,7 @@
 		"created_by": "GoldBigDragon",
 		"created_at": 1770160039,
 		"updated_by": "GoldBigDragon",
-		"updated_at": 1770160039,
+		"updated_at": 1798007618,
 		"icon": {
 			"category": "disaster",
 			"name": "lightning_strike"
@@ -611,7 +611,7 @@
 		"created_by": "GoldBigDragon",
 		"created_at": 1770160039,
 		"updated_by": "GoldBigDragon",
-		"updated_at": 1796974083,
+		"updated_at": 1798007618,
 		"icon": {
 			"category": "disaster",
 			"name": "flood"
@@ -643,7 +643,7 @@
 		"created_by": "GoldBigDragon",
 		"created_at": 1770160039,
 		"updated_by": "GoldBigDragon",
-		"updated_at": 1796024129,
+		"updated_at": 1798007618,
 		"icon": {
 			"category": "disaster",
 			"name": "red_tide"
@@ -675,7 +675,7 @@
 		"created_by": "GoldBigDragon",
 		"created_at": 1770160039,
 		"updated_by": "GoldBigDragon",
-		"updated_at": 1796024129,
+		"updated_at": 1798007618,
 		"icon": {
 			"category": "disaster",
 			"name": "green_tide"
@@ -710,7 +710,7 @@
 		"created_by": "GoldBigDragon",
 		"created_at": 1770160039,
 		"updated_by": "GoldBigDragon",
-		"updated_at": 1770160039,
+		"updated_at": 1798007618,
 		"icon": {
 			"category": "disaster",
 			"name": "heavy_snowfall"
@@ -742,7 +742,7 @@
 		"created_by": "GoldBigDragon",
 		"created_at": 1770160039,
 		"updated_by": "GoldBigDragon",
-		"updated_at": 1796974083,
+		"updated_at": 1798007618,
 		"icon": {
 			"category": "disaster",
 			"name": "cold_wave"
@@ -812,7 +812,7 @@
 		"created_by": "GoldBigDragon",
 		"created_at": 1770160039,
 		"updated_by": "GoldBigDragon",
-		"updated_at": 1770160039,
+		"updated_at": 1798007618,
 		"icon": {
 			"category": "disaster",
 			"name": "strong_wind"
@@ -847,7 +847,7 @@
 		"created_by": "GoldBigDragon",
 		"created_at": 1770160039,
 		"updated_by": "GoldBigDragon",
-		"updated_at": 1770160039,
+		"updated_at": 1798007618,
 		"icon": {
 			"category": "disaster",
 			"name": "yellow_dust"
@@ -882,7 +882,7 @@
 		"created_by": "GoldBigDragon",
 		"created_at": 1770160039,
 		"updated_by": "GoldBigDragon",
-		"updated_at": 1796974083,
+		"updated_at": 1798007618,
 		"icon": {
 			"category": "disaster",
 			"name": "earthquake"
@@ -949,7 +949,7 @@
 		"created_by": "GoldBigDragon",
 		"created_at": 1770160039,
 		"updated_by": "GoldBigDragon",
-		"updated_at": 1797568462,
+		"updated_at": 1798007618,
 		"icon": {
 			"category": "disaster",
 			"name": "space_weather_disaster"
@@ -1022,7 +1022,7 @@
 		"created_by": "GoldBigDragon",
 		"created_at": 1770160039,
 		"updated_by": "GoldBigDragon",
-		"updated_at": 1796024129,
+		"updated_at": 1798007618,
 		"icon": {
 			"category": "disaster",
 			"name": "fire"
@@ -1057,7 +1057,7 @@
 		"created_by": "GoldBigDragon",
 		"created_at": 1770160039,
 		"updated_by": "GoldBigDragon",
-		"updated_at": 1797568462,
+		"updated_at": 1798007618,
 		"icon": {
 			"category": "disaster",
 			"name": "electrical_accident"
@@ -1092,7 +1092,7 @@
 		"created_by": "GoldBigDragon",
 		"created_at": 1770160039,
 		"updated_by": "GoldBigDragon",
-		"updated_at": 1797568462,
+		"updated_at": 1798007618,
 		"icon": {
 			"category": "disaster",
 			"name": "gas_accident"
@@ -1162,7 +1162,7 @@
 		"created_by": "GoldBigDragon",
 		"created_at": 1770160039,
 		"updated_by": "GoldBigDragon",
-		"updated_at": 1796024129,
+		"updated_at": 1798007618,
 		"icon": {
 			"category": "disaster",
 			"name": "crowd_crush"
@@ -1197,7 +1197,7 @@
 		"created_by": "GoldBigDragon",
 		"created_at": 1770160039,
 		"updated_by": "GoldBigDragon",
-		"updated_at": 1770160039,
+		"updated_at": 1798007618,
 		"icon": {
 			"category": "disaster",
 			"name": "car_accident"
@@ -1232,7 +1232,7 @@
 		"created_by": "GoldBigDragon",
 		"created_at": 1770160039,
 		"updated_by": "GoldBigDragon",
-		"updated_at": 1796024129,
+		"updated_at": 1798007618,
 		"icon": {
 			"category": "disaster",
 			"name": "railroad_or_subway_accident"
@@ -1267,7 +1267,7 @@
 		"created_by": "GoldBigDragon",
 		"created_at": 1770160039,
 		"updated_by": "GoldBigDragon",
-		"updated_at": 1796024129,
+		"updated_at": 1798007618,
 		"icon": {
 			"category": "disaster",
 			"name": "marine_accident"
@@ -1302,7 +1302,7 @@
 		"created_by": "GoldBigDragon",
 		"created_at": 1770160039,
 		"updated_by": "GoldBigDragon",
-		"updated_at": 1796024129,
+		"updated_at": 1798007618,
 		"icon": {
 			"category": "disaster",
 			"name": "aviation_accident"
@@ -1342,7 +1342,7 @@
 		"created_by": "GoldBigDragon",
 		"created_at": 1770160039,
 		"updated_by": "GoldBigDragon",
-		"updated_at": 1796024129,
+		"updated_at": 1798007618,
 		"icon": {
 			"category": "disaster",
 			"name": "terrorism"
@@ -1420,7 +1420,7 @@
 		"created_by": "GoldBigDragon",
 		"created_at": 1770160039,
 		"updated_by": "GoldBigDragon",
-		"updated_at": 1796024129,
+		"updated_at": 1798007618,
 		"icon": {
 			"category": "disaster",
 			"name": "first_aid"
@@ -1460,7 +1460,7 @@
 		"created_by": "GoldBigDragon",
 		"created_at": 1770160039,
 		"updated_by": "GoldBigDragon",
-		"updated_at": 1796024129,
+		"updated_at": 1798007618,
 		"icon": {
 			"category": "disaster",
 			"name": "water_accident"
@@ -1510,7 +1510,7 @@
 		"created_by": "GoldBigDragon",
 		"created_at": 1770160039,
 		"updated_by": "GoldBigDragon",
-		"updated_at": 1797568462,
+		"updated_at": 1798007618,
 		"icon": {
 			"category": "disaster",
 			"name": "climbing_accident"
@@ -1550,7 +1550,7 @@
 		"created_by": "GoldBigDragon",
 		"created_at": 1770160039,
 		"updated_by": "GoldBigDragon",
-		"updated_at": 1796024129,
+		"updated_at": 1798007618,
 		"icon": {
 			"category": "disaster",
 			"name": "mass_jellyfish_occurrence"
